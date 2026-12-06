@@ -13,11 +13,12 @@ def api(**p):
         except urllib.error.HTTPError as e:
             ra=int(e.headers.get('Retry-After','30')); print('HTTP',e.code,'sleep',ra); time.sleep(ra+5)
     raise SystemExit('api failed')
-out=open(f'{E}/music/licences.tsv','w')
+out=open(f'{E}/music/licences.tsv','a')
 for line in open(f'{E}/music.txt'):
     line=line.strip()
     if not line or line.startswith('#'): continue
     slug,q=line.split('|',1)
+    if os.path.exists(f'{E}/music/{slug}.ogg'): continue
     res=api(action='query',list='search',srnamespace=6,srsearch=q+' filetype:audio',srlimit=15)['query']['search']
     ok=None
     for r in res:
@@ -27,7 +28,7 @@ for line in open(f'{E}/music.txt'):
         lic=md.get('LicenseShortName',{}).get('value','')
         art=re.sub('<[^>]+>','',md.get('Artist',{}).get('value',''))
         print(slug,'|',t,'|',lic,'|',art[:60])
-        if re.search(r'public domain|^pd|cc0',lic,re.I):
+        if re.search(r'public domain|^pd|cc0',lic,re.I) and re.search(r'musopen|beethoven|dvorak|dvořák',t+art,re.I) and not re.search(r'NBC|Toscanini|Hmv',t):
             ok=(t,lic,art,info['url'],info['descriptionurl']); break
     if not ok: print('NO PD FILE for',slug); continue
     dst=f'{E}/music/{slug}.ogg'

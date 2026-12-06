@@ -1,0 +1,23 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      ep: {description: "episode dir", required: true}
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null; nproc; free -g; df -h .
+      - run: JOBS=$(nproc) python3 tools/render.py "${{ inputs.ep }}"
+      - name: release
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          N=$(python3 -c "import json;print(json.load(open('${{ inputs.ep }}/edl.json'))['name'])")
+          gh release create "$N-${{ github.run_id }}" "out/$N.mp4" --title "$N" --notes "Rendered by run ${{ github.run_id }}" 
+      - run: |
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add "${{ inputs.ep }}/qc" && git commit -qm "qc ${{ inputs.ep }}" && git pull -q --rebase && git push -q || true
