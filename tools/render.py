@@ -21,6 +21,8 @@ def one(i,s):
         al=f"if(lt(t,{a}),0,if(lt(t,{a+0.6}),(t-{a})/0.6,if(lt(t,{b-0.6}),1,max(0,({b}-t)/0.6))))"
         vf+=f",drawtext=fontfile={FONT}:text='{esc(txt['t'])}':fontsize=118:fontcolor=white:alpha='{al}':shadowcolor=black@0.6:shadowx=4:shadowy=4:x=170:y=h-430"
         if txt.get('sub'): vf+=f",drawtext=fontfile={FONT}:text='{esc(txt['sub'])}':fontsize=58:fontcolor=white@0.92:alpha='{al}':shadowcolor=black@0.6:shadowx=3:shadowy=3:x=176:y=h-290"
+    if s.get('note'):
+        vf+=f",drawtext=fontfile={FONT}:text='{esc(s['note'])}':fontsize=34:fontcolor=white@0.78:shadowcolor=black@0.7:shadowx=2:shadowy=2:x=w-tw-90:y=h-110"
     cmd=['ffmpeg','-v','error','-y','-ss',str(s['start']),'-t',str(d+0.5),'-i',s['url'],'-an','-vf',vf,'-t',str(d),'-r','25',
          '-c:v','libx264','-preset','fast','-crf','17','-maxrate','45M','-bufsize','90M','-pix_fmt','yuv420p','-profile:v','high','-level','5.1',
          '-x264-params','keyint=50:min-keyint=25','-movflags','+faststart',out+'.tmp.mp4']
