@@ -1,0 +1,6 @@
+dvorak9_iv|Dvorak symphony no. 9 from the new world iv. allegro con fuoco
+beethoven6_i|Beethoven symphony no. 6 pastoral i. allegro ma non troppo
+beethoven7_ii|Beethoven symphony no. 7 in a major op. 92 ii. allegretto
+dvorak9_i|Dvorak symphony no. 9 from the new world i. adagio allegro molto
+dvorak9_iii|Dvorak symphony no. 9 from the new world iii. molto vivace
+dvorak9_ii|Dvorak symphony no. 9 from the new world ii. largo
