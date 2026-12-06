@@ -1,0 +1,10 @@
+cowbells|cowbells alps cows
+cowbells2|Kuhglocken
+wind_mountain|wind mountain
+stream|mountain stream water
+waterfall|waterfall sound
+train_rack|cogwheel railway train
+train_pass|train passing switzerland
+cablecar|cable car gondola
+birds_alpine|alpine birds song
+village_church|church bells switzerland village

@@ -15,6 +15,7 @@ jobs:
       - run: if [ -f "${{ inputs.ep }}/queries.txt" ]; then bash tools/search.sh "${{ inputs.ep }}"; fi
       - run: if [ -f "${{ inputs.ep }}/music.txt" ] && true; then python3 tools/music.py "${{ inputs.ep }}"; fi
       - run: if [ -f "${{ inputs.ep }}/commons_queries.txt" ] && [ ! -f "${{ inputs.ep }}/probe/commons.tsv" ]; then python3 tools/commons_video.py "${{ inputs.ep }}"; fi
+      - run: if [ -f "${{ inputs.ep }}/sfx.txt" ]; then python3 tools/sfx.py "${{ inputs.ep }}"; fi
       - run: bash tools/probe.sh "${{ inputs.ep }}"
       - run: |
           git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
