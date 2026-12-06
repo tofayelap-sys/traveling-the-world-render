@@ -20,11 +20,13 @@ for line in open(f'{E}/sfx.txt'):
     slug,q=line.split('|',1)
     import glob
     if glob.glob(f'{E}/sfx/{slug}.*'): continue
-    res=api(action='query',list='search',srnamespace=6,srsearch=q+' filetype:audio',srlimit=15)['query']['search']
+    rr=api(action='query',list='search',srnamespace=6,srsearch=q+' filetype:audio',srlimit=15); res=rr.get('query',{}).get('search',[])
+    if not res: print('no results',q,str(rr)[:300]); continue
     ok=None
     for r in res:
         t=r['title']
-        ii=api(action='query',titles=t,prop='imageinfo',iiprop='url|size|extmetadata')['query']['pages']
+        ii=api(action='query',titles=t,prop='imageinfo',iiprop='url|size|extmetadata').get('query',{}).get('pages',{})
+        if not ii: continue
         info=list(ii.values())[0]['imageinfo'][0]; md=info.get('extmetadata',{})
         lic=md.get('LicenseShortName',{}).get('value','')
         art=re.sub('<[^>]+>','',md.get('Artist',{}).get('value',''))
