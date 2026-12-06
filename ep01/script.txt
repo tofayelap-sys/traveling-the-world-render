@@ -1,0 +1,57 @@
+# VIDEO 01 — GRINDELWALD: THE SWISS VILLAGE BENEATH THE GIANT EIGER
+# Format: one narration beat per line, "P<nn>|<section>|<text>". "BREATH|<seconds>" = music-only moment.
+# Narrator: mature male, warm, unhurried. Target: ~8:45 total.
+
+P01|HOOK 0:00|Nearly eighteen hundred metres of rock and ice. The largest north face in the Alps.
+P02|HOOK 0:00|Climbers call it the Mordwand. The murderous wall.
+P03|HOOK 0:00|And right beneath it, in the shadow of that wall, about thirty-eight hundred people wake up every morning, open their curtains, and go about their day.
+P04|HOOK 0:00|This is Grindelwald. A village that sold its glaciers to Paris, hid a railway inside its most dangerous mountain, and built one of the first passenger cable cars in the world. Then left it to fall apart.
+BREATH|6
+P05|VILLAGE 1:00|Grindelwald sits at one thousand and thirty-four metres, in the Bernese Oberland of central Switzerland.
+P06|VILLAGE 1:00|It was first written down in the year eleven forty-six, when a German king granted land here to the monastery at Interlaken.
+P07|VILLAGE 1:00|For centuries it was a farming valley. Cows on steep meadows, wooden chalets, and hay carried down by hand before the snow.
+P07b|VILLAGE 1:00|Visitors began arriving in the late eighteenth century. By eighteen eighty-eight, Grindelwald had become a winter resort as well, and skiing followed three years later.
+P08|VILLAGE 1:00|But the land itself is not quite what it seems. More than a fifth of this municipality is covered by glacier ice.
+P09|VILLAGE 1:00|And around the year sixteen hundred, that ice did something terrifying. It came down the valley and overran houses, forcing part of the village to move.
+BREATH|6
+P10|ICE 2:10|Two and a half centuries later, the people of Grindelwald found a way to make the glacier pay.
+P11|ICE 2:10|In eighteen sixty-three, a Bernese company won a concession to cut ice from the tongue of the Lower Grindelwald Glacier.
+P12|ICE 2:10|A road was built to the ice. Blocks were sawn out, carried to Interlaken, and sent by rail to hotels and hospitals across Switzerland.
+P13|ICE 2:10|Written records show deliveries reaching as far as Paris and Prague.
+P14|ICE 2:10|The trade ran for half a century. Then, in nineteen fourteen, artificial refrigeration made glacier ice worthless, and the business simply stopped.
+P15|ICE 2:10|The glacier went on retreating. Where the ice once stood, it left behind a canyon cut deep into the limestone, which visitors still walk through today.
+BREATH|6
+P16|LAKE 3:15|But a shrinking glacier brought a danger of its own.
+P17|LAKE 3:15|In the spring of two thousand and five, a lake began to form on the melting Lower Grindelwald Glacier. It had no natural outlet.
+P18|LAKE 3:15|In May two thousand and eight, it broke out. Around eight hundred thousand cubic metres of water burst towards the valley, causing flooding downstream.
+P19|LAKE 3:15|The answer was pure Swiss engineering. A two-kilometre tunnel was drilled through the rock to drain the lake safely. It cost fifteen million francs.
+P20|LAKE 3:15|For four hundred years, Grindelwald had feared its glacier growing. Now it had to protect itself from the glacier disappearing.
+BREATH|6
+P21|EIGER 4:20|Above all of this stands the Eiger. Three thousand, nine hundred and sixty-seven metres high.
+P22|EIGER 4:20|Its summit was first reached in August eighteen fifty-eight, by the Irishman Charles Barrington with two local guides, Christian Almer and Peter Bohren.
+P23|EIGER 4:20|The north face was another story. From nineteen thirty-five onward, climber after climber died on it. At least sixty-four people have now lost their lives on that wall.
+P23b|EIGER 4:20|Its German nickname is a grim play on words. Nordwand, the north face, becomes Mordwand, the murder wall.
+P24|EIGER 4:20|In July nineteen thirty-eight, four men finally reached the top by the north face. Anderl Heckmair, Ludwig Vörg, Heinrich Harrer and Fritz Kasparek.
+P25|EIGER 4:20|Their climb is still one of the most famous in mountaineering history. But here is the strange part. While they clung to the outside of the Eiger, there was already a railway running inside it.
+BREATH|6
+P26|RAIL 5:25|The railway reached Grindelwald in eighteen ninety. Three years later, a rack railway climbed from the valley up to Kleine Scheidegg, the pass at the foot of the north face.
+P27|RAIL 5:25|From there, engineers drove a tunnel straight into the Eiger itself. By nineteen twelve, the line reached the Jungfraujoch.
+P28|RAIL 5:25|Inside the mountain, stations were carved out with windows cut through the rock. At Eigerwand, passengers could look out through the north face itself, the same wall that would later kill so many climbers.
+P29|RAIL 5:25|More than a century on, the yellow and green trains still climb these slopes, carrying visitors from all over the world.
+P29b|RAIL 5:25|Today the Jungfrau Railway is listed as a Swiss heritage site.
+BREATH|6
+P30|CABLE 6:30|In nineteen-oh-eight, Grindelwald tried something even bolder.
+P31|CABLE 6:30|The Wetterhorn Elevator opened on the twenty-seventh of July that year. It is described as the world's first modern aerial cableway, and the first cable car to carry passengers in Switzerland.
+P32|CABLE 6:30|It climbed four hundred and twenty metres up a sheer cliff. The plan was to continue in stages all the way to the summit.
+P33|CABLE 6:30|Then the First World War began. Tourists vanished, and in nineteen fifteen the elevator stopped for good. Its ruined upper station still clings to the rock face.
+P34|CABLE 6:30|More than a hundred years later, the valley finished the idea. In December twenty twenty, the Eiger Express opened, a six and a half kilometre cableway that carries up to twenty-six people per cabin to the Eiger Glacier in about fifteen minutes.
+P34b|CABLE 6:30|It cut the journey from Grindelwald to the Jungfraujoch by up to forty-seven minutes. The project cost four hundred and seventy million francs.
+BREATH|6
+P35|FIRST 7:35|On the other side of the valley, another gondola rises for about twenty-five minutes to First, at more than two thousand metres.
+P36|FIRST 7:35|Here, a steel walkway called the First Cliff Walk hangs off the mountainside. An hour's walk further on lies Bachalpsee, a lake at two thousand two hundred and sixty-five metres that mirrors the peaks on a still morning.
+P37|FIRST 7:35|And all summer long, the sound up here is the same as it was centuries ago. Cowbells, drifting across the high meadows.
+BREATH|6
+P38|END 8:20|The oldest written mention of the Eiger, from twelve fifty-two, calls it mons Egere. No one knows for certain what the name means.
+P39|END 8:20|Grindelwald never conquered its mountain. It sold its ice, tunnelled through its rock, and learned to live beneath its most dangerous wall.
+P40|END 8:20|And every morning, about thirty-eight hundred people still open their curtains to this view. Next time, we cross into the valley of seventy-two waterfalls. Lauterbrunnen.
+BREATH|6

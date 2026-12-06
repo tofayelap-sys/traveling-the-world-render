@@ -1,0 +1,1343 @@
+{
+"name": "Grindelwald_Switzerland_4K_Documentary_EP01",
+"shots": [
+{
+"id": "36312235",
+"url": "https://videos.pexels.com/video-files/36312235/15400469_3840_2160_60fps.mp4",
+"start": 2,
+"dur": 2.379,
+"move": "none",
+"beat": "P01",
+"fps": 60,
+"fade_in": 0.8,
+"t0": 0
+},
+{
+"id": "30839049",
+"url": "https://videos.pexels.com/video-files/30839049/13187916_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 2.141,
+"move": "none",
+"beat": "P01",
+"fps": 30,
+"t0": 2.379
+},
+{
+"id": "36041424",
+"url": "https://videos.pexels.com/video-files/36041424/15285107_3840_2160_24fps.mp4",
+"start": 1,
+"dur": 2.974,
+"move": "pan_r",
+"beat": "P01",
+"fps": 24,
+"t0": 4.52
+},
+{
+"id": "36041423",
+"url": "https://videos.pexels.com/video-files/36041423/15285121_3840_2160_24fps.mp4",
+"start": 3,
+"dur": 2.424,
+"move": "none",
+"beat": "P02",
+"fps": 24,
+"t0": 7.494
+},
+{
+"id": "35784384",
+"url": "https://videos.pexels.com/video-files/35784384/15171470_3840_2160_24fps.mp4",
+"start": 2,
+"dur": 1.818,
+"move": "none",
+"beat": "P02",
+"fps": 24,
+"t0": 9.918
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.129,
+"move": "none",
+"beat": "P03",
+"fps": 25,
+"t0": 11.736
+},
+{
+"id": "38579797",
+"url": "https://videos.pexels.com/video-files/38579797/16385873_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.129,
+"move": "pan_l",
+"beat": "P03",
+"fps": 30,
+"t0": 16.865
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 4,
+"dur": 3.057,
+"move": "none",
+"beat": "P04",
+"fps": 24,
+"t0": 21.994
+},
+{
+"id": "30090905",
+"url": "https://videos.pexels.com/video-files/30090905/12905881_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.057,
+"move": "none",
+"beat": "P04",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 25.051
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 20,
+"dur": 3.057,
+"move": "none",
+"beat": "P04",
+"fps": 25,
+"note": "Jungfrau region railway",
+"t0": 28.108
+},
+{
+"id": "34718592",
+"url": "https://videos.pexels.com/video-files/34718592/14716805_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.567,
+"move": "none",
+"beat": "P04",
+"fps": 24,
+"note": "Similar Bernese Oberland cableway",
+"t0": 31.165
+},
+{
+"id": "3820901",
+"url": "https://videos.pexels.com/video-files/3820901/3820901-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.076,
+"move": "none",
+"beat": "P04",
+"fps": 30,
+"t0": 34.732
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 5,
+"dur": 5.096,
+"move": "pan_r",
+"beat": "P04",
+"fps": 25,
+"text": [
+{
+"t": "GRINDELWALD",
+"sub": "Switzerland",
+"at": 0.5
+}
+],
+"t0": 38.808
+},
+{
+"id": "38579797",
+"url": "https://videos.pexels.com/video-files/38579797/16385873_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 4.328,
+"move": "none",
+"beat": "P05",
+"fps": 30,
+"text": [
+{
+"t": "GRINDELWALD",
+"sub": "Bernese Oberland  \u00b7  1,034 m",
+"at": 0.5
+}
+],
+"t0": 43.904
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 10,
+"dur": 4.328,
+"move": "pan_l",
+"beat": "P05",
+"fps": 25,
+"t0": 48.232
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 12,
+"dur": 4.841,
+"move": "none",
+"beat": "P06",
+"fps": 24,
+"t0": 52.56
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 30,
+"dur": 4.841,
+"move": "none",
+"beat": "P06",
+"fps": 24,
+"t0": 57.401
+},
+{
+"id": "14367949",
+"url": "https://videos.pexels.com/video-files/14367949/14367949-uhd_4096_2160_24fps.mp4",
+"start": 0,
+"dur": 3.482,
+"move": "none",
+"beat": "P07",
+"fps": 24,
+"t0": 62.242
+},
+{
+"id": "8312047",
+"url": "https://videos.pexels.com/video-files/8312047/8312047-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.482,
+"move": "none",
+"beat": "P07",
+"fps": 30,
+"t0": 65.724
+},
+{
+"id": "13504947",
+"url": "https://videos.pexels.com/video-files/13504947/13504947-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 2.611,
+"move": "rise",
+"beat": "P07",
+"fps": 30,
+"note": "Bernese Oberland meadow",
+"t0": 69.206
+},
+{
+"id": "36312235",
+"url": "https://videos.pexels.com/video-files/36312235/15400469_3840_2160_60fps.mp4",
+"start": 8,
+"dur": 4.095,
+"move": "none",
+"beat": "P07b",
+"fps": 60,
+"t0": 71.817
+},
+{
+"id": "36041422",
+"url": "https://videos.pexels.com/video-files/36041422/15285131_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.095,
+"move": "none",
+"beat": "P07b",
+"fps": 24,
+"t0": 75.912
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 48,
+"dur": 4.095,
+"move": "none",
+"beat": "P07b",
+"fps": 24,
+"t0": 80.007
+},
+{
+"id": "30090904",
+"url": "https://videos.pexels.com/video-files/30090904/12905875_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.478,
+"move": "none",
+"beat": "P08",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 84.102
+},
+{
+"id": "35827068",
+"url": "https://videos.pexels.com/video-files/35827068/15191457_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.478,
+"move": "none",
+"beat": "P08",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 88.58
+},
+{
+"id": "30090907",
+"url": "https://videos.pexels.com/video-files/30090907/12905857_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.718,
+"move": "none",
+"beat": "P09",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 93.058
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 13.6,
+"dur": 5.718,
+"move": "none",
+"beat": "P09",
+"fps": 25,
+"t0": 98.776
+},
+{
+"id": "30090908",
+"url": "https://videos.pexels.com/video-files/30090908/12905851_3840_2160_30fps.mp4",
+"start": 2,
+"dur": 5.718,
+"move": "none",
+"beat": "P09",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 104.494
+},
+{
+"id": "38579797",
+"url": "https://videos.pexels.com/video-files/38579797/16385873_3840_2160_30fps.mp4",
+"start": 12,
+"dur": 3.767,
+"move": "none",
+"beat": "P10",
+"fps": 30,
+"text": [
+{
+"t": "1863",
+"sub": "The glacier ice trade",
+"at": 0.5
+}
+],
+"t0": 110.212
+},
+{
+"id": "30625452",
+"url": "https://videos.pexels.com/video-files/30625452/13110255_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.013,
+"move": "none",
+"beat": "P10",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 113.979
+},
+{
+"id": "30090905",
+"url": "https://videos.pexels.com/video-files/30090905/12905881_3840_2160_30fps.mp4",
+"start": 5,
+"dur": 4.457,
+"move": "none",
+"beat": "P11",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 116.992
+},
+{
+"id": "35827068",
+"url": "https://videos.pexels.com/video-files/35827068/15191457_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 4.457,
+"move": "none",
+"beat": "P11",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 121.449
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 3.618,
+"move": "none",
+"beat": "P12",
+"fps": 25,
+"note": "Jungfrau region railway",
+"t0": 125.906
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 30,
+"dur": 3.618,
+"move": "none",
+"beat": "P12",
+"fps": 25,
+"note": "Jungfrau region railway",
+"t0": 129.524
+},
+{
+"id": "34743297",
+"url": "https://videos.pexels.com/video-files/34743297/14728547_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.618,
+"move": "pan_r",
+"beat": "P12",
+"fps": 24,
+"t0": 133.142
+},
+{
+"id": "30090907",
+"url": "https://videos.pexels.com/video-files/30090907/12905857_3840_2160_30fps.mp4",
+"start": 16,
+"dur": 5.052,
+"move": "none",
+"beat": "P13",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 136.76
+},
+{
+"id": "30090908",
+"url": "https://videos.pexels.com/video-files/30090908/12905851_3840_2160_30fps.mp4",
+"start": 12,
+"dur": 3.946,
+"move": "none",
+"beat": "P14",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 141.812
+},
+{
+"id": "30625452",
+"url": "https://videos.pexels.com/video-files/30625452/13110255_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 3.946,
+"move": "none",
+"beat": "P14",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 145.758
+},
+{
+"id": "38579797",
+"url": "https://videos.pexels.com/video-files/38579797/16385873_3840_2160_30fps.mp4",
+"start": 16,
+"dur": 3.453,
+"move": "none",
+"beat": "P14",
+"fps": 30,
+"t0": 149.704
+},
+{
+"id": "17977641",
+"url": "https://videos.pexels.com/video-files/17977641/17977641-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.561,
+"move": "none",
+"beat": "P15",
+"fps": 60,
+"note": "Similar Bernese Oberland gorge",
+"t0": 153.157
+},
+{
+"id": "17977671",
+"url": "https://videos.pexels.com/video-files/17977671/17977671-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.561,
+"move": "none",
+"beat": "P15",
+"fps": 60,
+"t0": 158.718
+},
+{
+"id": "30090904",
+"url": "https://videos.pexels.com/video-files/30090904/12905875_3840_2160_30fps.mp4",
+"start": 12,
+"dur": 5.561,
+"move": "none",
+"beat": "P15",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 164.279
+},
+{
+"id": "35827068",
+"url": "https://videos.pexels.com/video-files/35827068/15191457_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 4.028,
+"move": "none",
+"beat": "P16",
+"fps": 30,
+"text": [
+{
+"t": "2008",
+"sub": "The glacier lake",
+"at": 0.5
+}
+],
+"note": "Similar alpine glacier",
+"t0": 169.84
+},
+{
+"id": "30090907",
+"url": "https://videos.pexels.com/video-files/30090907/12905857_3840_2160_30fps.mp4",
+"start": 26,
+"dur": 5.054,
+"move": "none",
+"beat": "P17",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 173.868
+},
+{
+"id": "30090908",
+"url": "https://videos.pexels.com/video-files/30090908/12905851_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 5.054,
+"move": "none",
+"beat": "P17",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 178.922
+},
+{
+"id": "30090904",
+"url": "https://videos.pexels.com/video-files/30090904/12905875_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 4.453,
+"move": "none",
+"beat": "P18",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 183.976
+},
+{
+"id": "30625452",
+"url": "https://videos.pexels.com/video-files/30625452/13110255_3840_2160_30fps.mp4",
+"start": 14,
+"dur": 3.896,
+"move": "none",
+"beat": "P18",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 188.429
+},
+{
+"id": "30625452",
+"url": "https://videos.pexels.com/video-files/30625452/13110255_3840_2160_30fps.mp4",
+"start": 18,
+"dur": 2.783,
+"move": "pan_l",
+"beat": "P18",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 192.325
+},
+{
+"id": "17977641",
+"url": "https://videos.pexels.com/video-files/17977641/17977641-uhd_3840_2160_60fps.mp4",
+"start": 6.3,
+"dur": 3.611,
+"move": "none",
+"beat": "P19",
+"fps": 60,
+"note": "Similar Bernese Oberland gorge",
+"t0": 195.108
+},
+{
+"id": "29003287",
+"url": "https://videos.pexels.com/video-files/29003287/12542884_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.611,
+"move": "none",
+"beat": "P19",
+"fps": 30,
+"note": "Illustrative",
+"t0": 198.719
+},
+{
+"id": "34743297",
+"url": "https://videos.pexels.com/video-files/34743297/14728547_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 3.611,
+"move": "none",
+"beat": "P19",
+"fps": 24,
+"t0": 202.33
+},
+{
+"id": "30090907",
+"url": "https://videos.pexels.com/video-files/30090907/12905857_3840_2160_30fps.mp4",
+"start": 36,
+"dur": 7.724,
+"move": "none",
+"beat": "P20",
+"fps": 30,
+"note": "Similar alpine glacier",
+"t0": 205.941
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 52,
+"dur": 7.724,
+"move": "none",
+"beat": "P20",
+"fps": 24,
+"t0": 213.665
+},
+{
+"id": "30839049",
+"url": "https://videos.pexels.com/video-files/30839049/13187916_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.802,
+"move": "none",
+"beat": "P21",
+"fps": 30,
+"text": [
+{
+"t": "THE EIGER",
+"sub": "3,967 m",
+"at": 0.5
+}
+],
+"t0": 221.389
+},
+{
+"id": "36041424",
+"url": "https://videos.pexels.com/video-files/36041424/15285107_3840_2160_24fps.mp4",
+"start": 7,
+"dur": 4.002,
+"move": "none",
+"beat": "P21",
+"fps": 24,
+"t0": 225.191
+},
+{
+"id": "36312235",
+"url": "https://videos.pexels.com/video-files/36312235/15400469_3840_2160_60fps.mp4",
+"start": 14,
+"dur": 4.038,
+"move": "none",
+"beat": "P22",
+"fps": 60,
+"t0": 229.193
+},
+{
+"id": "34718583",
+"url": "https://videos.pexels.com/video-files/34718583/14716775_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.038,
+"move": "pan_r",
+"beat": "P22",
+"fps": 24,
+"note": "Eiger seen from Schilthorn",
+"t0": 233.231
+},
+{
+"id": "35784384",
+"url": "https://videos.pexels.com/video-files/35784384/15171470_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 4.038,
+"move": "none",
+"beat": "P22",
+"fps": 24,
+"t0": 237.269
+},
+{
+"id": "36041423",
+"url": "https://videos.pexels.com/video-files/36041423/15285121_3840_2160_24fps.mp4",
+"start": 9,
+"dur": 4.166,
+"move": "none",
+"beat": "P23",
+"fps": 24,
+"t0": 241.307
+},
+{
+"id": "29003287",
+"url": "https://videos.pexels.com/video-files/29003287/12542884_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 4.166,
+"move": "none",
+"beat": "P23",
+"fps": 30,
+"note": "Illustrative",
+"t0": 245.473
+},
+{
+"id": "27634439",
+"url": "https://videos.pexels.com/video-files/27634439/12189788_3840_2160_60fps.mp4",
+"start": 2,
+"dur": 4.166,
+"move": "none",
+"beat": "P23",
+"fps": 60,
+"note": "Illustrative",
+"t0": 249.639
+},
+{
+"id": "29003305",
+"url": "https://videos.pexels.com/video-files/29003305/12542915_3840_2160_30fps.mp4",
+"start": 40,
+"dur": 4.254,
+"move": "rise",
+"beat": "P23b",
+"fps": 30,
+"note": "Illustrative",
+"t0": 253.805
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 4.254,
+"move": "pan_l",
+"beat": "P23b",
+"fps": 24,
+"note": "Eiger seen from Schilthorn",
+"t0": 258.059
+},
+{
+"id": "29003305",
+"url": "https://videos.pexels.com/video-files/29003305/12542915_3840_2160_30fps.mp4",
+"start": 4,
+"dur": 4.301,
+"move": "none",
+"beat": "P24",
+"fps": 30,
+"note": "Illustrative",
+"t0": 262.313
+},
+{
+"id": "27634439",
+"url": "https://videos.pexels.com/video-files/27634439/12189788_3840_2160_60fps.mp4",
+"start": 14,
+"dur": 4.301,
+"move": "none",
+"beat": "P24",
+"fps": 60,
+"note": "Illustrative",
+"t0": 266.614
+},
+{
+"id": "29003287",
+"url": "https://videos.pexels.com/video-files/29003287/12542884_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 4.301,
+"move": "none",
+"beat": "P24",
+"fps": 30,
+"note": "Illustrative",
+"t0": 270.915
+},
+{
+"id": "36312235",
+"url": "https://videos.pexels.com/video-files/36312235/15400469_3840_2160_60fps.mp4",
+"start": 21,
+"dur": 5.388,
+"move": "none",
+"beat": "P25",
+"fps": 60,
+"t0": 275.216
+},
+{
+"id": "34731486",
+"url": "https://videos.pexels.com/video-files/34731486/14722968_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 5.388,
+"move": "pan_r",
+"beat": "P25",
+"fps": 24,
+"note": "Eiger seen from Schilthorn",
+"t0": 280.604
+},
+{
+"id": "36041423",
+"url": "https://videos.pexels.com/video-files/36041423/15285121_3840_2160_24fps.mp4",
+"start": 13,
+"dur": 5.388,
+"move": "none",
+"beat": "P25",
+"fps": 24,
+"t0": 285.992
+},
+{
+"id": "36041422",
+"url": "https://videos.pexels.com/video-files/36041422/15285131_3840_2160_24fps.mp4",
+"start": 4,
+"dur": 4.041,
+"move": "none",
+"beat": "P25",
+"fps": 24,
+"t0": 291.38
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 10,
+"dur": 4.479,
+"move": "none",
+"beat": "P26",
+"fps": 25,
+"text": [
+{
+"t": "1893",
+"sub": "Rack railway to Kleine Scheidegg",
+"at": 0.5
+}
+],
+"note": "Jungfrau region railway",
+"t0": 295.421
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 15.5,
+"dur": 4.479,
+"move": "pan_l",
+"beat": "P26",
+"fps": 25,
+"note": "Jungfrau region railway",
+"t0": 299.9
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 40,
+"dur": 4.479,
+"move": "pan_r",
+"beat": "P26",
+"fps": 24,
+"note": "Eiger seen from Schilthorn",
+"t0": 304.379
+},
+{
+"id": "34718583",
+"url": "https://videos.pexels.com/video-files/34718583/14716775_3840_2160_24fps.mp4",
+"start": 25,
+"dur": 4.492,
+"move": "pan_r",
+"beat": "P27",
+"fps": 24,
+"text": [
+{
+"t": "1912",
+"sub": "Railway to the Jungfraujoch",
+"at": 0.5
+}
+],
+"note": "Eiger seen from Schilthorn",
+"t0": 308.858
+},
+{
+"id": "34718599",
+"url": "https://videos.pexels.com/video-files/34718599/14716817_3840_2160_24fps.mp4",
+"start": 16,
+"dur": 5.616,
+"move": "none",
+"beat": "P27",
+"fps": 24,
+"note": "Eiger seen from Schilthorn",
+"t0": 313.35
+},
+{
+"id": "34718583",
+"url": "https://videos.pexels.com/video-files/34718583/14716775_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 3.85,
+"move": "none",
+"beat": "P28",
+"fps": 24,
+"note": "Eiger seen from Schilthorn",
+"t0": 318.966
+},
+{
+"id": "35784384",
+"url": "https://videos.pexels.com/video-files/35784384/15171470_3840_2160_24fps.mp4",
+"start": 12,
+"dur": 3.85,
+"move": "none",
+"beat": "P28",
+"fps": 24,
+"t0": 322.816
+},
+{
+"id": "36312235",
+"url": "https://videos.pexels.com/video-files/36312235/15400469_3840_2160_60fps.mp4",
+"start": 26.8,
+"dur": 3.85,
+"move": "none",
+"beat": "P28",
+"fps": 60,
+"t0": 326.666
+},
+{
+"id": "34731486",
+"url": "https://videos.pexels.com/video-files/34731486/14722968_3840_2160_24fps.mp4",
+"start": 22,
+"dur": 3.85,
+"move": "none",
+"beat": "P28",
+"fps": 24,
+"note": "Eiger seen from Schilthorn",
+"t0": 330.516
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 38,
+"dur": 4.382,
+"move": "none",
+"beat": "P29",
+"fps": 25,
+"note": "Jungfrau region railway",
+"t0": 334.366
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 44,
+"dur": 4.382,
+"move": "pan_l",
+"beat": "P29",
+"fps": 25,
+"note": "Jungfrau region railway",
+"t0": 338.748
+},
+{
+"id": "34743297",
+"url": "https://videos.pexels.com/video-files/34743297/14728547_3840_2160_24fps.mp4",
+"start": 19,
+"dur": 6.234,
+"move": "none",
+"beat": "P29b",
+"fps": 24,
+"t0": 343.13
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 25,
+"dur": 4.988,
+"move": "none",
+"beat": "P29b",
+"fps": 25,
+"note": "Jungfrau region railway",
+"t0": 349.364
+},
+{
+"id": "14346222",
+"url": "https://videos.pexels.com/video-files/14346222/14346222-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.924,
+"move": "none",
+"beat": "P30",
+"fps": 30,
+"text": [
+{
+"t": "1908",
+"sub": "The Wetterhorn Elevator",
+"at": 0.5
+}
+],
+"t0": 354.352
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 18,
+"dur": 5.421,
+"move": "pan_r",
+"beat": "P31",
+"fps": 25,
+"t0": 359.276
+},
+{
+"id": "29003305",
+"url": "https://videos.pexels.com/video-files/29003305/12542915_3840_2160_30fps.mp4",
+"start": 30,
+"dur": 5.421,
+"move": "none",
+"beat": "P31",
+"fps": 30,
+"note": "Illustrative",
+"t0": 364.697
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 76,
+"dur": 4.066,
+"move": "none",
+"beat": "P31",
+"fps": 24,
+"t0": 370.118
+},
+{
+"id": "34743297",
+"url": "https://videos.pexels.com/video-files/34743297/14728547_3840_2160_24fps.mp4",
+"start": 4,
+"dur": 4.596,
+"move": "pan_l",
+"beat": "P32",
+"fps": 24,
+"t0": 374.184
+},
+{
+"id": "29003305",
+"url": "https://videos.pexels.com/video-files/29003305/12542915_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 4.596,
+"move": "none",
+"beat": "P32",
+"fps": 30,
+"note": "Illustrative",
+"t0": 378.78
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 60,
+"dur": 3.952,
+"move": "none",
+"beat": "P33",
+"fps": 24,
+"t0": 383.376
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 3.952,
+"move": "none",
+"beat": "P33",
+"fps": 24,
+"t0": 387.328
+},
+{
+"id": "29003305",
+"url": "https://videos.pexels.com/video-files/29003305/12542915_3840_2160_30fps.mp4",
+"start": 54,
+"dur": 3.952,
+"move": "pan_l",
+"beat": "P33",
+"fps": 30,
+"note": "Illustrative",
+"t0": 391.28
+},
+{
+"id": "34718592",
+"url": "https://videos.pexels.com/video-files/34718592/14716805_3840_2160_24fps.mp4",
+"start": 6,
+"dur": 3.728,
+"move": "none",
+"beat": "P34",
+"fps": 24,
+"text": [
+{
+"t": "2020",
+"sub": "Eiger Express",
+"at": 0.5
+}
+],
+"note": "Similar Bernese Oberland cableway",
+"t0": 395.232
+},
+{
+"id": "34718592",
+"url": "https://videos.pexels.com/video-files/34718592/14716805_3840_2160_24fps.mp4",
+"start": 16,
+"dur": 3.728,
+"move": "none",
+"beat": "P34",
+"fps": 24,
+"note": "Similar Bernese Oberland cableway",
+"t0": 398.96
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.728,
+"move": "none",
+"beat": "P34",
+"fps": 24,
+"note": "Similar Bernese Oberland cableway",
+"t0": 402.688
+},
+{
+"id": "34731486",
+"url": "https://videos.pexels.com/video-files/34731486/14722968_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.728,
+"move": "none",
+"beat": "P34",
+"fps": 24,
+"note": "Eiger seen from Schilthorn",
+"t0": 406.416
+},
+{
+"id": "34731486",
+"url": "https://videos.pexels.com/video-files/34731486/14722968_3840_2160_24fps.mp4",
+"start": 26,
+"dur": 3.728,
+"move": "none",
+"beat": "P34",
+"fps": 24,
+"note": "Eiger seen from Schilthorn",
+"t0": 410.144
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 5.632,
+"move": "none",
+"beat": "P34b",
+"fps": 24,
+"note": "Eiger seen from Schilthorn",
+"t0": 413.872
+},
+{
+"id": "29003305",
+"url": "https://videos.pexels.com/video-files/29003305/12542915_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 5.632,
+"move": "none",
+"beat": "P34b",
+"fps": 30,
+"note": "Illustrative alpine view",
+"t0": 419.504
+},
+{
+"id": "34718583",
+"url": "https://videos.pexels.com/video-files/34718583/14716775_3840_2160_24fps.mp4",
+"start": 18.5,
+"dur": 5.632,
+"move": "pan_l",
+"beat": "P34b",
+"fps": 24,
+"note": "Eiger seen from Schilthorn",
+"t0": 425.136
+},
+{
+"id": "3820901",
+"url": "https://videos.pexels.com/video-files/3820901/3820901-uhd_3840_2160_30fps.mp4",
+"start": 4,
+"dur": 5.094,
+"move": "none",
+"beat": "P35",
+"fps": 30,
+"text": [
+{
+"t": "FIRST",
+"sub": "2,168 m",
+"at": 0.5
+}
+],
+"t0": 430.768
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 38,
+"dur": 4.075,
+"move": "none",
+"beat": "P35",
+"fps": 24,
+"t0": 435.862
+},
+{
+"id": "3820901",
+"url": "https://videos.pexels.com/video-files/3820901/3820901-uhd_3840_2160_30fps.mp4",
+"start": 12,
+"dur": 3.199,
+"move": "none",
+"beat": "P36",
+"fps": 30,
+"t0": 439.937
+},
+{
+"id": "3820901",
+"url": "https://videos.pexels.com/video-files/3820901/3820901-uhd_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 3.199,
+"move": "pan_r",
+"beat": "P36",
+"fps": 30,
+"t0": 443.136
+},
+{
+"id": "34718600",
+"url": "https://videos.pexels.com/video-files/34718600/14716811_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.199,
+"move": "none",
+"beat": "P36",
+"fps": 24,
+"note": "Similar cliff walkway",
+"t0": 446.335
+},
+{
+"id": "29003680",
+"url": "https://videos.pexels.com/video-files/29003680/12543126_3840_2160_29fps.mp4",
+"start": 0,
+"dur": 3.199,
+"move": "none",
+"beat": "P36",
+"fps": 29,
+"note": "Similar Bernese Oberland lake",
+"t0": 449.534
+},
+{
+"id": "29003680",
+"url": "https://videos.pexels.com/video-files/29003680/12543126_3840_2160_29fps.mp4",
+"start": 12,
+"dur": 3.199,
+"move": "pan_r",
+"beat": "P36",
+"fps": 29,
+"note": "Similar Bernese Oberland lake",
+"t0": 452.733
+},
+{
+"id": "14367949",
+"url": "https://videos.pexels.com/video-files/14367949/14367949-uhd_4096_2160_24fps.mp4",
+"start": 8,
+"dur": 5.0,
+"move": "none",
+"beat": "P37",
+"fps": 24,
+"t0": 455.932
+},
+{
+"id": "8312047",
+"url": "https://videos.pexels.com/video-files/8312047/8312047-uhd_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 5.0,
+"move": "none",
+"beat": "P37",
+"fps": 30,
+"t0": 460.932
+},
+{
+"id": "13504821",
+"url": "https://videos.pexels.com/video-files/13504821/13504821-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.0,
+"move": "none",
+"beat": "P37",
+"fps": 30,
+"note": "Bernese Oberland meadow",
+"t0": 465.932
+},
+{
+"id": "36312235",
+"url": "https://videos.pexels.com/video-files/36312235/15400469_3840_2160_60fps.mp4",
+"start": 18,
+"dur": 3.908,
+"move": "none",
+"beat": "P38",
+"fps": 60,
+"t0": 470.932
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 35,
+"dur": 3.908,
+"move": "none",
+"beat": "P38",
+"fps": 24,
+"note": "Eiger seen from Schilthorn",
+"t0": 474.84
+},
+{
+"id": "29003305",
+"url": "https://videos.pexels.com/video-files/29003305/12542915_3840_2160_30fps.mp4",
+"start": 50,
+"dur": 2.931,
+"move": "none",
+"beat": "P38",
+"fps": 30,
+"note": "Illustrative",
+"t0": 478.748
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 26,
+"dur": 3.412,
+"move": "none",
+"beat": "P39",
+"fps": 24,
+"note": "Eiger seen from Schilthorn",
+"t0": 481.679
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 25,
+"dur": 3.412,
+"move": "none",
+"beat": "P39",
+"fps": 25,
+"t0": 485.091
+},
+{
+"id": "3820901",
+"url": "https://videos.pexels.com/video-files/3820901/3820901-uhd_3840_2160_30fps.mp4",
+"start": 25,
+"dur": 3.412,
+"move": "none",
+"beat": "P39",
+"fps": 30,
+"t0": 488.503
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 70,
+"dur": 5.329,
+"move": "none",
+"beat": "P40",
+"fps": 24,
+"t0": 491.915
+},
+{
+"id": "38579797",
+"url": "https://videos.pexels.com/video-files/38579797/16385873_3840_2160_30fps.mp4",
+"start": 19.3,
+"dur": 3.73,
+"move": "pan_l",
+"beat": "P40",
+"fps": 30,
+"t0": 497.244
+},
+{
+"id": "13504947",
+"url": "https://videos.pexels.com/video-files/13504947/13504947-uhd_3840_2160_30fps.mp4",
+"start": 4,
+"dur": 4.263,
+"move": "none",
+"beat": "P40",
+"fps": 30,
+"note": "Bernese Oberland meadow",
+"t0": 500.974
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 7.994,
+"move": "none",
+"beat": "P40",
+"fps": 25,
+"fade_out": 2.5,
+"t0": 505.237
+}
+],
+"total": 513.23
+}

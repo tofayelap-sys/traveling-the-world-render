@@ -1,0 +1,367 @@
+{
+ "beats": [
+  {
+   "id": "P01",
+   "sec": "HOOK",
+   "start": 1.2,
+   "dur": 5.845,
+   "text": "Nearly eighteen hundred metres of rock and ice. The largest north face in the Alps."
+  },
+  {
+   "id": "P02",
+   "sec": "HOOK",
+   "start": 7.745,
+   "dur": 3.541,
+   "text": "Climbers call it the Mordwand. The murderous wall."
+  },
+  {
+   "id": "P03",
+   "sec": "HOOK",
+   "start": 11.987,
+   "dur": 9.557,
+   "text": "And right beneath it, in the shadow of that wall, about thirty-eight hundred people wake up every morning, open their curtains, and go about their day."
+  },
+  {
+   "id": "P04",
+   "sec": "HOOK",
+   "start": 22.244,
+   "dur": 15.211,
+   "text": "This is Grindelwald. A village that sold its glaciers to Paris, hid a railway inside its most dangerous mountain, and built one of the first passenger cable cars in the world. Then left it to fall apart."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 38.155,
+   "dur": 6.0
+  },
+  {
+   "id": "P05",
+   "sec": "VILLAGE",
+   "start": 44.155,
+   "dur": 7.957,
+   "text": "Grindelwald sits at one thousand and thirty-four metres, in the Bernese Oberland of central Switzerland."
+  },
+  {
+   "id": "P06",
+   "sec": "VILLAGE",
+   "start": 52.812,
+   "dur": 8.981,
+   "text": "It was first written down in the year eleven forty-six, when a German king granted land here to the monastery at Interlaken."
+  },
+  {
+   "id": "P07",
+   "sec": "VILLAGE",
+   "start": 62.493,
+   "dur": 8.875,
+   "text": "For centuries it was a farming valley. Cows on steep meadows, wooden chalets, and hay carried down by hand before the snow."
+  },
+  {
+   "id": "P07b",
+   "sec": "VILLAGE",
+   "start": 72.068,
+   "dur": 11.584,
+   "text": "Visitors began arriving in the late eighteenth century. By eighteen eighty-eight, Grindelwald had become a winter resort as well, and skiing followed three years later."
+  },
+  {
+   "id": "P08",
+   "sec": "VILLAGE",
+   "start": 84.352,
+   "dur": 8.256,
+   "text": "But the land itself is not quite what it seems. More than a fifth of this municipality is covered by glacier ice."
+  },
+  {
+   "id": "P09",
+   "sec": "VILLAGE",
+   "start": 93.308,
+   "dur": 10.453,
+   "text": "And around the year sixteen hundred, that ice did something terrifying. It came down the valley and overran houses, forcing part of the village to move."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 104.461,
+   "dur": 6.0
+  },
+  {
+   "id": "P10",
+   "sec": "ICE",
+   "start": 110.461,
+   "dur": 6.08,
+   "text": "Two and a half centuries later, the people of Grindelwald found a way to make the glacier pay."
+  },
+  {
+   "id": "P11",
+   "sec": "ICE",
+   "start": 117.241,
+   "dur": 8.213,
+   "text": "In eighteen sixty-three, a Bernese company won a concession to cut ice from the tongue of the Lower Grindelwald Glacier."
+  },
+  {
+   "id": "P12",
+   "sec": "ICE",
+   "start": 126.155,
+   "dur": 10.155,
+   "text": "A road was built to the ice. Blocks were sawn out, carried to Interlaken, and sent by rail to hotels and hospitals across Switzerland."
+  },
+  {
+   "id": "P13",
+   "sec": "ICE",
+   "start": 137.009,
+   "dur": 4.352,
+   "text": "Written records show deliveries reaching as far as Paris and Prague."
+  },
+  {
+   "id": "P14",
+   "sec": "ICE",
+   "start": 142.061,
+   "dur": 10.645,
+   "text": "The trade ran for half a century. Then, in nineteen fourteen, artificial refrigeration made glacier ice worthless, and the business simply stopped."
+  },
+  {
+   "id": "P15",
+   "sec": "ICE",
+   "start": 153.407,
+   "dur": 9.984,
+   "text": "The glacier went on retreating. Where the ice once stood, it left behind a canyon cut deep into the limestone, which visitors still walk through today."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 164.091,
+   "dur": 6.0
+  },
+  {
+   "id": "P16",
+   "sec": "LAKE",
+   "start": 170.091,
+   "dur": 3.328,
+   "text": "But a shrinking glacier brought a danger of its own."
+  },
+  {
+   "id": "P17",
+   "sec": "LAKE",
+   "start": 174.119,
+   "dur": 9.408,
+   "text": "In the spring of two thousand and five, a lake began to form on the melting Lower Grindelwald Glacier. It had no natural outlet."
+  },
+  {
+   "id": "P18",
+   "sec": "LAKE",
+   "start": 184.227,
+   "dur": 10.432,
+   "text": "In May two thousand and eight, it broke out. Around eight hundred thousand cubic metres of water burst towards the valley, causing flooding downstream."
+  },
+  {
+   "id": "P19",
+   "sec": "LAKE",
+   "start": 195.359,
+   "dur": 10.133,
+   "text": "The answer was pure Swiss engineering. A two-kilometre tunnel was drilled through the rock to drain the lake safely. It cost fifteen million francs."
+  },
+  {
+   "id": "P20",
+   "sec": "LAKE",
+   "start": 206.192,
+   "dur": 8.747,
+   "text": "For four hundred years, Grindelwald had feared its glacier growing. Now it had to protect itself from the glacier disappearing."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 215.639,
+   "dur": 6.0
+  },
+  {
+   "id": "P21",
+   "sec": "EIGER",
+   "start": 221.639,
+   "dur": 7.104,
+   "text": "Above all of this stands the Eiger. Three thousand, nine hundred and sixty-seven metres high."
+  },
+  {
+   "id": "P22",
+   "sec": "EIGER",
+   "start": 229.443,
+   "dur": 11.413,
+   "text": "Its summit was first reached in August eighteen fifty-eight, by the Irishman Charles Barrington with two local guides, Christian Almer and Peter Bohren."
+  },
+  {
+   "id": "P23",
+   "sec": "EIGER",
+   "start": 241.556,
+   "dur": 11.797,
+   "text": "The north face was another story. From nineteen thirty-five onward, climber after climber died on it. At least sixty-four people have now lost their lives on that wall."
+  },
+  {
+   "id": "P23b",
+   "sec": "EIGER",
+   "start": 254.053,
+   "dur": 7.808,
+   "text": "Its German nickname is a grim play on words. Nordwand, the north face, becomes Mordwand, the murder wall."
+  },
+  {
+   "id": "P24",
+   "sec": "EIGER",
+   "start": 262.561,
+   "dur": 12.203,
+   "text": "In July nineteen thirty-eight, four men finally reached the top by the north face. Anderl Heckmair, Ludwig V\u00f6rg, Heinrich Harrer and Fritz Kasparek."
+  },
+  {
+   "id": "P25",
+   "sec": "EIGER",
+   "start": 275.464,
+   "dur": 13.504,
+   "text": "Their climb is still one of the most famous in mountaineering history. But here is the strange part. While they clung to the outside of the Eiger, there was already a railway running inside it."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 289.668,
+   "dur": 6.0
+  },
+  {
+   "id": "P26",
+   "sec": "RAIL",
+   "start": 295.668,
+   "dur": 12.736,
+   "text": "The railway reached Grindelwald in eighteen ninety. Three years later, a rack railway climbed from the valley up to Kleine Scheidegg, the pass at the foot of the north face."
+  },
+  {
+   "id": "P27",
+   "sec": "RAIL",
+   "start": 309.104,
+   "dur": 9.408,
+   "text": "From there, engineers drove a tunnel straight into the Eiger itself. By nineteen twelve, the line reached the Jungfraujoch."
+  },
+  {
+   "id": "P28",
+   "sec": "RAIL",
+   "start": 319.212,
+   "dur": 14.699,
+   "text": "Inside the mountain, stations were carved out with windows cut through the rock. At Eigerwand, passengers could look out through the north face itself, the same wall that would later kill so many climbers."
+  },
+  {
+   "id": "P29",
+   "sec": "RAIL",
+   "start": 334.611,
+   "dur": 8.064,
+   "text": "More than a century on, the yellow and green trains still climb these slopes, carrying visitors from all over the world."
+  },
+  {
+   "id": "P29b",
+   "sec": "RAIL",
+   "start": 343.375,
+   "dur": 4.523,
+   "text": "Today the Jungfrau Railway is listed as a Swiss heritage site."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 348.597,
+   "dur": 6.0
+  },
+  {
+   "id": "P30",
+   "sec": "CABLE",
+   "start": 354.597,
+   "dur": 4.224,
+   "text": "In nineteen-oh-eight, Grindelwald tried something even bolder."
+  },
+  {
+   "id": "P31",
+   "sec": "CABLE",
+   "start": 359.521,
+   "dur": 14.208,
+   "text": "The Wetterhorn Elevator opened on the twenty-seventh of July that year. It is described as the world's first modern aerial cableway, and the first cable car to carry passengers in Switzerland."
+  },
+  {
+   "id": "P32",
+   "sec": "CABLE",
+   "start": 374.429,
+   "dur": 8.491,
+   "text": "It climbed four hundred and twenty metres up a sheer cliff. The plan was to continue in stages all the way to the summit."
+  },
+  {
+   "id": "P33",
+   "sec": "CABLE",
+   "start": 383.62,
+   "dur": 11.157,
+   "text": "Then the First World War began. Tourists vanished, and in nineteen fifteen the elevator stopped for good. Its ruined upper station still clings to the rock face."
+  },
+  {
+   "id": "P34",
+   "sec": "CABLE",
+   "start": 395.477,
+   "dur": 17.941,
+   "text": "More than a hundred years later, the valley finished the idea. In December twenty twenty, the Eiger Express opened, a six and a half kilometre cableway that carries up to twenty-six people per cabin to the Eiger Glacier in about fifteen minutes."
+  },
+  {
+   "id": "P34b",
+   "sec": "CABLE",
+   "start": 414.119,
+   "dur": 10.197,
+   "text": "It cut the journey from Grindelwald to the Jungfraujoch by up to forty-seven minutes. The project cost four hundred and seventy million francs."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 425.016,
+   "dur": 6.0
+  },
+  {
+   "id": "P35",
+   "sec": "FIRST",
+   "start": 431.016,
+   "dur": 8.469,
+   "text": "On the other side of the valley, another gondola rises for about twenty-five minutes to First, at more than two thousand metres."
+  },
+  {
+   "id": "P36",
+   "sec": "FIRST",
+   "start": 440.185,
+   "dur": 15.296,
+   "text": "Here, a steel walkway called the First Cliff Walk hangs off the mountainside. An hour's walk further on lies Bachalpsee, a lake at two thousand two hundred and sixty-five metres that mirrors the peaks on a still morning."
+  },
+  {
+   "id": "P37",
+   "sec": "FIRST",
+   "start": 456.181,
+   "dur": 8.299,
+   "text": "And all summer long, the sound up here is the same as it was centuries ago. Cowbells, drifting across the high meadows."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 465.18,
+   "dur": 6.0
+  },
+  {
+   "id": "P38",
+   "sec": "END",
+   "start": 471.18,
+   "dur": 10.048,
+   "text": "The oldest written mention of the Eiger, from twelve fifty-two, calls it mons Egere. No one knows for certain what the name means."
+  },
+  {
+   "id": "P39",
+   "sec": "END",
+   "start": 481.928,
+   "dur": 9.536,
+   "text": "Grindelwald never conquered its mountain. It sold its ice, tunnelled through its rock, and learned to live beneath its most dangerous wall."
+  },
+  {
+   "id": "P40",
+   "sec": "END",
+   "start": 492.164,
+   "dur": 12.864,
+   "text": "And every morning, about thirty-eight hundred people still open their curtains to this view. Next time, we cross into the valley of seventy-two waterfalls. Lauterbrunnen."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 505.728,
+   "dur": 6.0
+  }
+ ],
+ "total": 513.23
+}
