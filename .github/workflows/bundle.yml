@@ -1,0 +1,35 @@
+name: bundle
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - name: Gather all 10 episodes into one release
+        run: |
+          set -e
+          R=${{ github.repository }}
+          T=Switzerland_Complete_Series_4K
+          gh release view $T -R $R >/dev/null 2>&1 || gh release create $T -R $R --target main --title "Switzerland - Complete 10-Part Series (4K)" --notes "All 10 episodes of the Switzerland series, full 4K (3840x2160, 25 fps), in order. Click a file to download it."
+          while IFS='|' read -r tag name; do
+            mkdir -p d && cd d
+            gh release download "$tag" -R $R -p '*.mp4'
+            mv ./*.mp4 "$name"
+            gh release upload $T "$name" -R $R --clobber
+            cd .. && rm -rf d
+            echo "done $name"
+          done <<'LIST'
+          Grindelwald_Switzerland_4K_Documentary_EP01-47727896927|EP01_Grindelwald_4K.mp4
+          Lauterbrunnen_Switzerland_4K_Documentary_EP02-47743675320|EP02_Lauterbrunnen_4K.mp4
+          Iseltwald_Switzerland_4K_Documentary_EP03-47760033256|EP03_Iseltwald_4K.mp4
+          Interlaken_Switzerland_4K_Documentary_EP04-47771455440|EP04_Interlaken_4K.mp4
+          Countryside_Life_Switzerland_4K_Documentary_EP05-47775154265|EP05_Countryside_Life_4K.mp4
+          Bernina-47781086051|EP06_Bernina_Express_4K.mp4
+          Brienz-47784712322|EP07_Brienz_4K.mp4
+          Appenzell-47790161591|EP08_Appenzell_4K.mp4
+          Wengen-47792174896|EP09_Wengen_4K.mp4
+          Lugano-47794491626|EP10_Lugano_4K.mp4
+          LIST
