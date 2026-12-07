@@ -1,0 +1,5 @@
+clairdelune|Debussy Clair de lune musopen
+swanlake|Tchaikovsky Swan Lake musopen
+hebrides|Mendelssohn Hebrides overture
+nocturne|Chopin Nocturne musopen
+dvorak8|Dvorak symphony no. 8 musopen
