@@ -1,0 +1,1259 @@
+{
+"name": "Wengen",
+"shots": [
+{
+"id": "15708448",
+"url": "https://videos.pexels.com/video-files/15708448/15708448-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.929,
+"move": "none",
+"beat": "P01",
+"fps": 24,
+"note": "Lauterbrunnen valley, below Wengen",
+"fade_in": 0.8,
+"t0": 0
+},
+{
+"id": "36041423",
+"url": "https://videos.pexels.com/video-files/36041423/15285121_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.929,
+"move": "none",
+"beat": "P01",
+"fps": 24,
+"text": [
+{
+"t": "NO ROAD",
+"sub": "Not one",
+"at": 0.5
+}
+],
+"note": "Jungfrau region, near Kleine Scheidegg",
+"t0": 3.929
+},
+{
+"id": "4091962",
+"url": "https://videos.pexels.com/video-files/4091962/4091962-uhd_3840_2160_30fps.mp4",
+"start": 2,
+"dur": 4.937,
+"move": "none",
+"beat": "P02",
+"fps": 30,
+"note": "Lauterbrunnen valley, below Wengen",
+"t0": 7.858
+},
+{
+"id": "32143477",
+"url": "https://videos.pexels.com/video-files/32143477/13705020_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.937,
+"move": "none",
+"beat": "P02",
+"fps": 24,
+"t0": 12.795
+},
+{
+"id": "11451612",
+"url": "https://videos.pexels.com/video-files/11451612/11451612-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.065,
+"move": "none",
+"beat": "P03",
+"fps": 24,
+"text": [
+{
+"t": "160+ KM/H",
+"sub": "Every January",
+"at": 0.5
+}
+],
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 17.732
+},
+{
+"id": "4274798",
+"url": "https://videos.pexels.com/video-files/4274798/4274798-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.052,
+"move": "none",
+"beat": "P03",
+"fps": 25,
+"note": "Illustrative skiing, not the Lauberhorn race",
+"t0": 22.797
+},
+{
+"id": "854878",
+"url": "https://videos.pexels.com/video-files/854878/854878-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.065,
+"move": "none",
+"beat": "P03",
+"fps": 25,
+"note": "Illustrative skiing, not the Lauberhorn race",
+"t0": 26.849
+},
+{
+"id": "20665886",
+"url": "https://videos.pexels.com/video-files/20665886/20665886-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.391,
+"move": "none",
+"beat": "P04",
+"fps": 24,
+"text": [
+{
+"t": "4,480 M",
+"sub": "The longest downhill in the World Cup",
+"at": 0.5
+}
+],
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 31.914
+},
+{
+"id": "36312235",
+"url": "https://videos.pexels.com/video-files/36312235/15400469_3840_2160_60fps.mp4",
+"start": 2,
+"dur": 4.011,
+"move": "none",
+"beat": "P05",
+"fps": 60,
+"text": [
+{
+"t": "WENGEN",
+"sub": "Bernese Oberland \u00b7 Switzerland",
+"at": 0.5
+}
+],
+"note": "Jungfrau region, near Kleine Scheidegg",
+"t0": 36.305
+},
+{
+"id": "36041424",
+"url": "https://videos.pexels.com/video-files/36041424/15285107_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.011,
+"move": "none",
+"beat": "P05",
+"fps": 24,
+"note": "Jungfrau region, near Kleine Scheidegg",
+"t0": 40.316
+},
+{
+"id": "15708448",
+"url": "https://videos.pexels.com/video-files/15708448/15708448-uhd_3840_2160_24fps.mp4",
+"start": 6,
+"dur": 5.118,
+"move": "none",
+"beat": "P06",
+"fps": 24,
+"text": [
+{
+"t": "1,274 M",
+"sub": "A ledge above the Lauterbrunnen valley",
+"at": 0.5
+}
+],
+"note": "Lauterbrunnen valley, below Wengen",
+"t0": 44.327
+},
+{
+"id": "36041423",
+"url": "https://videos.pexels.com/video-files/36041423/15285121_3840_2160_24fps.mp4",
+"start": 5,
+"dur": 5.118,
+"move": "none",
+"beat": "P06",
+"fps": 24,
+"note": "Jungfrau region, near Kleine Scheidegg",
+"t0": 49.445
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.035,
+"move": "none",
+"beat": "P07",
+"fps": 24,
+"text": [
+{
+"t": "~1,100",
+"sub": "People live here all year",
+"at": 0.5
+}
+],
+"note": "Similar Swiss mountain village, not Wengen",
+"t0": 54.563
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 4.028,
+"move": "none",
+"beat": "P07",
+"fps": 24,
+"note": "Similar Swiss mountain village, not Wengen",
+"t0": 59.598
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 5.012,
+"move": "none",
+"beat": "P08",
+"fps": 24,
+"text": [
+{
+"t": "CAR-FREE",
+"sub": "One of very few resorts in Europe",
+"at": 0.5
+}
+],
+"note": "Similar Swiss mountain village, not Wengen",
+"t0": 63.626
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.01,
+"move": "none",
+"beat": "P08",
+"fps": 25,
+"note": "Similar Swiss mountain village, not Wengen",
+"t0": 68.638
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 30,
+"dur": 4.01,
+"move": "none",
+"beat": "P08",
+"fps": 24,
+"note": "Similar Swiss mountain village, not Wengen",
+"t0": 72.648
+},
+{
+"id": "17977641",
+"url": "https://videos.pexels.com/video-files/17977641/17977641-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 3.849,
+"move": "none",
+"beat": "P09",
+"fps": 60,
+"note": "Lauterbrunnen valley, below Wengen",
+"t0": 76.658
+},
+{
+"id": "38579797",
+"url": "https://videos.pexels.com/video-files/38579797/16385873_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.849,
+"move": "none",
+"beat": "P09",
+"fps": 30,
+"note": "Similar Bernese Oberland valley",
+"t0": 80.507
+},
+{
+"id": "29003305",
+"url": "https://videos.pexels.com/video-files/29003305/12542915_3840_2160_30fps.mp4",
+"start": 4,
+"dur": 4.744,
+"move": "none",
+"beat": "P10",
+"fps": 30,
+"note": "Similar Alpine peaks",
+"t0": 84.356
+},
+{
+"id": "34731486",
+"url": "https://videos.pexels.com/video-files/34731486/14722968_3840_2160_24fps.mp4",
+"start": 2,
+"dur": 3.795,
+"move": "none",
+"beat": "P10",
+"fps": 24,
+"note": "Similar Alpine peaks",
+"t0": 89.1
+},
+{
+"id": "13168493",
+"url": "https://videos.pexels.com/video-files/13168493/13168493-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 3.795,
+"move": "none",
+"beat": "P10",
+"fps": 25,
+"note": "Lauterbrunnen valley, below Wengen",
+"t0": 92.895
+},
+{
+"id": "36041422",
+"url": "https://videos.pexels.com/video-files/36041422/15285131_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.822,
+"move": "none",
+"beat": "P11",
+"fps": 24,
+"text": [
+{
+"t": "1816",
+"sub": "Lord Byron crosses the Wengernalp",
+"at": 0.5
+}
+],
+"note": "Jungfrau region, near Kleine Scheidegg",
+"t0": 96.69
+},
+{
+"id": "13504947",
+"url": "https://videos.pexels.com/video-files/13504947/13504947-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.822,
+"move": "none",
+"beat": "P11",
+"fps": 30,
+"note": "Similar alpine meadow",
+"t0": 102.512
+},
+{
+"id": "34532276",
+"url": "https://videos.pexels.com/video-files/34532276/14631150_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.126,
+"move": "none",
+"beat": "P12",
+"fps": 60,
+"note": "Illustrative avalanche",
+"t0": 108.334
+},
+{
+"id": "34956046",
+"url": "https://videos.pexels.com/video-files/34956046/14807504_3840_2160_60fps.mp4",
+"start": 4,
+"dur": 5.126,
+"move": "none",
+"beat": "P12",
+"fps": 60,
+"note": "Illustrative avalanche",
+"t0": 113.46
+},
+{
+"id": "29003305",
+"url": "https://videos.pexels.com/video-files/29003305/12542915_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 5.126,
+"move": "none",
+"beat": "P12",
+"fps": 30,
+"text": [
+{
+"t": "\"EVERY FIVE MINUTES\"",
+"sub": "Byron, hearing the avalanches",
+"at": 0.5
+}
+],
+"note": "Similar Alpine peaks",
+"t0": 118.586
+},
+{
+"id": "11449132",
+"url": "https://videos.pexels.com/video-files/11449132/11449132-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.692,
+"move": "none",
+"beat": "P13",
+"fps": 24,
+"text": [
+{
+"t": "MANFRED",
+"sub": "Lord Byron",
+"at": 0.5
+}
+],
+"note": "Similar Alpine peaks",
+"t0": 123.712
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 40,
+"dur": 6.014,
+"move": "none",
+"beat": "P14",
+"fps": 24,
+"note": "Similar Swiss mountain village, not Wengen",
+"t0": 129.404
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 10,
+"dur": 6.014,
+"move": "none",
+"beat": "P14",
+"fps": 25,
+"text": [
+{
+"t": "1859",
+"sub": "First guesthouse \u00b7 30 beds",
+"at": 0.5
+}
+],
+"note": "Similar Swiss mountain village, not Wengen",
+"t0": 135.418
+},
+{
+"id": "14367949",
+"url": "https://videos.pexels.com/video-files/14367949/14367949-uhd_4096_2160_24fps.mp4",
+"start": 0,
+"dur": 5.424,
+"move": "none",
+"beat": "P15",
+"fps": 24,
+"note": "Similar alpine cows",
+"t0": 141.432
+},
+{
+"id": "8312047",
+"url": "https://videos.pexels.com/video-files/8312047/8312047-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.424,
+"move": "none",
+"beat": "P15",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 146.856
+},
+{
+"id": "13504821",
+"url": "https://videos.pexels.com/video-files/13504821/13504821-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.339,
+"move": "none",
+"beat": "P15",
+"fps": 30,
+"text": [
+{
+"t": "MENDELSSOHN",
+"sub": "A memorial above the village",
+"at": 0.5
+}
+],
+"note": "Similar alpine meadow",
+"t0": 152.28
+},
+{
+"id": "38579797",
+"url": "https://videos.pexels.com/video-files/38579797/16385873_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 5.424,
+"move": "none",
+"beat": "P15",
+"fps": 30,
+"note": "Similar Bernese Oberland valley",
+"t0": 156.619
+},
+{
+"id": "32143477",
+"url": "https://videos.pexels.com/video-files/32143477/13705020_3840_2160_24fps.mp4",
+"start": 6,
+"dur": 3.644,
+"move": "none",
+"beat": "P16",
+"fps": 24,
+"text": [
+{
+"t": "THE RAILWAY",
+"sub": "Wengernalpbahn",
+"at": 0.5
+}
+],
+"t0": 162.043
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.577,
+"move": "none",
+"beat": "P17",
+"fps": 25,
+"text": [
+{
+"t": "1893",
+"sub": "The Wengernalp Railway opens",
+"at": 0.5
+}
+],
+"note": "Lauterbrunnen valley, below Wengen",
+"t0": 165.687
+},
+{
+"id": "17977640",
+"url": "https://videos.pexels.com/video-files/17977640/17977640-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.577,
+"move": "none",
+"beat": "P17",
+"fps": 60,
+"note": "Lauterbrunnen valley, below Wengen",
+"t0": 170.264
+},
+{
+"id": "33376227",
+"url": "https://videos.pexels.com/video-files/33376227/14210231_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.662,
+"move": "none",
+"beat": "P17",
+"fps": 24,
+"note": "Similar Swiss mountain railway, not the Wengernalpbahn",
+"t0": 174.841
+},
+{
+"id": "40050999",
+"url": "https://videos.pexels.com/video-files/40050999/17096704_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.324,
+"move": "none",
+"beat": "P18",
+"fps": 60,
+"text": [
+{
+"t": "19 KM",
+"sub": "Longest continuous rack railway",
+"at": 0.5
+}
+],
+"note": "Similar rack railway, not the Wengernalpbahn",
+"t0": 178.503
+},
+{
+"id": "33409733",
+"url": "https://videos.pexels.com/video-files/33409733/14221427_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.324,
+"move": "none",
+"beat": "P18",
+"fps": 24,
+"text": [
+{
+"t": "25%",
+"sub": "Steepest gradient",
+"at": 0.5
+}
+],
+"note": "Similar Swiss mountain railway, not the Wengernalpbahn",
+"t0": 183.827
+},
+{
+"id": "28180176",
+"url": "https://videos.pexels.com/video-files/28180176/12320065_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.259,
+"move": "none",
+"beat": "P18",
+"fps": 60,
+"note": "Similar Swiss mountain railway, not the Wengernalpbahn",
+"t0": 189.151
+},
+{
+"id": "35263552",
+"url": "https://videos.pexels.com/video-files/35263552/14939332_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.769,
+"move": "none",
+"beat": "P19",
+"fps": 30,
+"note": "Similar Swiss mountain railway, not the Wengernalpbahn",
+"t0": 193.41
+},
+{
+"id": "35790908",
+"url": "https://videos.pexels.com/video-files/35790908/15174071_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.769,
+"move": "none",
+"beat": "P19",
+"fps": 30,
+"text": [
+{
+"t": "1910",
+"sub": "Trains to Wengen in winter",
+"at": 0.5
+}
+],
+"note": "Similar Swiss mountain railway, not the Wengernalpbahn",
+"t0": 199.179
+},
+{
+"id": "36312235",
+"url": "https://videos.pexels.com/video-files/36312235/15400469_3840_2160_60fps.mp4",
+"start": 10,
+"dur": 6.067,
+"move": "none",
+"beat": "P19b",
+"fps": 60,
+"text": [
+{
+"t": "2,061 M",
+"sub": "Kleine Scheidegg, below the Eiger",
+"at": 0.5
+}
+],
+"note": "Jungfrau region, near Kleine Scheidegg",
+"t0": 204.948
+},
+{
+"id": "36041424",
+"url": "https://videos.pexels.com/video-files/36041424/15285107_3840_2160_24fps.mp4",
+"start": 6,
+"dur": 6.067,
+"move": "none",
+"beat": "P19b",
+"fps": 24,
+"note": "Jungfrau region, near Kleine Scheidegg",
+"t0": 211.015
+},
+{
+"id": "32930534",
+"url": "https://videos.pexels.com/video-files/32930534/14034305_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.166,
+"move": "none",
+"beat": "P20",
+"fps": 30,
+"note": "Illustrative skiing, not the Lauberhorn race",
+"t0": 217.082
+},
+{
+"id": "20179609",
+"url": "https://videos.pexels.com/video-files/20179609/20179609-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.166,
+"move": "none",
+"beat": "P20",
+"fps": 60,
+"note": "Illustrative skiing, not the Lauberhorn race",
+"t0": 222.248
+},
+{
+"id": "32143477",
+"url": "https://videos.pexels.com/video-files/32143477/13705020_3840_2160_24fps.mp4",
+"start": 14,
+"dur": 4.133,
+"move": "none",
+"beat": "P20",
+"fps": 24,
+"t0": 227.414
+},
+{
+"id": "11451609",
+"url": "https://videos.pexels.com/video-files/11451609/11451609-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.692,
+"move": "none",
+"beat": "P21",
+"fps": 24,
+"text": [
+{
+"t": "SINCE 1930",
+"sub": "The Lauberhorn races",
+"at": 0.5
+}
+],
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 231.547
+},
+{
+"id": "20665886",
+"url": "https://videos.pexels.com/video-files/20665886/20665886-uhd_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 4.862,
+"move": "none",
+"beat": "P22",
+"fps": 24,
+"text": [
+{
+"t": "2,315 M",
+"sub": "The start",
+"at": 0.5
+}
+],
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 237.239
+},
+{
+"id": "11451630",
+"url": "https://videos.pexels.com/video-files/11451630/11451630-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.862,
+"move": "none",
+"beat": "P22",
+"fps": 24,
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 242.101
+},
+{
+"id": "854878",
+"url": "https://videos.pexels.com/video-files/854878/854878-uhd_3840_2160_25fps.mp4",
+"start": 6,
+"dur": 5.027,
+"move": "none",
+"beat": "P23",
+"fps": 25,
+"note": "Illustrative skiing, not the Lauberhorn race",
+"t0": 246.963
+},
+{
+"id": "4274798",
+"url": "https://videos.pexels.com/video-files/4274798/4274798-uhd_3840_2160_25fps.mp4",
+"start": 6,
+"dur": 4.022,
+"move": "none",
+"beat": "P23",
+"fps": 25,
+"text": [
+{
+"t": "~2.5 MIN",
+"sub": "Start to finish",
+"at": 0.5
+}
+],
+"note": "Illustrative skiing, not the Lauberhorn race",
+"t0": 251.99
+},
+{
+"id": "11451612",
+"url": "https://videos.pexels.com/video-files/11451612/11451612-uhd_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 5.027,
+"move": "none",
+"beat": "P23",
+"fps": 24,
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 256.012
+},
+{
+"id": "11449132",
+"url": "https://videos.pexels.com/video-files/11449132/11449132-uhd_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 4.958,
+"move": "none",
+"beat": "P23b",
+"fps": 24,
+"text": [
+{
+"t": "1,028 M",
+"sub": "Vertical drop",
+"at": 0.5
+}
+],
+"note": "Similar Alpine peaks",
+"t0": 261.039
+},
+{
+"id": "36041423",
+"url": "https://videos.pexels.com/video-files/36041423/15285121_3840_2160_24fps.mp4",
+"start": 12,
+"dur": 4.958,
+"move": "none",
+"beat": "P23b",
+"fps": 24,
+"note": "Jungfrau region, near Kleine Scheidegg",
+"t0": 265.997
+},
+{
+"id": "31115052",
+"url": "https://videos.pexels.com/video-files/31115052/13294609_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.279,
+"move": "none",
+"beat": "P24",
+"fps": 60,
+"text": [
+{
+"t": "HUNDSCHOPF",
+"sub": "The dog's head \u00b7 a ~15 m jump",
+"at": 0.5
+}
+],
+"note": "Illustrative steep snow and rock",
+"t0": 270.955
+},
+{
+"id": "11449132",
+"url": "https://videos.pexels.com/video-files/11449132/11449132-uhd_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 4.279,
+"move": "none",
+"beat": "P24",
+"fps": 24,
+"note": "Similar Alpine peaks",
+"t0": 275.234
+},
+{
+"id": "20179609",
+"url": "https://videos.pexels.com/video-files/20179609/20179609-uhd_3840_2160_60fps.mp4",
+"start": 5,
+"dur": 4.279,
+"move": "none",
+"beat": "P24",
+"fps": 60,
+"note": "Illustrative skiing, not the Lauberhorn race",
+"t0": 279.513
+},
+{
+"id": "35784384",
+"url": "https://videos.pexels.com/video-files/35784384/15171470_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.822,
+"move": "none",
+"beat": "P25",
+"fps": 24,
+"text": [
+{
+"t": "SILBERHORN",
+"sub": "The jump below the peak",
+"at": 0.5
+}
+],
+"note": "Similar Alpine peaks",
+"t0": 283.792
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.822,
+"move": "none",
+"beat": "P25",
+"fps": 24,
+"note": "Similar Alpine peaks",
+"t0": 288.614
+},
+{
+"id": "20665886",
+"url": "https://videos.pexels.com/video-files/20665886/20665886-uhd_3840_2160_24fps.mp4",
+"start": 16,
+"dur": 4.822,
+"move": "none",
+"beat": "P25",
+"fps": 24,
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 293.436
+},
+{
+"id": "11451609",
+"url": "https://videos.pexels.com/video-files/11451609/11451609-uhd_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 4.822,
+"move": "none",
+"beat": "P25",
+"fps": 24,
+"text": [
+{
+"t": "161.9 KM/H",
+"sub": "Johan Clarey, 2013",
+"at": 0.5
+}
+],
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 298.258
+},
+{
+"id": "36235225",
+"url": "https://videos.pexels.com/video-files/36235225/15366835_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.822,
+"move": "none",
+"beat": "P25",
+"fps": 30,
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 303.08
+},
+{
+"id": "39020155",
+"url": "https://videos.pexels.com/video-files/39020155/16604237_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.839,
+"move": "none",
+"beat": "P26",
+"fps": 60,
+"note": "Similar Alpine peaks",
+"t0": 307.902
+},
+{
+"id": "38603108",
+"url": "https://videos.pexels.com/video-files/38603108/16394740_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.692,
+"move": "none",
+"beat": "P27",
+"fps": 30,
+"text": [
+{
+"t": "\u00d6STERREICHERLOCH",
+"sub": "\"The Austrians' hole\" \u00b7 1954",
+"at": 0.5
+}
+],
+"note": "Illustrative skiing, not the Lauberhorn race",
+"t0": 312.741
+},
+{
+"id": "34956046",
+"url": "https://videos.pexels.com/video-files/34956046/14807504_3840_2160_60fps.mp4",
+"start": 12,
+"dur": 4.692,
+"move": "none",
+"beat": "P27",
+"fps": 60,
+"note": "Illustrative steep snow and rock",
+"t0": 317.433
+},
+{
+"id": "11449132",
+"url": "https://videos.pexels.com/video-files/11449132/11449132-uhd_3840_2160_24fps.mp4",
+"start": 26,
+"dur": 3.753,
+"move": "none",
+"beat": "P27",
+"fps": 24,
+"note": "Similar Alpine peaks",
+"t0": 322.125
+},
+{
+"id": "20665886",
+"url": "https://videos.pexels.com/video-files/20665886/20665886-uhd_3840_2160_24fps.mp4",
+"start": 24,
+"dur": 5.161,
+"move": "none",
+"beat": "P28",
+"fps": 24,
+"text": [
+{
+"t": "KERNEN-S",
+"sub": "Bruno Kernen, 1997",
+"at": 0.5
+}
+],
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 325.878
+},
+{
+"id": "11451612",
+"url": "https://videos.pexels.com/video-files/11451612/11451612-uhd_3840_2160_24fps.mp4",
+"start": 16,
+"dur": 5.161,
+"move": "none",
+"beat": "P28",
+"fps": 24,
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 331.039
+},
+{
+"id": "30886198",
+"url": "https://videos.pexels.com/video-files/30886198/13206470_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.029,
+"move": "none",
+"beat": "P29",
+"fps": 30,
+"text": [
+{
+"t": "JANUARY 1991",
+"sub": "Gernot Reinstadler",
+"at": 0.5
+}
+],
+"note": "Illustrative snowfall",
+"t0": 336.2
+},
+{
+"id": "31115052",
+"url": "https://videos.pexels.com/video-files/31115052/13294609_3840_2160_60fps.mp4",
+"start": 6,
+"dur": 5.036,
+"move": "none",
+"beat": "P29",
+"fps": 60,
+"note": "Illustrative steep snow and rock",
+"t0": 340.229
+},
+{
+"id": "29003305",
+"url": "https://videos.pexels.com/video-files/29003305/12542915_3840_2160_30fps.mp4",
+"start": 35,
+"dur": 5.036,
+"move": "none",
+"beat": "P29",
+"fps": 30,
+"note": "Similar Alpine peaks",
+"t0": 345.265
+},
+{
+"id": "39020155",
+"url": "https://videos.pexels.com/video-files/39020155/16604237_3840_2160_60fps.mp4",
+"start": 5.5,
+"dur": 4.029,
+"move": "none",
+"beat": "P29",
+"fps": 60,
+"note": "Similar Alpine peaks",
+"t0": 350.301
+},
+{
+"id": "36312235",
+"url": "https://videos.pexels.com/video-files/36312235/15400469_3840_2160_60fps.mp4",
+"start": 18,
+"dur": 5.835,
+"move": "none",
+"beat": "P30",
+"fps": 60,
+"note": "Jungfrau region, near Kleine Scheidegg",
+"t0": 354.33
+},
+{
+"id": "35784384",
+"url": "https://videos.pexels.com/video-files/35784384/15171470_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 5.835,
+"move": "none",
+"beat": "P30",
+"fps": 24,
+"note": "Similar Alpine peaks",
+"t0": 360.165
+},
+{
+"id": "11451609",
+"url": "https://videos.pexels.com/video-files/11451609/11451609-uhd_3840_2160_24fps.mp4",
+"start": 13,
+"dur": 5.118,
+"move": "none",
+"beat": "P31",
+"fps": 24,
+"text": [
+{
+"t": "38,000",
+"sub": "Record crowd, 2012",
+"at": 0.5
+}
+],
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 366.0
+},
+{
+"id": "32930534",
+"url": "https://videos.pexels.com/video-files/32930534/14034305_3840_2160_30fps.mp4",
+"start": 5.5,
+"dur": 5.118,
+"move": "none",
+"beat": "P31",
+"fps": 30,
+"note": "Illustrative skiing, not the Lauberhorn race",
+"t0": 371.118
+},
+{
+"id": "35339658",
+"url": "https://videos.pexels.com/video-files/35339658/14973879_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.948,
+"move": "none",
+"beat": "P32",
+"fps": 30,
+"text": [
+{
+"t": "BY TRAIN",
+"sub": "There is still no road",
+"at": 0.5
+}
+],
+"note": "Similar Swiss mountain railway, not the Wengernalpbahn",
+"t0": 376.236
+},
+{
+"id": "36312235",
+"url": "https://videos.pexels.com/video-files/36312235/15400469_3840_2160_60fps.mp4",
+"start": 25,
+"dur": 4.387,
+"move": "none",
+"beat": "P33",
+"fps": 60,
+"note": "Jungfrau region, near Kleine Scheidegg",
+"t0": 382.184
+},
+{
+"id": "20665886",
+"url": "https://videos.pexels.com/video-files/20665886/20665886-uhd_3840_2160_24fps.mp4",
+"start": 32,
+"dur": 4.387,
+"move": "none",
+"beat": "P33",
+"fps": 24,
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 386.571
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 3.51,
+"move": "none",
+"beat": "P33",
+"fps": 24,
+"note": "Similar Alpine peaks",
+"t0": 390.958
+},
+{
+"id": "36235225",
+"url": "https://videos.pexels.com/video-files/36235225/15366835_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 5.864,
+"move": "none",
+"beat": "P34",
+"fps": 30,
+"text": [
+{
+"t": "6 WINS",
+"sub": "Karl Molitor, 1939\u20131947",
+"at": 0.5
+}
+],
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 394.468
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 30,
+"dur": 5.864,
+"move": "none",
+"beat": "P34",
+"fps": 24,
+"note": "Similar Alpine peaks",
+"t0": 400.332
+},
+{
+"id": "36235225",
+"url": "https://videos.pexels.com/video-files/36235225/15366835_3840_2160_30fps.mp4",
+"start": 16,
+"dur": 4.923,
+"move": "none",
+"beat": "P34b",
+"fps": 30,
+"text": [
+{
+"t": "BODE MILLER",
+"sub": "Slid across the line \u2014 and won",
+"at": 0.5
+}
+],
+"note": "Similar ski slope, not the Lauberhorn course",
+"t0": 406.196
+},
+{
+"id": "29003305",
+"url": "https://videos.pexels.com/video-files/29003305/12542915_3840_2160_30fps.mp4",
+"start": 45,
+"dur": 4.923,
+"move": "none",
+"beat": "P34b",
+"fps": 30,
+"note": "Similar Alpine peaks",
+"t0": 411.119
+},
+{
+"id": "34532365",
+"url": "https://videos.pexels.com/video-files/34532365/14631144_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 3.939,
+"move": "none",
+"beat": "P34b",
+"fps": 60,
+"note": "Similar Alpine peaks",
+"t0": 416.042
+},
+{
+"id": "2028814",
+"url": "https://videos.pexels.com/video-files/2028814/2028814-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.031,
+"move": "none",
+"beat": "P35",
+"fps": 24,
+"note": "Lauterbrunnen valley, below Wengen",
+"t0": 419.981
+},
+{
+"id": "14367949",
+"url": "https://videos.pexels.com/video-files/14367949/14367949-uhd_4096_2160_24fps.mp4",
+"start": 8,
+"dur": 4.66,
+"move": "none",
+"beat": "P36",
+"fps": 24,
+"note": "Similar alpine cows",
+"t0": 425.012
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 20,
+"dur": 4.66,
+"move": "none",
+"beat": "P36",
+"fps": 25,
+"note": "Lauterbrunnen valley, below Wengen",
+"t0": 429.672
+},
+{
+"id": "5021870",
+"url": "https://videos.pexels.com/video-files/5021870/5021870-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.221,
+"move": "none",
+"beat": "P37",
+"fps": 24,
+"note": "Lauterbrunnen valley, below Wengen",
+"t0": 434.332
+},
+{
+"id": "4091962",
+"url": "https://videos.pexels.com/video-files/4091962/4091962-uhd_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 5.221,
+"move": "none",
+"beat": "P37",
+"fps": 30,
+"text": [
+{
+"t": "WENGEN",
+"sub": "No road. One little train.",
+"at": 0.5
+}
+],
+"note": "Lauterbrunnen valley, below Wengen",
+"t0": 439.553
+},
+{
+"id": "34731486",
+"url": "https://videos.pexels.com/video-files/34731486/14722968_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 6.265,
+"move": "none",
+"beat": "P37",
+"fps": 24,
+"note": "Similar Alpine peaks",
+"fade_out": 2.5,
+"t0": 444.774
+}
+],
+"total": 451.04
+}

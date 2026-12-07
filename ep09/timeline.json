@@ -1,0 +1,333 @@
+{
+ "beats": [
+  {
+   "id": "P01",
+   "sec": "HOOK",
+   "start": 1.2,
+   "dur": 6.208,
+   "text": "There is a village in the Swiss Alps that you cannot drive to. There is no road. Not one."
+  },
+  {
+   "id": "P02",
+   "sec": "HOOK",
+   "start": 8.108,
+   "dur": 9.173,
+   "text": "It sits on a sunny ledge, high above a valley of waterfalls, and the only way in is a little train that climbs on a toothed rail."
+  },
+  {
+   "id": "P03",
+   "sec": "HOOK",
+   "start": 17.981,
+   "dur": 13.483,
+   "text": "And every January, the quietest village in the Alps fills with tens of thousands of people, who come to watch racers throw themselves down a mountain at more than a hundred and sixty kilometres an hour."
+  },
+  {
+   "id": "P04",
+   "sec": "HOOK",
+   "start": 32.164,
+   "dur": 3.691,
+   "text": "On the longest downhill course in the world of ski racing."
+  },
+  {
+   "id": "P05",
+   "sec": "HOOK",
+   "start": 36.555,
+   "dur": 1.323,
+   "text": "This is Wengen."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 38.577,
+   "dur": 6.0
+  },
+  {
+   "id": "P06",
+   "sec": "LEDGE",
+   "start": 44.577,
+   "dur": 9.536,
+   "text": "Wengen lies at about twelve hundred and seventy metres, on a terrace above the Lauterbrunnen valley, facing the Jungfrau."
+  },
+  {
+   "id": "P07",
+   "sec": "LEDGE",
+   "start": 54.813,
+   "dur": 8.363,
+   "text": "Only around eleven hundred people live here all year. In winter, the village can hold almost ten times as many."
+  },
+  {
+   "id": "P08",
+   "sec": "LEDGE",
+   "start": 63.876,
+   "dur": 12.331,
+   "text": "And yet you will hear no traffic. Wengen is one of the very few car-free resorts in Europe. Only a few small electric vehicles and farm machines move through its lanes."
+  },
+  {
+   "id": "P09",
+   "sec": "LEDGE",
+   "start": 76.907,
+   "dur": 6.997,
+   "text": "Below the village, the cliffs drop away into the valley. Above it, the meadows climb towards the glaciers."
+  },
+  {
+   "id": "P10",
+   "sec": "LEDGE",
+   "start": 84.604,
+   "dur": 6.635,
+   "text": "For centuries, almost nobody came up here. Then, in one strange summer, a famous poet did."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 91.939,
+   "dur": 5.0
+  },
+  {
+   "id": "P11",
+   "sec": "POETS",
+   "start": 96.939,
+   "dur": 10.944,
+   "text": "In September eighteen sixteen, Lord Byron crossed the meadows above Wengen, past the Lauberhorn, towards Kleine Scheidegg."
+  },
+  {
+   "id": "P12",
+   "sec": "POETS",
+   "start": 108.583,
+   "dur": 14.677,
+   "text": "It was a summer of terrible weather in Europe. But Byron was amazed by the mountains. He wrote that he heard avalanches falling every five minutes, as if God was pelting the Devil down from Heaven with snowballs."
+  },
+  {
+   "id": "P13",
+   "sec": "POETS",
+   "start": 123.96,
+   "dur": 4.992,
+   "text": "The journey inspired his dark poem Manfred, set among these very peaks."
+  },
+  {
+   "id": "P14",
+   "sec": "POETS",
+   "start": 129.652,
+   "dur": 11.328,
+   "text": "Other travellers followed. Mary and Percy Shelley wrote about the region too. In eighteen fifty-nine, Wengen's first guesthouse opened, with just thirty beds."
+  },
+  {
+   "id": "P15",
+   "sec": "POETS",
+   "start": 141.68,
+   "dur": 14.912,
+   "text": "And above the village today stands a memorial to the composer Felix Mendelssohn, who loved these mountains, and wrote that yodelling sounded rough indoors, but beautiful in the open air, answered by the echoes."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 157.292,
+   "dur": 5.0
+  },
+  {
+   "id": "P16",
+   "sec": "RAILWAY",
+   "start": 162.292,
+   "dur": 2.944,
+   "text": "But what really changed Wengen was a railway."
+  },
+  {
+   "id": "P17",
+   "sec": "RAILWAY",
+   "start": 165.936,
+   "dur": 12.117,
+   "text": "In eighteen ninety-three, the Wengernalp Railway opened, from Lauterbrunnen, up through Wengen, over Kleine Scheidegg, and down to Grindelwald."
+  },
+  {
+   "id": "P18",
+   "sec": "RAILWAY",
+   "start": 178.753,
+   "dur": 14.208,
+   "text": "It is more than nineteen kilometres long, and it is called the longest continuous rack railway in the world. The trains climb gradients of up to twenty-five percent, gripping a toothed rail between the tracks."
+  },
+  {
+   "id": "P19",
+   "sec": "RAILWAY",
+   "start": 193.661,
+   "dur": 10.837,
+   "text": "At first, it only ran in summer. Then, in nineteen-oh-nine, the line was electrified. And from nineteen ten, trains ran to Wengen in winter too."
+  },
+  {
+   "id": "P19b",
+   "sec": "RAILWAY",
+   "start": 205.199,
+   "dur": 11.435,
+   "text": "At its highest point, at Kleine Scheidegg, the line reaches two thousand and sixty-one metres, right at the foot of the Eiger's north face."
+  },
+  {
+   "id": "P20",
+   "sec": "RAILWAY",
+   "start": 217.333,
+   "dur": 7.765,
+   "text": "Suddenly, a summer village became a winter one. Skiers arrived, many of them British, and they began to race."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 225.799,
+   "dur": 6.0
+  },
+  {
+   "id": "P21",
+   "sec": "RACE",
+   "start": 231.799,
+   "dur": 4.992,
+   "text": "Since nineteen thirty, Wengen has held the Lauberhorn races."
+  },
+  {
+   "id": "P22",
+   "sec": "RACE",
+   "start": 237.491,
+   "dur": 9.024,
+   "text": "The downhill starts at two thousand three hundred and fifteen metres and finishes at the edge of the village, more than one thousand metres lower."
+  },
+  {
+   "id": "P23",
+   "sec": "RACE",
+   "start": 247.215,
+   "dur": 13.376,
+   "text": "It is four thousand four hundred and eighty metres long. No other course in the World Cup is longer. A top racer needs about two and a half minutes to get down, and by the end, the legs are burning."
+  },
+  {
+   "id": "P23b",
+   "sec": "RACE",
+   "start": 261.291,
+   "dur": 9.216,
+   "text": "From top to bottom, the racers drop one thousand and twenty-eight metres. That is more than three times the height of the Eiffel Tower."
+  },
+  {
+   "id": "P24",
+   "sec": "RACE",
+   "start": 271.207,
+   "dur": 12.139,
+   "text": "Every section has a name. The most famous is the Hundschopf, the dog's head. The racers jump through a narrow gap between rocks and drop about fifteen metres through the air."
+  },
+  {
+   "id": "P25",
+   "sec": "RACE",
+   "start": 284.045,
+   "dur": 17.408,
+   "text": "Later comes the Silberhorn jump, with the snowy Silberhorn peak behind it. And on the steep forest slope, in twenty thirteen, the French racer Johan Clarey reached one hundred and sixty-one point nine kilometres an hour."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 302.153,
+   "dur": 6.0
+  },
+  {
+   "id": "P26",
+   "sec": "DANGER",
+   "start": 308.153,
+   "dur": 4.139,
+   "text": "Many corners on this course carry the names of people who fell there."
+  },
+  {
+   "id": "P27",
+   "sec": "DANGER",
+   "start": 312.992,
+   "dur": 12.437,
+   "text": "The \u00d6sterreicherloch, the Austrians' hole, is named after three Austrian stars who crashed there in nineteen fifty-four, among them the great Toni Sailer."
+  },
+  {
+   "id": "P28",
+   "sec": "DANGER",
+   "start": 326.129,
+   "dur": 9.621,
+   "text": "The Kernen-S was renamed after a Swiss racer, Bruno Kernen, who crashed there in nineteen ninety-seven, and walked away."
+  },
+  {
+   "id": "P29",
+   "sec": "DANGER",
+   "start": 336.451,
+   "dur": 17.429,
+   "text": "But in January nineteen ninety-one, the mountain showed its darkest side. During training, the young Austrian Gernot Reinstadler crashed into the safety net near the finish. He died of his injuries. That year, no race was held."
+  },
+  {
+   "id": "P30",
+   "sec": "DANGER",
+   "start": 354.58,
+   "dur": 4.971,
+   "text": "Wengen never forgot him. And the course was made safer, again and again."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 360.251,
+   "dur": 6.0
+  },
+  {
+   "id": "P31",
+   "sec": "CROWD",
+   "start": 366.251,
+   "dur": 9.536,
+   "text": "Today, around thirty thousand fans come to the race every year. In twenty twelve, a record thirty-eight thousand people filled the slopes."
+  },
+  {
+   "id": "P32",
+   "sec": "CROWD",
+   "start": 376.487,
+   "dur": 5.248,
+   "text": "Every one of them arrives the same way. By train. There is still no road."
+  },
+  {
+   "id": "P33",
+   "sec": "CROWD",
+   "start": 382.435,
+   "dur": 11.584,
+   "text": "Above them, the Swiss Air Force display team roars past the Eiger. Below them, the racers fly into the finish, just above the rooftops of the village."
+  },
+  {
+   "id": "P34",
+   "sec": "CROWD",
+   "start": 394.719,
+   "dur": 11.029,
+   "text": "The greatest winner of all is a Swiss skier named Karl Molitor, who won the downhill six times, between nineteen thirty-nine and nineteen forty-seven."
+  },
+  {
+   "id": "P34b",
+   "sec": "CROWD",
+   "start": 406.448,
+   "dur": 8.085,
+   "text": "And at one famous race, the American Bode Miller fell in the final stretch, slid across the finish line, and still won."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 415.233,
+   "dur": 5.0
+  },
+  {
+   "id": "P35",
+   "sec": "END",
+   "start": 420.233,
+   "dur": 4.331,
+   "text": "Then the crowds leave, the snow melts, and Wengen goes quiet again."
+  },
+  {
+   "id": "P36",
+   "sec": "END",
+   "start": 425.264,
+   "dur": 8.619,
+   "text": "In summer, the meadows bloom, the cow bells ring, and the little train climbs the mountain, just as it has for more than a century."
+  },
+  {
+   "id": "P37",
+   "sec": "END",
+   "start": 434.583,
+   "dur": 7.253,
+   "text": "A village without a single road. That, for a few days every winter, becomes the fastest place in the Alps."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 442.536,
+   "dur": 7.0
+  }
+ ],
+ "total": 451.04
+}
