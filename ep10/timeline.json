@@ -1,0 +1,312 @@
+{
+ "beats": [
+  {
+   "id": "P01",
+   "sec": "HOOK",
+   "start": 1.2,
+   "dur": 4.736,
+   "text": "On the shore of a Swiss lake, there is a town that is not in Switzerland."
+  },
+  {
+   "id": "P02",
+   "sec": "HOOK",
+   "start": 6.636,
+   "dur": 10.325,
+   "text": "It belongs to Italy. And yet Swiss land surrounds it on every side, and to reach the rest of Italy by road, you must first drive through Switzerland."
+  },
+  {
+   "id": "P03",
+   "sec": "HOOK",
+   "start": 17.661,
+   "dur": 12.352,
+   "text": "On the same lake, an old border post that you can only reach by boat. A mountain railway saved by a grocer. And a famous writer who came for a short stay, and never left."
+  },
+  {
+   "id": "P04",
+   "sec": "HOOK",
+   "start": 30.713,
+   "dur": 1.856,
+   "text": "This is Lugano."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 33.269,
+   "dur": 6.0
+  },
+  {
+   "id": "P05",
+   "sec": "CITY",
+   "start": 39.269,
+   "dur": 9.557,
+   "text": "For nine episodes, we have travelled through glaciers, waterfalls and snow. Now we cross the Alps to the south, and everything changes."
+  },
+  {
+   "id": "P06",
+   "sec": "CITY",
+   "start": 49.527,
+   "dur": 9.387,
+   "text": "Here, in the canton of Ticino, people speak Italian. Palm trees grow along the water, and the light feels softer and warmer."
+  },
+  {
+   "id": "P07",
+   "sec": "CITY",
+   "start": 59.613,
+   "dur": 15.232,
+   "text": "Lugano is the largest city in Ticino. Its old town curves around a wide bay, framed by two mountains, Monte Br\u00e8 on one side, and Monte San Salvatore on the other."
+  },
+  {
+   "id": "P08",
+   "sec": "CITY",
+   "start": 75.545,
+   "dur": 12.309,
+   "text": "Lake Lugano itself is deep and narrow, up to two hundred and eighty-eight metres deep, and it winds between steep green slopes, like a river that forgot to flow."
+  },
+  {
+   "id": "P08b",
+   "sec": "CITY",
+   "start": 88.555,
+   "dur": 7.253,
+   "text": "Almost two thirds of it is Swiss. The rest belongs to Italy. And the border runs right through the water."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 96.508,
+   "dur": 5.0
+  },
+  {
+   "id": "P09",
+   "sec": "MOUNTAINS",
+   "start": 101.508,
+   "dur": 11.648,
+   "text": "Since eighteen ninety, a little funicular has climbed San Salvatore. Halfway up, at Pazzallo, passengers change cars, and continue to the summit."
+  },
+  {
+   "id": "P10",
+   "sec": "MOUNTAINS",
+   "start": 113.856,
+   "dur": 6.656,
+   "text": "From the top, the whole lake opens below you, arm after arm, with the Alps rising behind it."
+  },
+  {
+   "id": "P11",
+   "sec": "MOUNTAINS",
+   "start": 121.212,
+   "dur": 6.507,
+   "text": "And down there, you can see something strange. The lake is cut in two by a long line of stone."
+  },
+  {
+   "id": "P12",
+   "sec": "MOUNTAINS",
+   "start": 128.419,
+   "dur": 13.099,
+   "text": "It is the causeway of Melide, built in eighteen forty-eight on an old glacial moraine. Today it carries a road, the Gotthard railway and the motorway, straight across the water."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 142.217,
+   "dur": 5.0
+  },
+  {
+   "id": "P13",
+   "sec": "CAMPIONE",
+   "start": 147.217,
+   "dur": 7.296,
+   "text": "Just across from that causeway lies the strangest place on the lake. Campione d'Italia."
+  },
+  {
+   "id": "P14",
+   "sec": "CAMPIONE",
+   "start": 155.213,
+   "dur": 10.027,
+   "text": "It is tiny, less than three square kilometres, with fewer than two thousand people. And it is Italian, completely surrounded by Switzerland."
+  },
+  {
+   "id": "P15",
+   "sec": "CAMPIONE",
+   "start": 165.94,
+   "dur": 13.952,
+   "text": "When Ticino joined the Swiss Confederation in seventeen ninety-eight, the people of Campione chose to stay with Italy. Fifty years later, they asked to join Switzerland. Switzerland said no."
+  },
+  {
+   "id": "P16",
+   "sec": "CAMPIONE",
+   "start": 180.592,
+   "dur": 10.069,
+   "text": "So for most of its history, this Italian town has lived a Swiss life. People are paid in Swiss francs, and the cars carry Swiss number plates."
+  },
+  {
+   "id": "P17",
+   "sec": "CAMPIONE",
+   "start": 191.361,
+   "dur": 14.912,
+   "text": "In nineteen seventeen, a casino opened here, and for a century it paid for much of the town's life. During the Second World War, American intelligence agents even ran a secret unit from Campione."
+  },
+  {
+   "id": "P18",
+   "sec": "CAMPIONE",
+   "start": 206.973,
+   "dur": 7.659,
+   "text": "Then, in twenty eighteen, the casino went bankrupt. It took more than three years before its doors opened again."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 215.332,
+   "dur": 6.0
+  },
+  {
+   "id": "P19",
+   "sec": "BORDER",
+   "start": 221.332,
+   "dur": 3.669,
+   "text": "Further along the lake, the border is never far away."
+  },
+  {
+   "id": "P20",
+   "sec": "BORDER",
+   "start": 225.701,
+   "dur": 9.6,
+   "text": "The village of Gandria clings to the slope of Monte Br\u00e8, its houses stacked above the water, its lanes too narrow for cars."
+  },
+  {
+   "id": "P20b",
+   "sec": "BORDER",
+   "start": 236.001,
+   "dur": 10.795,
+   "text": "Further south, the old village of Morcote rises from the shore, its arcades and red roofs climbing a long stairway to a church high on the hill."
+  },
+  {
+   "id": "P21",
+   "sec": "BORDER",
+   "start": 247.496,
+   "dur": 7.829,
+   "text": "And directly across the lake stands a lonely building with no road at all. It was once a Swiss border guard post."
+  },
+  {
+   "id": "P22",
+   "sec": "BORDER",
+   "start": 256.025,
+   "dur": 13.227,
+   "text": "Today it is the Swiss Customs Museum, and it tells the story of the smugglers who for generations carried goods over these mountains and across this water, and the customs officers who tried to stop them."
+  },
+  {
+   "id": "P23",
+   "sec": "BORDER",
+   "start": 269.952,
+   "dur": 4.587,
+   "text": "The only way to visit is the way the guards once came. By boat."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 275.239,
+   "dur": 5.0
+  },
+  {
+   "id": "P24",
+   "sec": "GENEROSO",
+   "start": 280.239,
+   "dur": 12.48,
+   "text": "At the southern end of the lake rises Monte Generoso. In eighteen ninety, a rack railway was opened to its summit, climbing gradients of up to twenty-two percent."
+  },
+  {
+   "id": "P25",
+   "sec": "GENEROSO",
+   "start": 293.419,
+   "dur": 5.781,
+   "text": "But fifty years later, the railway was bankrupt, and in danger of being torn down."
+  },
+  {
+   "id": "P26",
+   "sec": "GENEROSO",
+   "start": 299.9,
+   "dur": 16.747,
+   "text": "It was saved in nineteen forty-one by an unlikely hero, Gottlieb Duttweiler, the founder of the Swiss supermarket chain Migros. He bought the line, and cut the fares, so that ordinary families could afford the trip."
+  },
+  {
+   "id": "P27",
+   "sec": "GENEROSO",
+   "start": 317.347,
+   "dur": 12.288,
+   "text": "Today, at the top, stands a building shaped like a flower of stone, designed by the Ticino architect Mario Botta, and opened in twenty seventeen."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 330.335,
+   "dur": 6.0
+  },
+  {
+   "id": "P28",
+   "sec": "HESSE",
+   "start": 336.335,
+   "dur": 3.989,
+   "text": "But the last secret of Lugano is a quiet one."
+  },
+  {
+   "id": "P29",
+   "sec": "HESSE",
+   "start": 341.024,
+   "dur": 15.04,
+   "text": "In nineteen nineteen, after the First World War, a German writer arrived in the village of Montagnola, on the hill above the lake. He was tired, and almost penniless. His name was Hermann Hesse."
+  },
+  {
+   "id": "P30",
+   "sec": "HESSE",
+   "start": 356.764,
+   "dur": 6.357,
+   "text": "He rented a few rooms, and began to write and to paint the hills around him in bright watercolours."
+  },
+  {
+   "id": "P31",
+   "sec": "HESSE",
+   "start": 363.821,
+   "dur": 6.933,
+   "text": "Here he published Siddhartha. In nineteen forty-six, he won the Nobel Prize in Literature."
+  },
+  {
+   "id": "P32",
+   "sec": "HESSE",
+   "start": 371.455,
+   "dur": 11.136,
+   "text": "He never really left. Hermann Hesse lived above Lake Lugano for forty-three years, and he is buried there, in the little cemetery of Gentilino."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 383.291,
+   "dur": 6.0
+  },
+  {
+   "id": "P33",
+   "sec": "END",
+   "start": 389.291,
+   "dur": 7.68,
+   "text": "Evening falls on the bay. The boats come home, and the lights of Lugano begin to shine on the water."
+  },
+  {
+   "id": "P34",
+   "sec": "END",
+   "start": 397.671,
+   "dur": 8.085,
+   "text": "From the glaciers of Grindelwald to the palm trees of Lugano, this small country holds a whole world."
+  },
+  {
+   "id": "P35",
+   "sec": "END",
+   "start": 406.456,
+   "dur": 6.4,
+   "text": "And that is the real secret of Switzerland. Every valley has a story. You only have to look."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 413.556,
+   "dur": 7.0
+  }
+ ],
+ "total": 422.06
+}

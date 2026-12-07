@@ -1,0 +1,1134 @@
+{
+"name": "Lugano",
+"shots": [
+{
+"id": "29063487",
+"url": "https://videos.pexels.com/video-files/29063487/12562600_3840_2160_29fps.mp4",
+"start": 0,
+"dur": 3.193,
+"move": "none",
+"beat": "P01",
+"fps": 29,
+"note": "Lake Lugano",
+"fade_in": 0.8,
+"t0": 0
+},
+{
+"id": "36952389",
+"url": "https://videos.pexels.com/video-files/36952389/15655284_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.193,
+"move": "none",
+"beat": "P01",
+"fps": 30,
+"text": [
+{
+"t": "NOT SWITZERLAND?",
+"sub": "A town on a Swiss lake",
+"at": 0.5
+}
+],
+"note": "Lake Lugano",
+"t0": 3.193
+},
+{
+"id": "37220999",
+"url": "https://videos.pexels.com/video-files/37220999/15768168_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.011,
+"move": "none",
+"beat": "P02",
+"fps": 30,
+"text": [
+{
+"t": "ITALY",
+"sub": "Surrounded by Switzerland",
+"at": 0.5
+}
+],
+"note": "Lake Lugano",
+"t0": 6.386
+},
+{
+"id": "29063510",
+"url": "https://videos.pexels.com/video-files/29063510/12562594_3840_2160_29fps.mp4",
+"start": 0,
+"dur": 6.014,
+"move": "none",
+"beat": "P02",
+"fps": 29,
+"note": "Lugano",
+"t0": 11.397
+},
+{
+"id": "30331395",
+"url": "https://videos.pexels.com/video-files/30331395/13001590_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.351,
+"move": "none",
+"beat": "P03",
+"fps": 30,
+"text": [
+{
+"t": "ONLY BY BOAT",
+"sub": "An old border post",
+"at": 0.5
+}
+],
+"note": "Similar lakeside village, not Gandria",
+"t0": 17.411
+},
+{
+"id": "33409733",
+"url": "https://videos.pexels.com/video-files/33409733/14221427_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 4.351,
+"move": "none",
+"beat": "P03",
+"fps": 24,
+"note": "Similar mountain railway, not Monte Generoso",
+"t0": 21.762
+},
+{
+"id": "12767203",
+"url": "https://videos.pexels.com/video-files/12767203/12767203-uhd_3840_2160_60fps.mp4",
+"start": 16,
+"dur": 4.351,
+"move": "none",
+"beat": "P03",
+"fps": 60,
+"note": "Lugano",
+"t0": 26.113
+},
+{
+"id": "12767206",
+"url": "https://videos.pexels.com/video-files/12767206/12767206-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.278,
+"move": "none",
+"beat": "P04",
+"fps": 60,
+"text": [
+{
+"t": "LUGANO",
+"sub": "Ticino \u00b7 Switzerland",
+"at": 0.5
+}
+],
+"note": "Lugano",
+"t0": 30.464
+},
+{
+"id": "29063487",
+"url": "https://videos.pexels.com/video-files/29063487/12562600_3840_2160_29fps.mp4",
+"start": 8,
+"dur": 4.278,
+"move": "none",
+"beat": "P04",
+"fps": 29,
+"note": "Lugano",
+"t0": 34.742
+},
+{
+"id": "7945916",
+"url": "https://videos.pexels.com/video-files/7945916/7945916-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.129,
+"move": "none",
+"beat": "P05",
+"fps": 30,
+"note": "Similar Ticino hills",
+"t0": 39.02
+},
+{
+"id": "12767203",
+"url": "https://videos.pexels.com/video-files/12767203/12767203-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.129,
+"move": "none",
+"beat": "P05",
+"fps": 60,
+"note": "Lugano",
+"t0": 44.149
+},
+{
+"id": "28086884",
+"url": "https://videos.pexels.com/video-files/28086884/12296457_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 5.043,
+"move": "none",
+"beat": "P06",
+"fps": 24,
+"text": [
+{
+"t": "TICINO",
+"sub": "Italian-speaking Switzerland",
+"at": 0.5
+}
+],
+"note": "Similar lakeside promenade",
+"t0": 49.278
+},
+{
+"id": "12767203",
+"url": "https://videos.pexels.com/video-files/12767203/12767203-uhd_3840_2160_60fps.mp4",
+"start": 8,
+"dur": 5.043,
+"move": "none",
+"beat": "P06",
+"fps": 60,
+"note": "Lugano",
+"t0": 54.321
+},
+{
+"id": "29063510",
+"url": "https://videos.pexels.com/video-files/29063510/12562594_3840_2160_29fps.mp4",
+"start": 8,
+"dur": 5.311,
+"move": "none",
+"beat": "P07",
+"fps": 29,
+"text": [
+{
+"t": "LUGANO",
+"sub": "Largest city in Ticino",
+"at": 0.5
+}
+],
+"note": "Lugano",
+"t0": 59.364
+},
+{
+"id": "29063487",
+"url": "https://videos.pexels.com/video-files/29063487/12562600_3840_2160_29fps.mp4",
+"start": 16,
+"dur": 5.311,
+"move": "none",
+"beat": "P07",
+"fps": 29,
+"note": "Lugano",
+"t0": 64.675
+},
+{
+"id": "12767206",
+"url": "https://videos.pexels.com/video-files/12767206/12767206-uhd_3840_2160_60fps.mp4",
+"start": 8,
+"dur": 5.311,
+"move": "none",
+"beat": "P07",
+"fps": 60,
+"text": [
+{
+"t": "MONTE SAN SALVATORE",
+"sub": "Above the bay",
+"at": 0.5
+}
+],
+"note": "Lugano",
+"t0": 69.986
+},
+{
+"id": "29063487",
+"url": "https://videos.pexels.com/video-files/29063487/12562600_3840_2160_29fps.mp4",
+"start": 24,
+"dur": 6.505,
+"move": "none",
+"beat": "P08",
+"fps": 29,
+"text": [
+{
+"t": "288 M",
+"sub": "Deepest point of the lake",
+"at": 0.5
+}
+],
+"note": "Lake Lugano",
+"t0": 75.297
+},
+{
+"id": "36730015",
+"url": "https://videos.pexels.com/video-files/36730015/15567184_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 6.505,
+"move": "none",
+"beat": "P08",
+"fps": 24,
+"note": "Similar Italian lake, not Lake Lugano",
+"t0": 81.802
+},
+{
+"id": "37220999",
+"url": "https://videos.pexels.com/video-files/37220999/15768168_3840_2160_30fps.mp4",
+"start": 5.5,
+"dur": 3.986,
+"move": "none",
+"beat": "P08b",
+"fps": 30,
+"text": [
+{
+"t": "63% SWISS",
+"sub": "37% Italian",
+"at": 0.5
+}
+],
+"note": "Lake Lugano",
+"t0": 88.307
+},
+{
+"id": "36730015",
+"url": "https://videos.pexels.com/video-files/36730015/15567184_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 4.982,
+"move": "none",
+"beat": "P08b",
+"fps": 24,
+"note": "Similar Italian lake, not Lake Lugano",
+"t0": 92.293
+},
+{
+"id": "15900430",
+"url": "https://videos.pexels.com/video-files/15900430/15900430-uhd_4096_2160_30fps.mp4",
+"start": 10,
+"dur": 3.986,
+"move": "none",
+"beat": "P08b",
+"fps": 30,
+"note": "Similar Italian lake, not Lake Lugano",
+"t0": 97.275
+},
+{
+"id": "32522957",
+"url": "https://videos.pexels.com/video-files/32522957/13869469_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 6.174,
+"move": "none",
+"beat": "P09",
+"fps": 60,
+"text": [
+{
+"t": "1890",
+"sub": "San Salvatore funicular",
+"at": 0.5
+}
+],
+"note": "Similar funicular, not San Salvatore",
+"t0": 101.261
+},
+{
+"id": "32522957",
+"url": "https://videos.pexels.com/video-files/32522957/13869469_3840_2160_60fps.mp4",
+"start": 8,
+"dur": 6.174,
+"move": "none",
+"beat": "P09",
+"fps": 60,
+"note": "Similar funicular, not San Salvatore",
+"t0": 107.435
+},
+{
+"id": "12767206",
+"url": "https://videos.pexels.com/video-files/12767206/12767206-uhd_3840_2160_60fps.mp4",
+"start": 16,
+"dur": 3.678,
+"move": "none",
+"beat": "P10",
+"fps": 60,
+"note": "Lugano",
+"t0": 113.609
+},
+{
+"id": "29063510",
+"url": "https://videos.pexels.com/video-files/29063510/12562594_3840_2160_29fps.mp4",
+"start": 14,
+"dur": 3.678,
+"move": "none",
+"beat": "P10",
+"fps": 29,
+"note": "Lugano",
+"t0": 117.287
+},
+{
+"id": "33984676",
+"url": "https://videos.pexels.com/video-files/33984676/14417949_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 7.207,
+"move": "none",
+"beat": "P11",
+"fps": 24,
+"note": "Similar Italian lake, not Lake Lugano",
+"t0": 120.965
+},
+{
+"id": "29063487",
+"url": "https://videos.pexels.com/video-files/29063487/12562600_3840_2160_29fps.mp4",
+"start": 32,
+"dur": 6.266,
+"move": "none",
+"beat": "P12",
+"fps": 29,
+"text": [
+{
+"t": "MELIDE",
+"sub": "The causeway, 1848",
+"at": 0.5
+}
+],
+"note": "Lake Lugano",
+"t0": 128.172
+},
+{
+"id": "8436042",
+"url": "https://videos.pexels.com/video-files/8436042/8436042-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 6.266,
+"move": "none",
+"beat": "P12",
+"fps": 30,
+"note": "Similar Italian lake, not Lake Lugano",
+"t0": 134.438
+},
+{
+"id": "13396400",
+"url": "https://videos.pexels.com/video-files/13396400/13396400-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 6.266,
+"move": "none",
+"beat": "P12",
+"fps": 30,
+"note": "Similar Italian lake, not Lake Lugano",
+"t0": 140.704
+},
+{
+"id": "36952389",
+"url": "https://videos.pexels.com/video-files/36952389/15655284_3840_2160_30fps.mp4",
+"start": 5,
+"dur": 3.998,
+"move": "none",
+"beat": "P13",
+"fps": 30,
+"text": [
+{
+"t": "CAMPIONE D'ITALIA",
+"sub": "An Italian town inside Switzerland",
+"at": 0.5
+}
+],
+"note": "Lake Lugano",
+"t0": 146.97
+},
+{
+"id": "33517470",
+"url": "https://videos.pexels.com/video-files/33517470/14254871_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 3.998,
+"move": "none",
+"beat": "P13",
+"fps": 60,
+"note": "Similar lakeside town, not Campione",
+"t0": 150.968
+},
+{
+"id": "33517470",
+"url": "https://videos.pexels.com/video-files/33517470/14254871_3840_2160_60fps.mp4",
+"start": 6,
+"dur": 5.364,
+"move": "none",
+"beat": "P14",
+"fps": 60,
+"text": [
+{
+"t": "2.7 KM\u00b2",
+"sub": "About 1,850 people",
+"at": 0.5
+}
+],
+"note": "Similar lakeside town, not Campione",
+"t0": 154.966
+},
+{
+"id": "33984675",
+"url": "https://videos.pexels.com/video-files/33984675/14417961_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.364,
+"move": "none",
+"beat": "P14",
+"fps": 24,
+"note": "Similar lakeside town, not Campione",
+"t0": 160.33
+},
+{
+"id": "20349739",
+"url": "https://videos.pexels.com/video-files/20349739/20349739-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.884,
+"move": "none",
+"beat": "P15",
+"fps": 60,
+"text": [
+{
+"t": "1798",
+"sub": "Campione chooses Italy",
+"at": 0.5
+}
+],
+"note": "Similar Italian-speaking town",
+"t0": 165.694
+},
+{
+"id": "28086884",
+"url": "https://videos.pexels.com/video-files/28086884/12296457_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.884,
+"move": "none",
+"beat": "P15",
+"fps": 24,
+"note": "Illustrative flags",
+"t0": 170.578
+},
+{
+"id": "33984675",
+"url": "https://videos.pexels.com/video-files/33984675/14417961_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 4.884,
+"move": "none",
+"beat": "P15",
+"fps": 24,
+"text": [
+{
+"t": "1848",
+"sub": "Switzerland says no",
+"at": 0.5
+}
+],
+"note": "Similar lakeside town, not Campione",
+"t0": 175.462
+},
+{
+"id": "35271412",
+"url": "https://videos.pexels.com/video-files/35271412/14941746_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.384,
+"move": "none",
+"beat": "P16",
+"fps": 60,
+"note": "Similar lake harbour",
+"t0": 180.346
+},
+{
+"id": "8436038",
+"url": "https://videos.pexels.com/video-files/8436038/8436038-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.384,
+"move": "none",
+"beat": "P16",
+"fps": 30,
+"text": [
+{
+"t": "SWISS FRANCS",
+"sub": "In an Italian town",
+"at": 0.5
+}
+],
+"note": "Similar lakeside town, not Campione",
+"t0": 185.73
+},
+{
+"id": "5266812",
+"url": "https://videos.pexels.com/video-files/5266812/5266812-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.204,
+"move": "none",
+"beat": "P17",
+"fps": 30,
+"text": [
+{
+"t": "1917",
+"sub": "The casino opens",
+"at": 0.5
+}
+],
+"note": "Illustrative casino, not Campione",
+"t0": 191.114
+},
+{
+"id": "7608129",
+"url": "https://videos.pexels.com/video-files/7608129/7608129-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.204,
+"move": "none",
+"beat": "P17",
+"fps": 25,
+"note": "Illustrative casino, not Campione",
+"t0": 196.318
+},
+{
+"id": "15900430",
+"url": "https://videos.pexels.com/video-files/15900430/15900430-uhd_4096_2160_30fps.mp4",
+"start": 20,
+"dur": 5.204,
+"move": "none",
+"beat": "P17",
+"fps": 30,
+"text": [
+{
+"t": "WORLD WAR II",
+"sub": "A secret US intelligence unit",
+"at": 0.5
+}
+],
+"note": "Similar Italian lake, not Lake Lugano",
+"t0": 201.522
+},
+{
+"id": "5266812",
+"url": "https://videos.pexels.com/video-files/5266812/5266812-uhd_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 5.128,
+"move": "none",
+"beat": "P18",
+"fps": 30,
+"text": [
+{
+"t": "2018",
+"sub": "The casino goes bankrupt",
+"at": 0.5
+}
+],
+"note": "Illustrative casino, not Campione",
+"t0": 206.726
+},
+{
+"id": "33984676",
+"url": "https://videos.pexels.com/video-files/33984676/14417949_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 5.128,
+"move": "none",
+"beat": "P18",
+"fps": 24,
+"note": "Similar lakeside town, not Campione",
+"t0": 211.854
+},
+{
+"id": "36730015",
+"url": "https://videos.pexels.com/video-files/36730015/15567184_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 4.103,
+"move": "none",
+"beat": "P18",
+"fps": 24,
+"note": "Similar Italian lake, not Lake Lugano",
+"t0": 216.982
+},
+{
+"id": "30259033",
+"url": "https://videos.pexels.com/video-files/30259033/12972181_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.369,
+"move": "none",
+"beat": "P19",
+"fps": 30,
+"note": "Similar lakeside village, not Gandria",
+"t0": 221.085
+},
+{
+"id": "30331395",
+"url": "https://videos.pexels.com/video-files/30331395/13001590_3840_2160_30fps.mp4",
+"start": 4.5,
+"dur": 5.15,
+"move": "none",
+"beat": "P20",
+"fps": 30,
+"text": [
+{
+"t": "GANDRIA",
+"sub": "On the slope of Monte Br\u00e8",
+"at": 0.5
+}
+],
+"note": "Similar lakeside village, not Gandria",
+"t0": 225.454
+},
+{
+"id": "8436042",
+"url": "https://videos.pexels.com/video-files/8436042/8436042-uhd_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 5.15,
+"move": "none",
+"beat": "P20",
+"fps": 30,
+"note": "Similar lakeside village, not Gandria",
+"t0": 230.604
+},
+{
+"id": "14381520",
+"url": "https://videos.pexels.com/video-files/14381520/14381520-uhd_4096_2160_24fps.mp4",
+"start": 0,
+"dur": 5.225,
+"move": "none",
+"beat": "P20b",
+"fps": 24,
+"text": [
+{
+"t": "MORCOTE",
+"sub": "Lake Lugano",
+"at": 0.5
+}
+],
+"note": "Morcote, Lake Lugano",
+"t0": 235.754
+},
+{
+"id": "14381520",
+"url": "https://videos.pexels.com/video-files/14381520/14381520-uhd_4096_2160_24fps.mp4",
+"start": 8,
+"dur": 6.27,
+"move": "none",
+"beat": "P20b",
+"fps": 24,
+"note": "Morcote, Lake Lugano",
+"t0": 240.979
+},
+{
+"id": "30316121",
+"url": "https://videos.pexels.com/video-files/30316121/12994976_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.264,
+"move": "none",
+"beat": "P21",
+"fps": 30,
+"note": "Similar lakeside village, not Gandria",
+"t0": 247.249
+},
+{
+"id": "32522868",
+"url": "https://videos.pexels.com/video-files/32522868/13869165_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.264,
+"move": "none",
+"beat": "P21",
+"fps": 60,
+"note": "Similar lake boat",
+"t0": 251.513
+},
+{
+"id": "35271413",
+"url": "https://videos.pexels.com/video-files/35271413/14941764_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.974,
+"move": "none",
+"beat": "P22",
+"fps": 60,
+"note": "Similar lake harbour",
+"t0": 255.777
+},
+{
+"id": "3654402",
+"url": "https://videos.pexels.com/video-files/3654402/3654402-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.974,
+"move": "none",
+"beat": "P22",
+"fps": 25,
+"text": [
+{
+"t": "SWISS CUSTOMS MUSEUM",
+"sub": "Smugglers and border guards",
+"at": 0.5
+}
+],
+"note": "Similar Ticino lakeside town",
+"t0": 260.751
+},
+{
+"id": "32807838",
+"url": "https://videos.pexels.com/video-files/32807838/13985547_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 3.979,
+"move": "none",
+"beat": "P22",
+"fps": 60,
+"note": "Similar Italian lake, not Lake Lugano",
+"t0": 265.725
+},
+{
+"id": "32522871",
+"url": "https://videos.pexels.com/video-files/32522871/13869189_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.143,
+"move": "none",
+"beat": "P23",
+"fps": 60,
+"text": [
+{
+"t": "BY BOAT",
+"sub": "The only way in",
+"at": 0.5
+}
+],
+"note": "Similar lake boat",
+"t0": 269.704
+},
+{
+"id": "35271413",
+"url": "https://videos.pexels.com/video-files/35271413/14941764_3840_2160_60fps.mp4",
+"start": 6,
+"dur": 5.143,
+"move": "none",
+"beat": "P23",
+"fps": 60,
+"note": "Similar lake harbour",
+"t0": 274.847
+},
+{
+"id": "7945916",
+"url": "https://videos.pexels.com/video-files/7945916/7945916-uhd_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 6.59,
+"move": "none",
+"beat": "P24",
+"fps": 30,
+"text": [
+{
+"t": "MONTE GENEROSO",
+"sub": "Rack railway, 1890",
+"at": 0.5
+}
+],
+"note": "Similar Ticino hills",
+"t0": 279.99
+},
+{
+"id": "40050999",
+"url": "https://videos.pexels.com/video-files/40050999/17096704_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 6.59,
+"move": "none",
+"beat": "P24",
+"fps": 60,
+"text": [
+{
+"t": "22%",
+"sub": "Steepest gradient",
+"at": 0.5
+}
+],
+"note": "Similar rack railway, not Monte Generoso",
+"t0": 286.58
+},
+{
+"id": "8436086",
+"url": "https://videos.pexels.com/video-files/8436086/8436086-uhd_3840_2160_28fps.mp4",
+"start": 0,
+"dur": 6.481,
+"move": "none",
+"beat": "P25",
+"fps": 28,
+"note": "Similar view, Lake Maggiore",
+"t0": 293.17
+},
+{
+"id": "33409733",
+"url": "https://videos.pexels.com/video-files/33409733/14221427_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.816,
+"move": "none",
+"beat": "P26",
+"fps": 24,
+"text": [
+{
+"t": "1941",
+"sub": "Saved by the founder of Migros",
+"at": 0.5
+}
+],
+"note": "Similar mountain railway, not Monte Generoso",
+"t0": 299.651
+},
+{
+"id": "28180176",
+"url": "https://videos.pexels.com/video-files/28180176/12320065_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.816,
+"move": "none",
+"beat": "P26",
+"fps": 60,
+"note": "Similar mountain railway, not Monte Generoso",
+"t0": 305.467
+},
+{
+"id": "33376227",
+"url": "https://videos.pexels.com/video-files/33376227/14210231_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.816,
+"move": "none",
+"beat": "P26",
+"fps": 24,
+"note": "Similar mountain railway, not Monte Generoso",
+"t0": 311.283
+},
+{
+"id": "8436072",
+"url": "https://videos.pexels.com/video-files/8436072/8436072-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 6.329,
+"move": "none",
+"beat": "P27",
+"fps": 30,
+"text": [
+{
+"t": "FIORE DI PIETRA",
+"sub": "Mario Botta, 2017",
+"at": 0.5
+}
+],
+"note": "Similar view, Lake Maggiore",
+"t0": 317.099
+},
+{
+"id": "8436080",
+"url": "https://videos.pexels.com/video-files/8436080/8436080-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 6.329,
+"move": "none",
+"beat": "P27",
+"fps": 30,
+"note": "Similar view, Lake Maggiore",
+"t0": 323.428
+},
+{
+"id": "8436084",
+"url": "https://videos.pexels.com/video-files/8436084/8436084-uhd_3840_2160_28fps.mp4",
+"start": 0,
+"dur": 6.329,
+"move": "none",
+"beat": "P27",
+"fps": 28,
+"note": "Similar view, Lake Maggiore",
+"t0": 329.757
+},
+{
+"id": "20349739",
+"url": "https://videos.pexels.com/video-files/20349739/20349739-uhd_3840_2160_60fps.mp4",
+"start": 6,
+"dur": 4.689,
+"move": "none",
+"beat": "P28",
+"fps": 60,
+"note": "Similar Italian-speaking town",
+"t0": 336.086
+},
+{
+"id": "7945916",
+"url": "https://videos.pexels.com/video-files/7945916/7945916-uhd_3840_2160_30fps.mp4",
+"start": 14.5,
+"dur": 5.247,
+"move": "none",
+"beat": "P29",
+"fps": 30,
+"text": [
+{
+"t": "1919",
+"sub": "Montagnola, above the lake",
+"at": 0.5
+}
+],
+"note": "Similar Ticino hills",
+"t0": 340.775
+},
+{
+"id": "16922448",
+"url": "https://videos.pexels.com/video-files/16922448/16922448-uhd_4096_2160_60fps.mp4",
+"start": 0,
+"dur": 5.247,
+"move": "none",
+"beat": "P29",
+"fps": 60,
+"text": [
+{
+"t": "HERMANN HESSE",
+"sub": "",
+"at": 0.5
+}
+],
+"note": "Illustrative writer's desk",
+"t0": 346.022
+},
+{
+"id": "36730015",
+"url": "https://videos.pexels.com/video-files/36730015/15567184_3840_2160_24fps.mp4",
+"start": 30,
+"dur": 5.247,
+"move": "none",
+"beat": "P29",
+"fps": 24,
+"note": "Similar Italian lake, not Lake Lugano",
+"t0": 351.269
+},
+{
+"id": "8436086",
+"url": "https://videos.pexels.com/video-files/8436086/8436086-uhd_3840_2160_28fps.mp4",
+"start": 8,
+"dur": 3.529,
+"move": "none",
+"beat": "P30",
+"fps": 28,
+"note": "Similar view, Lake Maggiore",
+"t0": 356.516
+},
+{
+"id": "12767203",
+"url": "https://videos.pexels.com/video-files/12767203/12767203-uhd_3840_2160_60fps.mp4",
+"start": 24,
+"dur": 3.529,
+"move": "none",
+"beat": "P30",
+"fps": 60,
+"note": "Lugano",
+"t0": 360.045
+},
+{
+"id": "3654402",
+"url": "https://videos.pexels.com/video-files/3654402/3654402-uhd_3840_2160_25fps.mp4",
+"start": 8,
+"dur": 7.634,
+"move": "none",
+"beat": "P31",
+"fps": 25,
+"text": [
+{
+"t": "NOBEL PRIZE",
+"sub": "Literature, 1946",
+"at": 0.5
+}
+],
+"note": "Similar Ticino lakeside town",
+"t0": 363.574
+},
+{
+"id": "8436084",
+"url": "https://videos.pexels.com/video-files/8436084/8436084-uhd_3840_2160_28fps.mp4",
+"start": 8,
+"dur": 5.945,
+"move": "none",
+"beat": "P32",
+"fps": 28,
+"text": [
+{
+"t": "43 YEARS",
+"sub": "Above Lake Lugano",
+"at": 0.5
+}
+],
+"note": "Similar view, Lake Maggiore",
+"t0": 371.208
+},
+{
+"id": "29063487",
+"url": "https://videos.pexels.com/video-files/29063487/12562600_3840_2160_29fps.mp4",
+"start": 38,
+"dur": 5.945,
+"move": "none",
+"beat": "P32",
+"fps": 29,
+"note": "Lake Lugano",
+"t0": 377.153
+},
+{
+"id": "8436086",
+"url": "https://videos.pexels.com/video-files/8436086/8436086-uhd_3840_2160_28fps.mp4",
+"start": 20,
+"dur": 5.945,
+"move": "none",
+"beat": "P32",
+"fps": 28,
+"note": "Similar view, Lake Maggiore",
+"t0": 383.098
+},
+{
+"id": "12767206",
+"url": "https://videos.pexels.com/video-files/12767206/12767206-uhd_3840_2160_60fps.mp4",
+"start": 24,
+"dur": 4.19,
+"move": "none",
+"beat": "P33",
+"fps": 60,
+"note": "Lugano",
+"t0": 389.043
+},
+{
+"id": "35271412",
+"url": "https://videos.pexels.com/video-files/35271412/14941746_3840_2160_60fps.mp4",
+"start": 5.25,
+"dur": 4.19,
+"move": "none",
+"beat": "P33",
+"fps": 60,
+"note": "Similar lake harbour",
+"t0": 393.233
+},
+{
+"id": "14381508",
+"url": "https://videos.pexels.com/video-files/14381508/14381508-uhd_4096_2160_24fps.mp4",
+"start": 0,
+"dur": 4.393,
+"move": "none",
+"beat": "P34",
+"fps": 24,
+"note": "Morcote, Lake Lugano",
+"t0": 397.423
+},
+{
+"id": "36952389",
+"url": "https://videos.pexels.com/video-files/36952389/15655284_3840_2160_30fps.mp4",
+"start": 9.52,
+"dur": 4.393,
+"move": "none",
+"beat": "P34",
+"fps": 30,
+"note": "Lake Lugano",
+"t0": 401.816
+},
+{
+"id": "3654402",
+"url": "https://videos.pexels.com/video-files/3654402/3654402-uhd_3840_2160_25fps.mp4",
+"start": 16,
+"dur": 5.285,
+"move": "none",
+"beat": "P35",
+"fps": 25,
+"note": "Similar Ticino lakeside town",
+"t0": 406.209
+},
+{
+"id": "13396400",
+"url": "https://videos.pexels.com/video-files/13396400/13396400-uhd_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 5.285,
+"move": "none",
+"beat": "P35",
+"fps": 30,
+"text": [
+{
+"t": "SWITZERLAND",
+"sub": "Ten places \u00b7 ten stories",
+"at": 0.5
+}
+],
+"note": "Similar Italian lake, not Lake Lugano",
+"t0": 411.494
+},
+{
+"id": "12767203",
+"url": "https://videos.pexels.com/video-files/12767203/12767203-uhd_3840_2160_60fps.mp4",
+"start": 32,
+"dur": 5.285,
+"move": "none",
+"beat": "P35",
+"fps": 60,
+"note": "Lugano",
+"fade_out": 2.5,
+"t0": 416.779
+}
+],
+"total": 422.06
+}

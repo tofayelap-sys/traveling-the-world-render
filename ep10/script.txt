@@ -1,0 +1,49 @@
+# VIDEO 10 — LUGANO: THE SWISS LAKE WHERE ITALY HIDES INSIDE SWITZERLAND
+# Format: one narration beat per line, "P<nn>|<section>|<text>". "BREATH|<seconds>" = music-only moment.
+# Narrator: mature male, warm, unhurried. Target: ~7:30 total.
+
+P01|HOOK 0:00|On the shore of a Swiss lake, there is a town that is not in Switzerland.
+P02|HOOK 0:00|It belongs to Italy. And yet Swiss land surrounds it on every side, and to reach the rest of Italy by road, you must first drive through Switzerland.
+P03|HOOK 0:00|On the same lake, an old border post that you can only reach by boat. A mountain railway saved by a grocer. And a famous writer who came for a short stay, and never left.
+P04|HOOK 0:00|This is Lugano.
+BREATH|6
+P05|CITY 1:00|For nine episodes, we have travelled through glaciers, waterfalls and snow. Now we cross the Alps to the south, and everything changes.
+P06|CITY 1:00|Here, in the canton of Ticino, people speak Italian. Palm trees grow along the water, and the light feels softer and warmer.
+P07|CITY 1:00|Lugano is the largest city in Ticino. Its old town curves around a wide bay, framed by two mountains, Monte Brè on one side, and Monte San Salvatore on the other.
+P08|CITY 1:00|Lake Lugano itself is deep and narrow, up to two hundred and eighty-eight metres deep, and it winds between steep green slopes, like a river that forgot to flow.
+P08b|CITY 1:00|Almost two thirds of it is Swiss. The rest belongs to Italy. And the border runs right through the water.
+BREATH|5
+P09|MOUNTAINS 2:00|Since eighteen ninety, a little funicular has climbed San Salvatore. Halfway up, at Pazzallo, passengers change cars, and continue to the summit.
+P10|MOUNTAINS 2:00|From the top, the whole lake opens below you, arm after arm, with the Alps rising behind it.
+P11|MOUNTAINS 2:00|And down there, you can see something strange. The lake is cut in two by a long line of stone.
+P12|MOUNTAINS 2:00|It is the causeway of Melide, built in eighteen forty-eight on an old glacial moraine. Today it carries a road, the Gotthard railway and the motorway, straight across the water.
+BREATH|5
+P13|CAMPIONE 3:00|Just across from that causeway lies the strangest place on the lake. Campione d'Italia.
+P14|CAMPIONE 3:00|It is tiny, less than three square kilometres, with fewer than two thousand people. And it is Italian, completely surrounded by Switzerland.
+P15|CAMPIONE 3:00|When Ticino joined the Swiss Confederation in seventeen ninety-eight, the people of Campione chose to stay with Italy. Fifty years later, they asked to join Switzerland. Switzerland said no.
+P16|CAMPIONE 3:00|So for most of its history, this Italian town has lived a Swiss life. People are paid in Swiss francs, and the cars carry Swiss number plates.
+P17|CAMPIONE 3:00|In nineteen seventeen, a casino opened here, and for a century it paid for much of the town's life. During the Second World War, American intelligence agents even ran a secret unit from Campione.
+P18|CAMPIONE 3:00|Then, in twenty eighteen, the casino went bankrupt. It took more than three years before its doors opened again.
+BREATH|6
+P19|BORDER 4:00|Further along the lake, the border is never far away.
+P20|BORDER 4:00|The village of Gandria clings to the slope of Monte Brè, its houses stacked above the water, its lanes too narrow for cars.
+P20b|BORDER 4:00|Further south, the old village of Morcote rises from the shore, its arcades and red roofs climbing a long stairway to a church high on the hill.
+P21|BORDER 4:00|And directly across the lake stands a lonely building with no road at all. It was once a Swiss border guard post.
+P22|BORDER 4:00|Today it is the Swiss Customs Museum, and it tells the story of the smugglers who for generations carried goods over these mountains and across this water, and the customs officers who tried to stop them.
+P23|BORDER 4:00|The only way to visit is the way the guards once came. By boat.
+BREATH|5
+P24|GENEROSO 5:00|At the southern end of the lake rises Monte Generoso. In eighteen ninety, a rack railway was opened to its summit, climbing gradients of up to twenty-two percent.
+P25|GENEROSO 5:00|But fifty years later, the railway was bankrupt, and in danger of being torn down.
+P26|GENEROSO 5:00|It was saved in nineteen forty-one by an unlikely hero, Gottlieb Duttweiler, the founder of the Swiss supermarket chain Migros. He bought the line, and cut the fares, so that ordinary families could afford the trip.
+P27|GENEROSO 5:00|Today, at the top, stands a building shaped like a flower of stone, designed by the Ticino architect Mario Botta, and opened in twenty seventeen.
+BREATH|6
+P28|HESSE 6:00|But the last secret of Lugano is a quiet one.
+P29|HESSE 6:00|In nineteen nineteen, after the First World War, a German writer arrived in the village of Montagnola, on the hill above the lake. He was tired, and almost penniless. His name was Hermann Hesse.
+P30|HESSE 6:00|He rented a few rooms, and began to write and to paint the hills around him in bright watercolours.
+P31|HESSE 6:00|Here he published Siddhartha. In nineteen forty-six, he won the Nobel Prize in Literature.
+P32|HESSE 6:00|He never really left. Hermann Hesse lived above Lake Lugano for forty-three years, and he is buried there, in the little cemetery of Gentilino.
+BREATH|6
+P33|END 7:00|Evening falls on the bay. The boats come home, and the lights of Lugano begin to shine on the water.
+P34|END 7:00|From the glaciers of Grindelwald to the palm trees of Lugano, this small country holds a whole world.
+P35|END 7:00|And that is the real secret of Switzerland. Every valley has a story. You only have to look.
+BREATH|7
