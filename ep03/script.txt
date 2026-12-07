@@ -1,0 +1,47 @@
+# VIDEO 03 — ISELTWALD: THE LAKE VILLAGE THE WORLD SUDDENLY DISCOVERED
+# Format: one narration beat per line, "P<nn>|<section>|<text>". "BREATH|<seconds>" = music-only moment.
+# Narrator: mature male, warm, unhurried. Target: ~8:00 total.
+
+P01|HOOK 0:00|In twenty twenty-three, a Swiss village of about four hundred people did something no one expected. It put a turnstile on a wooden pier.
+P02|HOOK 0:00|Five francs, just to stand on a few planks above the water.
+P03|HOOK 0:00|The next year, that gate opened fifty thousand times.
+P04|HOOK 0:00|Why would anyone pay to stand on a jetty? The answer is a television show. But this quiet lake shore was hiding far older stories. A village burned by soldiers. A forgotten glass factory. And a grand hotel that was minutes from the wrecking ball.
+P05|HOOK 0:00|This is Iseltwald, on Lake Brienz.
+BREATH|6
+P06|LAKE 1:00|Lake Brienz lies in the heart of the Bernese Oberland, just east of Interlaken. It is about fourteen kilometres long, and in places two hundred and sixty metres deep.
+P07|LAKE 1:00|Its colour is not a trick of the camera. Glaciers grind the mountains into a fine rock flour, the rivers carry it down, and the tiny particles hang in the water and scatter the light. The result is this. Turquoise.
+P07b|LAKE 1:00|On a bright summer day it can look almost tropical. Then the clouds roll in, and within minutes it turns a deep alpine green.
+P08|LAKE 1:00|Some of that water you have already met. The rivers from Grindelwald and from the waterfalls of Lauterbrunnen both end their journey here.
+P09|LAKE 1:00|And on the quiet southern shore, at the end of a narrow road, sits a village on a small green peninsula.
+BREATH|6
+P10|VILLAGE 2:00|Iseltwald lies at five hundred and sixty-six metres, right at the water's edge. Around four hundred people live here.
+P11|VILLAGE 2:00|It was first written down in eleven forty-six, in the very same year a German king handed land in Grindelwald to the monastery of Interlaken. Here, too, the king gave a quarter of the village to the monks.
+P12|VILLAGE 2:00|On the wooded peninsula beside the village, a medieval castle once guarded the shore for the Lords of Matten.
+P13|VILLAGE 2:00|But this peaceful place has seen fire. In thirteen forty-two, troops from Unterwalden crossed the mountains, attacked Iseltwald, and burned it.
+P14|VILLAGE 2:00|The village was rebuilt by fishermen and farmers. And for a short time, it even made glass. A glass-blowing workshop ran here in the late sixteen hundreds, until seventeen fifteen.
+P15|VILLAGE 2:00|For centuries, the easiest way in or out was by boat.
+BREATH|6
+P16|BOATS 3:15|Passenger ships have crossed Lake Brienz since eighteen thirty-nine. In eighteen seventy-one, the steamers began bringing tourists to Iseltwald.
+P17|BOATS 3:15|Even then, the village stayed small. Until nineteen eighty-eight, there was only one real road in. Then the motorway arrived, with its own exit, and Iseltwald was suddenly minutes from Interlaken.
+P17b|BOATS 3:15|Today five passenger ships work this lake, run by the railway company BLS. Some of the timetables still read like an old travel poster. Interlaken. Iseltwald. Giessbach. Brienz.
+P18|BOATS 3:15|Today the boats still call here in summer, gliding past the peninsula on their way to the most dramatic place on this shore.
+BREATH|6
+P19|GIESSBACH 4:15|A short way along the coast, a river throws itself down the forest in fourteen steps. These are the Giessbach Falls, dropping about four hundred metres straight into the lake.
+P20|GIESSBACH 4:15|A footpath even passes behind the falling water.
+P21|GIESSBACH 4:15|In eighteen seventy-four, a grand hotel rose above the falls. Five years later, a little funicular began carrying guests up from the boat landing. Switzerland Tourism calls it the oldest tourist funicular in Europe.
+P22|GIESSBACH 4:15|But fashions change. In nineteen seventy-nine, the hotel closed, and there were plans to tear it down and replace it with a concrete holiday block.
+P23|GIESSBACH 4:15|In nineteen eighty-three, at the last minute, the environmentalist Franz Weber launched a campaign called Giessbach for the Swiss People. Donations poured in. The estate was bought, protected as a monument, and the old hotel was saved.
+P24|GIESSBACH 4:15|It still stands above the waterfalls today.
+BREATH|6
+P25|FAME 5:45|For most of its history, Iseltwald was simply one more pretty village on a Swiss lake. Then, at the end of twenty nineteen, a South Korean drama arrived on Netflix.
+P26|FAME 5:45|It was called Crash Landing on You. In one scene, a young pianist sits alone on a wooden pier and plays. That pier was here.
+P27|FAME 5:45|The series became a global hit, and fans began to arrive from all over Asia and beyond. By twenty twenty-two, around a dozen coaches were reported to be arriving every day.
+P28|FAME 5:45|Narrow lanes filled with buses. Gardens filled with visitors. The village had to act.
+P29|FAME 5:45|In twenty twenty-three, coaches had to book in advance, the post buses were made larger, and on summer weekends up to thirty-four extra trips ran to the village. And on the pier, the turnstile appeared. Five francs a visit.
+P30|FAME 5:45|In twenty twenty-four alone, it brought in about two hundred and forty-four thousand francs.
+BREATH|6
+P31|FINAL 7:05|So what are people really paying for?
+P32|FINAL 7:05|Not the planks. Stand at the end of the pier and look around. Turquoise water. Forested cliffs. Snow on the peaks above. The same view the fishermen of eleven forty-six looked at every morning.
+P33|FINAL 7:05|A television show simply reminded the world that it was here.
+P34|FINAL 7:05|From this shore, the water of the Bernese Oberland flows west, out of the lake, and through a town built on the narrow strip of land between two lakes.
+P35|FINAL 7:05|Next, we follow it to Interlaken.

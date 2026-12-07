@@ -23,7 +23,17 @@ for k,(pid,seq) in enumerate(blocks):
         if not free(st):
             cands=[i*0.25 for i in range(int((cd-dd)/0.25)+1) if free(i*0.25)]
             if cands: st2=min(cands,key=lambda x:abs(x-st)); st=round(st2,2)
-            else: warn.append(f'NOFREE {pid} {c} dur {dd:.1f} clip {cd:.1f}')
+            else:
+                done=False
+                for fc,fnote in sorted(getattr(S,'FALLBACK',[]),key=lambda x:len(USED.get(x[0],[]))):
+                    fw,fh,ffps,fcd,fu=P[fc]; FU=USED.setdefault(fc,[])
+                    fc_c=[i*0.25 for i in range(int(max(0,fcd-dd-0.2)/0.25)+1) if all(i*0.25+dd<=a+0.3 or i*0.25>=b-0.3 for a,b in FU)]
+                    if fc_c and dd<=fcd-0.2:
+                        warn.append(f'FALLBACK {pid} {c}->{fc}'); c,u,fps,cd,st=fc,fu,ffps,fcd,fc_c[0]; U=FU
+                        ex=dict(ex); ex.pop('note',None)
+                        if fnote: ex['note']=fnote
+                        done=True; break
+                if not done: warn.append(f'NOFREE {pid} {c} dur {dd:.1f} clip {cd:.1f}')
         U.append((st,st+dd))
         sh={'id':c,'url':u,'start':st,'dur':dd,'move':mv,'beat':pid,'fps':fps}
         if 'text' in ex: sh['text']=[{'t':ex['text'],'sub':ex.get('sub',''),'at':0.5}]

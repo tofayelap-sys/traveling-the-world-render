@@ -1,0 +1,300 @@
+{
+ "beats": [
+  {
+   "id": "P01",
+   "sec": "HOOK",
+   "start": 1.2,
+   "dur": 9.323,
+   "text": "In twenty twenty-three, a Swiss village of about four hundred people did something no one expected. It put a turnstile on a wooden pier."
+  },
+  {
+   "id": "P02",
+   "sec": "HOOK",
+   "start": 11.223,
+   "dur": 4.075,
+   "text": "Five francs, just to stand on a few planks above the water."
+  },
+  {
+   "id": "P03",
+   "sec": "HOOK",
+   "start": 15.997,
+   "dur": 3.648,
+   "text": "The next year, that gate opened fifty thousand times."
+  },
+  {
+   "id": "P04",
+   "sec": "HOOK",
+   "start": 20.345,
+   "dur": 17.941,
+   "text": "Why would anyone pay to stand on a jetty? The answer is a television show. But this quiet lake shore was hiding far older stories. A village burned by soldiers. A forgotten glass factory. And a grand hotel that was minutes from the wrecking ball."
+  },
+  {
+   "id": "P05",
+   "sec": "HOOK",
+   "start": 38.987,
+   "dur": 2.901,
+   "text": "This is Iseltwald, on Lake Brienz."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 42.588,
+   "dur": 6.0
+  },
+  {
+   "id": "P06",
+   "sec": "LAKE",
+   "start": 48.588,
+   "dur": 13.269,
+   "text": "Lake Brienz lies in the heart of the Bernese Oberland, just east of Interlaken. It is about fourteen kilometres long, and in places two hundred and sixty metres deep."
+  },
+  {
+   "id": "P07",
+   "sec": "LAKE",
+   "start": 62.557,
+   "dur": 15.189,
+   "text": "Its colour is not a trick of the camera. Glaciers grind the mountains into a fine rock flour, the rivers carry it down, and the tiny particles hang in the water and scatter the light. The result is this. Turquoise."
+  },
+  {
+   "id": "P07b",
+   "sec": "LAKE",
+   "start": 78.447,
+   "dur": 8.64,
+   "text": "On a bright summer day it can look almost tropical. Then the clouds roll in, and within minutes it turns a deep alpine green."
+  },
+  {
+   "id": "P08",
+   "sec": "LAKE",
+   "start": 87.787,
+   "dur": 9.984,
+   "text": "Some of that water you have already met. The rivers from Grindelwald and from the waterfalls of Lauterbrunnen both end their journey here."
+  },
+  {
+   "id": "P09",
+   "sec": "LAKE",
+   "start": 98.471,
+   "dur": 7.083,
+   "text": "And on the quiet southern shore, at the end of a narrow road, sits a village on a small green peninsula."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 106.253,
+   "dur": 6.0
+  },
+  {
+   "id": "P10",
+   "sec": "VILLAGE",
+   "start": 112.253,
+   "dur": 8.832,
+   "text": "Iseltwald lies at five hundred and sixty-six metres, right at the water's edge. Around four hundred people live here."
+  },
+  {
+   "id": "P11",
+   "sec": "VILLAGE",
+   "start": 121.785,
+   "dur": 15.445,
+   "text": "It was first written down in eleven forty-six, in the very same year a German king handed land in Grindelwald to the monastery of Interlaken. Here, too, the king gave a quarter of the village to the monks."
+  },
+  {
+   "id": "P12",
+   "sec": "VILLAGE",
+   "start": 137.931,
+   "dur": 8.192,
+   "text": "On the wooded peninsula beside the village, a medieval castle once guarded the shore for the Lords of Matten."
+  },
+  {
+   "id": "P13",
+   "sec": "VILLAGE",
+   "start": 146.823,
+   "dur": 10.709,
+   "text": "But this peaceful place has seen fire. In thirteen forty-two, troops from Unterwalden crossed the mountains, attacked Iseltwald, and burned it."
+  },
+  {
+   "id": "P14",
+   "sec": "VILLAGE",
+   "start": 158.232,
+   "dur": 12.821,
+   "text": "The village was rebuilt by fishermen and farmers. And for a short time, it even made glass. A glass-blowing workshop ran here in the late sixteen hundreds, until seventeen fifteen."
+  },
+  {
+   "id": "P15",
+   "sec": "VILLAGE",
+   "start": 171.753,
+   "dur": 3.84,
+   "text": "For centuries, the easiest way in or out was by boat."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 176.293,
+   "dur": 6.0
+  },
+  {
+   "id": "P16",
+   "sec": "BOATS",
+   "start": 182.293,
+   "dur": 10.219,
+   "text": "Passenger ships have crossed Lake Brienz since eighteen thirty-nine. In eighteen seventy-one, the steamers began bringing tourists to Iseltwald."
+  },
+  {
+   "id": "P17",
+   "sec": "BOATS",
+   "start": 193.212,
+   "dur": 14.336,
+   "text": "Even then, the village stayed small. Until nineteen eighty-eight, there was only one real road in. Then the motorway arrived, with its own exit, and Iseltwald was suddenly minutes from Interlaken."
+  },
+  {
+   "id": "P17b",
+   "sec": "BOATS",
+   "start": 208.248,
+   "dur": 15.424,
+   "text": "Today five passenger ships work this lake, run by the railway company BLS. Some of the timetables still read like an old travel poster. Interlaken. Iseltwald. Giessbach. Brienz."
+  },
+  {
+   "id": "P18",
+   "sec": "BOATS",
+   "start": 224.372,
+   "dur": 7.829,
+   "text": "Today the boats still call here in summer, gliding past the peninsula on their way to the most dramatic place on this shore."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 232.901,
+   "dur": 6.0
+  },
+  {
+   "id": "P19",
+   "sec": "GIESSBACH",
+   "start": 238.901,
+   "dur": 12.331,
+   "text": "A short way along the coast, a river throws itself down the forest in fourteen steps. These are the Giessbach Falls, dropping about four hundred metres straight into the lake."
+  },
+  {
+   "id": "P20",
+   "sec": "GIESSBACH",
+   "start": 251.932,
+   "dur": 3.456,
+   "text": "A footpath even passes behind the falling water."
+  },
+  {
+   "id": "P21",
+   "sec": "GIESSBACH",
+   "start": 256.088,
+   "dur": 15.659,
+   "text": "In eighteen seventy-four, a grand hotel rose above the falls. Five years later, a little funicular began carrying guests up from the boat landing. Switzerland Tourism calls it the oldest tourist funicular in Europe."
+  },
+  {
+   "id": "P22",
+   "sec": "GIESSBACH",
+   "start": 272.447,
+   "dur": 10.496,
+   "text": "But fashions change. In nineteen seventy-nine, the hotel closed, and there were plans to tear it down and replace it with a concrete holiday block."
+  },
+  {
+   "id": "P23",
+   "sec": "GIESSBACH",
+   "start": 283.643,
+   "dur": 16.832,
+   "text": "In nineteen eighty-three, at the last minute, the environmentalist Franz Weber launched a campaign called Giessbach for the Swiss People. Donations poured in. The estate was bought, protected as a monument, and the old hotel was saved."
+  },
+  {
+   "id": "P24",
+   "sec": "GIESSBACH",
+   "start": 301.175,
+   "dur": 2.709,
+   "text": "It still stands above the waterfalls today."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 304.584,
+   "dur": 6.0
+  },
+  {
+   "id": "P25",
+   "sec": "FAME",
+   "start": 310.584,
+   "dur": 12.501,
+   "text": "For most of its history, Iseltwald was simply one more pretty village on a Swiss lake. Then, at the end of twenty nineteen, a South Korean drama arrived on Netflix."
+  },
+  {
+   "id": "P26",
+   "sec": "FAME",
+   "start": 323.785,
+   "dur": 8.704,
+   "text": "It was called Crash Landing on You. In one scene, a young pianist sits alone on a wooden pier and plays. That pier was here."
+  },
+  {
+   "id": "P27",
+   "sec": "FAME",
+   "start": 333.189,
+   "dur": 13.013,
+   "text": "The series became a global hit, and fans began to arrive from all over Asia and beyond. By twenty twenty-two, around a dozen coaches were reported to be arriving every day."
+  },
+  {
+   "id": "P28",
+   "sec": "FAME",
+   "start": 346.903,
+   "dur": 6.187,
+   "text": "Narrow lanes filled with buses. Gardens filled with visitors. The village had to act."
+  },
+  {
+   "id": "P29",
+   "sec": "FAME",
+   "start": 353.789,
+   "dur": 16.043,
+   "text": "In twenty twenty-three, coaches had to book in advance, the post buses were made larger, and on summer weekends up to thirty-four extra trips ran to the village. And on the pier, the turnstile appeared. Five francs a visit."
+  },
+  {
+   "id": "P30",
+   "sec": "FAME",
+   "start": 370.532,
+   "dur": 5.995,
+   "text": "In twenty twenty-four alone, it brought in about two hundred and forty-four thousand francs."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 377.227,
+   "dur": 6.0
+  },
+  {
+   "id": "P31",
+   "sec": "FINAL",
+   "start": 383.227,
+   "dur": 2.261,
+   "text": "So what are people really paying for?"
+  },
+  {
+   "id": "P32",
+   "sec": "FINAL",
+   "start": 386.188,
+   "dur": 13.952,
+   "text": "Not the planks. Stand at the end of the pier and look around. Turquoise water. Forested cliffs. Snow on the peaks above. The same view the fishermen of eleven forty-six looked at every morning."
+  },
+  {
+   "id": "P33",
+   "sec": "FINAL",
+   "start": 400.84,
+   "dur": 4.075,
+   "text": "A television show simply reminded the world that it was here."
+  },
+  {
+   "id": "P34",
+   "sec": "FINAL",
+   "start": 405.615,
+   "dur": 10.816,
+   "text": "From this shore, the water of the Bernese Oberland flows west, out of the lake, and through a town built on the narrow strip of land between two lakes."
+  },
+  {
+   "id": "P35",
+   "sec": "FINAL",
+   "start": 417.131,
+   "dur": 2.517,
+   "text": "Next, we follow it to Interlaken."
+  }
+ ],
+ "total": 421.85
+}

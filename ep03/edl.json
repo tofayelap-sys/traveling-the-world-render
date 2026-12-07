@@ -1,0 +1,1006 @@
+{
+"name": "Iseltwald_Switzerland_4K_Documentary_EP03",
+"shots": [
+{
+"id": "15708449",
+"url": "https://videos.pexels.com/video-files/15708449/15708449-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.658,
+"move": "none",
+"beat": "P01",
+"fps": 24,
+"fade_in": 0.8,
+"t0": 0
+},
+{
+"id": "4147886",
+"url": "https://videos.pexels.com/video-files/4147886/4147886-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.658,
+"move": "none",
+"beat": "P01",
+"fps": 24,
+"t0": 3.658
+},
+{
+"id": "9113080",
+"url": "https://videos.pexels.com/video-files/9113080/9113080-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.658,
+"move": "none",
+"beat": "P01",
+"fps": 30,
+"t0": 7.316
+},
+{
+"id": "13032071",
+"url": "https://videos.pexels.com/video-files/13032071/13032071-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.774,
+"move": "none",
+"beat": "P02",
+"fps": 30,
+"note": "Similar lake pier, not the Iseltwald jetty",
+"t0": 10.974
+},
+{
+"id": "4937696",
+"url": "https://videos.pexels.com/video-files/4937696/4937696-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.348,
+"move": "none",
+"beat": "P03",
+"fps": 25,
+"t0": 15.748
+},
+{
+"id": "4147886",
+"url": "https://videos.pexels.com/video-files/4147886/4147886-uhd_3840_2160_24fps.mp4",
+"start": 6,
+"dur": 3.728,
+"move": "pan_r",
+"beat": "P04",
+"fps": 24,
+"t0": 20.096
+},
+{
+"id": "11880215",
+"url": "https://videos.pexels.com/video-files/11880215/11880215-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 3.728,
+"move": "none",
+"beat": "P04",
+"fps": 60,
+"t0": 23.824
+},
+{
+"id": "27916024",
+"url": "https://videos.pexels.com/video-files/27916024/12262346_3840_2160_60fps.mp4",
+"start": 20,
+"dur": 3.728,
+"move": "none",
+"beat": "P04",
+"fps": 60,
+"note": "Similar lakeside waterfall",
+"t0": 27.552
+},
+{
+"id": "15099480",
+"url": "https://videos.pexels.com/video-files/15099480/15099480-uhd_3840_2160_25fps.mp4",
+"start": 6,
+"dur": 3.728,
+"move": "none",
+"beat": "P04",
+"fps": 25,
+"t0": 31.28
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.728,
+"move": "none",
+"beat": "P04",
+"fps": 24,
+"t0": 35.008
+},
+{
+"id": "15708449",
+"url": "https://videos.pexels.com/video-files/15708449/15708449-uhd_3840_2160_24fps.mp4",
+"start": 3.5,
+"dur": 4.8,
+"move": "none",
+"beat": "P05",
+"fps": 24,
+"text": [
+{
+"t": "ISELTWALD",
+"sub": "Lake Brienz \u00b7 Switzerland",
+"at": 0.5
+}
+],
+"t0": 38.736
+},
+{
+"id": "4937696",
+"url": "https://videos.pexels.com/video-files/4937696/4937696-uhd_3840_2160_25fps.mp4",
+"start": 14,
+"dur": 4.8,
+"move": "none",
+"beat": "P05",
+"fps": 25,
+"t0": 43.536
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 6.985,
+"move": "none",
+"beat": "P06",
+"fps": 24,
+"text": [
+{
+"t": "LAKE BRIENZ",
+"sub": "14 km long \u00b7 260 m deep",
+"at": 0.5
+}
+],
+"t0": 48.336
+},
+{
+"id": "32673038",
+"url": "https://videos.pexels.com/video-files/32673038/13929757_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.985,
+"move": "none",
+"beat": "P06",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 55.321
+},
+{
+"id": "27916024",
+"url": "https://videos.pexels.com/video-files/27916024/12262346_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 3.973,
+"move": "none",
+"beat": "P07",
+"fps": 60,
+"note": "Similar lakeside waterfall",
+"t0": 62.306
+},
+{
+"id": "7929218",
+"url": "https://videos.pexels.com/video-files/7929218/7929218-uhd_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 3.973,
+"move": "none",
+"beat": "P07",
+"fps": 30,
+"t0": 66.279
+},
+{
+"id": "32649791",
+"url": "https://videos.pexels.com/video-files/32649791/13920915_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.973,
+"move": "none",
+"beat": "P07",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 70.252
+},
+{
+"id": "11118279",
+"url": "https://videos.pexels.com/video-files/11118279/11118279-hd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.973,
+"move": "none",
+"beat": "P07",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 74.225
+},
+{
+"id": "32673038",
+"url": "https://videos.pexels.com/video-files/32673038/13929757_3840_2160_30fps.mp4",
+"start": 6.75,
+"dur": 5.189,
+"move": "none",
+"beat": "P07b",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 78.198
+},
+{
+"id": "32730916",
+"url": "https://videos.pexels.com/video-files/32730916/13954200_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.151,
+"move": "none",
+"beat": "P07b",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 83.387
+},
+{
+"id": "4555648",
+"url": "https://videos.pexels.com/video-files/4555648/4555648-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.342,
+"move": "none",
+"beat": "P08",
+"fps": 24,
+"t0": 87.538
+},
+{
+"id": "11880215",
+"url": "https://videos.pexels.com/video-files/11880215/11880215-uhd_3840_2160_60fps.mp4",
+"start": 5,
+"dur": 5.342,
+"move": "pan_l",
+"beat": "P08",
+"fps": 60,
+"t0": 92.88
+},
+{
+"id": "15099480",
+"url": "https://videos.pexels.com/video-files/15099480/15099480-uhd_3840_2160_25fps.mp4",
+"start": 10,
+"dur": 7.657,
+"move": "none",
+"beat": "P09",
+"fps": 25,
+"t0": 98.222
+},
+{
+"id": "4147886",
+"url": "https://videos.pexels.com/video-files/4147886/4147886-uhd_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 6.125,
+"move": "none",
+"beat": "P09",
+"fps": 24,
+"t0": 105.879
+},
+{
+"id": "9113080",
+"url": "https://videos.pexels.com/video-files/9113080/9113080-uhd_3840_2160_30fps.mp4",
+"start": 3.5,
+"dur": 5.296,
+"move": "none",
+"beat": "P10",
+"fps": 30,
+"text": [
+{
+"t": "ISELTWALD",
+"sub": "566 m \u00b7 about 400 people",
+"at": 0.5
+}
+],
+"t0": 112.004
+},
+{
+"id": "32649792",
+"url": "https://videos.pexels.com/video-files/32649792/13920927_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 4.236,
+"move": "none",
+"beat": "P10",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 117.3
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 16,
+"dur": 6.21,
+"move": "none",
+"beat": "P11",
+"fps": 24,
+"text": [
+{
+"t": "1146",
+"sub": "First written record",
+"at": 0.5
+}
+],
+"t0": 121.536
+},
+{
+"id": "32665724",
+"url": "https://videos.pexels.com/video-files/32665724/13927676_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.968,
+"move": "none",
+"beat": "P11",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 127.746
+},
+{
+"id": "32687427",
+"url": "https://videos.pexels.com/video-files/32687427/13935522_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 4.968,
+"move": "none",
+"beat": "P11",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 132.714
+},
+{
+"id": "4937696",
+"url": "https://videos.pexels.com/video-files/4937696/4937696-uhd_3840_2160_25fps.mp4",
+"start": 6,
+"dur": 4.446,
+"move": "rise",
+"beat": "P12",
+"fps": 25,
+"t0": 137.682
+},
+{
+"id": "32617476",
+"url": "https://videos.pexels.com/video-files/32617476/13909236_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 4.446,
+"move": "none",
+"beat": "P12",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 142.128
+},
+{
+"id": "28435441",
+"url": "https://videos.pexels.com/video-files/28435441/12381744_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.704,
+"move": "none",
+"beat": "P13",
+"fps": 60,
+"text": [
+{
+"t": "1342",
+"sub": "The village burned",
+"at": 0.5
+}
+],
+"note": "Similar Swiss lake",
+"t0": 146.574
+},
+{
+"id": "28435441",
+"url": "https://videos.pexels.com/video-files/28435441/12381744_3840_2160_60fps.mp4",
+"start": 20,
+"dur": 5.704,
+"move": "none",
+"beat": "P13",
+"fps": 60,
+"note": "Similar Swiss lake",
+"t0": 152.278
+},
+{
+"id": "28435446",
+"url": "https://videos.pexels.com/video-files/28435446/12381496_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 6.76,
+"move": "none",
+"beat": "P14",
+"fps": 60,
+"note": "Similar Swiss lake",
+"t0": 157.982
+},
+{
+"id": "32617476",
+"url": "https://videos.pexels.com/video-files/32617476/13909236_3840_2160_30fps.mp4",
+"start": 4.25,
+"dur": 6.76,
+"move": "none",
+"beat": "P14",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 164.742
+},
+{
+"id": "7929218",
+"url": "https://videos.pexels.com/video-files/7929218/7929218-uhd_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 5.27,
+"move": "none",
+"beat": "P15",
+"fps": 30,
+"t0": 171.502
+},
+{
+"id": "32649790",
+"url": "https://videos.pexels.com/video-files/32649790/13920921_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.27,
+"move": "none",
+"beat": "P15",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 176.772
+},
+{
+"id": "7929218",
+"url": "https://videos.pexels.com/video-files/7929218/7929218-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.459,
+"move": "none",
+"beat": "P16",
+"fps": 30,
+"text": [
+{
+"t": "1839",
+"sub": "Passenger ships on Lake Brienz",
+"at": 0.5
+}
+],
+"t0": 182.042
+},
+{
+"id": "32649790",
+"url": "https://videos.pexels.com/video-files/32649790/13920921_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 5.459,
+"move": "none",
+"beat": "P16",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 187.501
+},
+{
+"id": "28436032",
+"url": "https://videos.pexels.com/video-files/28436032/12381850_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.518,
+"move": "none",
+"beat": "P17",
+"fps": 30,
+"text": [
+{
+"t": "1988",
+"sub": "The motorway arrives",
+"at": 0.5
+}
+],
+"note": "Similar Swiss lake",
+"t0": 192.96
+},
+{
+"id": "4147886",
+"url": "https://videos.pexels.com/video-files/4147886/4147886-uhd_3840_2160_24fps.mp4",
+"start": 12.75,
+"dur": 7.518,
+"move": "none",
+"beat": "P17",
+"fps": 24,
+"t0": 200.478
+},
+{
+"id": "32649792",
+"url": "https://videos.pexels.com/video-files/32649792/13920927_3840_2160_30fps.mp4",
+"start": 4.0,
+"dur": 5.375,
+"move": "none",
+"beat": "P17b",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 207.996
+},
+{
+"id": "32687427",
+"url": "https://videos.pexels.com/video-files/32687427/13935522_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.375,
+"move": "none",
+"beat": "P17b",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 213.371
+},
+{
+"id": "33335015",
+"url": "https://videos.pexels.com/video-files/33335015/14194118_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.375,
+"move": "none",
+"beat": "P17b",
+"fps": 24,
+"note": "Similar Swiss lake",
+"t0": 218.746
+},
+{
+"id": "32649790",
+"url": "https://videos.pexels.com/video-files/32649790/13920921_3840_2160_30fps.mp4",
+"start": 11.37,
+"dur": 7.264,
+"move": "none",
+"beat": "P18",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 224.121
+},
+{
+"id": "27916024",
+"url": "https://videos.pexels.com/video-files/27916024/12262346_3840_2160_60fps.mp4",
+"start": 30,
+"dur": 7.264,
+"move": "none",
+"beat": "P18",
+"fps": 60,
+"note": "Similar lakeside waterfall",
+"t0": 231.385
+},
+{
+"id": "27916024",
+"url": "https://videos.pexels.com/video-files/27916024/12262346_3840_2160_60fps.mp4",
+"start": 37.0,
+"dur": 6.515,
+"move": "rise",
+"beat": "P19",
+"fps": 60,
+"text": [
+{
+"t": "GIESSBACH FALLS",
+"sub": "14 steps \u00b7 about 400 m",
+"at": 0.5
+}
+],
+"note": "Similar lakeside waterfall",
+"t0": 238.649
+},
+{
+"id": "28435664",
+"url": "https://videos.pexels.com/video-files/28435664/12381892_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 6.515,
+"move": "none",
+"beat": "P19",
+"fps": 60,
+"note": "Similar Swiss waterfall",
+"t0": 245.164
+},
+{
+"id": "2920545",
+"url": "https://videos.pexels.com/video-files/2920545/2920545-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.156,
+"move": "none",
+"beat": "P20",
+"fps": 25,
+"note": "Similar Swiss waterfall",
+"t0": 251.679
+},
+{
+"id": "27916024",
+"url": "https://videos.pexels.com/video-files/27916024/12262346_3840_2160_60fps.mp4",
+"start": 44,
+"dur": 5.453,
+"move": "none",
+"beat": "P21",
+"fps": 60,
+"text": [
+{
+"t": "1879",
+"sub": "Funicular to the Grandhotel",
+"at": 0.5
+}
+],
+"note": "Similar lakeside waterfall",
+"t0": 255.835
+},
+{
+"id": "28435595",
+"url": "https://videos.pexels.com/video-files/28435595/12381603_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.453,
+"move": "none",
+"beat": "P21",
+"fps": 60,
+"note": "Similar Swiss waterfall",
+"t0": 261.288
+},
+{
+"id": "8312073",
+"url": "https://videos.pexels.com/video-files/8312073/8312073-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.453,
+"move": "none",
+"beat": "P21",
+"fps": 30,
+"note": "Similar Swiss waterfall",
+"t0": 266.741
+},
+{
+"id": "28435441",
+"url": "https://videos.pexels.com/video-files/28435441/12381744_3840_2160_60fps.mp4",
+"start": 30,
+"dur": 5.598,
+"move": "none",
+"beat": "P22",
+"fps": 60,
+"note": "Similar Swiss lake",
+"t0": 272.194
+},
+{
+"id": "40748428",
+"url": "https://videos.pexels.com/video-files/40748428/17404286_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.598,
+"move": "none",
+"beat": "P22",
+"fps": 60,
+"note": "Similar Swiss lake",
+"t0": 277.792
+},
+{
+"id": "27916024",
+"url": "https://videos.pexels.com/video-files/27916024/12262346_3840_2160_60fps.mp4",
+"start": 8,
+"dur": 5.844,
+"move": "none",
+"beat": "P23",
+"fps": 60,
+"text": [
+{
+"t": "1983",
+"sub": "\"Giessbach for the Swiss People\"",
+"at": 0.5
+}
+],
+"note": "Similar lakeside waterfall",
+"t0": 283.39
+},
+{
+"id": "28435664",
+"url": "https://videos.pexels.com/video-files/28435664/12381892_3840_2160_60fps.mp4",
+"start": 20,
+"dur": 5.844,
+"move": "none",
+"beat": "P23",
+"fps": 60,
+"note": "Similar Swiss waterfall",
+"t0": 289.234
+},
+{
+"id": "32673038",
+"url": "https://videos.pexels.com/video-files/32673038/13929757_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 5.844,
+"move": "none",
+"beat": "P23",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 295.078
+},
+{
+"id": "27916024",
+"url": "https://videos.pexels.com/video-files/27916024/12262346_3840_2160_60fps.mp4",
+"start": 50,
+"dur": 5.227,
+"move": "none",
+"beat": "P24",
+"fps": 60,
+"note": "Similar lakeside waterfall",
+"t0": 300.922
+},
+{
+"id": "28435595",
+"url": "https://videos.pexels.com/video-files/28435595/12381603_3840_2160_60fps.mp4",
+"start": 20,
+"dur": 4.182,
+"move": "none",
+"beat": "P24",
+"fps": 60,
+"note": "Similar Swiss waterfall",
+"t0": 306.149
+},
+{
+"id": "15399066",
+"url": "https://videos.pexels.com/video-files/15399066/15399066-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 6.601,
+"move": "none",
+"beat": "P25",
+"fps": 25,
+"note": "Interlaken",
+"t0": 310.331
+},
+{
+"id": "4061054",
+"url": "https://videos.pexels.com/video-files/4061054/4061054-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.601,
+"move": "none",
+"beat": "P25",
+"fps": 30,
+"note": "Interlaken",
+"t0": 316.932
+},
+{
+"id": "8065155",
+"url": "https://videos.pexels.com/video-files/8065155/8065155-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 4.702,
+"move": "none",
+"beat": "P26",
+"fps": 30,
+"text": [
+{
+"t": "2019",
+"sub": "\"Crash Landing on You\"",
+"at": 0.5
+}
+],
+"note": "Interlaken",
+"t0": 323.533
+},
+{
+"id": "13032071",
+"url": "https://videos.pexels.com/video-files/13032071/13032071-uhd_3840_2160_30fps.mp4",
+"start": 5,
+"dur": 4.702,
+"move": "none",
+"beat": "P26",
+"fps": 30,
+"note": "Similar lake pier, not the Iseltwald jetty",
+"t0": 328.235
+},
+{
+"id": "32665724",
+"url": "https://videos.pexels.com/video-files/32665724/13927676_3840_2160_30fps.mp4",
+"start": 4.75,
+"dur": 4.898,
+"move": "none",
+"beat": "P27",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 332.937
+},
+{
+"id": "11880215",
+"url": "https://videos.pexels.com/video-files/11880215/11880215-uhd_3840_2160_60fps.mp4",
+"start": 10.25,
+"dur": 4.898,
+"move": "none",
+"beat": "P27",
+"fps": 60,
+"t0": 337.835
+},
+{
+"id": "10872016",
+"url": "https://videos.pexels.com/video-files/10872016/10872016-hd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.918,
+"move": "none",
+"beat": "P27",
+"fps": 30,
+"t0": 342.733
+},
+{
+"id": "4061054",
+"url": "https://videos.pexels.com/video-files/4061054/4061054-uhd_3840_2160_30fps.mp4",
+"start": 6.5,
+"dur": 3.443,
+"move": "none",
+"beat": "P28",
+"fps": 30,
+"t0": 346.651
+},
+{
+"id": "8065155",
+"url": "https://videos.pexels.com/video-files/8065155/8065155-uhd_3840_2160_30fps.mp4",
+"start": 4.5,
+"dur": 3.443,
+"move": "none",
+"beat": "P28",
+"fps": 30,
+"t0": 350.094
+},
+{
+"id": "15099480",
+"url": "https://videos.pexels.com/video-files/15099480/15099480-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.581,
+"move": "none",
+"beat": "P29",
+"fps": 25,
+"text": [
+{
+"t": "CHF 5",
+"sub": "to stand on the pier",
+"at": 0.5
+}
+],
+"t0": 353.537
+},
+{
+"id": "32649791",
+"url": "https://videos.pexels.com/video-files/32649791/13920915_3840_2160_30fps.mp4",
+"start": 3.75,
+"dur": 5.581,
+"move": "pan_l",
+"beat": "P29",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 359.118
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 22.0,
+"dur": 5.581,
+"move": "none",
+"beat": "P29",
+"fps": 24,
+"t0": 364.699
+},
+{
+"id": "11118279",
+"url": "https://videos.pexels.com/video-files/11118279/11118279-hd_3840_2160_30fps.mp4",
+"start": 3.75,
+"dur": 6.347,
+"move": "none",
+"beat": "P30",
+"fps": 30,
+"text": [
+{
+"t": "244,000 francs",
+"sub": "in 2024",
+"at": 0.5
+}
+],
+"note": "Similar Swiss lake",
+"t0": 370.28
+},
+{
+"id": "28435446",
+"url": "https://videos.pexels.com/video-files/28435446/12381496_3840_2160_60fps.mp4",
+"start": 6.5,
+"dur": 6.347,
+"move": "none",
+"beat": "P30",
+"fps": 60,
+"note": "Similar Swiss lake",
+"t0": 376.627
+},
+{
+"id": "4147886",
+"url": "https://videos.pexels.com/video-files/4147886/4147886-uhd_3840_2160_24fps.mp4",
+"start": 9.5,
+"dur": 2.961,
+"move": "rise",
+"beat": "P31",
+"fps": 24,
+"t0": 382.974
+},
+{
+"id": "13032071",
+"url": "https://videos.pexels.com/video-files/13032071/13032071-uhd_3840_2160_30fps.mp4",
+"start": 9.5,
+"dur": 3.085,
+"move": "none",
+"beat": "P32",
+"fps": 30,
+"note": "Similar lake pier, not the Iseltwald jetty",
+"t0": 385.935
+},
+{
+"id": "28436032",
+"url": "https://videos.pexels.com/video-files/28436032/12381850_3840_2160_30fps.mp4",
+"start": 7.25,
+"dur": 3.856,
+"move": "none",
+"beat": "P32",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 389.02
+},
+{
+"id": "27916024",
+"url": "https://videos.pexels.com/video-files/27916024/12262346_3840_2160_60fps.mp4",
+"start": 3.75,
+"dur": 3.856,
+"move": "none",
+"beat": "P32",
+"fps": 60,
+"note": "Similar lakeside waterfall",
+"t0": 392.876
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 3.5,
+"dur": 3.856,
+"move": "none",
+"beat": "P32",
+"fps": 24,
+"t0": 396.732
+},
+{
+"id": "9113080",
+"url": "https://videos.pexels.com/video-files/9113080/9113080-uhd_3840_2160_30fps.mp4",
+"start": 8.5,
+"dur": 2.653,
+"move": "none",
+"beat": "P33",
+"fps": 30,
+"t0": 400.588
+},
+{
+"id": "40748428",
+"url": "https://videos.pexels.com/video-files/40748428/17404286_3840_2160_60fps.mp4",
+"start": 5.5,
+"dur": 2.122,
+"move": "none",
+"beat": "P33",
+"fps": 60,
+"note": "Similar Swiss lake",
+"t0": 403.241
+},
+{
+"id": "4555648",
+"url": "https://videos.pexels.com/video-files/4555648/4555648-uhd_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 3.839,
+"move": "none",
+"beat": "P34",
+"fps": 24,
+"t0": 405.363
+},
+{
+"id": "4061054",
+"url": "https://videos.pexels.com/video-files/4061054/4061054-uhd_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 3.839,
+"move": "none",
+"beat": "P34",
+"fps": 30,
+"t0": 409.202
+},
+{
+"id": "15399066",
+"url": "https://videos.pexels.com/video-files/15399066/15399066-uhd_3840_2160_25fps.mp4",
+"start": 6.5,
+"dur": 3.839,
+"move": "none",
+"beat": "P34",
+"fps": 25,
+"t0": 413.041
+},
+{
+"id": "15399066",
+"url": "https://videos.pexels.com/video-files/15399066/15399066-uhd_3840_2160_25fps.mp4",
+"start": 20,
+"dur": 2.485,
+"move": "none",
+"beat": "P35",
+"fps": 25,
+"text": [
+{
+"t": "NEXT: INTERLAKEN",
+"sub": "Between two lakes",
+"at": 0.5
+}
+],
+"fade_out": 2,
+"t0": 416.88
+},
+{
+"id": "8065155",
+"url": "https://videos.pexels.com/video-files/8065155/8065155-uhd_3840_2160_30fps.mp4",
+"start": 14,
+"dur": 2.485,
+"move": "none",
+"beat": "P35",
+"fps": 30,
+"fade_out": 2,
+"t0": 419.365
+}
+],
+"total": 421.85
+}
