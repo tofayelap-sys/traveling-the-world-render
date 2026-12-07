@@ -24,7 +24,7 @@ def one(i,s):
     if s.get('note'):
         vf+=f",drawtext=fontfile={FONT}:text='{esc(s['note'])}':fontsize=34:fontcolor=white@0.78:shadowcolor=black@0.7:shadowx=2:shadowy=2:x=w-tw-90:y=h-110"
     cmd=['ffmpeg','-v','error','-y','-ss',str(s['start']),'-t',str(d+0.5),'-i',s['url'],'-an','-vf',vf,'-t',str(d),'-r','25',
-         '-c:v','libx264','-preset','fast','-crf','17','-maxrate','45M','-bufsize','90M','-pix_fmt','yuv420p','-profile:v','high','-level','5.1',
+         '-c:v','libx264','-preset','fast','-crf','18','-maxrate','27M','-bufsize','54M','-pix_fmt','yuv420p','-profile:v','high','-level','5.1',
          '-x264-params','keyint=50:min-keyint=25','-movflags','+faststart',out+'.tmp.mp4']
     for a in range(3):
         r=subprocess.run(cmd)
