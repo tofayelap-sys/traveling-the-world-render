@@ -1,0 +1,1144 @@
+{
+"name": "Countryside_Life_Switzerland_4K_Documentary_EP05",
+"shots": [
+{
+"id": "13680033",
+"url": "https://videos.pexels.com/video-files/13680033/13680033-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.447,
+"move": "none",
+"beat": "P01",
+"fps": 30,
+"note": "Similar alpine pasture",
+"fade_in": 0.8,
+"t0": 0
+},
+{
+"id": "28698560",
+"url": "https://videos.pexels.com/video-files/28698560/12454834_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.414,
+"move": "none",
+"beat": "P02",
+"fps": 30,
+"note": "Similar herd on the move, not a Swiss cattle descent",
+"t0": 5.447
+},
+{
+"id": "13680025",
+"url": "https://videos.pexels.com/video-files/13680025/13680025-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.414,
+"move": "none",
+"beat": "P02",
+"fps": 30,
+"note": "Similar alpine pasture",
+"t0": 9.861
+},
+{
+"id": "14973154",
+"url": "https://videos.pexels.com/video-files/14973154/14973154-uhd_4096_2160_24fps.mp4",
+"start": 0,
+"dur": 3.891,
+"move": "none",
+"beat": "P03",
+"fps": 24,
+"note": "Similar alpine cows",
+"t0": 14.275
+},
+{
+"id": "29378595",
+"url": "https://videos.pexels.com/video-files/29378595/12655853_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.891,
+"move": "none",
+"beat": "P03",
+"fps": 24,
+"note": "Illustrative wildflowers",
+"t0": 18.166
+},
+{
+"id": "38368152",
+"url": "https://videos.pexels.com/video-files/38368152/16293979_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.663,
+"move": "none",
+"beat": "P04",
+"fps": 30,
+"note": "Similar alpine pasture",
+"t0": 22.057
+},
+{
+"id": "8530280",
+"url": "https://videos.pexels.com/video-files/8530280/8530280-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 3.663,
+"move": "none",
+"beat": "P04",
+"fps": 25,
+"note": "Illustrative cheese",
+"t0": 25.72
+},
+{
+"id": "13680033",
+"url": "https://videos.pexels.com/video-files/13680033/13680033-uhd_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 3.663,
+"move": "none",
+"beat": "P04",
+"fps": 30,
+"note": "Similar alpine pasture",
+"t0": 29.383
+},
+{
+"id": "36723666",
+"url": "https://videos.pexels.com/video-files/36723666/15564309_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.663,
+"move": "none",
+"beat": "P04",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 33.046
+},
+{
+"id": "13504947",
+"url": "https://videos.pexels.com/video-files/13504947/13504947-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.713,
+"move": "none",
+"beat": "P05",
+"fps": 30,
+"text": [
+{
+"t": "A SUMMER ON THE ALP",
+"sub": "Swiss countryside life",
+"at": 0.5
+}
+],
+"t0": 36.709
+},
+{
+"id": "13680025",
+"url": "https://videos.pexels.com/video-files/13680025/13680025-uhd_3840_2160_30fps.mp4",
+"start": 14,
+"dur": 4.571,
+"move": "none",
+"beat": "P05",
+"fps": 30,
+"note": "Similar alpine pasture",
+"t0": 42.422
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 3.687,
+"move": "none",
+"beat": "P06",
+"fps": 25,
+"t0": 46.993
+},
+{
+"id": "38579797",
+"url": "https://videos.pexels.com/video-files/38579797/16385873_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.396,
+"move": "none",
+"beat": "P07",
+"fps": 30,
+"t0": 50.68
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.396,
+"move": "none",
+"beat": "P07",
+"fps": 24,
+"t0": 55.076
+},
+{
+"id": "30658365",
+"url": "https://videos.pexels.com/video-files/30658365/13119838_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.517,
+"move": "none",
+"beat": "P07",
+"fps": 30,
+"note": "Illustrative hay bales",
+"t0": 59.472
+},
+{
+"id": "32843869",
+"url": "https://videos.pexels.com/video-files/32843869/13999016_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.517,
+"move": "none",
+"beat": "P07",
+"fps": 30,
+"note": "Illustrative hay bales",
+"t0": 62.989
+},
+{
+"id": "13680033",
+"url": "https://videos.pexels.com/video-files/13680033/13680033-uhd_3840_2160_30fps.mp4",
+"start": 40,
+"dur": 4.689,
+"move": "none",
+"beat": "P08",
+"fps": 30,
+"note": "Similar alpine pasture",
+"t0": 66.506
+},
+{
+"id": "31486533",
+"url": "https://videos.pexels.com/video-files/31486533/13425754_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.289,
+"move": "none",
+"beat": "P09",
+"fps": 25,
+"text": [
+{
+"t": "600\u20132,900 m",
+"sub": "The summer pastures",
+"at": 0.5
+}
+],
+"note": "Similar alpine meadows (Dolomites)",
+"t0": 71.195
+},
+{
+"id": "13504821",
+"url": "https://videos.pexels.com/video-files/13504821/13504821-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.289,
+"move": "none",
+"beat": "P09",
+"fps": 30,
+"t0": 76.484
+},
+{
+"id": "13680033",
+"url": "https://videos.pexels.com/video-files/13680033/13680033-uhd_3840_2160_30fps.mp4",
+"start": 60,
+"dur": 7.149,
+"move": "none",
+"beat": "P10",
+"fps": 30,
+"text": [
+{
+"t": "500,000 ha",
+"sub": "About one eighth of Switzerland",
+"at": 0.5
+}
+],
+"note": "Similar alpine pasture",
+"t0": 81.773
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.719,
+"move": "none",
+"beat": "P10",
+"fps": 25,
+"t0": 88.922
+},
+{
+"id": "40057998",
+"url": "https://videos.pexels.com/video-files/40057998/17098590_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.284,
+"move": "none",
+"beat": "P11",
+"fps": 60,
+"note": "Similar herd on the move, not a Swiss cattle descent",
+"t0": 94.641
+},
+{
+"id": "28698560",
+"url": "https://videos.pexels.com/video-files/28698560/12454834_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 4.504,
+"move": "none",
+"beat": "P12",
+"fps": 30,
+"note": "Similar herd on the move, not a Swiss cattle descent",
+"t0": 98.925
+},
+{
+"id": "12036423",
+"url": "https://videos.pexels.com/video-files/12036423/12036423-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 3.603,
+"move": "none",
+"beat": "P12",
+"fps": 60,
+"note": "Similar alpine cows",
+"t0": 103.429
+},
+{
+"id": "18100040",
+"url": "https://videos.pexels.com/video-files/18100040/18100040-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.603,
+"move": "none",
+"beat": "P12",
+"fps": 30,
+"note": "Similar goats",
+"t0": 107.032
+},
+{
+"id": "32563835",
+"url": "https://videos.pexels.com/video-files/32563835/13885931_3840_2160_32fps.mp4",
+"start": 0,
+"dur": 3.603,
+"move": "none",
+"beat": "P12",
+"fps": 32,
+"note": "Similar goats",
+"t0": 110.635
+},
+{
+"id": "13680025",
+"url": "https://videos.pexels.com/video-files/13680025/13680025-uhd_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 5.897,
+"move": "none",
+"beat": "P13",
+"fps": 30,
+"text": [
+{
+"t": "400,000 cattle",
+"sub": "More than 6,000 summer farms",
+"at": 0.5
+}
+],
+"note": "Similar alpine pasture",
+"t0": 114.238
+},
+{
+"id": "26050494",
+"url": "https://videos.pexels.com/video-files/26050494/11925813_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.897,
+"move": "none",
+"beat": "P13",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 120.135
+},
+{
+"id": "8312047",
+"url": "https://videos.pexels.com/video-files/8312047/8312047-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.233,
+"move": "none",
+"beat": "P13b",
+"fps": 30,
+"note": "Similar alpine pasture",
+"t0": 126.032
+},
+{
+"id": "38492919",
+"url": "https://videos.pexels.com/video-files/38492919/16347534_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.233,
+"move": "none",
+"beat": "P13b",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 130.265
+},
+{
+"id": "31486536",
+"url": "https://videos.pexels.com/video-files/31486536/13425760_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.102,
+"move": "none",
+"beat": "P13c",
+"fps": 25,
+"note": "Similar alpine meadows (Dolomites)",
+"t0": 134.498
+},
+{
+"id": "13680033",
+"url": "https://videos.pexels.com/video-files/13680033/13680033-uhd_3840_2160_30fps.mp4",
+"start": 80,
+"dur": 4.102,
+"move": "none",
+"beat": "P13c",
+"fps": 30,
+"note": "Similar alpine pasture",
+"t0": 138.6
+},
+{
+"id": "18100022",
+"url": "https://videos.pexels.com/video-files/18100022/18100022-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.102,
+"move": "none",
+"beat": "P13c",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 142.702
+},
+{
+"id": "27278569",
+"url": "https://videos.pexels.com/video-files/27278569/12109606_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.62,
+"move": "none",
+"beat": "P14",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 146.804
+},
+{
+"id": "31486533",
+"url": "https://videos.pexels.com/video-files/31486533/13425754_3840_2160_25fps.mp4",
+"start": 24,
+"dur": 4.496,
+"move": "none",
+"beat": "P14",
+"fps": 25,
+"note": "Similar alpine meadows (Dolomites)",
+"t0": 152.424
+},
+{
+"id": "4983881",
+"url": "https://videos.pexels.com/video-files/4983881/4983881-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.793,
+"move": "none",
+"beat": "P15",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 156.92
+},
+{
+"id": "13220980",
+"url": "https://videos.pexels.com/video-files/13220980/13220980-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.493,
+"move": "none",
+"beat": "P16",
+"fps": 25,
+"note": "Similar milking parlour",
+"t0": 160.713
+},
+{
+"id": "14367949",
+"url": "https://videos.pexels.com/video-files/14367949/14367949-uhd_4096_2160_24fps.mp4",
+"start": 0,
+"dur": 4.493,
+"move": "none",
+"beat": "P16",
+"fps": 24,
+"note": "Similar alpine cows",
+"t0": 165.206
+},
+{
+"id": "13680033",
+"url": "https://videos.pexels.com/video-files/13680033/13680033-uhd_3840_2160_30fps.mp4",
+"start": 100,
+"dur": 4.493,
+"move": "none",
+"beat": "P16",
+"fps": 30,
+"note": "Similar alpine pasture",
+"t0": 169.699
+},
+{
+"id": "29378595",
+"url": "https://videos.pexels.com/video-files/29378595/12655853_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 4.035,
+"move": "none",
+"beat": "P17",
+"fps": 24,
+"note": "Illustrative wildflowers",
+"t0": 174.192
+},
+{
+"id": "40184208",
+"url": "https://videos.pexels.com/video-files/40184208/17166270_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.035,
+"move": "none",
+"beat": "P17",
+"fps": 25,
+"note": "Illustrative wildflowers",
+"t0": 178.227
+},
+{
+"id": "17540697",
+"url": "https://videos.pexels.com/video-files/17540697/17540697-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.035,
+"move": "none",
+"beat": "P17",
+"fps": 24,
+"note": "Illustrative wildflowers",
+"t0": 182.262
+},
+{
+"id": "13680033",
+"url": "https://videos.pexels.com/video-files/13680033/13680033-uhd_3840_2160_30fps.mp4",
+"start": 120,
+"dur": 5.044,
+"move": "none",
+"beat": "P17",
+"fps": 30,
+"note": "Similar alpine pasture",
+"t0": 186.297
+},
+{
+"id": "6658176",
+"url": "https://videos.pexels.com/video-files/6658176/6658176-uhd_4096_2160_25fps.mp4",
+"start": 0,
+"dur": 5.244,
+"move": "none",
+"beat": "P18",
+"fps": 25,
+"note": "Illustrative cheese",
+"t0": 191.341
+},
+{
+"id": "14973154",
+"url": "https://videos.pexels.com/video-files/14973154/14973154-uhd_4096_2160_24fps.mp4",
+"start": 5.77,
+"dur": 6.478,
+"move": "none",
+"beat": "P18b",
+"fps": 24,
+"note": "Similar alpine cows",
+"t0": 196.585
+},
+{
+"id": "34965109",
+"url": "https://videos.pexels.com/video-files/34965109/14811944_3840_2160_50fps.mp4",
+"start": 0,
+"dur": 4.859,
+"move": "none",
+"beat": "P18b",
+"fps": 50,
+"note": "Illustrative wildflowers",
+"t0": 203.063
+},
+{
+"id": "37570648",
+"url": "https://videos.pexels.com/video-files/37570648/15920840_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.859,
+"move": "none",
+"beat": "P18b",
+"fps": 25,
+"note": "Illustrative wildflowers",
+"t0": 207.922
+},
+{
+"id": "31486533",
+"url": "https://videos.pexels.com/video-files/31486533/13425754_3840_2160_25fps.mp4",
+"start": 12,
+"dur": 6.204,
+"move": "none",
+"beat": "P19",
+"fps": 25,
+"note": "Similar alpine meadows (Dolomites)",
+"t0": 212.781
+},
+{
+"id": "37296044",
+"url": "https://videos.pexels.com/video-files/37296044/15798667_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.18,
+"move": "none",
+"beat": "P20",
+"fps": 24,
+"text": [
+{
+"t": "1932",
+"sub": "76 families found L'Etivaz",
+"at": 0.5
+}
+],
+"note": "Illustrative cheese, not L'Etivaz",
+"t0": 218.985
+},
+{
+"id": "38368152",
+"url": "https://videos.pexels.com/video-files/38368152/16293979_3840_2160_30fps.mp4",
+"start": 4,
+"dur": 4.18,
+"move": "none",
+"beat": "P20",
+"fps": 30,
+"note": "Similar alpine pasture",
+"t0": 223.165
+},
+{
+"id": "8530347",
+"url": "https://videos.pexels.com/video-files/8530347/8530347-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.18,
+"move": "none",
+"beat": "P20",
+"fps": 25,
+"note": "Illustrative cheese, not L'Etivaz",
+"t0": 227.345
+},
+{
+"id": "26840970",
+"url": "https://videos.pexels.com/video-files/26840970/12019721_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.18,
+"move": "none",
+"beat": "P20",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 231.525
+},
+{
+"id": "37296044",
+"url": "https://videos.pexels.com/video-files/37296044/15798667_3840_2160_24fps.mp4",
+"start": 5,
+"dur": 3.647,
+"move": "none",
+"beat": "P21",
+"fps": 24,
+"note": "Illustrative cheese, not L'Etivaz",
+"t0": 235.705
+},
+{
+"id": "18100022",
+"url": "https://videos.pexels.com/video-files/18100022/18100022-uhd_3840_2160_30fps.mp4",
+"start": 4.0,
+"dur": 3.647,
+"move": "none",
+"beat": "P21",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 239.352
+},
+{
+"id": "6658176",
+"url": "https://videos.pexels.com/video-files/6658176/6658176-uhd_4096_2160_25fps.mp4",
+"start": 8,
+"dur": 3.647,
+"move": "none",
+"beat": "P21",
+"fps": 25,
+"note": "Illustrative cheese, not L'Etivaz",
+"t0": 242.999
+},
+{
+"id": "8530280",
+"url": "https://videos.pexels.com/video-files/8530280/8530280-uhd_3840_2160_25fps.mp4",
+"start": 12,
+"dur": 4.858,
+"move": "none",
+"beat": "P22",
+"fps": 25,
+"text": [
+{
+"t": "2000",
+"sub": "First Swiss AOC other than wine",
+"at": 0.5
+}
+],
+"note": "Illustrative cheese, not L'Etivaz",
+"t0": 246.646
+},
+{
+"id": "6421257",
+"url": "https://videos.pexels.com/video-files/6421257/6421257-uhd_4096_2160_30fps.mp4",
+"start": 6,
+"dur": 4.858,
+"move": "none",
+"beat": "P22",
+"fps": 30,
+"note": "Illustrative cheese, not L'Etivaz",
+"t0": 251.504
+},
+{
+"id": "34743297",
+"url": "https://videos.pexels.com/video-files/34743297/14728547_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 4.858,
+"move": "none",
+"beat": "P22",
+"fps": 24,
+"note": "Lauterbrunnen",
+"t0": 256.362
+},
+{
+"id": "8530347",
+"url": "https://videos.pexels.com/video-files/8530347/8530347-uhd_3840_2160_25fps.mp4",
+"start": 8,
+"dur": 4.519,
+"move": "none",
+"beat": "P23",
+"fps": 25,
+"note": "Illustrative cheese",
+"t0": 261.22
+},
+{
+"id": "8530280",
+"url": "https://videos.pexels.com/video-files/8530280/8530280-uhd_3840_2160_25fps.mp4",
+"start": 22,
+"dur": 5.212,
+"move": "none",
+"beat": "P24",
+"fps": 25,
+"note": "Illustrative cheese",
+"t0": 265.739
+},
+{
+"id": "6421257",
+"url": "https://videos.pexels.com/video-files/6421257/6421257-uhd_4096_2160_30fps.mp4",
+"start": 0,
+"dur": 4.17,
+"move": "none",
+"beat": "P24",
+"fps": 30,
+"note": "Illustrative cheese",
+"t0": 270.951
+},
+{
+"id": "8530347",
+"url": "https://videos.pexels.com/video-files/8530347/8530347-uhd_3840_2160_25fps.mp4",
+"start": 14,
+"dur": 3.699,
+"move": "none",
+"beat": "P25",
+"fps": 25,
+"note": "Illustrative cheese",
+"t0": 275.121
+},
+{
+"id": "13220980",
+"url": "https://videos.pexels.com/video-files/13220980/13220980-uhd_3840_2160_25fps.mp4",
+"start": 6,
+"dur": 3.699,
+"move": "none",
+"beat": "P25",
+"fps": 25,
+"note": "Similar milking parlour",
+"t0": 278.82
+},
+{
+"id": "8530280",
+"url": "https://videos.pexels.com/video-files/8530280/8530280-uhd_3840_2160_25fps.mp4",
+"start": 30,
+"dur": 4.818,
+"move": "none",
+"beat": "P26",
+"fps": 25,
+"text": [
+{
+"t": "2015",
+"sub": "CT scans solve the mystery",
+"at": 0.5
+}
+],
+"note": "Illustrative cheese",
+"t0": 282.519
+},
+{
+"id": "30658365",
+"url": "https://videos.pexels.com/video-files/30658365/13119838_3840_2160_30fps.mp4",
+"start": 4,
+"dur": 3.854,
+"move": "none",
+"beat": "P26",
+"fps": 30,
+"note": "Illustrative hay bales",
+"t0": 287.337
+},
+{
+"id": "27856090",
+"url": "https://videos.pexels.com/video-files/27856090/12244505_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.854,
+"move": "none",
+"beat": "P26",
+"fps": 30,
+"note": "Illustrative hay bales",
+"t0": 291.191
+},
+{
+"id": "8530280",
+"url": "https://videos.pexels.com/video-files/8530280/8530280-uhd_3840_2160_25fps.mp4",
+"start": 38,
+"dur": 3.854,
+"move": "none",
+"beat": "P26",
+"fps": 25,
+"note": "Illustrative cheese",
+"t0": 295.045
+},
+{
+"id": "13220980",
+"url": "https://videos.pexels.com/video-files/13220980/13220980-uhd_3840_2160_25fps.mp4",
+"start": 10,
+"dur": 4.499,
+"move": "none",
+"beat": "P27",
+"fps": 25,
+"note": "Similar milking parlour",
+"t0": 298.899
+},
+{
+"id": "6658176",
+"url": "https://videos.pexels.com/video-files/6658176/6658176-uhd_4096_2160_25fps.mp4",
+"start": 12,
+"dur": 4.499,
+"move": "none",
+"beat": "P27",
+"fps": 25,
+"note": "Illustrative cheese",
+"t0": 303.398
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 4.25,
+"dur": 5.66,
+"move": "none",
+"beat": "P27b",
+"fps": 24,
+"note": "Grindelwald",
+"t0": 307.897
+},
+{
+"id": "6421257",
+"url": "https://videos.pexels.com/video-files/6421257/6421257-uhd_4096_2160_30fps.mp4",
+"start": 10.69,
+"dur": 7.546,
+"move": "none",
+"beat": "P27b",
+"fps": 30,
+"note": "Illustrative cheese",
+"t0": 313.557
+},
+{
+"id": "13680033",
+"url": "https://videos.pexels.com/video-files/13680033/13680033-uhd_3840_2160_30fps.mp4",
+"start": 140,
+"dur": 4.604,
+"move": "none",
+"beat": "P28",
+"fps": 30,
+"note": "Similar alpine pasture",
+"t0": 321.103
+},
+{
+"id": "28698560",
+"url": "https://videos.pexels.com/video-files/28698560/12454834_3840_2160_30fps.mp4",
+"start": 10.25,
+"dur": 6.078,
+"move": "none",
+"beat": "P29",
+"fps": 30,
+"note": "Similar herd on the move, not a Swiss cattle descent",
+"t0": 325.707
+},
+{
+"id": "36723666",
+"url": "https://videos.pexels.com/video-files/36723666/15564309_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 4.862,
+"move": "none",
+"beat": "P29",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 331.785
+},
+{
+"id": "40057998",
+"url": "https://videos.pexels.com/video-files/40057998/17098590_3840_2160_60fps.mp4",
+"start": 4,
+"dur": 4.308,
+"move": "none",
+"beat": "P30",
+"fps": 60,
+"note": "Similar herd on the move, not a Swiss cattle descent",
+"t0": 336.647
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 4.308,
+"move": "none",
+"beat": "P30",
+"fps": 24,
+"t0": 340.955
+},
+{
+"id": "12036423",
+"url": "https://videos.pexels.com/video-files/12036423/12036423-uhd_3840_2160_60fps.mp4",
+"start": 4,
+"dur": 4.187,
+"move": "none",
+"beat": "P30b",
+"fps": 60,
+"note": "Similar herd on the move, not a Swiss cattle descent",
+"t0": 345.263
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 10,
+"dur": 5.233,
+"move": "none",
+"beat": "P30b",
+"fps": 25,
+"t0": 349.45
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 5.5,
+"dur": 4.187,
+"move": "none",
+"beat": "P30b",
+"fps": 25,
+"note": "Lauterbrunnen",
+"t0": 354.683
+},
+{
+"id": "36723666",
+"url": "https://videos.pexels.com/video-files/36723666/15564309_3840_2160_30fps.mp4",
+"start": 16,
+"dur": 4.616,
+"move": "none",
+"beat": "P31",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 358.87
+},
+{
+"id": "40184208",
+"url": "https://videos.pexels.com/video-files/40184208/17166270_3840_2160_25fps.mp4",
+"start": 3.75,
+"dur": 4.616,
+"move": "none",
+"beat": "P31",
+"fps": 25,
+"note": "Illustrative wildflowers",
+"t0": 363.486
+},
+{
+"id": "26050494",
+"url": "https://videos.pexels.com/video-files/26050494/11925813_3840_2160_30fps.mp4",
+"start": 9.21,
+"dur": 6.818,
+"move": "none",
+"beat": "P32",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 368.102
+},
+{
+"id": "38492919",
+"url": "https://videos.pexels.com/video-files/38492919/16347534_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 6.818,
+"move": "none",
+"beat": "P32",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 374.92
+},
+{
+"id": "4983881",
+"url": "https://videos.pexels.com/video-files/4983881/4983881-uhd_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 2.513,
+"move": "none",
+"beat": "P33",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 381.738
+},
+{
+"id": "38579797",
+"url": "https://videos.pexels.com/video-files/38579797/16385873_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 5.226,
+"move": "none",
+"beat": "P34",
+"fps": 30,
+"text": [
+{
+"t": "7,472 \u2192 6,663",
+"sub": "Summer farms, 2003 to 2021",
+"at": 0.5
+}
+],
+"t0": 384.251
+},
+{
+"id": "13680033",
+"url": "https://videos.pexels.com/video-files/13680033/13680033-uhd_3840_2160_30fps.mp4",
+"start": 160,
+"dur": 4.18,
+"move": "none",
+"beat": "P34",
+"fps": 30,
+"note": "Similar alpine pasture",
+"t0": 389.477
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 40,
+"dur": 4.18,
+"move": "none",
+"beat": "P34",
+"fps": 24,
+"t0": 393.657
+},
+{
+"id": "31486536",
+"url": "https://videos.pexels.com/video-files/31486536/13425760_3840_2160_25fps.mp4",
+"start": 4,
+"dur": 4.18,
+"move": "none",
+"beat": "P34",
+"fps": 25,
+"note": "Similar alpine meadows (Dolomites)",
+"t0": 397.837
+},
+{
+"id": "34743297",
+"url": "https://videos.pexels.com/video-files/34743297/14728547_3840_2160_24fps.mp4",
+"start": 4.75,
+"dur": 4.429,
+"move": "none",
+"beat": "P34b",
+"fps": 24,
+"note": "Lauterbrunnen",
+"t0": 402.017
+},
+{
+"id": "14367949",
+"url": "https://videos.pexels.com/video-files/14367949/14367949-uhd_4096_2160_24fps.mp4",
+"start": 10,
+"dur": 4.429,
+"move": "none",
+"beat": "P34b",
+"fps": 24,
+"note": "Similar alpine cows",
+"t0": 406.446
+},
+{
+"id": "18100040",
+"url": "https://videos.pexels.com/video-files/18100040/18100040-uhd_3840_2160_30fps.mp4",
+"start": 4,
+"dur": 4.429,
+"move": "none",
+"beat": "P34b",
+"fps": 30,
+"note": "Similar goats",
+"t0": 410.875
+},
+{
+"id": "34743297",
+"url": "https://videos.pexels.com/video-files/34743297/14728547_3840_2160_24fps.mp4",
+"start": 9.0,
+"dur": 5.365,
+"move": "none",
+"beat": "P35",
+"fps": 24,
+"text": [
+{
+"t": "UNESCO, 2023",
+"sub": "Alpine pasture season \u00b7 intangible heritage",
+"at": 0.5
+}
+],
+"t0": 415.304
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 20,
+"dur": 4.292,
+"move": "none",
+"beat": "P35",
+"fps": 25,
+"t0": 420.669
+},
+{
+"id": "13680033",
+"url": "https://videos.pexels.com/video-files/13680033/13680033-uhd_3840_2160_30fps.mp4",
+"start": 30,
+"dur": 4.292,
+"move": "none",
+"beat": "P35",
+"fps": 30,
+"note": "Similar alpine pasture",
+"t0": 424.961
+},
+{
+"id": "36723666",
+"url": "https://videos.pexels.com/video-files/36723666/15564309_3840_2160_30fps.mp4",
+"start": 22,
+"dur": 6.609,
+"move": "none",
+"beat": "P36",
+"fps": 30,
+"note": "Similar alpine cows",
+"t0": 429.253
+},
+{
+"id": "29378595",
+"url": "https://videos.pexels.com/video-files/29378595/12655853_3840_2160_24fps.mp4",
+"start": 3.75,
+"dur": 6.249,
+"move": "none",
+"beat": "P37",
+"fps": 24,
+"note": "Illustrative wildflowers",
+"t0": 435.862
+},
+{
+"id": "13680033",
+"url": "https://videos.pexels.com/video-files/13680033/13680033-uhd_3840_2160_30fps.mp4",
+"start": 50,
+"dur": 6.249,
+"move": "none",
+"beat": "P37",
+"fps": 30,
+"text": [
+{
+"t": "NEXT: BERNINA EXPRESS",
+"sub": "Traveling the World \u00b7 Switzerland",
+"at": 0.5
+}
+],
+"note": "Similar alpine pasture",
+"fade_out": 2,
+"t0": 442.111
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 20,
+"dur": 6.249,
+"move": "none",
+"beat": "P37",
+"fps": 25,
+"fade_out": 2,
+"t0": 448.36
+}
+],
+"total": 454.61
+}

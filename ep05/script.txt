@@ -1,0 +1,55 @@
+# VIDEO 05 — SWISS COUNTRYSIDE LIFE: A SUMMER ON THE ALP
+# Format: one narration beat per line, "P<nn>|<section>|<text>". "BREATH|<seconds>" = music-only moment.
+# Narrator: mature male, warm, unhurried. Target: ~8:00 total.
+
+P01|HOOK 0:00|Every summer, something remarkable happens in Switzerland.
+P02|HOOK 0:00|More than half a million animals leave the valleys and climb into the mountains. Cows, sheep, goats, even horses.
+P03|HOOK 0:00|They stay up there for months, high above the villages, in a world of bells, wild flowers and wooden huts.
+P04|HOOK 0:00|It is a tradition so old that no one knows exactly when it began. It hides a cheese mystery that puzzled people for nearly a century. And in twenty twenty-three, it was honoured by the United Nations.
+P05|HOOK 0:00|This is the Swiss countryside, and a summer on the alp.
+BREATH|6
+P06|VALLEY 1:00|To understand it, start in the valley, in spring.
+P07|VALLEY 1:00|The meadows around the farms turn green. But a Swiss valley farm is small, and the grass here has a job to do. It must be cut, dried and stored as hay, to feed the animals through the long alpine winter.
+P08|VALLEY 1:00|So where do the animals eat in summer? The answer is above them.
+P09|VALLEY 1:00|Higher up, between about six hundred and two thousand nine hundred metres, lie the summer pastures. In Swiss German they are simply called the Alp.
+P10|VALLEY 1:00|Together, these pastures cover around half a million hectares. That is roughly one eighth of the whole country.
+BREATH|5
+P11|CLIMB 2:00|In late spring, when the snow retreats, the herds go up.
+P12|CLIMB 2:00|Some walk for hours along old paths, the farmers and their children beside them. Some are carried by trailer. And on the steepest slopes, it is the sheep and goats who climb the highest, where no cow can follow.
+P13|CLIMB 2:00|Around four hundred thousand cattle spend the summer up here. They are spread across more than six thousand summer farms, from small family alps to large shared ones.
+P13b|CLIMB 2:00|The country considers this so valuable that the federal government pays farmers to keep summering their animals on the alp.
+P13c|CLIMB 2:00|The tree line here lies at around eighteen hundred metres. Above it, the forest gives way to open grass, and most cows graze up to about two thousand metres.
+P14|CLIMB 2:00|And then, for about a hundred days, the mountain becomes their home.
+BREATH|5
+P15|ALP 3:00|Life on the alp is simple, and it is hard.
+P16|ALP 3:00|The herders rise before dawn to milk. They mend fences, clear stones from the grass, carry water, and watch the weather, because a summer storm in the mountains can arrive in minutes.
+P17|ALP 3:00|The grazing does something important. Without the animals, many of these meadows would slowly turn back into scrub and forest. With them, the alpine pastures stay among the richest places for wild flowers and insects in the whole country.
+P18|ALP 3:00|And every evening, the milk is turned into something that keeps. Cheese.
+P18b|ALP 3:00|Many people say alpine milk even tastes different. Researchers think the colours and scents of the mountain plants find their way into the milk itself.
+BREATH|5
+P19|CHEESE 4:00|In one valley of the canton of Vaud, cheese making became a small rebellion.
+P20|CHEESE 4:00|In the nineteen thirties, seventy-six families of alpine cheese makers felt that the rules for their cheese were letting quality slip. So they broke away and created their own cheese, named after their village. L'Etivaz.
+P21|CHEESE 4:00|Their rules are strict. It is made only in summer, only on the alp, in copper cauldrons over an open wood fire, the way their grandparents did it.
+P22|CHEESE 4:00|In the year two thousand, L'Etivaz became the first Swiss product other than wine to win a protected designation of origin.
+BREATH|5
+P23|HOLES 5:00|But the most famous Swiss cheese hides a stranger story.
+P24|HOLES 5:00|For nearly a century, people believed the holes in cheese like Emmentaler were made only by bacteria releasing gas.
+P25|HOLES 5:00|Then cheese makers noticed something odd. The holes were getting fewer. Some wheels had almost none.
+P26|HOLES 5:00|In twenty fifteen, Swiss researchers put cheese into a CT scanner and watched it ripen for a hundred and thirty days. The answer was hay. Tiny particles of hay falling into the milk give the gas a place to gather.
+P27|HOLES 5:00|Modern milking machines keep the milk so clean that the hay never gets in. The barn had been making the holes all along.
+P27b|HOLES 5:00|The researchers even suggested a fix. If you want the classic holes back, add a pinch of hay.
+BREATH|6
+P28|DESCENT 6:00|Then, as summer ends, comes the day everyone waits for.
+P29|DESCENT 6:00|From mid-August into September, the herds come down. The best cows wear crowns of flowers, and huge bells hang from hand-stitched leather straps.
+P30|DESCENT 6:00|Villages fill with music, yodelling, alphorns and market stalls. Thousands of people line the roads to watch.
+P30b|DESCENT 6:00|Charmey in Fribourg. The main street of Appenzell. The Gemmi pass above Leukerbad. Each valley has its own parade, and its own way of dressing the herd.
+P31|DESCENT 6:00|But the flowers have a meaning. The descent began as a thanksgiving, for a summer on the mountain without accidents or losses.
+P32|DESCENT 6:00|In many places, tradition says a herd should only come down decorated when every animal is coming home safe.
+BREATH|5
+P33|CHANGE 7:00|Yet this world is changing.
+P34|CHANGE 7:00|In two thousand and three, Switzerland had seven thousand four hundred and seventy-two summer farms. By twenty twenty-one, the number had fallen to six thousand six hundred and sixty-three. Finding people to spend a whole summer up here is getting harder.
+P34b|CHANGE 7:00|The herds are changing too. Since the year two thousand, the number of dairy cows on the alps has fallen by about ten percent, while cows kept only to raise their calves have tripled.
+P35|CHANGE 7:00|That is why, in December twenty twenty-three, at a meeting in Botswana, UNESCO added the Swiss alpine pasture season to its list of the intangible cultural heritage of humanity.
+P36|END 7:30|So the next time you hear cow bells drifting across a Swiss mountain, listen a little longer.
+P37|END 7:30|You are not just hearing a farm. You are hearing a summer that has been repeated for centuries, and one the whole world has now promised to protect.
+BREATH|7

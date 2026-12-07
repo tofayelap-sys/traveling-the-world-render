@@ -1,0 +1,354 @@
+{
+ "beats": [
+  {
+   "id": "P01",
+   "sec": "HOOK",
+   "start": 1.2,
+   "dur": 3.797,
+   "text": "Every summer, something remarkable happens in Switzerland."
+  },
+  {
+   "id": "P02",
+   "sec": "HOOK",
+   "start": 5.697,
+   "dur": 8.128,
+   "text": "More than half a million animals leave the valleys and climb into the mountains. Cows, sheep, goats, even horses."
+  },
+  {
+   "id": "P03",
+   "sec": "HOOK",
+   "start": 14.525,
+   "dur": 7.083,
+   "text": "They stay up there for months, high above the villages, in a world of bells, wild flowers and wooden huts."
+  },
+  {
+   "id": "P04",
+   "sec": "HOOK",
+   "start": 22.308,
+   "dur": 13.952,
+   "text": "It is a tradition so old that no one knows exactly when it began. It hides a cheese mystery that puzzled people for nearly a century. And in twenty twenty-three, it was honoured by the United Nations."
+  },
+  {
+   "id": "P05",
+   "sec": "HOOK",
+   "start": 36.96,
+   "dur": 3.584,
+   "text": "This is the Swiss countryside, and a summer on the alp."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 41.244,
+   "dur": 6.0
+  },
+  {
+   "id": "P06",
+   "sec": "VALLEY",
+   "start": 47.244,
+   "dur": 2.987,
+   "text": "To understand it, start in the valley, in spring."
+  },
+  {
+   "id": "P07",
+   "sec": "VALLEY",
+   "start": 50.931,
+   "dur": 15.125,
+   "text": "The meadows around the farms turn green. But a Swiss valley farm is small, and the grass here has a job to do. It must be cut, dried and stored as hay, to feed the animals through the long alpine winter."
+  },
+  {
+   "id": "P08",
+   "sec": "VALLEY",
+   "start": 66.756,
+   "dur": 3.989,
+   "text": "So where do the animals eat in summer? The answer is above them."
+  },
+  {
+   "id": "P09",
+   "sec": "VALLEY",
+   "start": 71.445,
+   "dur": 9.877,
+   "text": "Higher up, between about six hundred and two thousand nine hundred metres, lie the summer pastures. In Swiss German they are simply called the Alp."
+  },
+  {
+   "id": "P10",
+   "sec": "VALLEY",
+   "start": 82.023,
+   "dur": 7.168,
+   "text": "Together, these pastures cover around half a million hectares. That is roughly one eighth of the whole country."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 89.891,
+   "dur": 5.0
+  },
+  {
+   "id": "P11",
+   "sec": "CLIMB",
+   "start": 94.891,
+   "dur": 3.584,
+   "text": "In late spring, when the snow retreats, the herds go up."
+  },
+  {
+   "id": "P12",
+   "sec": "CLIMB",
+   "start": 99.175,
+   "dur": 14.613,
+   "text": "Some walk for hours along old paths, the farmers and their children beside them. Some are carried by trailer. And on the steepest slopes, it is the sheep and goats who climb the highest, where no cow can follow."
+  },
+  {
+   "id": "P13",
+   "sec": "CLIMB",
+   "start": 114.488,
+   "dur": 11.093,
+   "text": "Around four hundred thousand cattle spend the summer up here. They are spread across more than six thousand summer farms, from small family alps to large shared ones."
+  },
+  {
+   "id": "P13b",
+   "sec": "CLIMB",
+   "start": 126.281,
+   "dur": 7.765,
+   "text": "The country considers this so valuable that the federal government pays farmers to keep summering their animals on the alp."
+  },
+  {
+   "id": "P13c",
+   "sec": "CLIMB",
+   "start": 134.747,
+   "dur": 11.605,
+   "text": "The tree line here lies at around eighteen hundred metres. Above it, the forest gives way to open grass, and most cows graze up to about two thousand metres."
+  },
+  {
+   "id": "P14",
+   "sec": "CLIMB",
+   "start": 147.052,
+   "dur": 4.416,
+   "text": "And then, for about a hundred days, the mountain becomes their home."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 152.168,
+   "dur": 5.0
+  },
+  {
+   "id": "P15",
+   "sec": "ALP",
+   "start": 157.168,
+   "dur": 3.093,
+   "text": "Life on the alp is simple, and it is hard."
+  },
+  {
+   "id": "P16",
+   "sec": "ALP",
+   "start": 160.961,
+   "dur": 12.779,
+   "text": "The herders rise before dawn to milk. They mend fences, clear stones from the grass, carry water, and watch the weather, because a summer storm in the mountains can arrive in minutes."
+  },
+  {
+   "id": "P17",
+   "sec": "ALP",
+   "start": 174.44,
+   "dur": 16.448,
+   "text": "The grazing does something important. Without the animals, many of these meadows would slowly turn back into scrub and forest. With them, the alpine pastures stay among the richest places for wild flowers and insects in the whole country."
+  },
+  {
+   "id": "P18",
+   "sec": "ALP",
+   "start": 191.588,
+   "dur": 4.544,
+   "text": "And every evening, the milk is turned into something that keeps. Cheese."
+  },
+  {
+   "id": "P18b",
+   "sec": "ALP",
+   "start": 196.832,
+   "dur": 10.496,
+   "text": "Many people say alpine milk even tastes different. Researchers think the colours and scents of the mountain plants find their way into the milk itself."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 208.028,
+   "dur": 5.0
+  },
+  {
+   "id": "P19",
+   "sec": "CHEESE",
+   "start": 213.028,
+   "dur": 5.504,
+   "text": "In one valley of the canton of Vaud, cheese making became a small rebellion."
+  },
+  {
+   "id": "P20",
+   "sec": "CHEESE",
+   "start": 219.232,
+   "dur": 16.021,
+   "text": "In the nineteen thirties, seventy-six families of alpine cheese makers felt that the rules for their cheese were letting quality slip. So they broke away and created their own cheese, named after their village. L'Etivaz."
+  },
+  {
+   "id": "P21",
+   "sec": "CHEESE",
+   "start": 235.953,
+   "dur": 10.24,
+   "text": "Their rules are strict. It is made only in summer, only on the alp, in copper cauldrons over an open wood fire, the way their grandparents did it."
+  },
+  {
+   "id": "P22",
+   "sec": "CHEESE",
+   "start": 246.893,
+   "dur": 8.875,
+   "text": "In the year two thousand, L'Etivaz became the first Swiss product other than wine to win a protected designation of origin."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 256.468,
+   "dur": 5.0
+  },
+  {
+   "id": "P23",
+   "sec": "HOLES",
+   "start": 261.468,
+   "dur": 3.819,
+   "text": "But the most famous Swiss cheese hides a stranger story."
+  },
+  {
+   "id": "P24",
+   "sec": "HOLES",
+   "start": 265.987,
+   "dur": 8.683,
+   "text": "For nearly a century, people believed the holes in cheese like Emmentaler were made only by bacteria releasing gas."
+  },
+  {
+   "id": "P25",
+   "sec": "HOLES",
+   "start": 275.369,
+   "dur": 6.699,
+   "text": "Then cheese makers noticed something odd. The holes were getting fewer. Some wheels had almost none."
+  },
+  {
+   "id": "P26",
+   "sec": "HOLES",
+   "start": 282.768,
+   "dur": 15.68,
+   "text": "In twenty fifteen, Swiss researchers put cheese into a CT scanner and watched it ripen for a hundred and thirty days. The answer was hay. Tiny particles of hay falling into the milk give the gas a place to gather."
+  },
+  {
+   "id": "P27",
+   "sec": "HOLES",
+   "start": 299.148,
+   "dur": 8.299,
+   "text": "Modern milking machines keep the milk so clean that the hay never gets in. The barn had been making the holes all along."
+  },
+  {
+   "id": "P27b",
+   "sec": "HOLES",
+   "start": 308.147,
+   "dur": 6.507,
+   "text": "The researchers even suggested a fix. If you want the classic holes back, add a pinch of hay."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 315.353,
+   "dur": 6.0
+  },
+  {
+   "id": "P28",
+   "sec": "DESCENT",
+   "start": 321.353,
+   "dur": 3.904,
+   "text": "Then, as summer ends, comes the day everyone waits for."
+  },
+  {
+   "id": "P29",
+   "sec": "DESCENT",
+   "start": 325.957,
+   "dur": 10.24,
+   "text": "From mid-August into September, the herds come down. The best cows wear crowns of flowers, and huge bells hang from hand-stitched leather straps."
+  },
+  {
+   "id": "P30",
+   "sec": "DESCENT",
+   "start": 336.897,
+   "dur": 7.915,
+   "text": "Villages fill with music, yodelling, alphorns and market stalls. Thousands of people line the roads to watch."
+  },
+  {
+   "id": "P30b",
+   "sec": "DESCENT",
+   "start": 345.512,
+   "dur": 12.907,
+   "text": "Charmey in Fribourg. The main street of Appenzell. The Gemmi pass above Leukerbad. Each valley has its own parade, and its own way of dressing the herd."
+  },
+  {
+   "id": "P31",
+   "sec": "DESCENT",
+   "start": 359.119,
+   "dur": 8.533,
+   "text": "But the flowers have a meaning. The descent began as a thanksgiving, for a summer on the mountain without accidents or losses."
+  },
+  {
+   "id": "P32",
+   "sec": "DESCENT",
+   "start": 368.352,
+   "dur": 7.936,
+   "text": "In many places, tradition says a herd should only come down decorated when every animal is coming home safe."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 376.988,
+   "dur": 5.0
+  },
+  {
+   "id": "P33",
+   "sec": "CHANGE",
+   "start": 381.988,
+   "dur": 1.813,
+   "text": "Yet this world is changing."
+  },
+  {
+   "id": "P34",
+   "sec": "CHANGE",
+   "start": 384.501,
+   "dur": 17.067,
+   "text": "In two thousand and three, Switzerland had seven thousand four hundred and seventy-two summer farms. By twenty twenty-one, the number had fallen to six thousand six hundred and sixty-three. Finding people to spend a whole summer up here is getting harder."
+  },
+  {
+   "id": "P34b",
+   "sec": "CHANGE",
+   "start": 402.268,
+   "dur": 12.587,
+   "text": "The herds are changing too. Since the year two thousand, the number of dairy cows on the alps has fallen by about ten percent, while cows kept only to raise their calves have tripled."
+  },
+  {
+   "id": "P35",
+   "sec": "CHANGE",
+   "start": 415.555,
+   "dur": 13.248,
+   "text": "That is why, in December twenty twenty-three, at a meeting in Botswana, UNESCO added the Swiss alpine pasture season to its list of the intangible cultural heritage of humanity."
+  },
+  {
+   "id": "P36",
+   "sec": "END",
+   "start": 429.503,
+   "dur": 5.909,
+   "text": "So the next time you hear cow bells drifting across a Swiss mountain, listen a little longer."
+  },
+  {
+   "id": "P37",
+   "sec": "END",
+   "start": 436.112,
+   "dur": 9.301,
+   "text": "You are not just hearing a farm. You are hearing a summer that has been repeated for centuries, and one the whole world has now promised to protect."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 446.113,
+   "dur": 7.0
+  }
+ ],
+ "total": 454.61
+}
