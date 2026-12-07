@@ -1,0 +1,1281 @@
+{
+"name": "Lauterbrunnen_Switzerland_4K_Documentary_EP02",
+"shots": [
+{
+"id": "4091962",
+"url": "https://videos.pexels.com/video-files/4091962/4091962-uhd_3840_2160_30fps.mp4",
+"start": 2,
+"dur": 2.676,
+"move": "rise",
+"beat": "P01",
+"fps": 30,
+"fade_in": 0.8,
+"t0": 0
+},
+{
+"id": "13168493",
+"url": "https://videos.pexels.com/video-files/13168493/13168493-uhd_3840_2160_25fps.mp4",
+"start": 4,
+"dur": 2.676,
+"move": "none",
+"beat": "P01",
+"fps": 25,
+"t0": 2.676
+},
+{
+"id": "4395389",
+"url": "https://videos.pexels.com/video-files/4395389/4395389-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 2.676,
+"move": "none",
+"beat": "P01",
+"fps": 24,
+"t0": 5.352
+},
+{
+"id": "4091962",
+"url": "https://videos.pexels.com/video-files/4091962/4091962-uhd_3840_2160_30fps.mp4",
+"start": 14,
+"dur": 2.836,
+"move": "none",
+"beat": "P02",
+"fps": 30,
+"t0": 8.028
+},
+{
+"id": "13168493",
+"url": "https://videos.pexels.com/video-files/13168493/13168493-uhd_3840_2160_25fps.mp4",
+"start": 20,
+"dur": 2.836,
+"move": "none",
+"beat": "P02",
+"fps": 25,
+"t0": 10.864
+},
+{
+"id": "2028814",
+"url": "https://videos.pexels.com/video-files/2028814/2028814-uhd_3840_2160_24fps.mp4",
+"start": 17,
+"dur": 2.836,
+"move": "none",
+"beat": "P02",
+"fps": 24,
+"t0": 13.7
+},
+{
+"id": "5021870",
+"url": "https://videos.pexels.com/video-files/5021870/5021870-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.402,
+"move": "pan_r",
+"beat": "P03",
+"fps": 24,
+"t0": 16.536
+},
+{
+"id": "15708452",
+"url": "https://videos.pexels.com/video-files/15708452/15708452-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.402,
+"move": "none",
+"beat": "P03",
+"fps": 24,
+"t0": 19.938
+},
+{
+"id": "27021973",
+"url": "https://videos.pexels.com/video-files/27021973/12049719_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 2.976,
+"move": "none",
+"beat": "P03",
+"fps": 25,
+"note": "Similar alpine gorge, not Tr\u00fcmmelbach",
+"t0": 23.34
+},
+{
+"id": "14465159",
+"url": "https://videos.pexels.com/video-files/14465159/14465159-uhd_4096_2160_24fps.mp4",
+"start": 8,
+"dur": 3.402,
+"move": "none",
+"beat": "P03",
+"fps": 24,
+"t0": 26.316
+},
+{
+"id": "17977671",
+"url": "https://videos.pexels.com/video-files/17977671/17977671-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 3.402,
+"move": "none",
+"beat": "P03",
+"fps": 60,
+"t0": 29.718
+},
+{
+"id": "15708450",
+"url": "https://videos.pexels.com/video-files/15708450/15708450-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.402,
+"move": "none",
+"beat": "P03",
+"fps": 24,
+"t0": 33.12
+},
+{
+"id": "15708448",
+"url": "https://videos.pexels.com/video-files/15708448/15708448-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.026,
+"move": "none",
+"beat": "P04",
+"fps": 24,
+"text": [
+{
+"t": "LAUTERBRUNNEN",
+"sub": "Switzerland",
+"at": 0.5
+}
+],
+"t0": 36.522
+},
+{
+"id": "4091962",
+"url": "https://videos.pexels.com/video-files/4091962/4091962-uhd_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 4.021,
+"move": "none",
+"beat": "P04",
+"fps": 30,
+"t0": 41.548
+},
+{
+"id": "17977640",
+"url": "https://videos.pexels.com/video-files/17977640/17977640-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 6.516,
+"move": "none",
+"beat": "P05",
+"fps": 60,
+"text": [
+{
+"t": "LAUTERBRUNNEN",
+"sub": "Bernese Oberland  \u00b7  802 m",
+"at": 0.5
+}
+],
+"t0": 45.569
+},
+{
+"id": "4091942",
+"url": "https://videos.pexels.com/video-files/4091942/4091942-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.213,
+"move": "none",
+"beat": "P05",
+"fps": 30,
+"t0": 52.085
+},
+{
+"id": "35119303",
+"url": "https://videos.pexels.com/video-files/35119303/14877908_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.977,
+"move": "none",
+"beat": "P06",
+"fps": 24,
+"note": "Similar Swiss valley road",
+"t0": 57.298
+},
+{
+"id": "34743297",
+"url": "https://videos.pexels.com/video-files/34743297/14728547_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.977,
+"move": "none",
+"beat": "P06",
+"fps": 24,
+"t0": 61.275
+},
+{
+"id": "17977641",
+"url": "https://videos.pexels.com/video-files/17977641/17977641-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.062,
+"move": "none",
+"beat": "P07",
+"fps": 60,
+"t0": 65.252
+},
+{
+"id": "34743297",
+"url": "https://videos.pexels.com/video-files/34743297/14728547_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 5.062,
+"move": "pan_r",
+"beat": "P07",
+"fps": 24,
+"t0": 70.314
+},
+{
+"id": "35119303",
+"url": "https://videos.pexels.com/video-files/35119303/14877908_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 5.062,
+"move": "none",
+"beat": "P07",
+"fps": 24,
+"note": "Similar Swiss valley road",
+"t0": 75.376
+},
+{
+"id": "13168493",
+"url": "https://videos.pexels.com/video-files/13168493/13168493-uhd_3840_2160_25fps.mp4",
+"start": 30,
+"dur": 3.903,
+"move": "none",
+"beat": "P08",
+"fps": 25,
+"t0": 80.438
+},
+{
+"id": "40393750",
+"url": "https://videos.pexels.com/video-files/40393750/17256912_3840_2160_30fps.mp4",
+"start": 2,
+"dur": 3.903,
+"move": "none",
+"beat": "P08",
+"fps": 30,
+"note": "Similar Swiss waterfall",
+"t0": 84.341
+},
+{
+"id": "4091962",
+"url": "https://videos.pexels.com/video-files/4091962/4091962-uhd_3840_2160_30fps.mp4",
+"start": 26,
+"dur": 3.903,
+"move": "none",
+"beat": "P08",
+"fps": 30,
+"t0": 88.244
+},
+{
+"id": "2028814",
+"url": "https://videos.pexels.com/video-files/2028814/2028814-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.44,
+"move": "none",
+"beat": "P09",
+"fps": 24,
+"text": [
+{
+"t": "1240",
+"sub": "\"The clear spring\"",
+"at": 0.5
+}
+],
+"t0": 92.147
+},
+{
+"id": "4091942",
+"url": "https://videos.pexels.com/video-files/4091942/4091942-uhd_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 3.44,
+"move": "none",
+"beat": "P09",
+"fps": 30,
+"t0": 95.587
+},
+{
+"id": "17977640",
+"url": "https://videos.pexels.com/video-files/17977640/17977640-uhd_3840_2160_60fps.mp4",
+"start": 8,
+"dur": 3.44,
+"move": "none",
+"beat": "P09",
+"fps": 60,
+"t0": 99.027
+},
+{
+"id": "2028814",
+"url": "https://videos.pexels.com/video-files/2028814/2028814-uhd_3840_2160_24fps.mp4",
+"start": 6,
+"dur": 6.412,
+"move": "none",
+"beat": "P10",
+"fps": 24,
+"t0": 102.467
+},
+{
+"id": "4091942",
+"url": "https://videos.pexels.com/video-files/4091942/4091942-uhd_3840_2160_30fps.mp4",
+"start": 16,
+"dur": 6.412,
+"move": "pan_r",
+"beat": "P10",
+"fps": 30,
+"t0": 108.879
+},
+{
+"id": "5021870",
+"url": "https://videos.pexels.com/video-files/5021870/5021870-uhd_3840_2160_24fps.mp4",
+"start": 6,
+"dur": 3.782,
+"move": "none",
+"beat": "P11",
+"fps": 24,
+"text": [
+{
+"t": "STAUBBACH FALLS",
+"sub": "297 m",
+"at": 0.5
+}
+],
+"t0": 115.291
+},
+{
+"id": "4091962",
+"url": "https://videos.pexels.com/video-files/4091962/4091962-uhd_3840_2160_30fps.mp4",
+"start": 34,
+"dur": 3.782,
+"move": "rise",
+"beat": "P11",
+"fps": 30,
+"t0": 119.073
+},
+{
+"id": "4395389",
+"url": "https://videos.pexels.com/video-files/4395389/4395389-uhd_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 3.782,
+"move": "none",
+"beat": "P11",
+"fps": 24,
+"t0": 122.855
+},
+{
+"id": "13168493",
+"url": "https://videos.pexels.com/video-files/13168493/13168493-uhd_3840_2160_25fps.mp4",
+"start": 10,
+"dur": 3.44,
+"move": "none",
+"beat": "P12",
+"fps": 25,
+"t0": 126.637
+},
+{
+"id": "2028814",
+"url": "https://videos.pexels.com/video-files/2028814/2028814-uhd_3840_2160_24fps.mp4",
+"start": 12.25,
+"dur": 3.44,
+"move": "none",
+"beat": "P12",
+"fps": 24,
+"t0": 130.077
+},
+{
+"id": "13168493",
+"url": "https://videos.pexels.com/video-files/13168493/13168493-uhd_3840_2160_25fps.mp4",
+"start": 38,
+"dur": 3.44,
+"move": "none",
+"beat": "P12",
+"fps": 25,
+"t0": 133.517
+},
+{
+"id": "4091942",
+"url": "https://videos.pexels.com/video-files/4091942/4091942-uhd_3840_2160_30fps.mp4",
+"start": 22.25,
+"dur": 6.339,
+"move": "none",
+"beat": "P13",
+"fps": 30,
+"text": [
+{
+"t": "1779",
+"sub": "Goethe at the falls",
+"at": 0.5
+}
+],
+"t0": 136.957
+},
+{
+"id": "4395389",
+"url": "https://videos.pexels.com/video-files/4395389/4395389-uhd_3840_2160_24fps.mp4",
+"start": 16,
+"dur": 5.071,
+"move": "pan_l",
+"beat": "P13",
+"fps": 24,
+"t0": 143.296
+},
+{
+"id": "4091962",
+"url": "https://videos.pexels.com/video-files/4091962/4091962-uhd_3840_2160_30fps.mp4",
+"start": 40,
+"dur": 2.375,
+"move": "none",
+"beat": "P14",
+"fps": 30,
+"t0": 148.367
+},
+{
+"id": "2028814",
+"url": "https://videos.pexels.com/video-files/2028814/2028814-uhd_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 1.781,
+"move": "none",
+"beat": "P14",
+"fps": 24,
+"t0": 150.742
+},
+{
+"id": "5021870",
+"url": "https://videos.pexels.com/video-files/5021870/5021870-uhd_3840_2160_24fps.mp4",
+"start": 14,
+"dur": 3.831,
+"move": "none",
+"beat": "P15",
+"fps": 24,
+"t0": 152.523
+},
+{
+"id": "4395389",
+"url": "https://videos.pexels.com/video-files/4395389/4395389-uhd_3840_2160_24fps.mp4",
+"start": 22,
+"dur": 3.831,
+"move": "none",
+"beat": "P15",
+"fps": 24,
+"t0": 156.354
+},
+{
+"id": "15708452",
+"url": "https://videos.pexels.com/video-files/15708452/15708452-uhd_3840_2160_24fps.mp4",
+"start": 5,
+"dur": 3.831,
+"move": "pan_r",
+"beat": "P15",
+"fps": 24,
+"t0": 160.185
+},
+{
+"id": "35119303",
+"url": "https://videos.pexels.com/video-files/35119303/14877908_3840_2160_24fps.mp4",
+"start": 22,
+"dur": 6.124,
+"move": "none",
+"beat": "P16",
+"fps": 24,
+"note": "Similar Swiss valley road",
+"t0": 164.016
+},
+{
+"id": "17977641",
+"url": "https://videos.pexels.com/video-files/17977641/17977641-uhd_3840_2160_60fps.mp4",
+"start": 5.32,
+"dur": 6.124,
+"move": "none",
+"beat": "P16",
+"fps": 60,
+"t0": 170.14
+},
+{
+"id": "28435595",
+"url": "https://videos.pexels.com/video-files/28435595/12381603_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.171,
+"move": "none",
+"beat": "P17",
+"fps": 60,
+"text": [
+{
+"t": "M\u00dcRRENBACH",
+"sub": "about 417 m, in stages",
+"at": 0.5
+}
+],
+"note": "Similar multi-stage Swiss waterfall",
+"t0": 176.264
+},
+{
+"id": "28435664",
+"url": "https://videos.pexels.com/video-files/28435664/12381892_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 6.464,
+"move": "rise",
+"beat": "P17",
+"fps": 60,
+"note": "Similar multi-stage Swiss waterfall",
+"t0": 181.435
+},
+{
+"id": "8312073",
+"url": "https://videos.pexels.com/video-files/8312073/8312073-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.171,
+"move": "none",
+"beat": "P17",
+"fps": 30,
+"note": "Similar multi-stage Swiss waterfall",
+"t0": 187.899
+},
+{
+"id": "28435664",
+"url": "https://videos.pexels.com/video-files/28435664/12381892_3840_2160_60fps.mp4",
+"start": 16,
+"dur": 3.881,
+"move": "none",
+"beat": "P18",
+"fps": 60,
+"note": "Similar multi-stage Swiss waterfall",
+"t0": 193.07
+},
+{
+"id": "28435595",
+"url": "https://videos.pexels.com/video-files/28435595/12381603_3840_2160_60fps.mp4",
+"start": 14,
+"dur": 3.881,
+"move": "none",
+"beat": "P18",
+"fps": 60,
+"note": "Similar multi-stage Swiss waterfall",
+"t0": 196.951
+},
+{
+"id": "8312073",
+"url": "https://videos.pexels.com/video-files/8312073/8312073-uhd_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 3.881,
+"move": "pan_l",
+"beat": "P18",
+"fps": 30,
+"note": "Similar multi-stage Swiss waterfall",
+"t0": 200.832
+},
+{
+"id": "40393750",
+"url": "https://videos.pexels.com/video-files/40393750/17256912_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 2.479,
+"move": "none",
+"beat": "P19",
+"fps": 30,
+"note": "Similar Swiss waterfall",
+"t0": 204.713
+},
+{
+"id": "3209859",
+"url": "https://videos.pexels.com/video-files/3209859/3209859-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 2.479,
+"move": "none",
+"beat": "P19",
+"fps": 25,
+"note": "Similar Swiss waterfall",
+"t0": 207.192
+},
+{
+"id": "4231749",
+"url": "https://videos.pexels.com/video-files/4231749/4231749-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 2.479,
+"move": "none",
+"beat": "P19",
+"fps": 24,
+"note": "Similar Swiss waterfall",
+"t0": 209.671
+},
+{
+"id": "11264043",
+"url": "https://videos.pexels.com/video-files/11264043/11264043-uhd_4096_2160_30fps.mp4",
+"start": 5,
+"dur": 2.479,
+"move": "none",
+"beat": "P19",
+"fps": 30,
+"note": "Similar Swiss waterfall",
+"t0": 212.15
+},
+{
+"id": "34743297",
+"url": "https://videos.pexels.com/video-files/34743297/14728547_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 6.646,
+"move": "none",
+"beat": "P20",
+"fps": 24,
+"t0": 214.629
+},
+{
+"id": "17977640",
+"url": "https://videos.pexels.com/video-files/17977640/17977640-uhd_3840_2160_60fps.mp4",
+"start": 12.32,
+"dur": 6.646,
+"move": "none",
+"beat": "P20",
+"fps": 60,
+"t0": 221.275
+},
+{
+"id": "29758725",
+"url": "https://videos.pexels.com/video-files/29758725/12789455_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 7.377,
+"move": "none",
+"beat": "P21",
+"fps": 60,
+"text": [
+{
+"t": "TR\u00dcMMELBACH",
+"sub": "10 falls inside the mountain",
+"at": 0.5
+}
+],
+"note": "Similar alpine gorge, not Tr\u00fcmmelbach",
+"t0": 227.921
+},
+{
+"id": "27021973",
+"url": "https://videos.pexels.com/video-files/27021973/12049719_3840_2160_25fps.mp4",
+"start": 4,
+"dur": 2.986,
+"move": "none",
+"beat": "P22",
+"fps": 25,
+"note": "Similar alpine gorge, not Tr\u00fcmmelbach",
+"t0": 235.298
+},
+{
+"id": "29758725",
+"url": "https://videos.pexels.com/video-files/29758725/12789455_3840_2160_60fps.mp4",
+"start": 7.25,
+"dur": 2.986,
+"move": "none",
+"beat": "P22",
+"fps": 60,
+"note": "Similar alpine gorge, not Tr\u00fcmmelbach",
+"t0": 238.284
+},
+{
+"id": "2920545",
+"url": "https://videos.pexels.com/video-files/2920545/2920545-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 2.986,
+"move": "none",
+"beat": "P22",
+"fps": 25,
+"note": "Similar Swiss waterfall",
+"t0": 241.27
+},
+{
+"id": "27021973",
+"url": "https://videos.pexels.com/video-files/27021973/12049719_3840_2160_25fps.mp4",
+"start": 9,
+"dur": 2.986,
+"move": "none",
+"beat": "P22",
+"fps": 25,
+"note": "Similar alpine gorge, not Tr\u00fcmmelbach",
+"t0": 244.256
+},
+{
+"id": "34718583",
+"url": "https://videos.pexels.com/video-files/34718583/14716775_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.308,
+"move": "pan_r",
+"beat": "P23",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 247.242
+},
+{
+"id": "34718592",
+"url": "https://videos.pexels.com/video-files/34718592/14716805_3840_2160_24fps.mp4",
+"start": 4,
+"dur": 4.308,
+"move": "none",
+"beat": "P23",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 251.55
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 4.308,
+"move": "none",
+"beat": "P23",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 255.858
+},
+{
+"id": "32693706",
+"url": "https://videos.pexels.com/video-files/32693706/13938281_3840_2160_120fps.mp4",
+"start": 0,
+"dur": 3.391,
+"move": "none",
+"beat": "P24",
+"fps": 120,
+"note": "Similar Swiss waterfall",
+"t0": 260.166
+},
+{
+"id": "2920545",
+"url": "https://videos.pexels.com/video-files/2920545/2920545-uhd_3840_2160_25fps.mp4",
+"start": 12,
+"dur": 3.391,
+"move": "none",
+"beat": "P24",
+"fps": 25,
+"note": "Similar Swiss waterfall",
+"t0": 263.557
+},
+{
+"id": "32693706",
+"url": "https://videos.pexels.com/video-files/32693706/13938281_3840_2160_120fps.mp4",
+"start": 20,
+"dur": 3.391,
+"move": "none",
+"beat": "P24",
+"fps": 120,
+"note": "Similar Swiss waterfall",
+"t0": 266.948
+},
+{
+"id": "32693706",
+"url": "https://videos.pexels.com/video-files/32693706/13938281_3840_2160_120fps.mp4",
+"start": 30,
+"dur": 6.486,
+"move": "none",
+"beat": "P25",
+"fps": 120,
+"note": "Similar Swiss waterfall",
+"t0": 270.339
+},
+{
+"id": "2920545",
+"url": "https://videos.pexels.com/video-files/2920545/2920545-uhd_3840_2160_25fps.mp4",
+"start": 24,
+"dur": 6.486,
+"move": "none",
+"beat": "P25",
+"fps": 25,
+"note": "Similar Swiss waterfall",
+"t0": 276.825
+},
+{
+"id": "11264043",
+"url": "https://videos.pexels.com/video-files/11264043/11264043-uhd_4096_2160_30fps.mp4",
+"start": 30,
+"dur": 6.486,
+"move": "pan_l",
+"beat": "P25",
+"fps": 30,
+"note": "Similar Swiss waterfall",
+"t0": 283.311
+},
+{
+"id": "35119303",
+"url": "https://videos.pexels.com/video-files/35119303/14877908_3840_2160_24fps.mp4",
+"start": 56,
+"dur": 5.5,
+"move": "none",
+"beat": "P26",
+"fps": 24,
+"note": "Similar Swiss valley road",
+"t0": 289.797
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 2,
+"dur": 4.228,
+"move": "none",
+"beat": "P27",
+"fps": 25,
+"text": [
+{
+"t": "1890",
+"sub": "The railway arrives",
+"at": 0.5
+}
+],
+"t0": 295.297
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 12,
+"dur": 4.228,
+"move": "none",
+"beat": "P27",
+"fps": 25,
+"t0": 299.525
+},
+{
+"id": "34743297",
+"url": "https://videos.pexels.com/video-files/34743297/14728547_3840_2160_24fps.mp4",
+"start": 4,
+"dur": 4.228,
+"move": "none",
+"beat": "P27",
+"fps": 24,
+"text": [
+{
+"t": "1891",
+"sub": "A line to M\u00fcrren",
+"at": 0.5
+}
+],
+"t0": 303.753
+},
+{
+"id": "33175426",
+"url": "https://videos.pexels.com/video-files/33175426/14138801_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.228,
+"move": "none",
+"beat": "P27",
+"fps": 24,
+"note": "Similar Swiss mountain railway",
+"t0": 307.981
+},
+{
+"id": "32143477",
+"url": "https://videos.pexels.com/video-files/32143477/13705020_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.274,
+"move": "none",
+"beat": "P28",
+"fps": 24,
+"text": [
+{
+"t": "1893",
+"sub": "Rack railway to Wengen",
+"at": 0.5
+}
+],
+"t0": 312.209
+},
+{
+"id": "32143477",
+"url": "https://videos.pexels.com/video-files/32143477/13705020_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 3.274,
+"move": "none",
+"beat": "P28",
+"fps": 24,
+"t0": 315.483
+},
+{
+"id": "15399714",
+"url": "https://videos.pexels.com/video-files/15399714/15399714-uhd_3840_2160_25fps.mp4",
+"start": 22,
+"dur": 3.274,
+"move": "pan_l",
+"beat": "P28",
+"fps": 25,
+"t0": 318.757
+},
+{
+"id": "34718592",
+"url": "https://videos.pexels.com/video-files/34718592/14716805_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.274,
+"move": "none",
+"beat": "P28",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 322.031
+},
+{
+"id": "34718599",
+"url": "https://videos.pexels.com/video-files/34718599/14716817_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.415,
+"move": "none",
+"beat": "P29",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 325.305
+},
+{
+"id": "34731486",
+"url": "https://videos.pexels.com/video-files/34731486/14722968_3840_2160_24fps.mp4",
+"start": 2,
+"dur": 4.415,
+"move": "pan_r",
+"beat": "P29",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 329.72
+},
+{
+"id": "34718600",
+"url": "https://videos.pexels.com/video-files/34718600/14716811_3840_2160_24fps.mp4",
+"start": 12,
+"dur": 4.415,
+"move": "none",
+"beat": "P29",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 334.135
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 5.696,
+"move": "none",
+"beat": "P30",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 338.55
+},
+{
+"id": "34718583",
+"url": "https://videos.pexels.com/video-files/34718583/14716775_3840_2160_24fps.mp4",
+"start": 14,
+"dur": 5.696,
+"move": "none",
+"beat": "P30",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 344.246
+},
+{
+"id": "34731486",
+"url": "https://videos.pexels.com/video-files/34731486/14722968_3840_2160_24fps.mp4",
+"start": 16,
+"dur": 5.696,
+"move": "none",
+"beat": "P30",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 349.942
+},
+{
+"id": "14465159",
+"url": "https://videos.pexels.com/video-files/14465159/14465159-uhd_4096_2160_24fps.mp4",
+"start": 0,
+"dur": 4.583,
+"move": "none",
+"beat": "P31",
+"fps": 24,
+"text": [
+{
+"t": "BASE JUMPING",
+"sub": "since 1989",
+"at": 0.5
+}
+],
+"t0": 355.638
+},
+{
+"id": "14465159",
+"url": "https://videos.pexels.com/video-files/14465159/14465159-uhd_4096_2160_24fps.mp4",
+"start": 11.25,
+"dur": 4.272,
+"move": "none",
+"beat": "P32",
+"fps": 24,
+"t0": 360.221
+},
+{
+"id": "13168493",
+"url": "https://videos.pexels.com/video-files/13168493/13168493-uhd_3840_2160_25fps.mp4",
+"start": 26,
+"dur": 4.272,
+"move": "none",
+"beat": "P32",
+"fps": 25,
+"t0": 364.493
+},
+{
+"id": "14465159",
+"url": "https://videos.pexels.com/video-files/14465159/14465159-uhd_4096_2160_24fps.mp4",
+"start": 15.25,
+"dur": 4.272,
+"move": "none",
+"beat": "P32",
+"fps": 24,
+"t0": 368.765
+},
+{
+"id": "14465159",
+"url": "https://videos.pexels.com/video-files/14465159/14465159-uhd_4096_2160_24fps.mp4",
+"start": 20,
+"dur": 6.206,
+"move": "none",
+"beat": "P33",
+"fps": 24,
+"t0": 373.037
+},
+{
+"id": "34731486",
+"url": "https://videos.pexels.com/video-files/34731486/14722968_3840_2160_24fps.mp4",
+"start": 6.25,
+"dur": 6.206,
+"move": "none",
+"beat": "P33",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 379.243
+},
+{
+"id": "28435664",
+"url": "https://videos.pexels.com/video-files/28435664/12381892_3840_2160_60fps.mp4",
+"start": 40,
+"dur": 6.941,
+"move": "rise",
+"beat": "P34",
+"fps": 60,
+"note": "Similar multi-stage Swiss waterfall",
+"t0": 385.449
+},
+{
+"id": "13168493",
+"url": "https://videos.pexels.com/video-files/13168493/13168493-uhd_3840_2160_25fps.mp4",
+"start": 14.0,
+"dur": 6.074,
+"move": "none",
+"beat": "P34",
+"fps": 25,
+"t0": 392.39
+},
+{
+"id": "35119303",
+"url": "https://videos.pexels.com/video-files/35119303/14877908_3840_2160_24fps.mp4",
+"start": 34,
+"dur": 4.862,
+"move": "none",
+"beat": "P35",
+"fps": 24,
+"text": [
+{
+"t": "1911",
+"sub": "A student on foot",
+"at": 0.5
+}
+],
+"note": "Similar Swiss valley road",
+"t0": 398.464
+},
+{
+"id": "35119303",
+"url": "https://videos.pexels.com/video-files/35119303/14877908_3840_2160_24fps.mp4",
+"start": 46,
+"dur": 4.862,
+"move": "none",
+"beat": "P35",
+"fps": 24,
+"note": "Similar Swiss valley road",
+"t0": 403.326
+},
+{
+"id": "34718592",
+"url": "https://videos.pexels.com/video-files/34718592/14716805_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 1.99,
+"move": "none",
+"beat": "P36",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 408.188
+},
+{
+"id": "34718599",
+"url": "https://videos.pexels.com/video-files/34718599/14716817_3840_2160_24fps.mp4",
+"start": 12,
+"dur": 1.99,
+"move": "none",
+"beat": "P36",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 410.178
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 30,
+"dur": 1.99,
+"move": "pan_l",
+"beat": "P36",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 412.168
+},
+{
+"id": "5021870",
+"url": "https://videos.pexels.com/video-files/5021870/5021870-uhd_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 4.199,
+"move": "none",
+"beat": "P37",
+"fps": 24,
+"t0": 414.158
+},
+{
+"id": "34718583",
+"url": "https://videos.pexels.com/video-files/34718583/14716775_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 5.716,
+"move": "none",
+"beat": "P38",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 418.357
+},
+{
+"id": "34731486",
+"url": "https://videos.pexels.com/video-files/34731486/14722968_3840_2160_24fps.mp4",
+"start": 24,
+"dur": 5.716,
+"move": "none",
+"beat": "P38",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 424.073
+},
+{
+"id": "4091962",
+"url": "https://videos.pexels.com/video-files/4091962/4091962-uhd_3840_2160_30fps.mp4",
+"start": 7.0,
+"dur": 7.19,
+"move": "none",
+"beat": "P39",
+"fps": 30,
+"t0": 429.789
+},
+{
+"id": "28435595",
+"url": "https://videos.pexels.com/video-files/28435595/12381603_3840_2160_60fps.mp4",
+"start": 28,
+"dur": 7.19,
+"move": "none",
+"beat": "P39",
+"fps": 60,
+"note": "Similar multi-stage Swiss waterfall",
+"t0": 436.979
+},
+{
+"id": "32143475",
+"url": "https://videos.pexels.com/video-files/32143475/13705026_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 2.662,
+"move": "none",
+"beat": "P40",
+"fps": 24,
+"t0": 444.169
+},
+{
+"id": "32143475",
+"url": "https://videos.pexels.com/video-files/32143475/13705026_3840_2160_24fps.mp4",
+"start": 5,
+"dur": 4.51,
+"move": "none",
+"beat": "P41",
+"fps": 24,
+"text": [
+{
+"t": "WHITE L\u00dcTSCHINE",
+"sub": "to Lake Brienz",
+"at": 0.5
+}
+],
+"t0": 446.831
+},
+{
+"id": "28435444",
+"url": "https://videos.pexels.com/video-files/28435444/12381538_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.51,
+"move": "none",
+"beat": "P41",
+"fps": 60,
+"note": "Similar Swiss lakeside village",
+"t0": 451.341
+},
+{
+"id": "28435444",
+"url": "https://videos.pexels.com/video-files/28435444/12381538_3840_2160_60fps.mp4",
+"start": 12,
+"dur": 3.603,
+"move": "pan_r",
+"beat": "P42",
+"fps": 60,
+"note": "Similar Swiss lakeside village",
+"t0": 455.851
+},
+{
+"id": "28435444",
+"url": "https://videos.pexels.com/video-files/28435444/12381538_3840_2160_60fps.mp4",
+"start": 26,
+"dur": 3.603,
+"move": "none",
+"beat": "P42",
+"fps": 60,
+"note": "Similar Swiss lakeside village",
+"t0": 459.454
+},
+{
+"id": "34718583",
+"url": "https://videos.pexels.com/video-files/34718583/14716775_3840_2160_24fps.mp4",
+"start": 4.25,
+"dur": 5.204,
+"move": "none",
+"beat": "P43",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 463.057
+},
+{
+"id": "34718600",
+"url": "https://videos.pexels.com/video-files/34718600/14716811_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.204,
+"move": "none",
+"beat": "P43",
+"fps": 24,
+"note": "Schilthorn, above M\u00fcrren",
+"t0": 468.261
+},
+{
+"id": "40393750",
+"url": "https://videos.pexels.com/video-files/40393750/17256912_3840_2160_30fps.mp4",
+"start": 18,
+"dur": 5.231,
+"move": "none",
+"beat": "P44",
+"fps": 30,
+"note": "Similar Swiss waterfall",
+"t0": 473.465
+},
+{
+"id": "28435444",
+"url": "https://videos.pexels.com/video-files/28435444/12381538_3840_2160_60fps.mp4",
+"start": 34,
+"dur": 6.538,
+"move": "none",
+"beat": "P44",
+"fps": 60,
+"text": [
+{
+"t": "NEXT: ISELTWALD",
+"sub": "Lake Brienz",
+"at": 0.5
+}
+],
+"note": "Similar Swiss lakeside village",
+"fade_out": 2,
+"t0": 478.696
+}
+],
+"total": 485.23
+}

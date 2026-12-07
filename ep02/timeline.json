@@ -1,0 +1,361 @@
+{
+ "beats": [
+  {
+   "id": "P01",
+   "sec": "HOOK",
+   "start": 1.2,
+   "dur": 6.379,
+   "text": "There is a waterfall in Switzerland that falls almost three hundred metres, and never quite lands."
+  },
+  {
+   "id": "P02",
+   "sec": "HOOK",
+   "start": 8.279,
+   "dur": 7.808,
+   "text": "Halfway down, the wind takes it apart. By the time it reaches the meadow, it is not a river any more. It is mist."
+  },
+  {
+   "id": "P03",
+   "sec": "HOOK",
+   "start": 16.787,
+   "dur": 19.285,
+   "text": "It belongs to a valley the region calls the valley of seventy-two waterfalls. A valley where the loudest falls are hidden inside the mountain, where people jump from the cliffs on purpose, and where a nineteen-year-old walker once found the landscape of a world that did not exist yet."
+  },
+  {
+   "id": "P04",
+   "sec": "HOOK",
+   "start": 36.772,
+   "dur": 2.347,
+   "text": "This is Lauterbrunnen."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 39.819,
+   "dur": 6.0
+  },
+  {
+   "id": "P05",
+   "sec": "VALLEY",
+   "start": 45.819,
+   "dur": 11.029,
+   "text": "Lauterbrunnen lies in the Bernese Oberland, just south of Interlaken. The church in the village stands at eight hundred and two metres."
+  },
+  {
+   "id": "P06",
+   "sec": "VALLEY",
+   "start": 57.548,
+   "dur": 7.253,
+   "text": "The valley was cut by ice. A glacier filled it, ground it down, and left behind a perfect letter U."
+  },
+  {
+   "id": "P07",
+   "sec": "VALLEY",
+   "start": 65.501,
+   "dur": 14.485,
+   "text": "The floor is rarely more than one kilometre wide. The walls rise up to a thousand metres on either side, and one great cliff, the Lauterbrunnen Wall, runs for about eight kilometres."
+  },
+  {
+   "id": "P08",
+   "sec": "VALLEY",
+   "start": 80.687,
+   "dur": 11.008,
+   "text": "When the glacier melted, the side valleys were left hanging high above the floor. So every stream that reaches the edge has only one way down. It jumps."
+  },
+  {
+   "id": "P09",
+   "sec": "VALLEY",
+   "start": 92.395,
+   "dur": 9.621,
+   "text": "The place is first written down in the year twelve forty, in Latin, as the clear spring. Around two thousand three hundred people live here today."
+  },
+  {
+   "id": "P10",
+   "sec": "VALLEY",
+   "start": 102.716,
+   "dur": 6.123,
+   "text": "And the most famous of all its waterfalls starts just a few hundred metres from the church."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 109.539,
+   "dur": 6.0
+  },
+  {
+   "id": "P11",
+   "sec": "STAUBBACH",
+   "start": 115.539,
+   "dur": 10.645,
+   "text": "The Staubbach Falls drop two hundred and ninety-seven metres from the lip of a hanging valley. It is the highest free-falling waterfall in Switzerland."
+  },
+  {
+   "id": "P12",
+   "sec": "STAUBBACH",
+   "start": 126.884,
+   "dur": 9.621,
+   "text": "Its name means dust stream. On a dry summer day, the water breaks into spray so fine that it drifts sideways across the rock like smoke."
+  },
+  {
+   "id": "P13",
+   "sec": "STAUBBACH",
+   "start": 137.205,
+   "dur": 10.709,
+   "text": "In seventeen seventy-nine, Johann Wolfgang von Goethe stood here. The falls moved him to write a poem, Song of the Spirits over the Waters."
+  },
+  {
+   "id": "P14",
+   "sec": "STAUBBACH",
+   "start": 148.615,
+   "dur": 3.456,
+   "text": "It begins, soul of man, how like you are to water."
+  },
+  {
+   "id": "P15",
+   "sec": "STAUBBACH",
+   "start": 152.771,
+   "dur": 10.795,
+   "text": "Today a path climbs to a gallery cut into the rock behind the falls, so visitors can stand inside the curtain. And on summer nights, the water is lit up."
+  },
+  {
+   "id": "P16",
+   "sec": "STAUBBACH",
+   "start": 164.265,
+   "dur": 5.547,
+   "text": "But Staubbach is not the tallest waterfall in this valley. Not even close."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 170.512,
+   "dur": 6.0
+  },
+  {
+   "id": "P17",
+   "sec": "HIGHER",
+   "start": 176.512,
+   "dur": 16.107,
+   "text": "Further up, near the hamlet of Stechelberg, the M\u00fcrrenbach comes down the wall in a chain of drops. Together they measure about four hundred and seventeen metres. The region calls it the highest waterfall in Switzerland."
+  },
+  {
+   "id": "P18",
+   "sec": "HIGHER",
+   "start": 193.319,
+   "dur": 10.944,
+   "text": "At the far end of the valley, the Schmadribach falls about two hundred and seventy metres in stages, fed by the Breithorn and Schmadri glaciers."
+  },
+  {
+   "id": "P19",
+   "sec": "HIGHER",
+   "start": 204.963,
+   "dur": 9.216,
+   "text": "In early summer, when the snow melts, threads of water appear on every cliff. Some last for weeks. Some for a single afternoon."
+  },
+  {
+   "id": "P20",
+   "sec": "HIGHER",
+   "start": 214.879,
+   "dur": 6.592,
+   "text": "Yet the most powerful water in Lauterbrunnen is the water you cannot see from the road."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 222.171,
+   "dur": 6.0
+  },
+  {
+   "id": "P21",
+   "sec": "INSIDE",
+   "start": 228.171,
+   "dur": 6.677,
+   "text": "Three kilometres from the village, a stream disappears into the mountain. This is the Tr\u00fcmmelbach."
+  },
+  {
+   "id": "P22",
+   "sec": "INSIDE",
+   "start": 235.548,
+   "dur": 11.243,
+   "text": "Inside the rock, ten waterfalls spiral down through a corkscrew gorge the water has drilled for itself, falling about a hundred and forty metres in the dark."
+  },
+  {
+   "id": "P23",
+   "sec": "INSIDE",
+   "start": 247.491,
+   "dur": 12.224,
+   "text": "It is the only outlet for the glaciers of the Eiger, the M\u00f6nch and the Jungfrau. A catchment of about twenty-four square kilometres, half of it under snow and ice."
+  },
+  {
+   "id": "P24",
+   "sec": "INSIDE",
+   "start": 260.415,
+   "dur": 9.472,
+   "text": "In spring and early summer, up to twenty thousand litres pour through every second. Enough to fill a family swimming pool in a couple of seconds."
+  },
+  {
+   "id": "P25",
+   "sec": "INSIDE",
+   "start": 270.587,
+   "dur": 12.757,
+   "text": "Walkways have been bolted into the gorge since eighteen seventy-seven. Today a lift inside the mountain carries visitors up, and the noise of the water is something you feel in your chest."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 284.044,
+   "dur": 6.0
+  },
+  {
+   "id": "P26",
+   "sec": "RAILWAYS",
+   "start": 290.044,
+   "dur": 4.8,
+   "text": "For centuries the valley was quiet farmland. Then came the railways."
+  },
+  {
+   "id": "P27",
+   "sec": "RAILWAYS",
+   "start": 295.544,
+   "dur": 16.213,
+   "text": "In eighteen ninety, the Bernese Oberland Railway reached Lauterbrunnen from Interlaken. A year later, a line climbed the cliff to the terrace of M\u00fcrren. Some called it the railway that nobody wanted."
+  },
+  {
+   "id": "P28",
+   "sec": "RAILWAYS",
+   "start": 312.457,
+   "dur": 12.395,
+   "text": "In eighteen ninety-three, a rack railway climbed the opposite wall to Wengen. Neither village has a road for cars, and to this day, you arrive by train or cable car."
+  },
+  {
+   "id": "P29",
+   "sec": "RAILWAYS",
+   "start": 325.552,
+   "dur": 12.544,
+   "text": "Around nineteen ten, an English travel agent named Henry Lunn persuaded the railways to run in winter for skiers. M\u00fcrren became one of the cradles of downhill skiing."
+  },
+  {
+   "id": "P30",
+   "sec": "RAILWAYS",
+   "start": 338.796,
+   "dur": 10.389,
+   "text": "And every January, close to two thousand amateurs still race down from the mountains in the Inferno, one of the longest downhill races in the world."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 349.885,
+   "dur": 6.0
+  },
+  {
+   "id": "P31",
+   "sec": "JUMP",
+   "start": 355.885,
+   "dur": 3.883,
+   "text": "But some visitors do not take the train down. They jump."
+  },
+  {
+   "id": "P32",
+   "sec": "JUMP",
+   "start": 360.468,
+   "dur": 12.117,
+   "text": "BASE jumpers first came to these cliffs in nineteen eighty-nine. Today there are thirteen legal exit points, and around twenty thousand jumps are recorded here every year."
+  },
+  {
+   "id": "P33",
+   "sec": "JUMP",
+   "start": 373.285,
+   "dur": 11.712,
+   "text": "It has a price. The first fatal accident happened in nineteen ninety-four, and by the summer of twenty twenty-four, sixty-eight jumpers had lost their lives in this valley."
+  },
+  {
+   "id": "P34",
+   "sec": "JUMP",
+   "start": 385.697,
+   "dur": 6.315,
+   "text": "For everyone else, the thrill here is simpler. Stand at the foot of these walls, and just look up."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 392.712,
+   "dur": 6.0
+  },
+  {
+   "id": "P35",
+   "sec": "TOLKIEN",
+   "start": 398.712,
+   "dur": 9.024,
+   "text": "In the summer of nineteen eleven, a nineteen-year-old student set out on foot from Interlaken with his brother and a group of friends."
+  },
+  {
+   "id": "P36",
+   "sec": "TOLKIEN",
+   "start": 408.436,
+   "dur": 5.269,
+   "text": "They walked into this valley, slept in mountain huts, and crossed the glaciers beyond."
+  },
+  {
+   "id": "P37",
+   "sec": "TOLKIEN",
+   "start": 414.405,
+   "dur": 3.499,
+   "text": "His name was John Ronald Reuel Tolkien."
+  },
+  {
+   "id": "P38",
+   "sec": "TOLKIEN",
+   "start": 418.604,
+   "dur": 10.731,
+   "text": "More than fifty years later, he wrote to his son that the hobbit's journey from Rivendell over the Misty Mountains was based on his adventures in nineteen eleven."
+  },
+  {
+   "id": "P39",
+   "sec": "TOLKIEN",
+   "start": 430.035,
+   "dur": 7.68,
+   "text": "Many readers believe the hidden valley of the elves, with its waterfalls pouring from the cliffs, began right here."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 438.415,
+   "dur": 6.0
+  },
+  {
+   "id": "P40",
+   "sec": "FINAL",
+   "start": 444.415,
+   "dur": 1.963,
+   "text": "And the water does not stop here."
+  },
+  {
+   "id": "P41",
+   "sec": "FINAL",
+   "start": 447.077,
+   "dur": 8.32,
+   "text": "Every drop that falls from these walls runs into the White L\u00fctschine river, out of the valley, and into Lake Brienz."
+  },
+  {
+   "id": "P42",
+   "sec": "FINAL",
+   "start": 456.097,
+   "dur": 6.507,
+   "text": "From the lake it flows into the Aare, through Bern, into the Rhine, and on to the North Sea."
+  },
+  {
+   "id": "P43",
+   "sec": "FINAL",
+   "start": 463.304,
+   "dur": 9.707,
+   "text": "Ice that formed on the Jungfrau centuries ago is still making that journey today. Lauterbrunnen is only where it learns to fly."
+  },
+  {
+   "id": "P44",
+   "sec": "FINAL",
+   "start": 473.711,
+   "dur": 9.323,
+   "text": "Next, we follow the water to the shore of Lake Brienz, and a tiny village that the whole world suddenly decided to visit. Iseltwald."
+  }
+ ],
+ "total": 485.23
+}

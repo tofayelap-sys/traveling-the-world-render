@@ -1,0 +1,56 @@
+# VIDEO 02 — LAUTERBRUNNEN: THE VALLEY OF 72 WATERFALLS
+# Format: one narration beat per line, "P<nn>|<section>|<text>". "BREATH|<seconds>" = music-only moment.
+# Narrator: mature male, warm, unhurried. Target: ~8:30 total.
+
+P01|HOOK 0:00|There is a waterfall in Switzerland that falls almost three hundred metres, and never quite lands.
+P02|HOOK 0:00|Halfway down, the wind takes it apart. By the time it reaches the meadow, it is not a river any more. It is mist.
+P03|HOOK 0:00|It belongs to a valley the region calls the valley of seventy-two waterfalls. A valley where the loudest falls are hidden inside the mountain, where people jump from the cliffs on purpose, and where a nineteen-year-old walker once found the landscape of a world that did not exist yet.
+P04|HOOK 0:00|This is Lauterbrunnen.
+BREATH|6
+P05|VALLEY 0:55|Lauterbrunnen lies in the Bernese Oberland, just south of Interlaken. The church in the village stands at eight hundred and two metres.
+P06|VALLEY 0:55|The valley was cut by ice. A glacier filled it, ground it down, and left behind a perfect letter U.
+P07|VALLEY 0:55|The floor is rarely more than one kilometre wide. The walls rise up to a thousand metres on either side, and one great cliff, the Lauterbrunnen Wall, runs for about eight kilometres.
+P08|VALLEY 0:55|When the glacier melted, the side valleys were left hanging high above the floor. So every stream that reaches the edge has only one way down. It jumps.
+P09|VALLEY 0:55|The place is first written down in the year twelve forty, in Latin, as the clear spring. Around two thousand three hundred people live here today.
+P10|VALLEY 0:55|And the most famous of all its waterfalls starts just a few hundred metres from the church.
+BREATH|6
+P11|STAUBBACH 2:00|The Staubbach Falls drop two hundred and ninety-seven metres from the lip of a hanging valley. It is the highest free-falling waterfall in Switzerland.
+P12|STAUBBACH 2:00|Its name means dust stream. On a dry summer day, the water breaks into spray so fine that it drifts sideways across the rock like smoke.
+P13|STAUBBACH 2:00|In seventeen seventy-nine, Johann Wolfgang von Goethe stood here. The falls moved him to write a poem, Song of the Spirits over the Waters.
+P14|STAUBBACH 2:00|It begins, soul of man, how like you are to water.
+P15|STAUBBACH 2:00|Today a path climbs to a gallery cut into the rock behind the falls, so visitors can stand inside the curtain. And on summer nights, the water is lit up.
+P16|STAUBBACH 2:00|But Staubbach is not the tallest waterfall in this valley. Not even close.
+BREATH|6
+P17|HIGHER 3:00|Further up, near the hamlet of Stechelberg, the Mürrenbach comes down the wall in a chain of drops. Together they measure about four hundred and seventeen metres. The region calls it the highest waterfall in Switzerland.
+P18|HIGHER 3:00|At the far end of the valley, the Schmadribach falls about two hundred and seventy metres in stages, fed by the Breithorn and Schmadri glaciers.
+P19|HIGHER 3:00|In early summer, when the snow melts, threads of water appear on every cliff. Some last for weeks. Some for a single afternoon.
+P20|HIGHER 3:00|Yet the most powerful water in Lauterbrunnen is the water you cannot see from the road.
+BREATH|6
+P21|INSIDE 3:50|Three kilometres from the village, a stream disappears into the mountain. This is the Trümmelbach.
+P22|INSIDE 3:50|Inside the rock, ten waterfalls spiral down through a corkscrew gorge the water has drilled for itself, falling about a hundred and forty metres in the dark.
+P23|INSIDE 3:50|It is the only outlet for the glaciers of the Eiger, the Mönch and the Jungfrau. A catchment of about twenty-four square kilometres, half of it under snow and ice.
+P24|INSIDE 3:50|In spring and early summer, up to twenty thousand litres pour through every second. Enough to fill a family swimming pool in a couple of seconds.
+P25|INSIDE 3:50|Walkways have been bolted into the gorge since eighteen seventy-seven. Today a lift inside the mountain carries visitors up, and the noise of the water is something you feel in your chest.
+BREATH|6
+P26|RAILWAYS 4:55|For centuries the valley was quiet farmland. Then came the railways.
+P27|RAILWAYS 4:55|In eighteen ninety, the Bernese Oberland Railway reached Lauterbrunnen from Interlaken. A year later, a line climbed the cliff to the terrace of Mürren. Some called it the railway that nobody wanted.
+P28|RAILWAYS 4:55|In eighteen ninety-three, a rack railway climbed the opposite wall to Wengen. Neither village has a road for cars, and to this day, you arrive by train or cable car.
+P29|RAILWAYS 4:55|Around nineteen ten, an English travel agent named Henry Lunn persuaded the railways to run in winter for skiers. Mürren became one of the cradles of downhill skiing.
+P30|RAILWAYS 4:55|And every January, close to two thousand amateurs still race down from the mountains in the Inferno, one of the longest downhill races in the world.
+BREATH|6
+P31|JUMP 6:00|But some visitors do not take the train down. They jump.
+P32|JUMP 6:00|BASE jumpers first came to these cliffs in nineteen eighty-nine. Today there are thirteen legal exit points, and around twenty thousand jumps are recorded here every year.
+P33|JUMP 6:00|It has a price. The first fatal accident happened in nineteen ninety-four, and by the summer of twenty twenty-four, sixty-eight jumpers had lost their lives in this valley.
+P34|JUMP 6:00|For everyone else, the thrill here is simpler. Stand at the foot of these walls, and just look up.
+BREATH|6
+P35|TOLKIEN 6:55|In the summer of nineteen eleven, a nineteen-year-old student set out on foot from Interlaken with his brother and a group of friends.
+P36|TOLKIEN 6:55|They walked into this valley, slept in mountain huts, and crossed the glaciers beyond.
+P37|TOLKIEN 6:55|His name was John Ronald Reuel Tolkien.
+P38|TOLKIEN 6:55|More than fifty years later, he wrote to his son that the hobbit's journey from Rivendell over the Misty Mountains was based on his adventures in nineteen eleven.
+P39|TOLKIEN 6:55|Many readers believe the hidden valley of the elves, with its waterfalls pouring from the cliffs, began right here.
+BREATH|6
+P40|FINAL 7:50|And the water does not stop here.
+P41|FINAL 7:50|Every drop that falls from these walls runs into the White Lütschine river, out of the valley, and into Lake Brienz.
+P42|FINAL 7:50|From the lake it flows into the Aare, through Bern, into the Rhine, and on to the North Sea.
+P43|FINAL 7:50|Ice that formed on the Jungfrau centuries ago is still making that journey today. Lauterbrunnen is only where it learns to fly.
+P44|FINAL 7:50|Next, we follow the water to the shore of Lake Brienz, and a tiny village that the whole world suddenly decided to visit. Iseltwald.
