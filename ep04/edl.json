@@ -1,0 +1,1144 @@
+{
+"name": "Interlaken_Switzerland_4K_Documentary_EP04",
+"shots": [
+{
+"id": "28760219",
+"url": "https://videos.pexels.com/video-files/28760219/12470109_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.146,
+"move": "none",
+"beat": "P01",
+"fps": 30,
+"note": "Illustrative granite boulders, not the Unspunnen stone",
+"fade_in": 0.8,
+"t0": 0
+},
+{
+"id": "28760219",
+"url": "https://videos.pexels.com/video-files/28760219/12470109_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 4.113,
+"move": "none",
+"beat": "P02",
+"fps": 30,
+"note": "Illustrative granite boulders, not the Unspunnen stone",
+"t0": 4.146
+},
+{
+"id": "29418903",
+"url": "https://videos.pexels.com/video-files/29418903/12667485_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.142,
+"move": "none",
+"beat": "P02",
+"fps": 30,
+"note": "Similar castle ruin, not Unspunnen",
+"t0": 8.259
+},
+{
+"id": "4555648",
+"url": "https://videos.pexels.com/video-files/4555648/4555648-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.619,
+"move": "none",
+"beat": "P03",
+"fps": 24,
+"t0": 13.401
+},
+{
+"id": "4061054",
+"url": "https://videos.pexels.com/video-files/4061054/4061054-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.619,
+"move": "none",
+"beat": "P03",
+"fps": 30,
+"t0": 19.02
+},
+{
+"id": "40350991",
+"url": "https://videos.pexels.com/video-files/40350991/17240426_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.344,
+"move": "none",
+"beat": "P04",
+"fps": 30,
+"note": "Illustrative: a similar old monastery, not Interlaken",
+"t0": 24.639
+},
+{
+"id": "15399066",
+"url": "https://videos.pexels.com/video-files/15399066/15399066-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.344,
+"move": "none",
+"beat": "P04",
+"fps": 25,
+"t0": 28.983
+},
+{
+"id": "2313698",
+"url": "https://videos.pexels.com/video-files/2313698/2313698-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.344,
+"move": "none",
+"beat": "P04",
+"fps": 25,
+"note": "Similar paraglider, not filmed over Interlaken",
+"t0": 33.327
+},
+{
+"id": "4061054",
+"url": "https://videos.pexels.com/video-files/4061054/4061054-uhd_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 4.267,
+"move": "none",
+"beat": "P05",
+"fps": 30,
+"text": [
+{
+"t": "INTERLAKEN",
+"sub": "Between Lake Thun and Lake Brienz",
+"at": 0.5
+}
+],
+"t0": 37.671
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 2,
+"dur": 4.267,
+"move": "none",
+"beat": "P05",
+"fps": 24,
+"t0": 41.938
+},
+{
+"id": "29063184",
+"url": "https://videos.pexels.com/video-files/29063184/12562503_3840_2160_29fps.mp4",
+"start": 0,
+"dur": 5.384,
+"move": "none",
+"beat": "P06",
+"fps": 29,
+"t0": 46.205
+},
+{
+"id": "4147886",
+"url": "https://videos.pexels.com/video-files/4147886/4147886-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.384,
+"move": "none",
+"beat": "P06",
+"fps": 24,
+"t0": 51.589
+},
+{
+"id": "15399066",
+"url": "https://videos.pexels.com/video-files/15399066/15399066-uhd_3840_2160_25fps.mp4",
+"start": 10,
+"dur": 4.715,
+"move": "none",
+"beat": "P07",
+"fps": 25,
+"t0": 56.973
+},
+{
+"id": "4555648",
+"url": "https://videos.pexels.com/video-files/4555648/4555648-uhd_3840_2160_24fps.mp4",
+"start": 6,
+"dur": 3.772,
+"move": "none",
+"beat": "P07",
+"fps": 24,
+"t0": 61.688
+},
+{
+"id": "4061054",
+"url": "https://videos.pexels.com/video-files/4061054/4061054-uhd_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 5.075,
+"move": "none",
+"beat": "P08",
+"fps": 30,
+"text": [
+{
+"t": "INTER LACUS",
+"sub": "\"Between the lakes\"",
+"at": 0.5
+}
+],
+"t0": 65.46
+},
+{
+"id": "15099480",
+"url": "https://videos.pexels.com/video-files/15099480/15099480-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.075,
+"move": "none",
+"beat": "P08",
+"fps": 25,
+"t0": 70.535
+},
+{
+"id": "8065155",
+"url": "https://videos.pexels.com/video-files/8065155/8065155-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.981,
+"move": "none",
+"beat": "P09",
+"fps": 30,
+"t0": 75.61
+},
+{
+"id": "37275835",
+"url": "https://videos.pexels.com/video-files/37275835/15791389_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.985,
+"move": "none",
+"beat": "P09",
+"fps": 30,
+"note": "Similar glacial river, not the Aare",
+"t0": 80.591
+},
+{
+"id": "4061054",
+"url": "https://videos.pexels.com/video-files/4061054/4061054-uhd_3840_2160_30fps.mp4",
+"start": 40,
+"dur": 4.981,
+"move": "none",
+"beat": "P09",
+"fps": 30,
+"t0": 84.576
+},
+{
+"id": "36041424",
+"url": "https://videos.pexels.com/video-files/36041424/15285107_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.505,
+"move": "none",
+"beat": "P10",
+"fps": 24,
+"note": "Similar Bernese Alps view",
+"t0": 89.557
+},
+{
+"id": "34718600",
+"url": "https://videos.pexels.com/video-files/34718600/14716811_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.505,
+"move": "none",
+"beat": "P10",
+"fps": 24,
+"note": "Similar Bernese Alps view",
+"t0": 95.062
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.505,
+"move": "none",
+"beat": "P10",
+"fps": 24,
+"note": "Similar Bernese Alps view",
+"t0": 100.567
+},
+{
+"id": "36902355",
+"url": "https://videos.pexels.com/video-files/36902355/15631985_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.004,
+"move": "none",
+"beat": "P11",
+"fps": 30,
+"note": "Illustrative: a similar old monastery, not Interlaken",
+"t0": 106.072
+},
+{
+"id": "40350991",
+"url": "https://videos.pexels.com/video-files/40350991/17240426_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 5.251,
+"move": "none",
+"beat": "P12",
+"fps": 30,
+"text": [
+{
+"t": "1133",
+"sub": "An Augustinian monastery",
+"at": 0.5
+}
+],
+"note": "Illustrative: a similar old monastery, not Interlaken",
+"t0": 109.076
+},
+{
+"id": "36902348",
+"url": "https://videos.pexels.com/video-files/36902348/15631968_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.2,
+"move": "none",
+"beat": "P12",
+"fps": 30,
+"note": "Illustrative: a similar old monastery, not Interlaken",
+"t0": 114.327
+},
+{
+"id": "5021870",
+"url": "https://videos.pexels.com/video-files/5021870/5021870-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.2,
+"move": "none",
+"beat": "P12",
+"fps": 24,
+"t0": 118.527
+},
+{
+"id": "4147886",
+"url": "https://videos.pexels.com/video-files/4147886/4147886-uhd_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 4.2,
+"move": "none",
+"beat": "P12",
+"fps": 24,
+"t0": 122.727
+},
+{
+"id": "38735658",
+"url": "https://videos.pexels.com/video-files/38735658/16456742_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.115,
+"move": "none",
+"beat": "P13",
+"fps": 30,
+"text": [
+{
+"t": "1528",
+"sub": "The Reformation",
+"at": 0.5
+}
+],
+"note": "Illustrative: a similar old monastery, not Interlaken",
+"t0": 126.927
+},
+{
+"id": "35448592",
+"url": "https://videos.pexels.com/video-files/35448592/15018296_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.115,
+"move": "none",
+"beat": "P13",
+"fps": 30,
+"note": "Illustrative: a similar old monastery, not Interlaken",
+"t0": 131.042
+},
+{
+"id": "8065155",
+"url": "https://videos.pexels.com/video-files/8065155/8065155-uhd_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 5.089,
+"move": "none",
+"beat": "P14",
+"fps": 30,
+"text": [
+{
+"t": "AARMUEHLE",
+"sub": "Official name until 1891",
+"at": 0.5
+}
+],
+"t0": 135.157
+},
+{
+"id": "4061054",
+"url": "https://videos.pexels.com/video-files/4061054/4061054-uhd_3840_2160_30fps.mp4",
+"start": 30,
+"dur": 4.072,
+"move": "none",
+"beat": "P14",
+"fps": 30,
+"t0": 140.246
+},
+{
+"id": "8065155",
+"url": "https://videos.pexels.com/video-files/8065155/8065155-uhd_3840_2160_30fps.mp4",
+"start": 16,
+"dur": 4.072,
+"move": "none",
+"beat": "P14",
+"fps": 30,
+"t0": 144.318
+},
+{
+"id": "15399066",
+"url": "https://videos.pexels.com/video-files/15399066/15399066-uhd_3840_2160_25fps.mp4",
+"start": 30,
+"dur": 5.089,
+"move": "none",
+"beat": "P14",
+"fps": 25,
+"t0": 148.39
+},
+{
+"id": "32673038",
+"url": "https://videos.pexels.com/video-files/32673038/13929757_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.474,
+"move": "none",
+"beat": "P15",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 153.479
+},
+{
+"id": "15399066",
+"url": "https://videos.pexels.com/video-files/15399066/15399066-uhd_3840_2160_25fps.mp4",
+"start": 36,
+"dur": 5.474,
+"move": "none",
+"beat": "P15",
+"fps": 25,
+"t0": 158.953
+},
+{
+"id": "13671278",
+"url": "https://videos.pexels.com/video-files/13671278/13671278-uhd_4096_2160_30fps.mp4",
+"start": 0,
+"dur": 5.116,
+"move": "none",
+"beat": "P16",
+"fps": 30,
+"note": "Illustrative Swiss flag",
+"t0": 164.427
+},
+{
+"id": "29418903",
+"url": "https://videos.pexels.com/video-files/29418903/12667485_3840_2160_30fps.mp4",
+"start": 5.0,
+"dur": 4.663,
+"move": "none",
+"beat": "P17",
+"fps": 30,
+"text": [
+{
+"t": "1805",
+"sub": "The first Unspunnen festival",
+"at": 0.5
+}
+],
+"note": "Similar castle ruin, not Unspunnen",
+"t0": 169.543
+},
+{
+"id": "37564445",
+"url": "https://videos.pexels.com/video-files/37564445/15917605_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.731,
+"move": "none",
+"beat": "P17",
+"fps": 30,
+"note": "Similar castle ruin, not Unspunnen",
+"t0": 174.206
+},
+{
+"id": "13671278",
+"url": "https://videos.pexels.com/video-files/13671278/13671278-uhd_4096_2160_30fps.mp4",
+"start": 8,
+"dur": 3.731,
+"move": "none",
+"beat": "P17",
+"fps": 30,
+"note": "Illustrative Swiss flag",
+"t0": 177.937
+},
+{
+"id": "28435444",
+"url": "https://videos.pexels.com/video-files/28435444/12381538_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.663,
+"move": "none",
+"beat": "P17",
+"fps": 60,
+"note": "Similar Swiss lake",
+"t0": 181.668
+},
+{
+"id": "15399066",
+"url": "https://videos.pexels.com/video-files/15399066/15399066-uhd_3840_2160_25fps.mp4",
+"start": 41.25,
+"dur": 3.731,
+"move": "none",
+"beat": "P17",
+"fps": 25,
+"t0": 186.331
+},
+{
+"id": "28760219",
+"url": "https://videos.pexels.com/video-files/28760219/12470109_3840_2160_30fps.mp4",
+"start": 14,
+"dur": 5.652,
+"move": "none",
+"beat": "P18",
+"fps": 30,
+"text": [
+{
+"t": "76 kg",
+"sub": "The Unspunnen stone of 1808",
+"at": 0.5
+}
+],
+"note": "Illustrative granite boulders, not the Unspunnen stone",
+"t0": 190.062
+},
+{
+"id": "35448592",
+"url": "https://videos.pexels.com/video-files/35448592/15018296_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 5.652,
+"move": "none",
+"beat": "P18",
+"fps": 30,
+"note": "Similar castle ruin, not Unspunnen",
+"t0": 195.714
+},
+{
+"id": "29063184",
+"url": "https://videos.pexels.com/video-files/29063184/12562503_3840_2160_29fps.mp4",
+"start": 14,
+"dur": 5.139,
+"move": "none",
+"beat": "P19",
+"fps": 29,
+"t0": 201.366
+},
+{
+"id": "16035949",
+"url": "https://videos.pexels.com/video-files/16035949/16035949-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.139,
+"move": "none",
+"beat": "P19",
+"fps": 60,
+"note": "Similar Swiss lake",
+"t0": 206.505
+},
+{
+"id": "28436032",
+"url": "https://videos.pexels.com/video-files/28436032/12381850_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 7.03,
+"move": "none",
+"beat": "P20",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 211.644
+},
+{
+"id": "34718600",
+"url": "https://videos.pexels.com/video-files/34718600/14716811_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 7.03,
+"move": "none",
+"beat": "P20",
+"fps": 24,
+"note": "Similar Bernese Alps view",
+"t0": 218.674
+},
+{
+"id": "18010266",
+"url": "https://videos.pexels.com/video-files/18010266/18010266-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.086,
+"move": "none",
+"beat": "P21",
+"fps": 60,
+"text": [
+{
+"t": "1835",
+"sub": "Steamships on Lake Thun",
+"at": 0.5
+}
+],
+"note": "Similar historic steamboat, not on Lake Thun",
+"t0": 225.704
+},
+{
+"id": "7929218",
+"url": "https://videos.pexels.com/video-files/7929218/7929218-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.086,
+"move": "none",
+"beat": "P21",
+"fps": 30,
+"t0": 230.79
+},
+{
+"id": "33376227",
+"url": "https://videos.pexels.com/video-files/33376227/14210231_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.672,
+"move": "none",
+"beat": "P22",
+"fps": 24,
+"text": [
+{
+"t": "1890",
+"sub": "Railway into the valleys",
+"at": 0.5
+}
+],
+"note": "Similar Swiss mountain railway",
+"t0": 235.876
+},
+{
+"id": "5021870",
+"url": "https://videos.pexels.com/video-files/5021870/5021870-uhd_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 5.672,
+"move": "none",
+"beat": "P22",
+"fps": 24,
+"t0": 241.548
+},
+{
+"id": "8065155",
+"url": "https://videos.pexels.com/video-files/8065155/8065155-uhd_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 4.93,
+"move": "none",
+"beat": "P23",
+"fps": 30,
+"t0": 247.22
+},
+{
+"id": "4061054",
+"url": "https://videos.pexels.com/video-files/4061054/4061054-uhd_3840_2160_30fps.mp4",
+"start": 48,
+"dur": 3.944,
+"move": "none",
+"beat": "P23",
+"fps": 30,
+"t0": 252.15
+},
+{
+"id": "15099480",
+"url": "https://videos.pexels.com/video-files/15099480/15099480-uhd_3840_2160_25fps.mp4",
+"start": 8,
+"dur": 3.944,
+"move": "none",
+"beat": "P23",
+"fps": 25,
+"t0": 256.094
+},
+{
+"id": "15399066",
+"url": "https://videos.pexels.com/video-files/15399066/15399066-uhd_3840_2160_25fps.mp4",
+"start": 20,
+"dur": 5.143,
+"move": "none",
+"beat": "P24",
+"fps": 25,
+"t0": 260.038
+},
+{
+"id": "4555648",
+"url": "https://videos.pexels.com/video-files/4555648/4555648-uhd_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 4.114,
+"move": "none",
+"beat": "P24",
+"fps": 24,
+"t0": 265.181
+},
+{
+"id": "34718599",
+"url": "https://videos.pexels.com/video-files/34718599/14716817_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.114,
+"move": "none",
+"beat": "P24",
+"fps": 24,
+"note": "Similar Bernese Alps view",
+"t0": 269.295
+},
+{
+"id": "28435441",
+"url": "https://videos.pexels.com/video-files/28435441/12381744_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.706,
+"move": "none",
+"beat": "P25",
+"fps": 60,
+"note": "Similar Swiss lake",
+"t0": 273.409
+},
+{
+"id": "39407425",
+"url": "https://videos.pexels.com/video-files/39407425/16780562_3840_2160_50fps.mp4",
+"start": 0,
+"dur": 4.72,
+"move": "none",
+"beat": "P26",
+"fps": 50,
+"text": [
+{
+"t": "1864",
+"sub": "The Hoehematte protected",
+"at": 0.5
+}
+],
+"note": "Similar meadow, not the Hoehematte",
+"t0": 281.115
+},
+{
+"id": "15399066",
+"url": "https://videos.pexels.com/video-files/15399066/15399066-uhd_3840_2160_25fps.mp4",
+"start": 4.25,
+"dur": 5.9,
+"move": "none",
+"beat": "P26",
+"fps": 25,
+"t0": 285.835
+},
+{
+"id": "32665724",
+"url": "https://videos.pexels.com/video-files/32665724/13927676_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.174,
+"move": "none",
+"beat": "P27",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 291.735
+},
+{
+"id": "28435441",
+"url": "https://videos.pexels.com/video-files/28435441/12381744_3840_2160_60fps.mp4",
+"start": 7.5,
+"dur": 4.174,
+"move": "none",
+"beat": "P27",
+"fps": 60,
+"note": "Similar Swiss lake",
+"t0": 295.909
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 5.217,
+"move": "none",
+"beat": "P27",
+"fps": 24,
+"note": "Similar Bernese Alps view",
+"t0": 300.083
+},
+{
+"id": "10255661",
+"url": "https://videos.pexels.com/video-files/10255661/10255661-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.71,
+"move": "none",
+"beat": "P28",
+"fps": 24,
+"note": "Similar paraglider, not filmed over Interlaken",
+"t0": 305.3
+},
+{
+"id": "26239088",
+"url": "https://videos.pexels.com/video-files/26239088/11942029_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 7.812,
+"move": "none",
+"beat": "P29",
+"fps": 60,
+"note": "Similar paraglider, not filmed over Interlaken",
+"t0": 310.01
+},
+{
+"id": "2313700",
+"url": "https://videos.pexels.com/video-files/2313700/2313700-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 6.25,
+"move": "none",
+"beat": "P29",
+"fps": 25,
+"note": "Similar paraglider, not filmed over Interlaken",
+"t0": 317.822
+},
+{
+"id": "2324326",
+"url": "https://videos.pexels.com/video-files/2324326/2324326-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 6.25,
+"move": "none",
+"beat": "P29",
+"fps": 25,
+"note": "Similar paraglider, not filmed over Interlaken",
+"t0": 324.072
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 6.0,
+"dur": 3.303,
+"move": "none",
+"beat": "P30",
+"fps": 24,
+"t0": 330.322
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 9.25,
+"dur": 5.286,
+"move": "none",
+"beat": "P31",
+"fps": 24,
+"text": [
+{
+"t": "1908",
+"sub": "Harder funicular \u00b7 gradient up to 64 %",
+"at": 0.5
+}
+],
+"t0": 333.625
+},
+{
+"id": "33409733",
+"url": "https://videos.pexels.com/video-files/33409733/14221427_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.229,
+"move": "none",
+"beat": "P31",
+"fps": 24,
+"note": "Similar Swiss mountain railway",
+"t0": 338.911
+},
+{
+"id": "28435446",
+"url": "https://videos.pexels.com/video-files/28435446/12381496_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.286,
+"move": "none",
+"beat": "P31",
+"fps": 60,
+"note": "Similar Swiss lake",
+"t0": 343.14
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 14.25,
+"dur": 4.833,
+"move": "none",
+"beat": "P32",
+"fps": 24,
+"text": [
+{
+"t": "HARDER KULM",
+"sub": "about 1,300 m",
+"at": 0.5
+}
+],
+"t0": 348.426
+},
+{
+"id": "32687427",
+"url": "https://videos.pexels.com/video-files/32687427/13935522_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.867,
+"move": "none",
+"beat": "P32",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 353.259
+},
+{
+"id": "29063184",
+"url": "https://videos.pexels.com/video-files/29063184/12562503_3840_2160_29fps.mp4",
+"start": 26,
+"dur": 3.396,
+"move": "none",
+"beat": "P33",
+"fps": 29,
+"t0": 357.126
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 22,
+"dur": 3.396,
+"move": "none",
+"beat": "P33",
+"fps": 24,
+"t0": 360.522
+},
+{
+"id": "4061054",
+"url": "https://videos.pexels.com/video-files/4061054/4061054-uhd_3840_2160_30fps.mp4",
+"start": 25.0,
+"dur": 3.396,
+"move": "none",
+"beat": "P33",
+"fps": 30,
+"t0": 363.918
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 36,
+"dur": 3.396,
+"move": "none",
+"beat": "P33",
+"fps": 24,
+"note": "Similar Bernese Alps view",
+"t0": 367.314
+},
+{
+"id": "4147886",
+"url": "https://videos.pexels.com/video-files/4147886/4147886-uhd_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 6.285,
+"move": "none",
+"beat": "P34",
+"fps": 24,
+"t0": 370.71
+},
+{
+"id": "32649792",
+"url": "https://videos.pexels.com/video-files/32649792/13920927_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 6.285,
+"move": "none",
+"beat": "P34",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 376.995
+},
+{
+"id": "29276900",
+"url": "https://videos.pexels.com/video-files/29276900/12627838_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 2.428,
+"move": "none",
+"beat": "P35",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 383.28
+},
+{
+"id": "28436032",
+"url": "https://videos.pexels.com/video-files/28436032/12381850_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 7.429,
+"move": "none",
+"beat": "P36",
+"fps": 30,
+"text": [
+{
+"t": "1984",
+"sub": "The stone disappears",
+"at": 0.5
+}
+],
+"note": "Similar Swiss lake",
+"t0": 385.708
+},
+{
+"id": "32649792",
+"url": "https://videos.pexels.com/video-files/32649792/13920927_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 5.943,
+"move": "none",
+"beat": "P36",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 393.137
+},
+{
+"id": "13671278",
+"url": "https://videos.pexels.com/video-files/13671278/13671278-uhd_4096_2160_30fps.mp4",
+"start": 11.5,
+"dur": 4.993,
+"move": "none",
+"beat": "P37",
+"fps": 30,
+"note": "Illustrative Swiss flag",
+"t0": 399.08
+},
+{
+"id": "28435441",
+"url": "https://videos.pexels.com/video-files/28435441/12381744_3840_2160_60fps.mp4",
+"start": 20,
+"dur": 3.995,
+"move": "none",
+"beat": "P37",
+"fps": 60,
+"note": "Similar Swiss lake",
+"t0": 404.073
+},
+{
+"id": "32673038",
+"url": "https://videos.pexels.com/video-files/32673038/13929757_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 3.995,
+"move": "none",
+"beat": "P37",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 408.068
+},
+{
+"id": "37564445",
+"url": "https://videos.pexels.com/video-files/37564445/15917605_3840_2160_30fps.mp4",
+"start": 4,
+"dur": 3.995,
+"move": "none",
+"beat": "P37",
+"fps": 30,
+"note": "Similar castle ruin, not Unspunnen",
+"t0": 412.063
+},
+{
+"id": "37275832",
+"url": "https://videos.pexels.com/video-files/37275832/15791407_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 5.462,
+"move": "none",
+"beat": "P38",
+"fps": 30,
+"text": [
+{
+"t": "2000",
+"sub": "Returned, engraved, 2.3 kg lighter",
+"at": 0.5
+}
+],
+"note": "Similar glacial river, not the Aare",
+"t0": 416.058
+},
+{
+"id": "28435444",
+"url": "https://videos.pexels.com/video-files/28435444/12381538_3840_2160_60fps.mp4",
+"start": 20,
+"dur": 4.369,
+"move": "none",
+"beat": "P38",
+"fps": 60,
+"note": "Similar Swiss lake",
+"t0": 421.52
+},
+{
+"id": "32665724",
+"url": "https://videos.pexels.com/video-files/32665724/13927676_3840_2160_30fps.mp4",
+"start": 4.0,
+"dur": 6.327,
+"move": "none",
+"beat": "P39",
+"fps": 30,
+"text": [
+{
+"t": "2005",
+"sub": "Stolen again. Never seen since.",
+"at": 0.5
+}
+],
+"note": "Similar Swiss lake",
+"t0": 425.889
+},
+{
+"id": "32649792",
+"url": "https://videos.pexels.com/video-files/32649792/13920927_3840_2160_30fps.mp4",
+"start": 40,
+"dur": 5.061,
+"move": "none",
+"beat": "P39",
+"fps": 30,
+"note": "Similar Swiss lake",
+"t0": 432.216
+},
+{
+"id": "13671278",
+"url": "https://videos.pexels.com/video-files/13671278/13671278-uhd_4096_2160_30fps.mp4",
+"start": 16.25,
+"dur": 4.436,
+"move": "none",
+"beat": "P40",
+"fps": 30,
+"text": [
+{
+"t": "83.5 kg",
+"sub": "The replacement stone \u00b7 next festival 2029",
+"at": 0.5
+}
+],
+"note": "Illustrative Swiss flag",
+"t0": 437.277
+},
+{
+"id": "15099480",
+"url": "https://videos.pexels.com/video-files/15099480/15099480-uhd_3840_2160_25fps.mp4",
+"start": 12,
+"dur": 4.436,
+"move": "none",
+"beat": "P40",
+"fps": 25,
+"t0": 441.713
+},
+{
+"id": "29063184",
+"url": "https://videos.pexels.com/video-files/29063184/12562503_3840_2160_29fps.mp4",
+"start": 30,
+"dur": 5.545,
+"move": "none",
+"beat": "P40",
+"fps": 29,
+"t0": 446.149
+},
+{
+"id": "34731481",
+"url": "https://videos.pexels.com/video-files/34731481/14722970_3840_2160_24fps.mp4",
+"start": 44,
+"dur": 3.495,
+"move": "none",
+"beat": "P41",
+"fps": 24,
+"note": "Similar Bernese Alps view",
+"t0": 451.694
+},
+{
+"id": "29063184",
+"url": "https://videos.pexels.com/video-files/29063184/12562503_3840_2160_29fps.mp4",
+"start": 6.5,
+"dur": 7.605,
+"move": "none",
+"beat": "P42",
+"fps": 29,
+"text": [
+{
+"t": "NEXT: COUNTRYSIDE LIFE",
+"sub": "Traveling the World \u00b7 Switzerland",
+"at": 0.5
+}
+],
+"fade_out": 2,
+"t0": 455.189
+},
+{
+"id": "32687427",
+"url": "https://videos.pexels.com/video-files/32687427/13935522_3840_2160_30fps.mp4",
+"start": 3.75,
+"dur": 7.605,
+"move": "none",
+"beat": "P42",
+"fps": 30,
+"note": "Similar Swiss lake",
+"fade_out": 2,
+"t0": 462.794
+}
+],
+"total": 470.4
+}

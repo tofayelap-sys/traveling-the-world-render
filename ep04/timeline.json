@@ -1,0 +1,347 @@
+{
+ "beats": [
+  {
+   "id": "P01",
+   "sec": "HOOK",
+   "start": 1.2,
+   "dur": 2.496,
+   "text": "Somewhere in Europe, a stone is missing."
+  },
+  {
+   "id": "P02",
+   "sec": "HOOK",
+   "start": 4.396,
+   "dur": 8.555,
+   "text": "It weighs about seventy-six kilos. It has been stolen not once, but twice. And the second time, it vanished for good."
+  },
+  {
+   "id": "P03",
+   "sec": "HOOK",
+   "start": 13.651,
+   "dur": 10.539,
+   "text": "Its home was a small town in the Swiss Alps that millions of travellers pass through every year. Most of them have no idea the stone ever existed."
+  },
+  {
+   "id": "P04",
+   "sec": "HOOK",
+   "start": 24.889,
+   "dur": 12.331,
+   "text": "To understand why anyone would steal it, we have to follow the story of the town itself. A town built by monks, saved by a meadow, and made famous by a festival."
+  },
+  {
+   "id": "P05",
+   "sec": "HOOK",
+   "start": 37.92,
+   "dur": 1.835,
+   "text": "This is Interlaken."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 40.455,
+   "dur": 6.0
+  },
+  {
+   "id": "P06",
+   "sec": "LAKES",
+   "start": 46.455,
+   "dur": 10.069,
+   "text": "Look at a map of the Bernese Oberland and you will see two long lakes, almost touching. Lake Thun to the west. Lake Brienz to the east."
+  },
+  {
+   "id": "P07",
+   "sec": "LAKES",
+   "start": 57.224,
+   "dur": 7.787,
+   "text": "Between them lies a flat strip of land, built up over thousands of years by rivers pouring down from the mountains."
+  },
+  {
+   "id": "P08",
+   "sec": "LAKES",
+   "start": 65.711,
+   "dur": 9.451,
+   "text": "In Latin, the language of the medieval monks, a place like this was inter lacus. Between the lakes. That is where the name comes from."
+  },
+  {
+   "id": "P09",
+   "sec": "LAKES",
+   "start": 75.861,
+   "dur": 13.248,
+   "text": "Through the middle runs the Aare, carrying glacier water from one lake to the other. Its colour gives away where it comes from. Milky turquoise, full of rock flour ground from the peaks above."
+  },
+  {
+   "id": "P10",
+   "sec": "LAKES",
+   "start": 89.809,
+   "dur": 9.813,
+   "text": "And above it all, framed perfectly between two wooded hills, stands the white wall of the Jungfrau, more than four thousand metres high."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 100.323,
+   "dur": 6.0
+  },
+  {
+   "id": "P11",
+   "sec": "MONKS",
+   "start": 106.323,
+   "dur": 2.304,
+   "text": "Long before the tourists, there were monks."
+  },
+  {
+   "id": "P12",
+   "sec": "MONKS",
+   "start": 109.327,
+   "dur": 17.152,
+   "text": "An Augustinian monastery appears in the records here in eleven thirty-three. Over the centuries it became one of the richest landowners in the region, holding farms, forests, and whole villages, including Grindelwald and Iseltwald."
+  },
+  {
+   "id": "P13",
+   "sec": "MONKS",
+   "start": 127.179,
+   "dur": 7.531,
+   "text": "Then came the Reformation. In fifteen twenty-eight, the city of Bern closed the monastery and took its lands."
+  },
+  {
+   "id": "P14",
+   "sec": "MONKS",
+   "start": 135.409,
+   "dur": 17.621,
+   "text": "And here is something few visitors know. For most of its history, the town was not even called Interlaken. Its official name was Aarm\u00fchle, the mill on the Aare. The name Interlaken only became official in eighteen ninety-one."
+  },
+  {
+   "id": "P15",
+   "sec": "MONKS",
+   "start": 153.731,
+   "dur": 5.248,
+   "text": "So how did a quiet mill village become one of the most famous names in the Alps?"
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 159.679,
+   "dur": 5.0
+  },
+  {
+   "id": "P16",
+   "sec": "FESTIVAL",
+   "start": 164.679,
+   "dur": 4.416,
+   "text": "The answer surprised me. It was not a mountain. It was a party."
+  },
+  {
+   "id": "P17",
+   "sec": "FESTIVAL",
+   "start": 169.795,
+   "dur": 19.819,
+   "text": "In August eighteen-oh-five, near the ruins of Unspunnen Castle, the people of the Oberland staged an alpine festival. Wrestling. Yodelling. Alphorns. And a contest called stone putting, where strong men hurl a heavy boulder as far as they can."
+  },
+  {
+   "id": "P18",
+   "sec": "FESTIVAL",
+   "start": 190.313,
+   "dur": 10.603,
+   "text": "A second festival followed in eighteen-oh-eight. For it, a granite stone was chosen. Seventy-six kilos. The Unspunnen stone."
+  },
+  {
+   "id": "P19",
+   "sec": "FESTIVAL",
+   "start": 201.616,
+   "dur": 9.579,
+   "text": "Visitors came from across Europe to watch. They went home and told others about the lakes, the glaciers, and the white mountain on the horizon."
+  },
+  {
+   "id": "P20",
+   "sec": "FESTIVAL",
+   "start": 211.895,
+   "dur": 7.36,
+   "text": "That festival is often seen as the moment tourism was born here. Remember that stone. It will come back."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 219.955,
+   "dur": 6.0
+  },
+  {
+   "id": "P21",
+   "sec": "STEAM",
+   "start": 225.955,
+   "dur": 9.472,
+   "text": "Then came the machines. A steamship began sailing on Lake Thun in eighteen thirty-five. Lake Brienz followed in eighteen thirty-nine."
+  },
+  {
+   "id": "P22",
+   "sec": "STEAM",
+   "start": 236.127,
+   "dur": 10.645,
+   "text": "Railways arrived in eighteen seventy-two, and in eighteen ninety a line climbed into the valleys towards Lauterbrunnen and Grindelwald."
+  },
+  {
+   "id": "P23",
+   "sec": "STEAM",
+   "start": 247.472,
+   "dur": 12.117,
+   "text": "Grand hotels rose along the main avenue, the H\u00f6heweg. A casino, the Kursaal, opened at the end of the century. Interlaken had become a resort."
+  },
+  {
+   "id": "P24",
+   "sec": "STEAM",
+   "start": 260.289,
+   "dur": 12.672,
+   "text": "But builders had their eyes on one thing above all. A huge open meadow right in the centre of town, with a clear view of the Jungfrau. The most valuable land in Interlaken."
+  },
+  {
+   "id": "P25",
+   "sec": "STEAM",
+   "start": 273.661,
+   "dur": 2.005,
+   "text": "And it was never built on."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 276.367,
+   "dur": 5.0
+  },
+  {
+   "id": "P26",
+   "sec": "MEADOW",
+   "start": 281.367,
+   "dur": 9.92,
+   "text": "In eighteen sixty-four, this meadow, the H\u00f6hematte, was placed under protection, so the view from the hotels could never be blocked."
+  },
+  {
+   "id": "P27",
+   "sec": "MEADOW",
+   "start": 291.987,
+   "dur": 12.864,
+   "text": "More than a century and a half later, it is still open grass. Locals walk their dogs here. Children play. And the mountain still stands at the end of it, exactly as the first visitors saw it."
+  },
+  {
+   "id": "P28",
+   "sec": "MEADOW",
+   "start": 305.551,
+   "dur": 4.011,
+   "text": "And if you look up, you will see why the meadow has a second life."
+  },
+  {
+   "id": "P29",
+   "sec": "MEADOW",
+   "start": 310.261,
+   "dur": 13.611,
+   "text": "Bright wings drift down out of the sky. Paragliders launch from the slopes above town, ride the warm air over the lakes, and come in to land right here, on the grass that was saved for a view."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 324.572,
+   "dur": 6.0
+  },
+  {
+   "id": "P30",
+   "sec": "HARDER",
+   "start": 330.572,
+   "dur": 2.603,
+   "text": "For the best view of all, you have to climb."
+  },
+  {
+   "id": "P31",
+   "sec": "HARDER",
+   "start": 333.875,
+   "dur": 14.101,
+   "text": "In nineteen-oh-eight, a funicular railway opened on the Harder, the steep wooded hill on the north side of town. It climbs a gradient of up to sixty-four percent, and reaches the top in about ten minutes."
+  },
+  {
+   "id": "P32",
+   "sec": "HARDER",
+   "start": 348.676,
+   "dur": 8.0,
+   "text": "At the summit, Harder Kulm, around thirteen hundred metres up, the whole story lies below you at once."
+  },
+  {
+   "id": "P33",
+   "sec": "HARDER",
+   "start": 357.376,
+   "dur": 12.885,
+   "text": "Lake Thun on one side. Lake Brienz on the other. The river joining them. The town on its thin strip of land. And on the horizon, the Eiger, the M\u00f6nch and the Jungfrau."
+  },
+  {
+   "id": "P34",
+   "sec": "HARDER",
+   "start": 370.961,
+   "dur": 6.869,
+   "text": "From here, it is easy to see why the monks chose this place, and why the travellers never stopped coming."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 378.531,
+   "dur": 5.0
+  },
+  {
+   "id": "P35",
+   "sec": "STONE",
+   "start": 383.531,
+   "dur": 1.728,
+   "text": "Now, back to the stone."
+  },
+  {
+   "id": "P36",
+   "sec": "STONE",
+   "start": 385.959,
+   "dur": 12.672,
+   "text": "For years, the stone of eighteen-oh-eight was kept in a museum in Unterseen, the old town just across the river. Then, in June nineteen eighty-four, it disappeared."
+  },
+  {
+   "id": "P37",
+   "sec": "STONE",
+   "start": 399.331,
+   "dur": 16.277,
+   "text": "The thieves were not treasure hunters. They were activists from the Jura, a French-speaking region fighting to break away from the canton of Bern. To them, this stone was a symbol of Bernese power. They called it a political hostage."
+  },
+  {
+   "id": "P38",
+   "sec": "STONE",
+   "start": 416.308,
+   "dur": 9.131,
+   "text": "It came back sixteen years later, in two thousand, lighter by more than two kilos and engraved with their emblem and twelve stars."
+  },
+  {
+   "id": "P39",
+   "sec": "STONE",
+   "start": 426.139,
+   "dur": 10.688,
+   "text": "Then, in August two thousand and five, it was stolen again, this time from a hotel in Interlaken. No one ever claimed it. It has not been seen since."
+  },
+  {
+   "id": "P40",
+   "sec": "END",
+   "start": 437.527,
+   "dur": 13.717,
+   "text": "Today the strongest men in Switzerland still throw a stone at the Unspunnen festival. A replacement, eighty-three and a half kilos. The next festival is planned for twenty twenty-nine."
+  },
+  {
+   "id": "P41",
+   "sec": "END",
+   "start": 451.944,
+   "dur": 2.795,
+   "text": "The original is still out there. Somewhere."
+  },
+  {
+   "id": "P42",
+   "sec": "END",
+   "start": 455.439,
+   "dur": 5.76,
+   "text": "And Interlaken, the town between two lakes, is still waiting for it to come home."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 461.899,
+   "dur": 7.0
+  }
+ ],
+ "total": 470.4
+}

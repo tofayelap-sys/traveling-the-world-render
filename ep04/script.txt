@@ -1,0 +1,54 @@
+# VIDEO 04 — INTERLAKEN: THE TOWN BETWEEN TWO LAKES
+# Format: one narration beat per line, "P<nn>|<section>|<text>". "BREATH|<seconds>" = music-only moment.
+# Narrator: mature male, warm, unhurried. Target: ~8:00 total.
+
+P01|HOOK 0:00|Somewhere in Europe, a stone is missing.
+P02|HOOK 0:00|It weighs about seventy-six kilos. It has been stolen not once, but twice. And the second time, it vanished for good.
+P03|HOOK 0:00|Its home was a small town in the Swiss Alps that millions of travellers pass through every year. Most of them have no idea the stone ever existed.
+P04|HOOK 0:00|To understand why anyone would steal it, we have to follow the story of the town itself. A town built by monks, saved by a meadow, and made famous by a festival.
+P05|HOOK 0:00|This is Interlaken.
+BREATH|6
+P06|LAKES 1:00|Look at a map of the Bernese Oberland and you will see two long lakes, almost touching. Lake Thun to the west. Lake Brienz to the east.
+P07|LAKES 1:00|Between them lies a flat strip of land, built up over thousands of years by rivers pouring down from the mountains.
+P08|LAKES 1:00|In Latin, the language of the medieval monks, a place like this was inter lacus. Between the lakes. That is where the name comes from.
+P09|LAKES 1:00|Through the middle runs the Aare, carrying glacier water from one lake to the other. Its colour gives away where it comes from. Milky turquoise, full of rock flour ground from the peaks above.
+P10|LAKES 1:00|And above it all, framed perfectly between two wooded hills, stands the white wall of the Jungfrau, more than four thousand metres high.
+BREATH|6
+P11|MONKS 2:00|Long before the tourists, there were monks.
+P12|MONKS 2:00|An Augustinian monastery appears in the records here in eleven thirty-three. Over the centuries it became one of the richest landowners in the region, holding farms, forests, and whole villages, including Grindelwald and Iseltwald.
+P13|MONKS 2:00|Then came the Reformation. In fifteen twenty-eight, the city of Bern closed the monastery and took its lands.
+P14|MONKS 2:00|And here is something few visitors know. For most of its history, the town was not even called Interlaken. Its official name was Aarmühle, the mill on the Aare. The name Interlaken only became official in eighteen ninety-one.
+P15|MONKS 2:00|So how did a quiet mill village become one of the most famous names in the Alps?
+BREATH|5
+P16|FESTIVAL 3:00|The answer surprised me. It was not a mountain. It was a party.
+P17|FESTIVAL 3:00|In August eighteen-oh-five, near the ruins of Unspunnen Castle, the people of the Oberland staged an alpine festival. Wrestling. Yodelling. Alphorns. And a contest called stone putting, where strong men hurl a heavy boulder as far as they can.
+P18|FESTIVAL 3:00|A second festival followed in eighteen-oh-eight. For it, a granite stone was chosen. Seventy-six kilos. The Unspunnen stone.
+P19|FESTIVAL 3:00|Visitors came from across Europe to watch. They went home and told others about the lakes, the glaciers, and the white mountain on the horizon.
+P20|FESTIVAL 3:00|That festival is often seen as the moment tourism was born here. Remember that stone. It will come back.
+BREATH|6
+P21|STEAM 4:00|Then came the machines. A steamship began sailing on Lake Thun in eighteen thirty-five. Lake Brienz followed in eighteen thirty-nine.
+P22|STEAM 4:00|Railways arrived in eighteen seventy-two, and in eighteen ninety a line climbed into the valleys towards Lauterbrunnen and Grindelwald.
+P23|STEAM 4:00|Grand hotels rose along the main avenue, the Höheweg. A casino, the Kursaal, opened at the end of the century. Interlaken had become a resort.
+P24|STEAM 4:00|But builders had their eyes on one thing above all. A huge open meadow right in the centre of town, with a clear view of the Jungfrau. The most valuable land in Interlaken.
+P25|STEAM 4:00|And it was never built on.
+BREATH|5
+P26|MEADOW 5:00|In eighteen sixty-four, this meadow, the Höhematte, was placed under protection, so the view from the hotels could never be blocked.
+P27|MEADOW 5:00|More than a century and a half later, it is still open grass. Locals walk their dogs here. Children play. And the mountain still stands at the end of it, exactly as the first visitors saw it.
+P28|MEADOW 5:00|And if you look up, you will see why the meadow has a second life.
+P29|MEADOW 5:00|Bright wings drift down out of the sky. Paragliders launch from the slopes above town, ride the warm air over the lakes, and come in to land right here, on the grass that was saved for a view.
+BREATH|6
+P30|HARDER 6:00|For the best view of all, you have to climb.
+P31|HARDER 6:00|In nineteen-oh-eight, a funicular railway opened on the Harder, the steep wooded hill on the north side of town. It climbs a gradient of up to sixty-four percent, and reaches the top in about ten minutes.
+P32|HARDER 6:00|At the summit, Harder Kulm, around thirteen hundred metres up, the whole story lies below you at once.
+P33|HARDER 6:00|Lake Thun on one side. Lake Brienz on the other. The river joining them. The town on its thin strip of land. And on the horizon, the Eiger, the Mönch and the Jungfrau.
+P34|HARDER 6:00|From here, it is easy to see why the monks chose this place, and why the travellers never stopped coming.
+BREATH|5
+P35|STONE 7:00|Now, back to the stone.
+P36|STONE 7:00|For years, the stone of eighteen-oh-eight was kept in a museum in Unterseen, the old town just across the river. Then, in June nineteen eighty-four, it disappeared.
+P37|STONE 7:00|The thieves were not treasure hunters. They were activists from the Jura, a French-speaking region fighting to break away from the canton of Bern. To them, this stone was a symbol of Bernese power. They called it a political hostage.
+P38|STONE 7:00|It came back sixteen years later, in two thousand, lighter by more than two kilos and engraved with their emblem and twelve stars.
+P39|STONE 7:00|Then, in August two thousand and five, it was stolen again, this time from a hotel in Interlaken. No one ever claimed it. It has not been seen since.
+P40|END 7:30|Today the strongest men in Switzerland still throw a stone at the Unspunnen festival. A replacement, eighty-three and a half kilos. The next festival is planned for twenty twenty-nine.
+P41|END 7:30|The original is still out there. Somewhere.
+P42|END 7:30|And Interlaken, the town between two lakes, is still waiting for it to come home.
+BREATH|7
