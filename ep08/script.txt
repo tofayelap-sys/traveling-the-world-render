@@ -1,0 +1,53 @@
+# VIDEO 08 — APPENZELL: THE LAST PLACE IN SWITZERLAND WHERE MEN VOTED ALONE
+# Format: one narration beat per line, "P<nn>|<section>|<text>". "BREATH|<seconds>" = music-only moment.
+# Narrator: mature male, warm, unhurried. Target: ~8:00 total.
+
+P01|HOOK 0:00|Once a year, thousands of people gather in a small village square in the Swiss mountains. Some of the men carry swords.
+P02|HOOK 0:00|They are not going to war. They are going to vote. By raising their hands, in the open air, the way their ancestors did six centuries ago.
+P03|HOOK 0:00|Until nineteen ninety, every hand raised in that square belonged to a man. And in the end, it took the country's highest court to change that.
+P04|HOOK 0:00|This land also guards a cheese recipe that only two people know. And on its highest summit, a crime that shocked Switzerland a hundred years ago.
+P05|HOOK 0:00|This is Appenzell.
+BREATH|6
+P06|VILLAGE 1:00|Appenzell lies in the far north-east of Switzerland, in green rolling hills below the limestone wall of the Alpstein mountains.
+P07|VILLAGE 1:00|It is the capital of Appenzell Innerrhoden, the Swiss canton with the smallest population, about sixteen thousand people.
+P08|VILLAGE 1:00|Its main street is lined with wooden houses painted in bright colours, with flowers, animals and old sayings across their facades.
+P09|VILLAGE 1:00|Scattered over the hills around it are lonely farmhouses, each with its own barn, as if someone had thrown a handful of them across the meadows.
+P10|VILLAGE 1:00|But on one Sunday every spring, this quiet village becomes the centre of something very old.
+BREATH|5
+P11|ASSEMBLY 2:00|It is called the Landsgemeinde. The people's assembly.
+P12|ASSEMBLY 2:00|Since fourteen-oh-three, the voters of Appenzell have met in the open air on the last Sunday of April, at the Landsgemeinde square in the heart of the village.
+P13|ASSEMBLY 2:00|There is no ballot box. Laws, taxes and the canton's government are decided by a show of hands, counted by eye.
+P14|ASSEMBLY 2:00|Any voter may step up and speak. The words that open the floor are simple: the word is free.
+P15|ASSEMBLY 2:00|And for the men, a sword or a military side arm still counts as proof that they have the right to vote.
+P15b|ASSEMBLY 2:00|Today only two Swiss cantons still govern themselves this way. Appenzell Innerrhoden, and Glarus.
+BREATH|5
+P16|VOTE 3:00|But this proud old democracy hid an uncomfortable truth.
+P17|VOTE 3:00|Swiss women won the right to vote in national elections in nineteen seventy-one, decades after most of Europe.
+P18|VOTE 3:00|Appenzell Innerrhoden held out. In nineteen fifty-nine, the men of the canton had rejected women's suffrage by two thousand and fifty votes to one hundred and five.
+P19|VOTE 3:00|Even after the rest of the country had changed, they kept saying no. In the spring of nineteen ninety, the men in the square voted no once more.
+P20|VOTE 3:00|So a group of women, among them Theresa Rohner, took the canton to the Federal Supreme Court.
+P21|VOTE 3:00|In November nineteen ninety, the court ruled that a vote for men only broke the Swiss constitution. Appenzell had to let women in.
+P22|VOTE 3:00|On the twenty-eighth of April, nineteen ninety-one, women stood in the square for the first time. About a third of the voters that day were women.
+BREATH|6
+P23|CHEESE 4:00|Appenzell keeps other secrets far more carefully.
+P24|CHEESE 4:00|Cheese has been made here for centuries. A record from twelve eighty-two already mentions cheese from these hills going to the monastery of Saint Gall.
+P25|CHEESE 4:00|Today's Appenzeller cheese gets its strong, spicy taste from a brine that its makers rub into the rind again and again while it ripens. Water, salt, yeast, and more than twenty-five herbs, roots and spices.
+P26|CHEESE 4:00|The exact recipe is said to be known to only two people. It is kept in a safe deposit box that only they can open.
+BREATH|5
+P27|CAVES 5:00|High above the valley, a cable car climbs to Ebenalp. And just below its summit, the mountain opens into caves.
+P28|CAVES 5:00|They are called the Wildkirchli. Between nineteen-oh-three and nineteen-oh-eight, a researcher named Emil Bächler dug into their floors and found stone tools, left by Neanderthals around forty thousand years ago.
+P29|CAVES 5:00|It was the first proof that Neanderthals had lived in the Alps. Next to the tools lay the bones of hundreds of animals, among them giant cave bears.
+P30|CAVES 5:00|From sixteen fifty-eight, hermits lived up here, guarding a chapel built into the rock. The last one died in eighteen fifty-one.
+P31|CAVES 5:00|A few steps further, a mountain inn is built straight into the cliff face. Its story goes back to around eighteen hundred, and today travellers from all over the world come to see it.
+BREATH|6
+P32|SAENTIS 6:00|The king of these mountains is the Säntis, two thousand five hundred and two metres high. On a clear day, you can see six countries from its summit.
+P33|SAENTIS 6:00|It is also one of the wildest weather spots in Switzerland. In April nineteen ninety-nine, more than eight metres of snow were measured just below the top.
+P34|SAENTIS 6:00|Since the eighteen-eighties, there has been a weather station up here. And in nineteen twenty-two, it was run by a married couple, Heinrich and Magdalena Haas.
+P35|SAENTIS 6:00|On the twenty-first of February, the station suddenly stopped sending its reports. Deep snow kept rescuers away for days.
+P36|SAENTIS 6:00|When they finally reached the summit, they found the couple dead. They had been murdered.
+P37|SAENTIS 6:00|The killer was a man who had also applied for the job, and had been turned down. He fled into the valley, and a few days later, he was found dead in a barn below the mountain.
+BREATH|6
+P38|END 7:00|Today the cable car carries visitors to the top of the Säntis in minutes, and the blue lake of the Seealpsee lies quietly at the foot of the cliffs.
+P39|END 7:00|Appenzell has changed. Women vote in the square. Tourists sit on a terrace in a cliff.
+P40|END 7:00|But every April, the hands still go up in the open air. And somewhere in a safe, a recipe still waits for the next two people who will keep it.
+BREATH|7

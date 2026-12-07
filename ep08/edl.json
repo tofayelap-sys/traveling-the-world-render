@@ -1,0 +1,1121 @@
+{
+"name": "Appenzell",
+"shots": [
+{
+"id": "13671278",
+"url": "https://videos.pexels.com/video-files/13671278/13671278-uhd_4096_2160_30fps.mp4",
+"start": 0,
+"dur": 4.761,
+"move": "none",
+"beat": "P01",
+"fps": 30,
+"note": "Illustrative Swiss flag",
+"fade_in": 0.8,
+"t0": 0
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.761,
+"move": "none",
+"beat": "P01",
+"fps": 24,
+"note": "Similar Swiss village, not Appenzell",
+"t0": 4.761
+},
+{
+"id": "8148429",
+"url": "https://videos.pexels.com/video-files/8148429/8148429-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.256,
+"move": "none",
+"beat": "P02",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 9.522
+},
+{
+"id": "33640410",
+"url": "https://videos.pexels.com/video-files/33640410/14295693_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.256,
+"move": "none",
+"beat": "P02",
+"fps": 30,
+"t0": 14.778
+},
+{
+"id": "13671278",
+"url": "https://videos.pexels.com/video-files/13671278/13671278-uhd_4096_2160_30fps.mp4",
+"start": 6,
+"dur": 5.289,
+"move": "none",
+"beat": "P03",
+"fps": 30,
+"text": [
+{
+"t": "1990",
+"sub": "Men only \u2014 until the court stepped in",
+"at": 0.5
+}
+],
+"note": "Illustrative Swiss flag",
+"t0": 20.034
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 5.289,
+"move": "none",
+"beat": "P03",
+"fps": 24,
+"note": "Similar Swiss village, not Appenzell",
+"t0": 25.323
+},
+{
+"id": "8530280",
+"url": "https://videos.pexels.com/video-files/8530280/8530280-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.502,
+"move": "none",
+"beat": "P04",
+"fps": 25,
+"note": "Illustrative cheese, not Appenzeller",
+"t0": 30.612
+},
+{
+"id": "35632406",
+"url": "https://videos.pexels.com/video-files/35632406/15101060_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.502,
+"move": "none",
+"beat": "P04",
+"fps": 30,
+"note": "Illustrative summit building, not the Saentis",
+"t0": 36.114
+},
+{
+"id": "8117541",
+"url": "https://videos.pexels.com/video-files/8117541/8117541-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.267,
+"move": "none",
+"beat": "P05",
+"fps": 30,
+"text": [
+{
+"t": "APPENZELL",
+"sub": "Seealpsee \u00b7 Alpstein \u00b7 Switzerland",
+"at": 0.5
+}
+],
+"t0": 41.616
+},
+{
+"id": "8148205",
+"url": "https://videos.pexels.com/video-files/8148205/8148205-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.267,
+"move": "none",
+"beat": "P05",
+"fps": 30,
+"t0": 45.883
+},
+{
+"id": "29560678",
+"url": "https://videos.pexels.com/video-files/29560678/12724102_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.449,
+"move": "none",
+"beat": "P06",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 50.15
+},
+{
+"id": "33640410",
+"url": "https://videos.pexels.com/video-files/33640410/14295693_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 5.449,
+"move": "none",
+"beat": "P06",
+"fps": 30,
+"t0": 55.599
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.107,
+"move": "none",
+"beat": "P07",
+"fps": 25,
+"text": [
+{
+"t": "APPENZELL INNERRHODEN",
+"sub": "About 16,000 people",
+"at": 0.5
+}
+],
+"note": "Similar Swiss village, not Appenzell",
+"t0": 61.048
+},
+{
+"id": "8148256",
+"url": "https://videos.pexels.com/video-files/8148256/8148256-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.107,
+"move": "none",
+"beat": "P07",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 66.155
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 5.065,
+"move": "none",
+"beat": "P08",
+"fps": 24,
+"note": "Similar Swiss village, not Appenzell",
+"t0": 71.262
+},
+{
+"id": "38368152",
+"url": "https://videos.pexels.com/video-files/38368152/16293979_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.065,
+"move": "none",
+"beat": "P08",
+"fps": 30,
+"note": "Similar Swiss village, not Appenzell",
+"t0": 76.327
+},
+{
+"id": "9113185",
+"url": "https://videos.pexels.com/video-files/9113185/9113185-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.193,
+"move": "none",
+"beat": "P09",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 81.392
+},
+{
+"id": "29466790",
+"url": "https://videos.pexels.com/video-files/29466790/12684676_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.193,
+"move": "none",
+"beat": "P09",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 86.585
+},
+{
+"id": "9113185",
+"url": "https://videos.pexels.com/video-files/9113185/9113185-uhd_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 5.393,
+"move": "none",
+"beat": "P10",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 91.778
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 10,
+"dur": 6.472,
+"move": "none",
+"beat": "P10",
+"fps": 25,
+"note": "Similar Swiss village, not Appenzell",
+"t0": 97.171
+},
+{
+"id": "13671278",
+"url": "https://videos.pexels.com/video-files/13671278/13671278-uhd_4096_2160_30fps.mp4",
+"start": 12,
+"dur": 4.732,
+"move": "none",
+"beat": "P11",
+"fps": 30,
+"text": [
+{
+"t": "LANDSGEMEINDE",
+"sub": "The people's assembly",
+"at": 0.5
+}
+],
+"note": "Illustrative Swiss flag",
+"t0": 103.643
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 30,
+"dur": 5.477,
+"move": "none",
+"beat": "P12",
+"fps": 24,
+"text": [
+{
+"t": "SINCE 1403",
+"sub": "Last Sunday of April",
+"at": 0.5
+}
+],
+"note": "Similar Swiss village, not Appenzell",
+"t0": 108.375
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 18,
+"dur": 6.573,
+"move": "none",
+"beat": "P12",
+"fps": 25,
+"note": "Similar Swiss village, not Appenzell",
+"t0": 113.852
+},
+{
+"id": "13671278",
+"url": "https://videos.pexels.com/video-files/13671278/13671278-uhd_4096_2160_30fps.mp4",
+"start": 16.64,
+"dur": 4.531,
+"move": "none",
+"beat": "P13",
+"fps": 30,
+"note": "Illustrative Swiss flag",
+"t0": 120.425
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 40,
+"dur": 4.531,
+"move": "none",
+"beat": "P13",
+"fps": 24,
+"note": "Similar Swiss village, not Appenzell",
+"t0": 124.956
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 50,
+"dur": 7.164,
+"move": "none",
+"beat": "P14",
+"fps": 24,
+"text": [
+{
+"t": "\"S WOOT ISCHT FREI\"",
+"sub": "The word is free",
+"at": 0.5
+}
+],
+"note": "Similar Swiss village, not Appenzell",
+"t0": 129.487
+},
+{
+"id": "29794787",
+"url": "https://videos.pexels.com/video-files/29794787/12801141_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.783,
+"move": "none",
+"beat": "P15",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 136.651
+},
+{
+"id": "8117541",
+"url": "https://videos.pexels.com/video-files/8117541/8117541-uhd_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 5.089,
+"move": "none",
+"beat": "P15b",
+"fps": 30,
+"text": [
+{
+"t": "ONLY TWO CANTONS",
+"sub": "Appenzell Innerrhoden and Glarus",
+"at": 0.5
+}
+],
+"t0": 144.434
+},
+{
+"id": "32070078",
+"url": "https://videos.pexels.com/video-files/32070078/13670505_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.089,
+"move": "none",
+"beat": "P15b",
+"fps": 25,
+"note": "Similar Alpstein-area landscape",
+"t0": 149.523
+},
+{
+"id": "33435259",
+"url": "https://videos.pexels.com/video-files/33435259/14228579_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.053,
+"move": "none",
+"beat": "P15b",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 154.612
+},
+{
+"id": "29443420",
+"url": "https://videos.pexels.com/video-files/29443420/12674859_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.625,
+"move": "none",
+"beat": "P16",
+"fps": 30,
+"note": "Similar Alpine peak, not the Saentis",
+"t0": 157.665
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 60,
+"dur": 4.998,
+"move": "none",
+"beat": "P17",
+"fps": 24,
+"text": [
+{
+"t": "1971",
+"sub": "Swiss women win the national vote",
+"at": 0.5
+}
+],
+"note": "Similar Swiss village, not Appenzell",
+"t0": 162.29
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 66,
+"dur": 2.999,
+"move": "none",
+"beat": "P17",
+"fps": 24,
+"note": "Similar Swiss village, not Appenzell",
+"t0": 167.288
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 24.5,
+"dur": 5.037,
+"move": "none",
+"beat": "P18",
+"fps": 25,
+"text": [
+{
+"t": "2,050 : 105",
+"sub": "Appenzell Innerrhoden, 1959",
+"at": 0.5
+}
+],
+"note": "Similar Swiss village, not Appenzell",
+"t0": 170.287
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 72,
+"dur": 5.037,
+"move": "none",
+"beat": "P18",
+"fps": 24,
+"note": "Similar Swiss village, not Appenzell",
+"t0": 175.324
+},
+{
+"id": "2034248",
+"url": "https://videos.pexels.com/video-files/2034248/2034248-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.022,
+"move": "none",
+"beat": "P18",
+"fps": 24,
+"note": "Similar Alpstein-area landscape",
+"t0": 180.361
+},
+{
+"id": "29443420",
+"url": "https://videos.pexels.com/video-files/29443420/12674859_3840_2160_30fps.mp4",
+"start": 4.4,
+"dur": 5.363,
+"move": "none",
+"beat": "P19",
+"fps": 30,
+"note": "Similar Alpine peak, not the Saentis",
+"t0": 183.383
+},
+{
+"id": "32045863",
+"url": "https://videos.pexels.com/video-files/32045863/13660240_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.363,
+"move": "none",
+"beat": "P19",
+"fps": 30,
+"note": "Similar Alpine peak, not the Saentis",
+"t0": 188.746
+},
+{
+"id": "33435259",
+"url": "https://videos.pexels.com/video-files/33435259/14228579_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 4.864,
+"move": "none",
+"beat": "P20",
+"fps": 30,
+"text": [
+{
+"t": "THERESA ROHNER",
+"sub": "and others, to the Federal Supreme Court",
+"at": 0.5
+}
+],
+"note": "Similar Alpstein-area landscape",
+"t0": 194.109
+},
+{
+"id": "33435259",
+"url": "https://videos.pexels.com/video-files/33435259/14228579_3840_2160_30fps.mp4",
+"start": 14,
+"dur": 2.919,
+"move": "none",
+"beat": "P20",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 198.973
+},
+{
+"id": "32045863",
+"url": "https://videos.pexels.com/video-files/32045863/13660240_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 5.225,
+"move": "none",
+"beat": "P21",
+"fps": 30,
+"text": [
+{
+"t": "NOVEMBER 1990",
+"sub": "Men-only voting ruled unconstitutional",
+"at": 0.5
+}
+],
+"note": "Similar Alpine peak, not the Saentis",
+"t0": 201.892
+},
+{
+"id": "32045863",
+"url": "https://videos.pexels.com/video-files/32045863/13660240_3840_2160_30fps.mp4",
+"start": 15,
+"dur": 5.225,
+"move": "none",
+"beat": "P21",
+"fps": 30,
+"note": "Similar Alpine peak, not the Saentis",
+"t0": 207.117
+},
+{
+"id": "8117541",
+"url": "https://videos.pexels.com/video-files/8117541/8117541-uhd_3840_2160_30fps.mp4",
+"start": 12,
+"dur": 5.32,
+"move": "none",
+"beat": "P22",
+"fps": 30,
+"text": [
+{
+"t": "28 APRIL 1991",
+"sub": "Women vote in the square",
+"at": 0.5
+}
+],
+"t0": 212.342
+},
+{
+"id": "8148205",
+"url": "https://videos.pexels.com/video-files/8148205/8148205-uhd_3840_2160_30fps.mp4",
+"start": 4,
+"dur": 5.32,
+"move": "none",
+"beat": "P22",
+"fps": 30,
+"t0": 217.662
+},
+{
+"id": "8117541",
+"url": "https://videos.pexels.com/video-files/8117541/8117541-uhd_3840_2160_30fps.mp4",
+"start": 18,
+"dur": 5.32,
+"move": "none",
+"beat": "P22",
+"fps": 30,
+"t0": 222.982
+},
+{
+"id": "3196173",
+"url": "https://videos.pexels.com/video-files/3196173/3196173-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.433,
+"move": "none",
+"beat": "P23",
+"fps": 25,
+"note": "Illustrative cheese, not Appenzeller",
+"t0": 228.302
+},
+{
+"id": "37296044",
+"url": "https://videos.pexels.com/video-files/37296044/15798667_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.46,
+"move": "none",
+"beat": "P24",
+"fps": 24,
+"text": [
+{
+"t": "1282",
+"sub": "Cheese from these hills recorded",
+"at": 0.5
+}
+],
+"note": "Illustrative cheese, not Appenzeller",
+"t0": 232.735
+},
+{
+"id": "6658176",
+"url": "https://videos.pexels.com/video-files/6658176/6658176-uhd_4096_2160_25fps.mp4",
+"start": 0,
+"dur": 5.46,
+"move": "none",
+"beat": "P24",
+"fps": 25,
+"note": "Illustrative cheese, not Appenzeller",
+"t0": 238.195
+},
+{
+"id": "32736587",
+"url": "https://videos.pexels.com/video-files/32736587/13956133_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.424,
+"move": "none",
+"beat": "P25",
+"fps": 25,
+"text": [
+{
+"t": "25+",
+"sub": "Herbs, roots and spices in the brine",
+"at": 0.5
+}
+],
+"note": "Illustrative herbs and spices",
+"t0": 243.655
+},
+{
+"id": "32736587",
+"url": "https://videos.pexels.com/video-files/32736587/13956133_3840_2160_25fps.mp4",
+"start": 6,
+"dur": 5.424,
+"move": "none",
+"beat": "P25",
+"fps": 25,
+"note": "Illustrative herbs and spices",
+"t0": 249.079
+},
+{
+"id": "8530347",
+"url": "https://videos.pexels.com/video-files/8530347/8530347-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.424,
+"move": "none",
+"beat": "P25",
+"fps": 25,
+"note": "Illustrative cheese, not Appenzeller",
+"t0": 254.503
+},
+{
+"id": "6421257",
+"url": "https://videos.pexels.com/video-files/6421257/6421257-uhd_4096_2160_30fps.mp4",
+"start": 0,
+"dur": 5.045,
+"move": "none",
+"beat": "P26",
+"fps": 30,
+"note": "Illustrative cheese, not Appenzeller",
+"t0": 259.927
+},
+{
+"id": "3196173",
+"url": "https://videos.pexels.com/video-files/3196173/3196173-uhd_3840_2160_25fps.mp4",
+"start": 6,
+"dur": 5.045,
+"move": "none",
+"beat": "P26",
+"fps": 25,
+"text": [
+{
+"t": "2 PEOPLE",
+"sub": "Know the recipe",
+"at": 0.5
+}
+],
+"note": "Illustrative cheese, not Appenzeller",
+"t0": 264.972
+},
+{
+"id": "8530347",
+"url": "https://videos.pexels.com/video-files/8530347/8530347-uhd_3840_2160_25fps.mp4",
+"start": 6,
+"dur": 4.036,
+"move": "none",
+"beat": "P26",
+"fps": 25,
+"note": "Illustrative cheese, not Appenzeller",
+"t0": 270.017
+},
+{
+"id": "32651073",
+"url": "https://videos.pexels.com/video-files/32651073/13921549_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.129,
+"move": "none",
+"beat": "P27",
+"fps": 60,
+"text": [
+{
+"t": "EBENALP",
+"sub": "Above the Seealpsee",
+"at": 0.5
+}
+],
+"note": "Similar mountain station, not Ebenalp",
+"t0": 274.053
+},
+{
+"id": "32651073",
+"url": "https://videos.pexels.com/video-files/32651073/13921549_3840_2160_60fps.mp4",
+"start": 8,
+"dur": 4.104,
+"move": "none",
+"beat": "P27",
+"fps": 60,
+"note": "Similar mountain station, not Ebenalp",
+"t0": 279.182
+},
+{
+"id": "30575180",
+"url": "https://videos.pexels.com/video-files/30575180/13093121_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.197,
+"move": "none",
+"beat": "P28",
+"fps": 60,
+"text": [
+{
+"t": "WILDKIRCHLI",
+"sub": "Caves of the Ebenalp",
+"at": 0.5
+}
+],
+"note": "Illustrative cave, not the Wildkirchli",
+"t0": 283.286
+},
+{
+"id": "13751769",
+"url": "https://videos.pexels.com/video-files/13751769/13751769-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.197,
+"move": "none",
+"beat": "P28",
+"fps": 30,
+"text": [
+{
+"t": "~40,000 YEARS",
+"sub": "Neanderthal stone tools \u00b7 dug 1903\u20131908",
+"at": 0.5
+}
+],
+"note": "Illustrative cave, not the Wildkirchli",
+"t0": 288.483
+},
+{
+"id": "30575180",
+"url": "https://videos.pexels.com/video-files/30575180/13093121_3840_2160_60fps.mp4",
+"start": 10,
+"dur": 5.197,
+"move": "none",
+"beat": "P28",
+"fps": 60,
+"note": "Illustrative cave, not the Wildkirchli",
+"t0": 293.68
+},
+{
+"id": "17145874",
+"url": "https://videos.pexels.com/video-files/17145874/17145874-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.196,
+"move": "none",
+"beat": "P29",
+"fps": 30,
+"note": "Illustrative cave, not the Wildkirchli",
+"t0": 298.877
+},
+{
+"id": "13751769",
+"url": "https://videos.pexels.com/video-files/13751769/13751769-uhd_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 6.235,
+"move": "none",
+"beat": "P29",
+"fps": 30,
+"note": "Illustrative cave, not the Wildkirchli",
+"t0": 304.073
+},
+{
+"id": "13751769",
+"url": "https://videos.pexels.com/video-files/13751769/13751769-uhd_3840_2160_30fps.mp4",
+"start": 18,
+"dur": 5.343,
+"move": "none",
+"beat": "P30",
+"fps": 30,
+"text": [
+{
+"t": "1658 \u2013 1851",
+"sub": "The hermits of the caves",
+"at": 0.5
+}
+],
+"note": "Illustrative cave, not the Wildkirchli",
+"t0": 310.308
+},
+{
+"id": "30575180",
+"url": "https://videos.pexels.com/video-files/30575180/13093121_3840_2160_60fps.mp4",
+"start": 18,
+"dur": 4.274,
+"move": "none",
+"beat": "P30",
+"fps": 60,
+"note": "Illustrative cave, not the Wildkirchli",
+"t0": 315.651
+},
+{
+"id": "11855752",
+"url": "https://videos.pexels.com/video-files/11855752/11855752-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.991,
+"move": "none",
+"beat": "P31",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 319.925
+},
+{
+"id": "11855752",
+"url": "https://videos.pexels.com/video-files/11855752/11855752-uhd_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 4.991,
+"move": "none",
+"beat": "P31",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 324.916
+},
+{
+"id": "35632406",
+"url": "https://videos.pexels.com/video-files/35632406/15101060_3840_2160_30fps.mp4",
+"start": 5.25,
+"dur": 4.991,
+"move": "none",
+"beat": "P31",
+"fps": 30,
+"note": "Illustrative summit building, not the Saentis",
+"t0": 329.907
+},
+{
+"id": "32651073",
+"url": "https://videos.pexels.com/video-files/32651073/13921549_3840_2160_60fps.mp4",
+"start": 14,
+"dur": 3.993,
+"move": "none",
+"beat": "P31",
+"fps": 60,
+"note": "Similar mountain station, not Ebenalp",
+"t0": 334.898
+},
+{
+"id": "35632406",
+"url": "https://videos.pexels.com/video-files/35632406/15101060_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 5.544,
+"move": "none",
+"beat": "P32",
+"fps": 30,
+"text": [
+{
+"t": "SAENTIS",
+"sub": "2,502 m \u00b7 six countries in view",
+"at": 0.5
+}
+],
+"note": "Illustrative summit building, not the Saentis",
+"t0": 338.891
+},
+{
+"id": "11272960",
+"url": "https://videos.pexels.com/video-files/11272960/11272960-uhd_3840_2160_50fps.mp4",
+"start": 0,
+"dur": 5.544,
+"move": "none",
+"beat": "P32",
+"fps": 50,
+"note": "Similar Alpine peak, not the Saentis",
+"t0": 344.435
+},
+{
+"id": "30886198",
+"url": "https://videos.pexels.com/video-files/30886198/13206470_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.832,
+"move": "none",
+"beat": "P33",
+"fps": 30,
+"text": [
+{
+"t": "816 cm",
+"sub": "Snow below the summit, April 1999",
+"at": 0.5
+}
+],
+"note": "Illustrative snowfall",
+"t0": 349.979
+},
+{
+"id": "34532365",
+"url": "https://videos.pexels.com/video-files/34532365/14631144_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.832,
+"move": "none",
+"beat": "P33",
+"fps": 60,
+"note": "Similar Alpine peak, not the Saentis",
+"t0": 355.811
+},
+{
+"id": "35632406",
+"url": "https://videos.pexels.com/video-files/35632406/15101060_3840_2160_30fps.mp4",
+"start": 25,
+"dur": 5.492,
+"move": "none",
+"beat": "P34",
+"fps": 30,
+"note": "Illustrative summit building, not the Saentis",
+"t0": 361.643
+},
+{
+"id": "35632406",
+"url": "https://videos.pexels.com/video-files/35632406/15101060_3840_2160_30fps.mp4",
+"start": 40,
+"dur": 5.492,
+"move": "none",
+"beat": "P34",
+"fps": 30,
+"text": [
+{
+"t": "1922",
+"sub": "Heinrich and Magdalena Haas",
+"at": 0.5
+}
+],
+"note": "Illustrative summit building, not the Saentis",
+"t0": 367.135
+},
+{
+"id": "32070078",
+"url": "https://videos.pexels.com/video-files/32070078/13670505_3840_2160_25fps.mp4",
+"start": 5.0,
+"dur": 4.085,
+"move": "none",
+"beat": "P35",
+"fps": 25,
+"text": [
+{
+"t": "21 FEBRUARY 1922",
+"sub": "The reports stop",
+"at": 0.5
+}
+],
+"note": "Similar Alpstein-area landscape",
+"t0": 372.627
+},
+{
+"id": "4763085",
+"url": "https://videos.pexels.com/video-files/4763085/4763085-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.106,
+"move": "none",
+"beat": "P35",
+"fps": 24,
+"note": "Similar Alpine peak, not the Saentis",
+"t0": 376.712
+},
+{
+"id": "28891490",
+"url": "https://videos.pexels.com/video-files/28891490/12521613_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.756,
+"move": "none",
+"beat": "P36",
+"fps": 24,
+"note": "Similar Alpine peak, not the Saentis",
+"t0": 381.818
+},
+{
+"id": "28891490",
+"url": "https://videos.pexels.com/video-files/28891490/12521613_3840_2160_24fps.mp4",
+"start": 6,
+"dur": 4.571,
+"move": "none",
+"beat": "P37",
+"fps": 24,
+"note": "Similar Alpine peak, not the Saentis",
+"t0": 387.574
+},
+{
+"id": "34532365",
+"url": "https://videos.pexels.com/video-files/34532365/14631144_3840_2160_60fps.mp4",
+"start": 6,
+"dur": 4.571,
+"move": "none",
+"beat": "P37",
+"fps": 60,
+"note": "Similar Alpine peak, not the Saentis",
+"t0": 392.145
+},
+{
+"id": "35632406",
+"url": "https://videos.pexels.com/video-files/35632406/15101060_3840_2160_30fps.mp4",
+"start": 55,
+"dur": 4.571,
+"move": "none",
+"beat": "P37",
+"fps": 30,
+"note": "Illustrative summit building, not the Saentis",
+"t0": 396.716
+},
+{
+"id": "4763085",
+"url": "https://videos.pexels.com/video-files/4763085/4763085-uhd_3840_2160_24fps.mp4",
+"start": 6,
+"dur": 4.571,
+"move": "none",
+"beat": "P37",
+"fps": 24,
+"note": "Similar Alpine peak, not the Saentis",
+"t0": 401.287
+},
+{
+"id": "9113185",
+"url": "https://videos.pexels.com/video-files/9113185/9113185-uhd_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 5.758,
+"move": "none",
+"beat": "P38",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 405.858
+},
+{
+"id": "32070078",
+"url": "https://videos.pexels.com/video-files/32070078/13670505_3840_2160_25fps.mp4",
+"start": 9.0,
+"dur": 5.758,
+"move": "none",
+"beat": "P38",
+"fps": 25,
+"text": [
+{
+"t": "SEEALPSEE",
+"sub": "At the foot of the Alpstein",
+"at": 0.5
+}
+],
+"note": "Similar Alpstein-area landscape",
+"t0": 411.616
+},
+{
+"id": "9113185",
+"url": "https://videos.pexels.com/video-files/9113185/9113185-uhd_3840_2160_30fps.mp4",
+"start": 25.5,
+"dur": 7.27,
+"move": "none",
+"beat": "P39",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 417.374
+},
+{
+"id": "9113185",
+"url": "https://videos.pexels.com/video-files/9113185/9113185-uhd_3840_2160_30fps.mp4",
+"start": 32.5,
+"dur": 6.299,
+"move": "none",
+"beat": "P40",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 424.644
+},
+{
+"id": "29560678",
+"url": "https://videos.pexels.com/video-files/29560678/12724102_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 6.299,
+"move": "none",
+"beat": "P40",
+"fps": 30,
+"note": "Similar Alpstein-area landscape",
+"t0": 430.943
+},
+{
+"id": "8148256",
+"url": "https://videos.pexels.com/video-files/8148256/8148256-uhd_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 6.299,
+"move": "none",
+"beat": "P40",
+"fps": 30,
+"text": [
+{
+"t": "NEXT: WENGEN",
+"sub": "Traveling the World \u00b7 Switzerland",
+"at": 0.5
+}
+],
+"note": "Similar Alpstein-area landscape",
+"fade_out": 2,
+"t0": 437.242
+}
+],
+"total": 443.54
+}

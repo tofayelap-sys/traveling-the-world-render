@@ -1,0 +1,340 @@
+{
+ "beats": [
+  {
+   "id": "P01",
+   "sec": "HOOK",
+   "start": 1.2,
+   "dur": 7.872,
+   "text": "Once a year, thousands of people gather in a small village square in the Swiss mountains. Some of the men carry swords."
+  },
+  {
+   "id": "P02",
+   "sec": "HOOK",
+   "start": 9.772,
+   "dur": 9.813,
+   "text": "They are not going to war. They are going to vote. By raising their hands, in the open air, the way their ancestors did six centuries ago."
+  },
+  {
+   "id": "P03",
+   "sec": "HOOK",
+   "start": 20.285,
+   "dur": 9.877,
+   "text": "Until nineteen ninety, every hand raised in that square belonged to a man. And in the end, it took the country's highest court to change that."
+  },
+  {
+   "id": "P04",
+   "sec": "HOOK",
+   "start": 30.863,
+   "dur": 10.304,
+   "text": "This land also guards a cheese recipe that only two people know. And on its highest summit, a crime that shocked Switzerland a hundred years ago."
+  },
+  {
+   "id": "P05",
+   "sec": "HOOK",
+   "start": 41.867,
+   "dur": 1.835,
+   "text": "This is Appenzell."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 44.401,
+   "dur": 6.0
+  },
+  {
+   "id": "P06",
+   "sec": "VILLAGE",
+   "start": 50.401,
+   "dur": 10.197,
+   "text": "Appenzell lies in the far north-east of Switzerland, in green rolling hills below the limestone wall of the Alpstein mountains."
+  },
+  {
+   "id": "P07",
+   "sec": "VILLAGE",
+   "start": 61.299,
+   "dur": 9.515,
+   "text": "It is the capital of Appenzell Innerrhoden, the Swiss canton with the smallest population, about sixteen thousand people."
+  },
+  {
+   "id": "P08",
+   "sec": "VILLAGE",
+   "start": 71.513,
+   "dur": 9.429,
+   "text": "Its main street is lined with wooden houses painted in bright colours, with flowers, animals and old sayings across their facades."
+  },
+  {
+   "id": "P09",
+   "sec": "VILLAGE",
+   "start": 81.643,
+   "dur": 9.685,
+   "text": "Scattered over the hills around it are lonely farmhouses, each with its own barn, as if someone had thrown a handful of them across the meadows."
+  },
+  {
+   "id": "P10",
+   "sec": "VILLAGE",
+   "start": 92.028,
+   "dur": 6.165,
+   "text": "But on one Sunday every spring, this quiet village becomes the centre of something very old."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 98.893,
+   "dur": 5.0
+  },
+  {
+   "id": "P11",
+   "sec": "ASSEMBLY",
+   "start": 103.893,
+   "dur": 4.032,
+   "text": "It is called the Landsgemeinde. The people's assembly."
+  },
+  {
+   "id": "P12",
+   "sec": "ASSEMBLY",
+   "start": 108.625,
+   "dur": 11.349,
+   "text": "Since fourteen-oh-three, the voters of Appenzell have met in the open air on the last Sunday of April, at the Landsgemeinde square in the heart of the village."
+  },
+  {
+   "id": "P13",
+   "sec": "ASSEMBLY",
+   "start": 120.675,
+   "dur": 8.363,
+   "text": "There is no ballot box. Laws, taxes and the canton's government are decided by a show of hands, counted by eye."
+  },
+  {
+   "id": "P14",
+   "sec": "ASSEMBLY",
+   "start": 129.737,
+   "dur": 6.464,
+   "text": "Any voter may step up and speak. The words that open the floor are simple: the word is free."
+  },
+  {
+   "id": "P15",
+   "sec": "ASSEMBLY",
+   "start": 136.901,
+   "dur": 7.083,
+   "text": "And for the men, a sword or a military side arm still counts as proof that they have the right to vote."
+  },
+  {
+   "id": "P15b",
+   "sec": "ASSEMBLY",
+   "start": 144.684,
+   "dur": 7.531,
+   "text": "Today only two Swiss cantons still govern themselves this way. Appenzell Innerrhoden, and Glarus."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 152.915,
+   "dur": 5.0
+  },
+  {
+   "id": "P16",
+   "sec": "VOTE",
+   "start": 157.915,
+   "dur": 3.925,
+   "text": "But this proud old democracy hid an uncomfortable truth."
+  },
+  {
+   "id": "P17",
+   "sec": "VOTE",
+   "start": 162.54,
+   "dur": 7.296,
+   "text": "Swiss women won the right to vote in national elections in nineteen seventy-one, decades after most of Europe."
+  },
+  {
+   "id": "P18",
+   "sec": "VOTE",
+   "start": 170.536,
+   "dur": 12.395,
+   "text": "Appenzell Innerrhoden held out. In nineteen fifty-nine, the men of the canton had rejected women's suffrage by two thousand and fifty votes to one hundred and five."
+  },
+  {
+   "id": "P19",
+   "sec": "VOTE",
+   "start": 183.631,
+   "dur": 10.027,
+   "text": "Even after the rest of the country had changed, they kept saying no. In the spring of nineteen ninety, the men in the square voted no once more."
+  },
+  {
+   "id": "P20",
+   "sec": "VOTE",
+   "start": 194.357,
+   "dur": 7.083,
+   "text": "So a group of women, among them Theresa Rohner, took the canton to the Federal Supreme Court."
+  },
+  {
+   "id": "P21",
+   "sec": "VOTE",
+   "start": 202.14,
+   "dur": 9.749,
+   "text": "In November nineteen ninety, the court ruled that a vote for men only broke the Swiss constitution. Appenzell had to let women in."
+  },
+  {
+   "id": "P22",
+   "sec": "VOTE",
+   "start": 212.589,
+   "dur": 9.259,
+   "text": "On the twenty-eighth of April, nineteen ninety-one, women stood in the square for the first time. About a third of the voters that day were women."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 222.548,
+   "dur": 6.0
+  },
+  {
+   "id": "P23",
+   "sec": "CHEESE",
+   "start": 228.548,
+   "dur": 3.733,
+   "text": "Appenzell keeps other secrets far more carefully."
+  },
+  {
+   "id": "P24",
+   "sec": "CHEESE",
+   "start": 232.981,
+   "dur": 10.219,
+   "text": "Cheese has been made here for centuries. A record from twelve eighty-two already mentions cheese from these hills going to the monastery of Saint Gall."
+  },
+  {
+   "id": "P25",
+   "sec": "CHEESE",
+   "start": 243.9,
+   "dur": 15.573,
+   "text": "Today's Appenzeller cheese gets its strong, spicy taste from a brine that its makers rub into the rind again and again while it ripens. Water, salt, yeast, and more than twenty-five herbs, roots and spices."
+  },
+  {
+   "id": "P26",
+   "sec": "CHEESE",
+   "start": 260.173,
+   "dur": 8.427,
+   "text": "The exact recipe is said to be known to only two people. It is kept in a safe deposit box that only they can open."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 269.3,
+   "dur": 5.0
+  },
+  {
+   "id": "P27",
+   "sec": "CAVES",
+   "start": 274.3,
+   "dur": 8.533,
+   "text": "High above the valley, a cable car climbs to Ebenalp. And just below its summit, the mountain opens into caves."
+  },
+  {
+   "id": "P28",
+   "sec": "CAVES",
+   "start": 283.533,
+   "dur": 14.891,
+   "text": "They are called the Wildkirchli. Between nineteen-oh-three and nineteen-oh-eight, a researcher named Emil B\u00e4chler dug into their floors and found stone tools, left by Neanderthals around forty thousand years ago."
+  },
+  {
+   "id": "P29",
+   "sec": "CAVES",
+   "start": 299.124,
+   "dur": 10.731,
+   "text": "It was the first proof that Neanderthals had lived in the Alps. Next to the tools lay the bones of hundreds of animals, among them giant cave bears."
+  },
+  {
+   "id": "P30",
+   "sec": "CAVES",
+   "start": 310.555,
+   "dur": 8.917,
+   "text": "From sixteen fifty-eight, hermits lived up here, guarding a chapel built into the rock. The last one died in eighteen fifty-one."
+  },
+  {
+   "id": "P31",
+   "sec": "CAVES",
+   "start": 320.172,
+   "dur": 12.267,
+   "text": "A few steps further, a mountain inn is built straight into the cliff face. Its story goes back to around eighteen hundred, and today travellers from all over the world come to see it."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 333.139,
+   "dur": 6.0
+  },
+  {
+   "id": "P32",
+   "sec": "SAENTIS",
+   "start": 339.139,
+   "dur": 10.389,
+   "text": "The king of these mountains is the S\u00e4ntis, two thousand five hundred and two metres high. On a clear day, you can see six countries from its summit."
+  },
+  {
+   "id": "P33",
+   "sec": "SAENTIS",
+   "start": 350.228,
+   "dur": 10.965,
+   "text": "It is also one of the wildest weather spots in Switzerland. In April nineteen ninety-nine, more than eight metres of snow were measured just below the top."
+  },
+  {
+   "id": "P34",
+   "sec": "SAENTIS",
+   "start": 361.893,
+   "dur": 10.283,
+   "text": "Since the eighteen-eighties, there has been a weather station up here. And in nineteen twenty-two, it was run by a married couple, Heinrich and Magdalena Haas."
+  },
+  {
+   "id": "P35",
+   "sec": "SAENTIS",
+   "start": 372.876,
+   "dur": 8.491,
+   "text": "On the twenty-first of February, the station suddenly stopped sending its reports. Deep snow kept rescuers away for days."
+  },
+  {
+   "id": "P36",
+   "sec": "SAENTIS",
+   "start": 382.067,
+   "dur": 5.056,
+   "text": "When they finally reached the summit, they found the couple dead. They had been murdered."
+  },
+  {
+   "id": "P37",
+   "sec": "SAENTIS",
+   "start": 387.823,
+   "dur": 11.584,
+   "text": "The killer was a man who had also applied for the job, and had been turned down. He fled into the valley, and a few days later, he was found dead in a barn below the mountain."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 400.107,
+   "dur": 6.0
+  },
+  {
+   "id": "P38",
+   "sec": "END",
+   "start": 406.107,
+   "dur": 10.816,
+   "text": "Today the cable car carries visitors to the top of the S\u00e4ntis in minutes, and the blue lake of the Seealpsee lies quietly at the foot of the cliffs."
+  },
+  {
+   "id": "P39",
+   "sec": "END",
+   "start": 417.623,
+   "dur": 6.571,
+   "text": "Appenzell has changed. Women vote in the square. Tourists sit on a terrace in a cliff."
+  },
+  {
+   "id": "P40",
+   "sec": "END",
+   "start": 424.893,
+   "dur": 9.451,
+   "text": "But every April, the hands still go up in the open air. And somewhere in a safe, a recipe still waits for the next two people who will keep it."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 435.044,
+   "dur": 7.0
+  }
+ ],
+ "total": 443.54
+}
