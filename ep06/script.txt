@@ -1,0 +1,53 @@
+# VIDEO 06 — THE BERNINA EXPRESS: THE TRAIN THAT SHOULDN'T BE ABLE TO CLIMB
+# Format: one narration beat per line, "P<nn>|<section>|<text>". "BREATH|<seconds>" = music-only moment.
+# Narrator: mature male, warm, unhurried. Target: ~8:00 total.
+
+P01|HOOK 0:00|This little red train is doing something that, on paper, it should not be able to do.
+P02|HOOK 0:00|It climbs slopes of seven percent with no cog wheel, no rack, nothing but steel wheels on steel rails.
+P03|HOOK 0:00|On the way it crosses a bridge built without scaffolding, runs a full circle in the open air, and passes a lake whose water can end up in two different seas.
+P04|HOOK 0:00|In about four hours it travels from the heart of the Swiss Alps to an Italian town among vineyards.
+P05|HOOK 0:00|This is the Bernina Express.
+BREATH|6
+P05b|ALBULA 1:00|Its panorama cars have extra-large windows, so passengers can look up at the peaks as they pass.
+P06|ALBULA 1:00|The journey begins in Chur, one of the oldest towns in Switzerland, in the canton of Graubünden.
+P07|ALBULA 1:00|The first half of the route follows the Albula line, built between eighteen ninety-eight and nineteen-oh-four, to link the high valley of the Engadin and its growing resorts with the rest of Switzerland.
+P08|ALBULA 1:00|The engineers faced valleys so narrow and slopes so steep that the railway had to be threaded through the mountains like a needle.
+P09|ALBULA 1:00|Along the whole route, the train crosses one hundred and ninety-six bridges and passes through fifty-five tunnels.
+P10|ALBULA 1:00|And one of those bridges has become the most famous railway picture in Switzerland.
+BREATH|5
+P11|VIADUCT 2:00|The Landwasser Viaduct.
+P12|VIADUCT 2:00|Six stone arches carry the track sixty-five metres above the river, in a curve so tight it is the sharpest on the whole railway.
+P13|VIADUCT 2:00|It was finished in nineteen-oh-two. And it was built without scaffolding. The builders raised the tall limestone piers around steel cores, using cranes to lift the stone into place.
+P14|VIADUCT 2:00|At the far end, the track does not reach solid ground. It runs straight into a tunnel in a sheer cliff face.
+P14b|VIADUCT 2:00|It cost two hundred and eighty thousand francs. And when it finally needed a major repair, in two thousand and nine, more than a century later, the viaduct was wrapped in scaffolding for the very first time.
+P15|VIADUCT 2:00|For a passenger, it feels as if the train is about to fly into the rock.
+BREATH|5
+P16|ENGADIN 3:00|Beyond the viaduct, the line climbs through loops and spiral tunnels, gaining height wherever it can, before it emerges into the high valley of the Engadin.
+P17|ENGADIN 3:00|Here the second half begins. The Bernina line, opened in stages from nineteen-oh-eight, and complete by nineteen ten.
+P18|ENGADIN 3:00|It was electric from the very first day. Yet for its first years it ran only in summer. Winter service did not begin until nineteen thirteen.
+P19|ENGADIN 3:00|Because up here, winter is the enemy. Avalanche barriers line the slopes, and even today, in late winter, artillery is fired at the snow fields to bring avalanches down before they can reach the track.
+BREATH|5
+P20|PASS 4:00|Past Pontresina, the glaciers come into view. The station of Morteratsch lies just a couple of kilometres below a glacier of the same name, and the snowy peaks of the Bernina range rise above it.
+P21|PASS 4:00|Then the train keeps climbing, without help, to the highest point of the journey. Ospizio Bernina, two thousand two hundred and fifty-three metres above the sea.
+P22|PASS 4:00|No other public railway across the Alps that runs all year round climbs this high.
+P23|PASS 4:00|And beside the track lies Lago Bianco, the white lake. Its dam marks a watershed. Water on one side flows north, through the Inn and the Danube, all the way to the Black Sea. Water on the other side runs south, to the Po and the Adriatic.
+P24|PASS 4:00|One lake. Two seas. Separated by a few metres of stone.
+BREATH|6
+P25|GRADIENT 5:00|Now comes the part that makes engineers shake their heads.
+P26|GRADIENT 5:00|Most mountain railways this steep use a toothed rack between the rails. The Bernina line does not. It is an adhesion railway, relying only on the grip of wheel on rail, on gradients of up to seven percent.
+P27|GRADIENT 5:00|That makes it one of the steepest railways of its kind anywhere in the world.
+P28|GRADIENT 5:00|From the pass, it plunges down towards Italy. Past Alp Grüm, at the edge of the trees, with the ice of Piz Palü hanging above. Past Cavaglia, through loop after loop.
+P28b|GRADIENT 5:00|Alp Grüm is often called the first station south of the Alps. Below it, the language on the signs changes to Italian, while the country is still Switzerland.
+P29|GRADIENT 5:00|Between the Bernina Pass and Tirano, the train drops more than eighteen hundred metres.
+BREATH|6
+P30|SPIRAL 6:00|And near the bottom comes the strangest sight of all.
+P31|SPIRAL 6:00|At Brusio, the valley was too steep for the train to go straight down without breaking the seven percent limit. Engineers first thought of a spiral tunnel, but the rock was not right for it.
+P32|SPIRAL 6:00|So they built the spiral in the open air. A stone viaduct of nine arches that turns a full three hundred and sixty degrees, so the train passes underneath its own track.
+P33|SPIRAL 6:00|It opened in nineteen-oh-eight. More than a century later, it still looks like a model railway that someone built in a meadow.
+BREATH|5
+P33b|SPIRAL 6:00|Before that, the train has already rolled through Poschiavo, an Italian-speaking Swiss town, and along the little lake at Le Prese, where for a short stretch it runs right along the road, beside the cars.
+P34|END 7:00|A few minutes later, the train crosses the border and rolls into Tirano, in Italy. Glaciers in the morning. Vineyards and church towers by lunch.
+P35|END 7:00|In two thousand and eight, UNESCO made the Albula and Bernina lines a World Heritage Site. Not for a single building, but for a whole railway and the landscape it passes through.
+P36|END 7:00|A railway that, by the rules, was too steep, too high and too cold to exist.
+P37|END 7:00|And yet, every day, the little red train goes over the mountains, and comes back again.
+BREATH|7

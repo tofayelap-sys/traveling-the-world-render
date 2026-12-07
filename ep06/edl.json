@@ -1,0 +1,1115 @@
+{
+"name": "Bernina",
+"shots": [
+{
+"id": "33574475",
+"url": "https://videos.pexels.com/video-files/33574475/14273022_3840_2160_24fps.mp4",
+"start": 4,
+"dur": 7.453,
+"move": "none",
+"beat": "P01",
+"fps": 24,
+"fade_in": 0.8,
+"t0": 0
+},
+{
+"id": "33313965",
+"url": "https://videos.pexels.com/video-files/33313965/14187996_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.062,
+"move": "none",
+"beat": "P02",
+"fps": 24,
+"note": "Similar curve of the Bernina line, location not confirmed",
+"t0": 7.453
+},
+{
+"id": "33299572",
+"url": "https://videos.pexels.com/video-files/33299572/14183098_3840_2160_24fps.mp4",
+"start": 4,
+"dur": 4.062,
+"move": "none",
+"beat": "P02",
+"fps": 24,
+"note": "Similar curve of the Bernina line, location not confirmed",
+"t0": 11.515
+},
+{
+"id": "33527176",
+"url": "https://videos.pexels.com/video-files/33527176/14257543_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 4.118,
+"move": "none",
+"beat": "P03",
+"fps": 24,
+"t0": 15.577
+},
+{
+"id": "33299573",
+"url": "https://videos.pexels.com/video-files/33299573/14183092_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.118,
+"move": "none",
+"beat": "P03",
+"fps": 24,
+"note": "Illustrative: a similar railway loop, not the Brusio spiral viaduct",
+"t0": 19.695
+},
+{
+"id": "33719588",
+"url": "https://videos.pexels.com/video-files/33719588/14318781_3840_2160_24fps.mp4",
+"start": 30,
+"dur": 3.088,
+"move": "none",
+"beat": "P03",
+"fps": 24,
+"note": "Similar Engadin lake landscape",
+"t0": 23.813
+},
+{
+"id": "33752577",
+"url": "https://videos.pexels.com/video-files/33752577/14329150_3840_2160_24fps.mp4",
+"start": 4,
+"dur": 3.624,
+"move": "none",
+"beat": "P04",
+"fps": 24,
+"t0": 26.901
+},
+{
+"id": "31946162",
+"url": "https://videos.pexels.com/video-files/31946162/13609462_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 3.624,
+"move": "none",
+"beat": "P04",
+"fps": 60,
+"note": "Similar lakeside railway stretch, not confirmed as Le Prese",
+"t0": 30.525
+},
+{
+"id": "33668229",
+"url": "https://videos.pexels.com/video-files/33668229/14304311_3840_2160_24fps.mp4",
+"start": 6,
+"dur": 4.566,
+"move": "none",
+"beat": "P05",
+"fps": 24,
+"text": [
+{
+"t": "THE BERNINA EXPRESS",
+"sub": "Chur \u00b7 St. Moritz \u00b7 Tirano",
+"at": 0.5
+}
+],
+"t0": 34.149
+},
+{
+"id": "33527176",
+"url": "https://videos.pexels.com/video-files/33527176/14257543_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 4.566,
+"move": "none",
+"beat": "P05",
+"fps": 24,
+"t0": 38.715
+},
+{
+"id": "33574476",
+"url": "https://videos.pexels.com/video-files/33574476/14273010_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.838,
+"move": "none",
+"beat": "P05b",
+"fps": 24,
+"note": "Similar Rhaetian Railway train, location not confirmed",
+"t0": 43.281
+},
+{
+"id": "33752576",
+"url": "https://videos.pexels.com/video-files/33752576/14329144_3840_2160_24fps.mp4",
+"start": 4,
+"dur": 3.838,
+"move": "none",
+"beat": "P05b",
+"fps": 24,
+"t0": 47.119
+},
+{
+"id": "32849687",
+"url": "https://videos.pexels.com/video-files/32849687/14001587_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.977,
+"move": "none",
+"beat": "P06",
+"fps": 30,
+"text": [
+{
+"t": "CHUR",
+"sub": "Canton of Graubuenden",
+"at": 0.5
+}
+],
+"note": "Similar Graubuenden town, not Chur",
+"t0": 50.957
+},
+{
+"id": "32849687",
+"url": "https://videos.pexels.com/video-files/32849687/14001587_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 3.977,
+"move": "none",
+"beat": "P06",
+"fps": 30,
+"note": "Similar Graubuenden town, not Chur",
+"t0": 54.934
+},
+{
+"id": "36870123",
+"url": "https://videos.pexels.com/video-files/36870123/15619944_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.005,
+"move": "none",
+"beat": "P07",
+"fps": 30,
+"text": [
+{
+"t": "1898 \u2013 1904",
+"sub": "The Albula line",
+"at": 0.5
+}
+],
+"note": "Similar loops of a Graubuenden mountain railway",
+"t0": 58.911
+},
+{
+"id": "36907593",
+"url": "https://videos.pexels.com/video-files/36907593/15634848_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.005,
+"move": "none",
+"beat": "P07",
+"fps": 30,
+"note": "Similar loops of a Graubuenden mountain railway",
+"t0": 63.916
+},
+{
+"id": "33199268",
+"url": "https://videos.pexels.com/video-files/33199268/14148890_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.005,
+"move": "none",
+"beat": "P07",
+"fps": 24,
+"note": "Similar Graubuenden mountain valley",
+"t0": 68.921
+},
+{
+"id": "33511627",
+"url": "https://videos.pexels.com/video-files/33511627/14252797_3840_2160_24fps.mp4",
+"start": 30,
+"dur": 4.028,
+"move": "none",
+"beat": "P08",
+"fps": 24,
+"t0": 73.926
+},
+{
+"id": "36870123",
+"url": "https://videos.pexels.com/video-files/36870123/15619944_3840_2160_30fps.mp4",
+"start": 30,
+"dur": 5.035,
+"move": "none",
+"beat": "P08",
+"fps": 30,
+"note": "Similar loops of a Graubuenden mountain railway",
+"t0": 77.954
+},
+{
+"id": "33496319",
+"url": "https://videos.pexels.com/video-files/33496319/14247655_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.168,
+"move": "none",
+"beat": "P09",
+"fps": 24,
+"text": [
+{
+"t": "196 BRIDGES \u00b7 55 TUNNELS",
+"sub": "Along the whole route",
+"at": 0.5
+}
+],
+"note": "Similar Rhaetian Railway viaduct, not the Landwasser",
+"t0": 82.989
+},
+{
+"id": "33483149",
+"url": "https://videos.pexels.com/video-files/33483149/14243737_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 4.168,
+"move": "none",
+"beat": "P09",
+"fps": 24,
+"note": "Similar Rhaetian Railway viaduct, not the Landwasser",
+"t0": 87.157
+},
+{
+"id": "33451388",
+"url": "https://videos.pexels.com/video-files/33451388/14234533_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 5.57,
+"move": "none",
+"beat": "P10",
+"fps": 24,
+"note": "Similar Rhaetian Railway viaduct, not the Landwasser",
+"t0": 91.325
+},
+{
+"id": "32732366",
+"url": "https://videos.pexels.com/video-files/32732366/13954777_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.57,
+"move": "none",
+"beat": "P10",
+"fps": 60,
+"t0": 96.895
+},
+{
+"id": "33079483",
+"url": "https://videos.pexels.com/video-files/33079483/14099503_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 2.535,
+"move": "none",
+"beat": "P11",
+"fps": 24,
+"text": [
+{
+"t": "LANDWASSER VIADUCT",
+"sub": "Completed 1902",
+"at": 0.5
+}
+],
+"t0": 102.465
+},
+{
+"id": "32817463",
+"url": "https://videos.pexels.com/video-files/32817463/13988834_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.798,
+"move": "none",
+"beat": "P12",
+"fps": 60,
+"text": [
+{
+"t": "65 m",
+"sub": "Above the Landwasser river",
+"at": 0.5
+}
+],
+"t0": 105.0
+},
+{
+"id": "33527175",
+"url": "https://videos.pexels.com/video-files/33527175/14257549_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.798,
+"move": "none",
+"beat": "P12",
+"fps": 24,
+"t0": 109.798
+},
+{
+"id": "29964206",
+"url": "https://videos.pexels.com/video-files/29964206/12859268_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 4.76,
+"move": "none",
+"beat": "P13",
+"fps": 30,
+"t0": 114.596
+},
+{
+"id": "32747477",
+"url": "https://videos.pexels.com/video-files/32747477/13961035_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.76,
+"move": "none",
+"beat": "P13",
+"fps": 60,
+"t0": 119.356
+},
+{
+"id": "33542348",
+"url": "https://videos.pexels.com/video-files/33542348/14262489_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 3.808,
+"move": "none",
+"beat": "P13",
+"fps": 24,
+"t0": 124.116
+},
+{
+"id": "32769977",
+"url": "https://videos.pexels.com/video-files/32769977/13969557_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 3.86,
+"move": "none",
+"beat": "P14",
+"fps": 60,
+"t0": 127.924
+},
+{
+"id": "33574474",
+"url": "https://videos.pexels.com/video-files/33574474/14273016_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 3.86,
+"move": "none",
+"beat": "P14",
+"fps": 24,
+"t0": 131.784
+},
+{
+"id": "29964140",
+"url": "https://videos.pexels.com/video-files/29964140/12859215_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.005,
+"move": "none",
+"beat": "P14b",
+"fps": 30,
+"text": [
+{
+"t": "2009",
+"sub": "First scaffolding, for repairs",
+"at": 0.5
+}
+],
+"t0": 135.644
+},
+{
+"id": "32873552",
+"url": "https://videos.pexels.com/video-files/32873552/14011481_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 5.005,
+"move": "none",
+"beat": "P14b",
+"fps": 24,
+"t0": 140.649
+},
+{
+"id": "33175427",
+"url": "https://videos.pexels.com/video-files/33175427/14138795_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 5.005,
+"move": "none",
+"beat": "P14b",
+"fps": 24,
+"t0": 145.654
+},
+{
+"id": "32747478",
+"url": "https://videos.pexels.com/video-files/32747478/13961023_3840_2160_60fps.mp4",
+"start": 4,
+"dur": 5.4,
+"move": "none",
+"beat": "P15",
+"fps": 60,
+"t0": 150.659
+},
+{
+"id": "32784070",
+"url": "https://videos.pexels.com/video-files/32784070/13974874_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.4,
+"move": "none",
+"beat": "P15",
+"fps": 60,
+"t0": 156.059
+},
+{
+"id": "36907593",
+"url": "https://videos.pexels.com/video-files/36907593/15634848_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 4.577,
+"move": "none",
+"beat": "P16",
+"fps": 30,
+"note": "Similar loops of a Graubuenden mountain railway",
+"t0": 161.459
+},
+{
+"id": "36870123",
+"url": "https://videos.pexels.com/video-files/36870123/15619944_3840_2160_30fps.mp4",
+"start": 50,
+"dur": 3.662,
+"move": "none",
+"beat": "P16",
+"fps": 30,
+"note": "Similar loops of a Graubuenden mountain railway",
+"t0": 166.036
+},
+{
+"id": "35080398",
+"url": "https://videos.pexels.com/video-files/35080398/14861093_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.662,
+"move": "none",
+"beat": "P16",
+"fps": 30,
+"note": "Similar Engadin lake landscape",
+"t0": 169.698
+},
+{
+"id": "33701627",
+"url": "https://videos.pexels.com/video-files/33701627/14314271_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.83,
+"move": "none",
+"beat": "P17",
+"fps": 24,
+"text": [
+{
+"t": "1908 \u2013 1910",
+"sub": "The Bernina line",
+"at": 0.5
+}
+],
+"note": "Similar Engadin lake landscape",
+"t0": 173.36
+},
+{
+"id": "33719588",
+"url": "https://videos.pexels.com/video-files/33719588/14318781_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 4.83,
+"move": "none",
+"beat": "P17",
+"fps": 24,
+"note": "Similar Engadin lake landscape",
+"t0": 178.19
+},
+{
+"id": "36788934",
+"url": "https://videos.pexels.com/video-files/36788934/15589996_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.866,
+"move": "none",
+"beat": "P18",
+"fps": 30,
+"note": "Similar Rhaetian Railway train, location not confirmed",
+"t0": 183.02
+},
+{
+"id": "35339658",
+"url": "https://videos.pexels.com/video-files/35339658/14973879_3840_2160_30fps.mp4",
+"start": 4,
+"dur": 5.839,
+"move": "none",
+"beat": "P18",
+"fps": 30,
+"text": [
+{
+"t": "1913",
+"sub": "First winter service",
+"at": 0.5
+}
+],
+"note": "Similar snowy mountain railway scene",
+"t0": 187.886
+},
+{
+"id": "35790907",
+"url": "https://videos.pexels.com/video-files/35790907/15174089_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 6.565,
+"move": "none",
+"beat": "P19",
+"fps": 30,
+"note": "Similar snowy mountain railway scene",
+"t0": 193.725
+},
+{
+"id": "35790909",
+"url": "https://videos.pexels.com/video-files/35790909/15174072_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 6.565,
+"move": "none",
+"beat": "P19",
+"fps": 30,
+"note": "Similar snowy mountain railway scene",
+"t0": 200.29
+},
+{
+"id": "35263552",
+"url": "https://videos.pexels.com/video-files/35263552/14939332_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 6.565,
+"move": "none",
+"beat": "P19",
+"fps": 30,
+"note": "Similar snowy mountain railway scene",
+"t0": 206.855
+},
+{
+"id": "33765739",
+"url": "https://videos.pexels.com/video-files/33765739/14334128_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.959,
+"move": "none",
+"beat": "P20",
+"fps": 24,
+"t0": 213.42
+},
+{
+"id": "33752576",
+"url": "https://videos.pexels.com/video-files/33752576/14329144_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 4.959,
+"move": "none",
+"beat": "P20",
+"fps": 24,
+"text": [
+{
+"t": "MORTERATSCH",
+"sub": "Glacier station",
+"at": 0.5
+}
+],
+"t0": 218.379
+},
+{
+"id": "33752577",
+"url": "https://videos.pexels.com/video-files/33752577/14329150_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 5.95,
+"move": "none",
+"beat": "P20",
+"fps": 24,
+"t0": 223.338
+},
+{
+"id": "35790908",
+"url": "https://videos.pexels.com/video-files/35790908/15174071_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.683,
+"move": "none",
+"beat": "P21",
+"fps": 30,
+"note": "Similar snowy mountain railway scene",
+"t0": 229.288
+},
+{
+"id": "14928868",
+"url": "https://videos.pexels.com/video-files/14928868/14928868-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.747,
+"move": "none",
+"beat": "P21",
+"fps": 30,
+"text": [
+{
+"t": "2,253 m",
+"sub": "Ospizio Bernina",
+"at": 0.5
+}
+],
+"note": "Similar alpine lake by the railway, not confirmed as Lago Bianco",
+"t0": 233.971
+},
+{
+"id": "33933912",
+"url": "https://videos.pexels.com/video-files/33933912/14400163_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.747,
+"move": "none",
+"beat": "P21",
+"fps": 24,
+"note": "Similar alpine lake by the railway, not confirmed as Lago Bianco",
+"t0": 237.718
+},
+{
+"id": "35790907",
+"url": "https://videos.pexels.com/video-files/35790907/15174089_3840_2160_30fps.mp4",
+"start": 40,
+"dur": 6.247,
+"move": "none",
+"beat": "P22",
+"fps": 30,
+"note": "Similar snowy mountain railway scene",
+"t0": 241.465
+},
+{
+"id": "33933912",
+"url": "https://videos.pexels.com/video-files/33933912/14400163_3840_2160_24fps.mp4",
+"start": 12,
+"dur": 5.046,
+"move": "none",
+"beat": "P23",
+"fps": 24,
+"text": [
+{
+"t": "LAGO BIANCO",
+"sub": "Black Sea \u00b7 Adriatic",
+"at": 0.5
+}
+],
+"note": "Similar alpine lake by the railway, not confirmed as Lago Bianco",
+"t0": 247.712
+},
+{
+"id": "34510539",
+"url": "https://videos.pexels.com/video-files/34510539/14621989_3840_2160_30fps.mp4",
+"start": 40,
+"dur": 5.046,
+"move": "none",
+"beat": "P23",
+"fps": 30,
+"note": "Similar Engadin lake landscape",
+"t0": 252.758
+},
+{
+"id": "33933912",
+"url": "https://videos.pexels.com/video-files/33933912/14400163_3840_2160_24fps.mp4",
+"start": 26,
+"dur": 5.046,
+"move": "none",
+"beat": "P23",
+"fps": 24,
+"note": "Similar alpine lake by the railway, not confirmed as Lago Bianco",
+"t0": 257.804
+},
+{
+"id": "14202374",
+"url": "https://videos.pexels.com/video-files/14202374/14202374-uhd_3840_2160_29fps.mp4",
+"start": 0,
+"dur": 4.037,
+"move": "none",
+"beat": "P23",
+"fps": 29,
+"note": "Similar Engadin lake landscape",
+"t0": 262.85
+},
+{
+"id": "14202374",
+"url": "https://videos.pexels.com/video-files/14202374/14202374-uhd_3840_2160_29fps.mp4",
+"start": 8,
+"dur": 5.462,
+"move": "none",
+"beat": "P24",
+"fps": 29,
+"note": "Similar Engadin lake landscape",
+"t0": 266.887
+},
+{
+"id": "35123243",
+"url": "https://videos.pexels.com/video-files/35123243/14879486_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.462,
+"move": "none",
+"beat": "P24",
+"fps": 30,
+"note": "Similar Engadin lake landscape",
+"t0": 272.349
+},
+{
+"id": "33299574",
+"url": "https://videos.pexels.com/video-files/33299574/14183104_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.369,
+"move": "none",
+"beat": "P25",
+"fps": 24,
+"note": "Similar curve of the Bernina line, location not confirmed",
+"t0": 277.811
+},
+{
+"id": "33313965",
+"url": "https://videos.pexels.com/video-files/33313965/14187996_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 5.289,
+"move": "none",
+"beat": "P26",
+"fps": 24,
+"text": [
+{
+"t": "7 %",
+"sub": "No rack, no cog wheel",
+"at": 0.5
+}
+],
+"note": "Similar curve of the Bernina line, location not confirmed",
+"t0": 282.18
+},
+{
+"id": "33299572",
+"url": "https://videos.pexels.com/video-files/33299572/14183098_3840_2160_24fps.mp4",
+"start": 14,
+"dur": 5.289,
+"move": "none",
+"beat": "P26",
+"fps": 24,
+"note": "Similar curve of the Bernina line, location not confirmed",
+"t0": 287.469
+},
+{
+"id": "33701626",
+"url": "https://videos.pexels.com/video-files/33701626/14314277_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.289,
+"move": "none",
+"beat": "P26",
+"fps": 24,
+"note": "Similar Rhaetian Railway train, location not confirmed",
+"t0": 292.758
+},
+{
+"id": "33299574",
+"url": "https://videos.pexels.com/video-files/33299574/14183104_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 5.564,
+"move": "none",
+"beat": "P27",
+"fps": 24,
+"note": "Similar curve of the Bernina line, location not confirmed",
+"t0": 298.047
+},
+{
+"id": "33299573",
+"url": "https://videos.pexels.com/video-files/33299573/14183092_3840_2160_24fps.mp4",
+"start": 10,
+"dur": 5.11,
+"move": "none",
+"beat": "P28",
+"fps": 24,
+"text": [
+{
+"t": "ALP GRUEM",
+"sub": "Below Piz Palue",
+"at": 0.5
+}
+],
+"note": "Similar curve of the Bernina line, location not confirmed",
+"t0": 303.611
+},
+{
+"id": "33299574",
+"url": "https://videos.pexels.com/video-files/33299574/14183104_3840_2160_24fps.mp4",
+"start": 36,
+"dur": 4.088,
+"move": "none",
+"beat": "P28",
+"fps": 24,
+"note": "Similar curve of the Bernina line, location not confirmed",
+"t0": 308.721
+},
+{
+"id": "33313965",
+"url": "https://videos.pexels.com/video-files/33313965/14187996_3840_2160_24fps.mp4",
+"start": 24,
+"dur": 4.088,
+"move": "none",
+"beat": "P28",
+"fps": 24,
+"note": "Similar curve of the Bernina line, location not confirmed",
+"t0": 312.809
+},
+{
+"id": "33355714",
+"url": "https://videos.pexels.com/video-files/33355714/14203122_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.195,
+"move": "none",
+"beat": "P28b",
+"fps": 24,
+"note": "Similar lakeside railway stretch, not confirmed as Le Prese",
+"t0": 316.897
+},
+{
+"id": "31946162",
+"url": "https://videos.pexels.com/video-files/31946162/13609462_3840_2160_60fps.mp4",
+"start": 6,
+"dur": 6.235,
+"move": "none",
+"beat": "P28b",
+"fps": 60,
+"note": "Similar lakeside railway stretch, not confirmed as Le Prese",
+"t0": 322.092
+},
+{
+"id": "33313965",
+"url": "https://videos.pexels.com/video-files/33313965/14187996_3840_2160_24fps.mp4",
+"start": 34,
+"dur": 6.817,
+"move": "none",
+"beat": "P29",
+"fps": 24,
+"note": "Similar curve of the Bernina line, location not confirmed",
+"t0": 328.327
+},
+{
+"id": "33299572",
+"url": "https://videos.pexels.com/video-files/33299572/14183098_3840_2160_24fps.mp4",
+"start": 24,
+"dur": 6.817,
+"move": "none",
+"beat": "P29",
+"fps": 24,
+"note": "Similar curve of the Bernina line, location not confirmed",
+"t0": 335.144
+},
+{
+"id": "33299573",
+"url": "https://videos.pexels.com/video-files/33299573/14183092_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 4.049,
+"move": "none",
+"beat": "P30",
+"fps": 24,
+"note": "Illustrative: a similar railway loop, not the Brusio spiral viaduct",
+"t0": 341.961
+},
+{
+"id": "33299573",
+"url": "https://videos.pexels.com/video-files/33299573/14183092_3840_2160_24fps.mp4",
+"start": 26,
+"dur": 4.829,
+"move": "none",
+"beat": "P31",
+"fps": 24,
+"text": [
+{
+"t": "BRUSIO",
+"sub": "The spiral viaduct",
+"at": 0.5
+}
+],
+"note": "Illustrative: a similar railway loop, not the Brusio spiral viaduct",
+"t0": 346.01
+},
+{
+"id": "36907593",
+"url": "https://videos.pexels.com/video-files/36907593/15634848_3840_2160_30fps.mp4",
+"start": 30,
+"dur": 3.863,
+"move": "none",
+"beat": "P31",
+"fps": 30,
+"note": "Similar loops of a Graubuenden mountain railway",
+"t0": 350.839
+},
+{
+"id": "37528382",
+"url": "https://videos.pexels.com/video-files/37528382/15900879_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.829,
+"move": "none",
+"beat": "P31",
+"fps": 30,
+"note": "Similar Rhaetian Railway train, location not confirmed",
+"t0": 354.702
+},
+{
+"id": "37528382",
+"url": "https://videos.pexels.com/video-files/37528382/15900879_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 6.366,
+"move": "none",
+"beat": "P32",
+"fps": 30,
+"text": [
+{
+"t": "360\u00b0",
+"sub": "Nine arches, in the open air",
+"at": 0.5
+}
+],
+"note": "Similar Rhaetian Railway train, location not confirmed",
+"t0": 359.531
+},
+{
+"id": "33299573",
+"url": "https://videos.pexels.com/video-files/33299573/14183092_3840_2160_24fps.mp4",
+"start": 32,
+"dur": 6.366,
+"move": "none",
+"beat": "P32",
+"fps": 24,
+"note": "Illustrative: a similar railway loop, not the Brusio spiral viaduct",
+"t0": 365.897
+},
+{
+"id": "33299574",
+"url": "https://videos.pexels.com/video-files/33299574/14183104_3840_2160_24fps.mp4",
+"start": 44,
+"dur": 7.718,
+"move": "none",
+"beat": "P33",
+"fps": 24,
+"text": [
+{
+"t": "1908",
+"sub": "Still in service today",
+"at": 0.5
+}
+],
+"note": "Similar curve of the Bernina line, location not confirmed",
+"t0": 372.263
+},
+{
+"id": "36907593",
+"url": "https://videos.pexels.com/video-files/36907593/15634848_3840_2160_30fps.mp4",
+"start": 38,
+"dur": 6.174,
+"move": "none",
+"beat": "P33",
+"fps": 30,
+"note": "Similar loops of a Graubuenden mountain railway",
+"t0": 379.981
+},
+{
+"id": "33355714",
+"url": "https://videos.pexels.com/video-files/33355714/14203122_3840_2160_24fps.mp4",
+"start": 12,
+"dur": 5.375,
+"move": "none",
+"beat": "P33b",
+"fps": 24,
+"text": [
+{
+"t": "LE PRESE",
+"sub": "Lake of Poschiavo",
+"at": 0.5
+}
+],
+"note": "Similar lakeside railway stretch, not confirmed as Le Prese",
+"t0": 386.155
+},
+{
+"id": "33355714",
+"url": "https://videos.pexels.com/video-files/33355714/14203122_3840_2160_24fps.mp4",
+"start": 26,
+"dur": 5.375,
+"move": "none",
+"beat": "P33b",
+"fps": 24,
+"note": "Similar lakeside railway stretch, not confirmed as Le Prese",
+"t0": 391.53
+},
+{
+"id": "35123244",
+"url": "https://videos.pexels.com/video-files/35123244/14879492_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.375,
+"move": "none",
+"beat": "P33b",
+"fps": 30,
+"note": "Similar Engadin lake landscape",
+"t0": 396.905
+},
+{
+"id": "33355714",
+"url": "https://videos.pexels.com/video-files/33355714/14203122_3840_2160_24fps.mp4",
+"start": 38,
+"dur": 5.341,
+"move": "none",
+"beat": "P34",
+"fps": 24,
+"text": [
+{
+"t": "TIRANO",
+"sub": "Italy",
+"at": 0.5
+}
+],
+"note": "Similar lakeside railway stretch, not confirmed as Le Prese",
+"t0": 402.28
+},
+{
+"id": "35822143",
+"url": "https://videos.pexels.com/video-files/35822143/15188827_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 6.41,
+"move": "none",
+"beat": "P34",
+"fps": 30,
+"note": "Similar Rhaetian Railway train, location not confirmed",
+"t0": 407.621
+},
+{
+"id": "33527175",
+"url": "https://videos.pexels.com/video-files/33527175/14257549_3840_2160_24fps.mp4",
+"start": 30,
+"dur": 5.24,
+"move": "none",
+"beat": "P35",
+"fps": 24,
+"text": [
+{
+"t": "2008",
+"sub": "UNESCO World Heritage",
+"at": 0.5
+}
+],
+"t0": 414.031
+},
+{
+"id": "33175427",
+"url": "https://videos.pexels.com/video-files/33175427/14138795_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 5.24,
+"move": "none",
+"beat": "P35",
+"fps": 24,
+"t0": 419.271
+},
+{
+"id": "29964137",
+"url": "https://videos.pexels.com/video-files/29964137/12859226_3840_2160_30fps.mp4",
+"start": 10,
+"dur": 4.192,
+"move": "none",
+"beat": "P35",
+"fps": 30,
+"t0": 424.511
+},
+{
+"id": "29964203",
+"url": "https://videos.pexels.com/video-files/29964203/12859261_3840_2160_30fps.mp4",
+"start": 20,
+"dur": 5.97,
+"move": "none",
+"beat": "P36",
+"fps": 30,
+"t0": 428.703
+},
+{
+"id": "33574475",
+"url": "https://videos.pexels.com/video-files/33574475/14273022_3840_2160_24fps.mp4",
+"start": 30,
+"dur": 7.538,
+"move": "none",
+"beat": "P37",
+"fps": 24,
+"t0": 434.673
+},
+{
+"id": "33668229",
+"url": "https://videos.pexels.com/video-files/33668229/14304311_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 7.538,
+"move": "none",
+"beat": "P37",
+"fps": 24,
+"text": [
+{
+"t": "NEXT: BRIENZ",
+"sub": "Traveling the World \u00b7 Switzerland",
+"at": 0.5
+}
+],
+"fade_out": 2,
+"t0": 442.211
+}
+],
+"total": 449.75
+}

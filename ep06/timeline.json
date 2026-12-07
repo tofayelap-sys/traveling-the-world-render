@@ -1,0 +1,340 @@
+{
+ "beats": [
+  {
+   "id": "P01",
+   "sec": "HOOK",
+   "start": 1.2,
+   "dur": 5.803,
+   "text": "This little red train is doing something that, on paper, it should not be able to do."
+  },
+  {
+   "id": "P02",
+   "sec": "HOOK",
+   "start": 7.703,
+   "dur": 7.424,
+   "text": "It climbs slopes of seven percent with no cog wheel, no rack, nothing but steel wheels on steel rails."
+  },
+  {
+   "id": "P03",
+   "sec": "HOOK",
+   "start": 15.827,
+   "dur": 10.624,
+   "text": "On the way it crosses a bridge built without scaffolding, runs a full circle in the open air, and passes a lake whose water can end up in two different seas."
+  },
+  {
+   "id": "P04",
+   "sec": "HOOK",
+   "start": 27.151,
+   "dur": 6.549,
+   "text": "In about four hours it travels from the heart of the Swiss Alps to an Italian town among vineyards."
+  },
+  {
+   "id": "P05",
+   "sec": "HOOK",
+   "start": 34.4,
+   "dur": 2.432,
+   "text": "This is the Bernina Express."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 37.532,
+   "dur": 6.0
+  },
+  {
+   "id": "P05b",
+   "sec": "ALBULA",
+   "start": 43.532,
+   "dur": 6.976,
+   "text": "Its panorama cars have extra-large windows, so passengers can look up at the peaks as they pass."
+  },
+  {
+   "id": "P06",
+   "sec": "ALBULA",
+   "start": 51.208,
+   "dur": 7.253,
+   "text": "The journey begins in Chur, one of the oldest towns in Switzerland, in the canton of Graub\u00fcnden."
+  },
+  {
+   "id": "P07",
+   "sec": "ALBULA",
+   "start": 59.161,
+   "dur": 14.315,
+   "text": "The first half of the route follows the Albula line, built between eighteen ninety-eight and nineteen-oh-four, to link the high valley of the Engadin and its growing resorts with the rest of Switzerland."
+  },
+  {
+   "id": "P08",
+   "sec": "ALBULA",
+   "start": 74.176,
+   "dur": 8.363,
+   "text": "The engineers faced valleys so narrow and slopes so steep that the railway had to be threaded through the mountains like a needle."
+  },
+  {
+   "id": "P09",
+   "sec": "ALBULA",
+   "start": 83.239,
+   "dur": 7.637,
+   "text": "Along the whole route, the train crosses one hundred and ninety-six bridges and passes through fifty-five tunnels."
+  },
+  {
+   "id": "P10",
+   "sec": "ALBULA",
+   "start": 91.576,
+   "dur": 5.44,
+   "text": "And one of those bridges has become the most famous railway picture in Switzerland."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 97.716,
+   "dur": 5.0
+  },
+  {
+   "id": "P11",
+   "sec": "VIADUCT",
+   "start": 102.716,
+   "dur": 1.835,
+   "text": "The Landwasser Viaduct."
+  },
+  {
+   "id": "P12",
+   "sec": "VIADUCT",
+   "start": 105.251,
+   "dur": 8.896,
+   "text": "Six stone arches carry the track sixty-five metres above the river, in a curve so tight it is the sharpest on the whole railway."
+  },
+  {
+   "id": "P13",
+   "sec": "VIADUCT",
+   "start": 114.847,
+   "dur": 12.629,
+   "text": "It was finished in nineteen-oh-two. And it was built without scaffolding. The builders raised the tall limestone piers around steel cores, using cranes to lift the stone into place."
+  },
+  {
+   "id": "P14",
+   "sec": "VIADUCT",
+   "start": 128.176,
+   "dur": 7.019,
+   "text": "At the far end, the track does not reach solid ground. It runs straight into a tunnel in a sheer cliff face."
+  },
+  {
+   "id": "P14b",
+   "sec": "VIADUCT",
+   "start": 135.895,
+   "dur": 14.315,
+   "text": "It cost two hundred and eighty thousand francs. And when it finally needed a major repair, in two thousand and nine, more than a century later, the viaduct was wrapped in scaffolding for the very first time."
+  },
+  {
+   "id": "P15",
+   "sec": "VIADUCT",
+   "start": 150.909,
+   "dur": 5.099,
+   "text": "For a passenger, it feels as if the train is about to fly into the rock."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 156.708,
+   "dur": 5.0
+  },
+  {
+   "id": "P16",
+   "sec": "ENGADIN",
+   "start": 161.708,
+   "dur": 11.2,
+   "text": "Beyond the viaduct, the line climbs through loops and spiral tunnels, gaining height wherever it can, before it emerges into the high valley of the Engadin."
+  },
+  {
+   "id": "P17",
+   "sec": "ENGADIN",
+   "start": 173.608,
+   "dur": 8.96,
+   "text": "Here the second half begins. The Bernina line, opened in stages from nineteen-oh-eight, and complete by nineteen ten."
+  },
+  {
+   "id": "P18",
+   "sec": "ENGADIN",
+   "start": 183.268,
+   "dur": 10.005,
+   "text": "It was electric from the very first day. Yet for its first years it ran only in summer. Winter service did not begin until nineteen thirteen."
+  },
+  {
+   "id": "P19",
+   "sec": "ENGADIN",
+   "start": 193.973,
+   "dur": 13.995,
+   "text": "Because up here, winter is the enemy. Avalanche barriers line the slopes, and even today, in late winter, artillery is fired at the snow fields to bring avalanches down before they can reach the track."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 208.668,
+   "dur": 5.0
+  },
+  {
+   "id": "P20",
+   "sec": "PASS",
+   "start": 213.668,
+   "dur": 15.168,
+   "text": "Past Pontresina, the glaciers come into view. The station of Morteratsch lies just a couple of kilometres below a glacier of the same name, and the snowy peaks of the Bernina range rise above it."
+  },
+  {
+   "id": "P21",
+   "sec": "PASS",
+   "start": 229.536,
+   "dur": 11.477,
+   "text": "Then the train keeps climbing, without help, to the highest point of the journey. Ospizio Bernina, two thousand two hundred and fifty-three metres above the sea."
+  },
+  {
+   "id": "P22",
+   "sec": "PASS",
+   "start": 241.713,
+   "dur": 5.547,
+   "text": "No other public railway across the Alps that runs all year round climbs this high."
+  },
+  {
+   "id": "P23",
+   "sec": "PASS",
+   "start": 247.96,
+   "dur": 18.475,
+   "text": "And beside the track lies Lago Bianco, the white lake. Its dam marks a watershed. Water on one side flows north, through the Inn and the Danube, all the way to the Black Sea. Water on the other side runs south, to the Po and the Adriatic."
+  },
+  {
+   "id": "P24",
+   "sec": "PASS",
+   "start": 267.135,
+   "dur": 4.224,
+   "text": "One lake. Two seas. Separated by a few metres of stone."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 272.059,
+   "dur": 6.0
+  },
+  {
+   "id": "P25",
+   "sec": "GRADIENT",
+   "start": 278.059,
+   "dur": 3.669,
+   "text": "Now comes the part that makes engineers shake their heads."
+  },
+  {
+   "id": "P26",
+   "sec": "GRADIENT",
+   "start": 282.428,
+   "dur": 15.168,
+   "text": "Most mountain railways this steep use a toothed rack between the rails. The Bernina line does not. It is an adhesion railway, relying only on the grip of wheel on rail, on gradients of up to seven percent."
+  },
+  {
+   "id": "P27",
+   "sec": "GRADIENT",
+   "start": 298.296,
+   "dur": 4.864,
+   "text": "That makes it one of the steepest railways of its kind anywhere in the world."
+  },
+  {
+   "id": "P28",
+   "sec": "GRADIENT",
+   "start": 303.86,
+   "dur": 12.587,
+   "text": "From the pass, it plunges down towards Italy. Past Alp Gr\u00fcm, at the edge of the trees, with the ice of Piz Pal\u00fc hanging above. Past Cavaglia, through loop after loop."
+  },
+  {
+   "id": "P28b",
+   "sec": "GRADIENT",
+   "start": 317.147,
+   "dur": 10.731,
+   "text": "Alp Gr\u00fcm is often called the first station south of the Alps. Below it, the language on the signs changes to Italian, while the country is still Switzerland."
+  },
+  {
+   "id": "P29",
+   "sec": "GRADIENT",
+   "start": 328.577,
+   "dur": 6.933,
+   "text": "Between the Bernina Pass and Tirano, the train drops more than eighteen hundred metres."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 336.211,
+   "dur": 6.0
+  },
+  {
+   "id": "P30",
+   "sec": "SPIRAL",
+   "start": 342.211,
+   "dur": 3.349,
+   "text": "And near the bottom comes the strangest sight of all."
+  },
+  {
+   "id": "P31",
+   "sec": "SPIRAL",
+   "start": 346.26,
+   "dur": 12.821,
+   "text": "At Brusio, the valley was too steep for the train to go straight down without breaking the seven percent limit. Engineers first thought of a spiral tunnel, but the rock was not right for it."
+  },
+  {
+   "id": "P32",
+   "sec": "SPIRAL",
+   "start": 359.781,
+   "dur": 12.032,
+   "text": "So they built the spiral in the open air. A stone viaduct of nine arches that turns a full three hundred and sixty degrees, so the train passes underneath its own track."
+  },
+  {
+   "id": "P33",
+   "sec": "SPIRAL",
+   "start": 372.513,
+   "dur": 8.192,
+   "text": "It opened in nineteen-oh-eight. More than a century later, it still looks like a model railway that someone built in a meadow."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 381.405,
+   "dur": 5.0
+  },
+  {
+   "id": "P33b",
+   "sec": "SPIRAL",
+   "start": 386.405,
+   "dur": 15.424,
+   "text": "Before that, the train has already rolled through Poschiavo, an Italian-speaking Swiss town, and along the little lake at Le Prese, where for a short stretch it runs right along the road, beside the cars."
+  },
+  {
+   "id": "P34",
+   "sec": "END",
+   "start": 402.529,
+   "dur": 11.051,
+   "text": "A few minutes later, the train crosses the border and rolls into Tirano, in Italy. Glaciers in the morning. Vineyards and church towers by lunch."
+  },
+  {
+   "id": "P35",
+   "sec": "END",
+   "start": 414.28,
+   "dur": 13.973,
+   "text": "In two thousand and eight, UNESCO made the Albula and Bernina lines a World Heritage Site. Not for a single building, but for a whole railway and the landscape it passes through."
+  },
+  {
+   "id": "P36",
+   "sec": "END",
+   "start": 428.953,
+   "dur": 5.269,
+   "text": "A railway that, by the rules, was too steep, too high and too cold to exist."
+  },
+  {
+   "id": "P37",
+   "sec": "END",
+   "start": 434.923,
+   "dur": 5.632,
+   "text": "And yet, every day, the little red train goes over the mountains, and comes back again."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 441.255,
+   "dur": 7.0
+  }
+ ],
+ "total": 449.75
+}
