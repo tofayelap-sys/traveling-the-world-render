@@ -1,0 +1,5 @@
+vltava|Smetana Vltava
+moldau|Smetana Moldau Ma vlast
+grieg_morning|Grieg Peer Gynt Morning Mood
+grieg_hall|Grieg In the Hall of the Mountain King
+beethoven6|Beethoven Symphony 6 Pastoral musopen
