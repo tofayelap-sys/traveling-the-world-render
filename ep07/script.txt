@@ -1,0 +1,52 @@
+# VIDEO 07 — BRIENZ: THE VILLAGE A VOLCANO TAUGHT TO CARVE
+# Format: one narration beat per line, "P<nn>|<section>|<text>". "BREATH|<seconds>" = music-only moment.
+# Narrator: mature male, warm, unhurried. Target: ~8:00 total.
+
+P01|HOOK 0:00|In eighteen fifteen, a volcano exploded on the other side of the world, in what is now Indonesia.
+P02|HOOK 0:00|Its ash circled the planet. The next year, across much of Europe, summer never really came. Crops failed. People went hungry.
+P03|HOOK 0:00|And in a small village on a Swiss lake, one man picked up a knife and began to carve.
+P04|HOOK 0:00|Two centuries later, his village's carvings cover the walls of a room in the Swiss Parliament. Its steam trains still climb a mountain. And its people are still fighting the water that comes down from above.
+P05|HOOK 0:00|This is Brienz.
+BREATH|6
+P06|LAKE 1:00|Brienz lies at the eastern end of Lake Brienz, the turquoise lake you met in our film about Iseltwald.
+P07|LAKE 1:00|Around three thousand people live here, at five hundred and sixty-six metres, squeezed between the water and steep wooded slopes.
+P08|LAKE 1:00|It was first written down in eleven forty-six, as Briens. For centuries it was a place of farmers, fishermen and boatmen.
+P09|LAKE 1:00|In eighteen thirty-nine, the first steamship arrived on the lake, carrying travellers from Interlaken. Today, boats still sail from the village every summer.
+P10|LAKE 1:00|But before the steamships, the travellers were rowed across by local boat crews. And one rower became famous across Europe.
+BREATH|5
+P11|SKIPPER 2:00|Her name was Elisabetha Grossmann, born in seventeen ninety-five.
+P12|SKIPPER 2:00|She ferried tourists across the lake, and she was so admired for her beauty that she became an attraction in her own right. Visitors called her the fair skipper of Brienz. La belle batelière.
+P13|SKIPPER 2:00|Artists painted her, and prints of her picture travelled far beyond the lake. In an age before photography, a young woman at the oars became one of the best-known faces of the Bernese Oberland.
+P14|SKIPPER 2:00|And tourism was about to save the village.
+BREATH|5
+P15|CARVING 3:00|Remember that volcano. The hunger years of eighteen sixteen and seventeen hit the mountain villages hard.
+P16|CARVING 3:00|In Brienz, a man named Christian Fischer began decorating everyday wooden objects with carvings, and selling them to the visitors.
+P17|CARVING 3:00|It worked. Within about one generation, woodcarving had become one of the most important trades in the village. For many families, it meant the difference between hunger and a living.
+P18|CARVING 3:00|From around eighteen fifty, the carvers moved on from small souvenirs to real sculpture. People, plants, and above all animals. The carved Brienz bear became famous.
+BREATH|5
+P19|WORLD 4:00|Then Brienz went global.
+P20|WORLD 4:00|Its workshops sent carvings to the world exhibitions, to Vienna in eighteen seventy-three, to Philadelphia in eighteen seventy-six, to Paris in eighteen seventy-eight. They won prizes.
+P21|WORLD 4:00|One company alone had around two hundred people working for it.
+P22|WORLD 4:00|And at the Paris World Fair of nineteen hundred, carvings from the Brienz woodcarving school won a gold medal. Those same carved panels now cover a meeting room in the Federal Palace in Bern, the seat of the Swiss Parliament.
+P23|WORLD 4:00|The politicians call it the Salle Brienz.
+BREATH|6
+P24|SCHOOLS 5:00|The skill never left. Brienz is still home to the only school in Switzerland that trains woodcarvers.
+P24b|SCHOOLS 5:00|Students come from all over the country to learn woodcarving, woodturning, barrel making and even basket weaving, crafts that are slowly vanishing elsewhere.
+P25|SCHOOLS 5:00|And since nineteen forty-four, it has also had the country's only specialist school for violin making. In its workshops, a plain piece of wood slowly becomes an instrument.
+P26|SCHOOLS 5:00|Just outside the village lies another treasure. The Ballenberg open-air museum, founded in nineteen seventy-eight, where more than one hundred old buildings from all over Switzerland have been taken apart, moved, and rebuilt, piece by piece.
+P26b|SCHOOLS 5:00|It covers around sixty-six hectares. Farm animals graze between the houses, and craftspeople still show more than thirty traditional skills, from spinning to cheese making.
+BREATH|5
+P27|STEAM 6:00|Above the village rises the Brienzer Rothorn. And up its slopes climbs something that should have disappeared long ago.
+P28|STEAM 6:00|The Brienz Rothorn Railway opened in eighteen ninety-two. It climbs seven point six kilometres, on slopes as steep as twenty-five percent, to a station at two thousand two hundred and forty-four metres.
+P28b|STEAM 6:00|The trains grip the mountain with a toothed rack between the rails. In nineteen fourteen, when the First World War began, the line was shut down. It stayed closed for seventeen years, and only reopened in nineteen thirty-one.
+P29|STEAM 6:00|While almost every other Swiss mountain railway was electrified, this one never was. From nineteen fifty-three to nineteen ninety, it was the only steam-operated line in the country.
+P30|STEAM 6:00|And here is the surprise. In the nineteen nineties, Switzerland built brand-new steam locomotives for it. They still puff their way to the top every summer.
+BREATH|6
+P31|STORM 7:00|But the mountains that bring the tourists also bring danger.
+P32|STORM 7:00|On the evening of the twelfth of August, twenty twenty-four, a violent thunderstorm hit the slopes above Brienz. A mountain stream, the Milibach, burst its banks, and mud and boulders swept through part of the village.
+P32b|STORM 7:00|A large debris basin had been built above the village only a few years earlier, in twenty seventeen. That night it filled up, and the rest of the mud kept coming.
+P33|STORM 7:00|Seventy people were evacuated. Houses were wrecked. Remarkably, no one was killed.
+P34|STORM 7:00|Now the village plans to move the stream itself, a project expected to take about ten years.
+P35|END 7:30|It is a very Brienz answer. Two hundred years ago, the people here answered hunger with a carving knife.
+P36|END 7:30|Today they answer the mountain the same way. Patiently. By hand. One piece at a time.
+BREATH|7

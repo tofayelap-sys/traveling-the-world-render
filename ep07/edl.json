@@ -1,0 +1,1200 @@
+{
+"name": "Brienz",
+"shots": [
+{
+"id": "3192166",
+"url": "https://videos.pexels.com/video-files/3192166/3192166-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.441,
+"move": "none",
+"beat": "P01",
+"fps": 25,
+"note": "Illustrative volcanic eruption, not Tambora 1815",
+"fade_in": 0.8,
+"t0": 0
+},
+{
+"id": "3192197",
+"url": "https://videos.pexels.com/video-files/3192197/3192197-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.441,
+"move": "none",
+"beat": "P01",
+"fps": 25,
+"note": "Illustrative volcanic eruption, not Tambora 1815",
+"t0": 4.441
+},
+{
+"id": "3192166",
+"url": "https://videos.pexels.com/video-files/3192166/3192166-uhd_3840_2160_25fps.mp4",
+"start": 8,
+"dur": 4.217,
+"move": "none",
+"beat": "P02",
+"fps": 25,
+"text": [
+{
+"t": "1816",
+"sub": "The year without a summer",
+"at": 0.5
+}
+],
+"note": "Illustrative volcanic eruption, not Tambora 1815",
+"t0": 8.882
+},
+{
+"id": "37829461",
+"url": "https://videos.pexels.com/video-files/37829461/16046104_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.272,
+"move": "none",
+"beat": "P02",
+"fps": 30,
+"note": "Illustrative volcanic eruption, not Tambora 1815",
+"t0": 13.099
+},
+{
+"id": "10872016",
+"url": "https://videos.pexels.com/video-files/10872016/10872016-hd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.209,
+"move": "none",
+"beat": "P03",
+"fps": 30,
+"t0": 18.371
+},
+{
+"id": "11599511",
+"url": "https://videos.pexels.com/video-files/11599511/11599511-uhd_3840_2160_25fps.mp4",
+"start": 2,
+"dur": 3.209,
+"move": "none",
+"beat": "P03",
+"fps": 25,
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 21.58
+},
+{
+"id": "37655435",
+"url": "https://videos.pexels.com/video-files/37655435/15962521_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.156,
+"move": "none",
+"beat": "P04",
+"fps": 60,
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 24.789
+},
+{
+"id": "5702028",
+"url": "https://videos.pexels.com/video-files/5702028/5702028-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.195,
+"move": "none",
+"beat": "P04",
+"fps": 24,
+"note": "Illustrative steam locomotive, not the Brienz Rothorn Railway",
+"t0": 28.945
+},
+{
+"id": "37275832",
+"url": "https://videos.pexels.com/video-files/37275832/15791407_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.195,
+"move": "none",
+"beat": "P04",
+"fps": 30,
+"note": "Illustrative mountain stream, not the Milibach",
+"t0": 34.14
+},
+{
+"id": "11880215",
+"url": "https://videos.pexels.com/video-files/11880215/11880215-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.043,
+"move": "none",
+"beat": "P05",
+"fps": 60,
+"text": [
+{
+"t": "BRIENZ",
+"sub": "Lake Brienz \u00b7 Switzerland",
+"at": 0.5
+}
+],
+"t0": 39.335
+},
+{
+"id": "4147886",
+"url": "https://videos.pexels.com/video-files/4147886/4147886-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.043,
+"move": "none",
+"beat": "P05",
+"fps": 24,
+"t0": 43.378
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 4.115,
+"move": "none",
+"beat": "P06",
+"fps": 24,
+"t0": 47.421
+},
+{
+"id": "4937696",
+"url": "https://videos.pexels.com/video-files/4937696/4937696-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.115,
+"move": "none",
+"beat": "P06",
+"fps": 25,
+"t0": 51.536
+},
+{
+"id": "11880215",
+"url": "https://videos.pexels.com/video-files/11880215/11880215-uhd_3840_2160_60fps.mp4",
+"start": 6,
+"dur": 5.343,
+"move": "none",
+"beat": "P07",
+"fps": 60,
+"text": [
+{
+"t": "566 m",
+"sub": "About 3,000 people",
+"at": 0.5
+}
+],
+"t0": 55.651
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.275,
+"move": "none",
+"beat": "P07",
+"fps": 25,
+"note": "Similar Swiss village, not Brienz",
+"t0": 60.994
+},
+{
+"id": "15099480",
+"url": "https://videos.pexels.com/video-files/15099480/15099480-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.883,
+"move": "none",
+"beat": "P08",
+"fps": 25,
+"text": [
+{
+"t": "1146",
+"sub": "First written as \"Briens\"",
+"at": 0.5
+}
+],
+"t0": 65.269
+},
+{
+"id": "13032071",
+"url": "https://videos.pexels.com/video-files/13032071/13032071-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.883,
+"move": "none",
+"beat": "P08",
+"fps": 30,
+"t0": 70.152
+},
+{
+"id": "18010266",
+"url": "https://videos.pexels.com/video-files/18010266/18010266-uhd_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.235,
+"move": "none",
+"beat": "P09",
+"fps": 60,
+"text": [
+{
+"t": "1839",
+"sub": "The first steamship",
+"at": 0.5
+}
+],
+"note": "Illustrative historic steamboat, not on Lake Brienz",
+"t0": 75.035
+},
+{
+"id": "7929218",
+"url": "https://videos.pexels.com/video-files/7929218/7929218-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 6.281,
+"move": "none",
+"beat": "P09",
+"fps": 30,
+"t0": 80.27
+},
+{
+"id": "9113080",
+"url": "https://videos.pexels.com/video-files/9113080/9113080-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.03,
+"move": "none",
+"beat": "P10",
+"fps": 30,
+"t0": 86.551
+},
+{
+"id": "28435446",
+"url": "https://videos.pexels.com/video-files/28435446/12381496_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.024,
+"move": "none",
+"beat": "P10",
+"fps": 60,
+"note": "Similar Swiss lake, not Lake Brienz",
+"t0": 91.581
+},
+{
+"id": "32649790",
+"url": "https://videos.pexels.com/video-files/32649790/13920921_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.03,
+"move": "none",
+"beat": "P10",
+"fps": 30,
+"note": "Similar Swiss lake, not Lake Brienz",
+"t0": 95.605
+},
+{
+"id": "4937696",
+"url": "https://videos.pexels.com/video-files/4937696/4937696-uhd_3840_2160_25fps.mp4",
+"start": 6,
+"dur": 5.799,
+"move": "none",
+"beat": "P11",
+"fps": 25,
+"text": [
+{
+"t": "ELISABETHA GROSSMANN",
+"sub": "Born 1795",
+"at": 0.5
+}
+],
+"t0": 100.635
+},
+{
+"id": "4147886",
+"url": "https://videos.pexels.com/video-files/4147886/4147886-uhd_3840_2160_24fps.mp4",
+"start": 6,
+"dur": 4.154,
+"move": "none",
+"beat": "P12",
+"fps": 24,
+"t0": 106.434
+},
+{
+"id": "29276900",
+"url": "https://videos.pexels.com/video-files/29276900/12627838_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.192,
+"move": "none",
+"beat": "P12",
+"fps": 30,
+"note": "Similar Swiss lake, not Lake Brienz",
+"t0": 110.588
+},
+{
+"id": "4147886",
+"url": "https://videos.pexels.com/video-files/4147886/4147886-uhd_3840_2160_24fps.mp4",
+"start": 14,
+"dur": 4.154,
+"move": "none",
+"beat": "P12",
+"fps": 24,
+"text": [
+{
+"t": "LA BELLE BATELIERE",
+"sub": "The fair skipper of Brienz",
+"at": 0.5
+}
+],
+"t0": 115.78
+},
+{
+"id": "7929218",
+"url": "https://videos.pexels.com/video-files/7929218/7929218-uhd_3840_2160_30fps.mp4",
+"start": 8,
+"dur": 4.955,
+"move": "none",
+"beat": "P13",
+"fps": 30,
+"t0": 119.934
+},
+{
+"id": "9113080",
+"url": "https://videos.pexels.com/video-files/9113080/9113080-uhd_3840_2160_30fps.mp4",
+"start": 7,
+"dur": 4.955,
+"move": "none",
+"beat": "P13",
+"fps": 30,
+"t0": 124.889
+},
+{
+"id": "15099480",
+"url": "https://videos.pexels.com/video-files/15099480/15099480-uhd_3840_2160_25fps.mp4",
+"start": 8,
+"dur": 4.955,
+"move": "none",
+"beat": "P13",
+"fps": 25,
+"t0": 129.844
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 6,
+"dur": 4.826,
+"move": "none",
+"beat": "P14",
+"fps": 24,
+"t0": 134.799
+},
+{
+"id": "28436032",
+"url": "https://videos.pexels.com/video-files/28436032/12381850_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.861,
+"move": "none",
+"beat": "P14",
+"fps": 30,
+"note": "Similar Swiss lake, not Lake Brienz",
+"t0": 139.625
+},
+{
+"id": "35225359",
+"url": "https://videos.pexels.com/video-files/35225359/14923867_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.18,
+"move": "none",
+"beat": "P15",
+"fps": 25,
+"text": [
+{
+"t": "1816 \u2013 1817",
+"sub": "The hunger years",
+"at": 0.5
+}
+],
+"note": "Illustrative storm sky, not Brienz",
+"t0": 143.486
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 8,
+"dur": 4.18,
+"move": "none",
+"beat": "P15",
+"fps": 25,
+"note": "Similar Swiss village, not Brienz",
+"t0": 147.666
+},
+{
+"id": "11599511",
+"url": "https://videos.pexels.com/video-files/11599511/11599511-uhd_3840_2160_25fps.mp4",
+"start": 8,
+"dur": 4.915,
+"move": "none",
+"beat": "P16",
+"fps": 25,
+"text": [
+{
+"t": "CHRISTIAN FISCHER",
+"sub": "The first Brienz carver",
+"at": 0.5
+}
+],
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 151.846
+},
+{
+"id": "6132969",
+"url": "https://videos.pexels.com/video-files/6132969/6132969-uhd_4096_2160_25fps.mp4",
+"start": 4,
+"dur": 4.915,
+"move": "none",
+"beat": "P16",
+"fps": 25,
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 156.761
+},
+{
+"id": "37655435",
+"url": "https://videos.pexels.com/video-files/37655435/15962521_3840_2160_60fps.mp4",
+"start": 4,
+"dur": 4.922,
+"move": "none",
+"beat": "P17",
+"fps": 60,
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 161.676
+},
+{
+"id": "37655436",
+"url": "https://videos.pexels.com/video-files/37655436/15962515_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 3.937,
+"move": "none",
+"beat": "P17",
+"fps": 60,
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 166.598
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 3.937,
+"move": "none",
+"beat": "P17",
+"fps": 24,
+"note": "Similar Swiss village, not Brienz",
+"t0": 170.535
+},
+{
+"id": "37655436",
+"url": "https://videos.pexels.com/video-files/37655436/15962515_3840_2160_60fps.mp4",
+"start": 5,
+"dur": 5.109,
+"move": "none",
+"beat": "P18",
+"fps": 60,
+"text": [
+{
+"t": "1850s",
+"sub": "From souvenirs to sculpture",
+"at": 0.5
+}
+],
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 174.472
+},
+{
+"id": "6132969",
+"url": "https://videos.pexels.com/video-files/6132969/6132969-uhd_4096_2160_25fps.mp4",
+"start": 12,
+"dur": 5.109,
+"move": "none",
+"beat": "P18",
+"fps": 25,
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 179.581
+},
+{
+"id": "37655435",
+"url": "https://videos.pexels.com/video-files/37655435/15962521_3840_2160_60fps.mp4",
+"start": 10,
+"dur": 4.088,
+"move": "none",
+"beat": "P18",
+"fps": 60,
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 184.69
+},
+{
+"id": "6132969",
+"url": "https://videos.pexels.com/video-files/6132969/6132969-uhd_4096_2160_25fps.mp4",
+"start": 22,
+"dur": 4.088,
+"move": "none",
+"beat": "P18",
+"fps": 25,
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 188.778
+},
+{
+"id": "6132969",
+"url": "https://videos.pexels.com/video-files/6132969/6132969-uhd_4096_2160_25fps.mp4",
+"start": 32,
+"dur": 2.534,
+"move": "none",
+"beat": "P19",
+"fps": 25,
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 192.866
+},
+{
+"id": "13671278",
+"url": "https://videos.pexels.com/video-files/13671278/13671278-uhd_4096_2160_30fps.mp4",
+"start": 0,
+"dur": 4.034,
+"move": "none",
+"beat": "P20",
+"fps": 30,
+"text": [
+{
+"t": "VIENNA \u00b7 PHILADELPHIA \u00b7 PARIS",
+"sub": "1873 \u00b7 1876 \u00b7 1878",
+"at": 0.5
+}
+],
+"note": "Illustrative Swiss flag",
+"t0": 195.4
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 12,
+"dur": 5.042,
+"move": "none",
+"beat": "P20",
+"fps": 24,
+"t0": 199.434
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 16,
+"dur": 5.042,
+"move": "none",
+"beat": "P20",
+"fps": 25,
+"note": "Similar Swiss village, not Brienz",
+"t0": 204.476
+},
+{
+"id": "6132969",
+"url": "https://videos.pexels.com/video-files/6132969/6132969-uhd_4096_2160_25fps.mp4",
+"start": 36.88,
+"dur": 4.945,
+"move": "none",
+"beat": "P21",
+"fps": 25,
+"text": [
+{
+"t": "~200",
+"sub": "Workers at one company",
+"at": 0.5
+}
+],
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 209.518
+},
+{
+"id": "13671278",
+"url": "https://videos.pexels.com/video-files/13671278/13671278-uhd_4096_2160_30fps.mp4",
+"start": 6,
+"dur": 5.339,
+"move": "none",
+"beat": "P22",
+"fps": 30,
+"text": [
+{
+"t": "PARIS 1900",
+"sub": "Gold medal",
+"at": 0.5
+}
+],
+"note": "Illustrative Swiss flag",
+"t0": 214.463
+},
+{
+"id": "7247077",
+"url": "https://videos.pexels.com/video-files/7247077/7247077-uhd_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 5.339,
+"move": "none",
+"beat": "P22",
+"fps": 24,
+"t0": 219.802
+},
+{
+"id": "4937696",
+"url": "https://videos.pexels.com/video-files/4937696/4937696-uhd_3840_2160_25fps.mp4",
+"start": 12,
+"dur": 5.339,
+"move": "none",
+"beat": "P22",
+"fps": 25,
+"t0": 225.141
+},
+{
+"id": "40048918",
+"url": "https://videos.pexels.com/video-files/40048918/17095746_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.192,
+"move": "none",
+"beat": "P23",
+"fps": 25,
+"text": [
+{
+"t": "SALLE BRIENZ",
+"sub": "Federal Palace, Bern",
+"at": 0.5
+}
+],
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 230.48
+},
+{
+"id": "13671278",
+"url": "https://videos.pexels.com/video-files/13671278/13671278-uhd_4096_2160_30fps.mp4",
+"start": 14,
+"dur": 4.153,
+"move": "none",
+"beat": "P23",
+"fps": 30,
+"note": "Illustrative Swiss flag",
+"t0": 235.672
+},
+{
+"id": "11599511",
+"url": "https://videos.pexels.com/video-files/11599511/11599511-uhd_3840_2160_25fps.mp4",
+"start": 15,
+"dur": 3.796,
+"move": "none",
+"beat": "P24",
+"fps": 25,
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 239.825
+},
+{
+"id": "30911680",
+"url": "https://videos.pexels.com/video-files/30911680/13223633_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 3.796,
+"move": "none",
+"beat": "P24",
+"fps": 30,
+"note": "Illustrative violin workshop, not the Brienz school",
+"t0": 243.621
+},
+{
+"id": "37864529",
+"url": "https://videos.pexels.com/video-files/37864529/16064061_4096_2160_50fps.mp4",
+"start": 0,
+"dur": 6.433,
+"move": "none",
+"beat": "P24b",
+"fps": 50,
+"note": "Illustrative violin workshop, not the Brienz school",
+"t0": 247.417
+},
+{
+"id": "6132969",
+"url": "https://videos.pexels.com/video-files/6132969/6132969-uhd_4096_2160_25fps.mp4",
+"start": 27,
+"dur": 5.147,
+"move": "none",
+"beat": "P24b",
+"fps": 25,
+"note": "Illustrative woodcarving, not filmed in Brienz",
+"t0": 253.85
+},
+{
+"id": "37864529",
+"url": "https://videos.pexels.com/video-files/37864529/16064061_4096_2160_50fps.mp4",
+"start": 6.25,
+"dur": 4.415,
+"move": "none",
+"beat": "P25",
+"fps": 50,
+"text": [
+{
+"t": "1944",
+"sub": "Swiss violin-making school",
+"at": 0.5
+}
+],
+"note": "Illustrative violin workshop, not the Brienz school",
+"t0": 258.997
+},
+{
+"id": "30911680",
+"url": "https://videos.pexels.com/video-files/30911680/13223633_3840_2160_30fps.mp4",
+"start": 5,
+"dur": 4.415,
+"move": "none",
+"beat": "P25",
+"fps": 30,
+"note": "Illustrative violin workshop, not the Brienz school",
+"t0": 263.412
+},
+{
+"id": "37864529",
+"url": "https://videos.pexels.com/video-files/37864529/16064061_4096_2160_50fps.mp4",
+"start": 13,
+"dur": 4.415,
+"move": "none",
+"beat": "P25",
+"fps": 50,
+"note": "Illustrative violin workshop, not the Brienz school",
+"t0": 267.827
+},
+{
+"id": "38368152",
+"url": "https://videos.pexels.com/video-files/38368152/16293979_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.5,
+"move": "none",
+"beat": "P26",
+"fps": 30,
+"text": [
+{
+"t": "BALLENBERG",
+"sub": "Open-air museum \u00b7 1978",
+"at": 0.5
+}
+],
+"note": "Similar Swiss farm scene, not Ballenberg",
+"t0": 272.242
+},
+{
+"id": "13168494",
+"url": "https://videos.pexels.com/video-files/13168494/13168494-uhd_3840_2160_25fps.mp4",
+"start": 22,
+"dur": 4.5,
+"move": "none",
+"beat": "P26",
+"fps": 25,
+"note": "Similar Swiss farm scene, not Ballenberg",
+"t0": 276.742
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 4.5,
+"move": "none",
+"beat": "P26",
+"fps": 24,
+"note": "Similar Swiss farm scene, not Ballenberg",
+"t0": 281.242
+},
+{
+"id": "13680033",
+"url": "https://videos.pexels.com/video-files/13680033/13680033-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.5,
+"move": "none",
+"beat": "P26",
+"fps": 30,
+"note": "Similar Swiss farm scene, not Ballenberg",
+"t0": 285.742
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 40,
+"dur": 5.982,
+"move": "none",
+"beat": "P26b",
+"fps": 24,
+"text": [
+{
+"t": "66 ha",
+"sub": "Over 100 historic buildings",
+"at": 0.5
+}
+],
+"note": "Similar Swiss farm scene, not Ballenberg",
+"t0": 290.242
+},
+{
+"id": "38368152",
+"url": "https://videos.pexels.com/video-files/38368152/16293979_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 5.982,
+"move": "none",
+"beat": "P26b",
+"fps": 30,
+"note": "Similar Swiss farm scene, not Ballenberg",
+"t0": 296.224
+},
+{
+"id": "35379240",
+"url": "https://videos.pexels.com/video-files/35379240/14990012_3840_2160_24fps.mp4",
+"start": 60,
+"dur": 5.982,
+"move": "none",
+"beat": "P26b",
+"fps": 24,
+"note": "Similar Swiss farm scene, not Ballenberg",
+"t0": 302.206
+},
+{
+"id": "11880215",
+"url": "https://videos.pexels.com/video-files/11880215/11880215-uhd_3840_2160_60fps.mp4",
+"start": 11.25,
+"dur": 3.914,
+"move": "none",
+"beat": "P27",
+"fps": 60,
+"t0": 308.188
+},
+{
+"id": "28180176",
+"url": "https://videos.pexels.com/video-files/28180176/12320065_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 4.893,
+"move": "none",
+"beat": "P27",
+"fps": 60,
+"note": "Illustrative rack railway, not the Brienz Rothorn Railway",
+"t0": 312.102
+},
+{
+"id": "40050999",
+"url": "https://videos.pexels.com/video-files/40050999/17096704_3840_2160_60fps.mp4",
+"start": 0,
+"dur": 5.183,
+"move": "none",
+"beat": "P28",
+"fps": 60,
+"text": [
+{
+"t": "1892",
+"sub": "7.6 km \u00b7 up to 25 %",
+"at": 0.5
+}
+],
+"note": "Illustrative rack railway, not the Brienz Rothorn Railway",
+"t0": 316.995
+},
+{
+"id": "2622700",
+"url": "https://videos.pexels.com/video-files/2622700/2622700-uhd_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.183,
+"move": "none",
+"beat": "P28",
+"fps": 24,
+"note": "Illustrative steam locomotive, not the Brienz Rothorn Railway",
+"t0": 322.178
+},
+{
+"id": "25471824",
+"url": "https://videos.pexels.com/video-files/25471824/11901662_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.183,
+"move": "none",
+"beat": "P28",
+"fps": 30,
+"text": [
+{
+"t": "2,244 m",
+"sub": "Rothorn summit station",
+"at": 0.5
+}
+],
+"note": "Illustrative steam locomotive, not the Brienz Rothorn Railway",
+"t0": 327.361
+},
+{
+"id": "4824781",
+"url": "https://videos.pexels.com/video-files/4824781/4824781-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.995,
+"move": "none",
+"beat": "P28b",
+"fps": 30,
+"note": "Illustrative toothed gears",
+"t0": 332.544
+},
+{
+"id": "40050999",
+"url": "https://videos.pexels.com/video-files/40050999/17096704_3840_2160_60fps.mp4",
+"start": 5,
+"dur": 4.796,
+"move": "none",
+"beat": "P28b",
+"fps": 60,
+"note": "Illustrative rack railway, not the Brienz Rothorn Railway",
+"t0": 338.539
+},
+{
+"id": "26255961",
+"url": "https://videos.pexels.com/video-files/26255961/11942952_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 5.995,
+"move": "none",
+"beat": "P28b",
+"fps": 25,
+"text": [
+{
+"t": "1914 \u2013 1931",
+"sub": "Closed for 17 years",
+"at": 0.5
+}
+],
+"note": "Illustrative steam locomotive, not the Brienz Rothorn Railway",
+"t0": 343.335
+},
+{
+"id": "13121459",
+"url": "https://videos.pexels.com/video-files/13121459/13121459-uhd_3840_2160_25fps.mp4",
+"start": 0,
+"dur": 4.837,
+"move": "none",
+"beat": "P29",
+"fps": 25,
+"note": "Illustrative steam locomotive, not the Brienz Rothorn Railway",
+"t0": 349.33
+},
+{
+"id": "25471824",
+"url": "https://videos.pexels.com/video-files/25471824/11901662_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 4.837,
+"move": "none",
+"beat": "P29",
+"fps": 30,
+"text": [
+{
+"t": "1953 \u2013 1990",
+"sub": "The only steam line in Switzerland",
+"at": 0.5
+}
+],
+"note": "Illustrative steam locomotive, not the Brienz Rothorn Railway",
+"t0": 354.167
+},
+{
+"id": "26255961",
+"url": "https://videos.pexels.com/video-files/26255961/11942952_3840_2160_25fps.mp4",
+"start": 12,
+"dur": 3.869,
+"move": "none",
+"beat": "P29",
+"fps": 25,
+"note": "Illustrative steam locomotive, not the Brienz Rothorn Railway",
+"t0": 359.004
+},
+{
+"id": "28523913",
+"url": "https://videos.pexels.com/video-files/28523913/12408925_3840_2160_24fps.mp4",
+"start": 0,
+"dur": 5.704,
+"move": "none",
+"beat": "P30",
+"fps": 24,
+"text": [
+{
+"t": "1990s",
+"sub": "Brand-new steam locomotives",
+"at": 0.5
+}
+],
+"note": "Illustrative steam locomotive, not the Brienz Rothorn Railway",
+"t0": 362.873
+},
+{
+"id": "5702028",
+"url": "https://videos.pexels.com/video-files/5702028/5702028-uhd_3840_2160_24fps.mp4",
+"start": 8,
+"dur": 5.704,
+"move": "none",
+"beat": "P30",
+"fps": 24,
+"note": "Illustrative steam locomotive, not the Brienz Rothorn Railway",
+"t0": 368.577
+},
+{
+"id": "13121459",
+"url": "https://videos.pexels.com/video-files/13121459/13121459-uhd_3840_2160_25fps.mp4",
+"start": 15,
+"dur": 5.704,
+"move": "none",
+"beat": "P30",
+"fps": 25,
+"note": "Illustrative steam locomotive, not the Brienz Rothorn Railway",
+"t0": 374.281
+},
+{
+"id": "17311357",
+"url": "https://videos.pexels.com/video-files/17311357/17311357-uhd_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 4.518,
+"move": "none",
+"beat": "P31",
+"fps": 30,
+"note": "Illustrative storm sky, not Brienz",
+"t0": 379.985
+},
+{
+"id": "35225359",
+"url": "https://videos.pexels.com/video-files/35225359/14923867_3840_2160_25fps.mp4",
+"start": 6,
+"dur": 5.282,
+"move": "none",
+"beat": "P32",
+"fps": 25,
+"text": [
+{
+"t": "12 AUGUST 2024",
+"sub": "The Milibach floods",
+"at": 0.5
+}
+],
+"note": "Illustrative storm sky, not Brienz",
+"t0": 384.503
+},
+{
+"id": "37275832",
+"url": "https://videos.pexels.com/video-files/37275832/15791407_3840_2160_30fps.mp4",
+"start": 6,
+"dur": 5.282,
+"move": "none",
+"beat": "P32",
+"fps": 30,
+"note": "Illustrative mountain stream, not the Milibach",
+"t0": 389.785
+},
+{
+"id": "37275835",
+"url": "https://videos.pexels.com/video-files/37275835/15791389_3840_2160_30fps.mp4",
+"start": 0,
+"dur": 5.282,
+"move": "none",
+"beat": "P32",
+"fps": 30,
+"note": "Illustrative mountain stream, not the Milibach",
+"t0": 395.067
+},
+{
+"id": "37275832",
+"url": "https://videos.pexels.com/video-files/37275832/15791407_3840_2160_30fps.mp4",
+"start": 14,
+"dur": 5.864,
+"move": "none",
+"beat": "P32b",
+"fps": 30,
+"text": [
+{
+"t": "2017",
+"sub": "Debris basin built",
+"at": 0.5
+}
+],
+"note": "Illustrative mountain stream, not the Milibach",
+"t0": 400.349
+},
+{
+"id": "37275835",
+"url": "https://videos.pexels.com/video-files/37275835/15791389_3840_2160_30fps.mp4",
+"start": 7,
+"dur": 5.864,
+"move": "none",
+"beat": "P32b",
+"fps": 30,
+"note": "Illustrative mountain stream, not the Milibach",
+"t0": 406.213
+},
+{
+"id": "37275835",
+"url": "https://videos.pexels.com/video-files/37275835/15791389_3840_2160_30fps.mp4",
+"start": 14,
+"dur": 6.631,
+"move": "none",
+"beat": "P33",
+"fps": 30,
+"text": [
+{
+"t": "70",
+"sub": "People evacuated \u00b7 no one killed",
+"at": 0.5
+}
+],
+"note": "Illustrative mountain stream, not the Milibach",
+"t0": 412.077
+},
+{
+"id": "32649792",
+"url": "https://videos.pexels.com/video-files/32649792/13920927_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 4.004,
+"move": "none",
+"beat": "P34",
+"fps": 30,
+"note": "Similar Swiss lake, not Lake Brienz",
+"t0": 418.708
+},
+{
+"id": "37275832",
+"url": "https://videos.pexels.com/video-files/37275832/15791407_3840_2160_30fps.mp4",
+"start": 21,
+"dur": 3.203,
+"move": "none",
+"beat": "P34",
+"fps": 30,
+"note": "Illustrative mountain stream, not the Milibach",
+"t0": 422.712
+},
+{
+"id": "4147886",
+"url": "https://videos.pexels.com/video-files/4147886/4147886-uhd_3840_2160_24fps.mp4",
+"start": 20,
+"dur": 4.43,
+"move": "none",
+"beat": "P35",
+"fps": 24,
+"t0": 425.915
+},
+{
+"id": "15099480",
+"url": "https://videos.pexels.com/video-files/15099480/15099480-uhd_3840_2160_25fps.mp4",
+"start": 14,
+"dur": 3.544,
+"move": "none",
+"beat": "P35",
+"fps": 25,
+"t0": 430.345
+},
+{
+"id": "28435441",
+"url": "https://videos.pexels.com/video-files/28435441/12381744_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 5.562,
+"move": "none",
+"beat": "P36",
+"fps": 60,
+"note": "Similar Swiss lake, not Lake Brienz",
+"t0": 433.889
+},
+{
+"id": "15708449",
+"url": "https://videos.pexels.com/video-files/15708449/15708449-uhd_3840_2160_24fps.mp4",
+"start": 3,
+"dur": 5.562,
+"move": "none",
+"beat": "P36",
+"fps": 24,
+"text": [
+{
+"t": "NEXT: APPENZELL",
+"sub": "Traveling the World \u00b7 Switzerland",
+"at": 0.5
+}
+],
+"fade_out": 2,
+"t0": 439.451
+},
+{
+"id": "4147886",
+"url": "https://videos.pexels.com/video-files/4147886/4147886-uhd_3840_2160_24fps.mp4",
+"start": 25,
+"dur": 4.449,
+"move": "none",
+"beat": "P36",
+"fps": 24,
+"fade_out": 2,
+"t0": 445.013
+}
+],
+"total": 449.46
+}
