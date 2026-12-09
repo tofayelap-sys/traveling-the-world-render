@@ -1,0 +1,35 @@
+name: render_ch
+on:
+  workflow_dispatch:
+    inputs:
+      ep: {description: "episode dir", required: true}
+      chapters: {description: "JSON list of chapter numbers, e.g. [1,2,3]", required: true}
+      tag: {description: "release tag", required: true}
+permissions:
+  contents: write
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh release view "${{ inputs.tag }}" >/dev/null 2>&1 || gh release create "${{ inputs.tag }}" --title "${{ inputs.tag }}" --notes "4K chapters"
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        ch: ${{ fromJSON(inputs.chapters) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null; nproc; df -h .
+      - run: EDL=edl_ch${{ matrix.ch }}.json MAXRATE=24M JOBS=$(nproc) python3 tools/render.py "${{ inputs.ep }}"
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          N=$(python3 -c "import json;print(json.load(open('${{ inputs.ep }}/edl_ch${{ matrix.ch }}.json'))['name'])")
+          ls -l out; gh release upload "${{ inputs.tag }}" "out/$N.mp4" --clobber
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add "${{ inputs.ep }}/qc"; git commit -qm "qc ch${{ matrix.ch }}" || true
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((RANDOM%20+5)); done
