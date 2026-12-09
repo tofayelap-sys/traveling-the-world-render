@@ -1,0 +1,22 @@
+howler|howler monkey
+macaw|macaw call
+frogs|frogs night tropical
+rainforest|rainforest ambience birds
+cicadas|cicadas
+rain|rain on leaves
+thunder|thunder
+river|river flowing water
+boat_engine|boat engine
+crowd|market crowd ambience
+dolphin|dolphin breathing
+jaguar|jaguar roar
+crocodile|crocodile hiss
+mosquito|mosquito buzz
+fire|campfire crackling
+chainsaw|chainsaw
+typewriter|typewriter
+plane|propeller airplane
+city|city traffic ambience
+heartbeat|heartbeat
+waves|ocean waves
+wind|wind
