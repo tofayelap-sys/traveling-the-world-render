@@ -1,0 +1,962 @@
+{
+"name": "AMAZON_EXTREME_TRIBES_4K_ch4",
+"shots": [
+{
+"id": "2405523",
+"url": "https://videos.pexels.com/video-files/2405523/2405523-uhd_3840_2160_24fps.mp4",
+"start": 15.5,
+"dur": 7.884,
+"move": "none",
+"beat": "27:00",
+"fps": 24,
+"tag": "village",
+"text": [
+{
+"t": "BEL\u00c9N: THE NEIGHBOURHOOD THAT FLOATS",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1701.523
+},
+{
+"id": "32083005",
+"url": "https://videos.pexels.com/video-files/32083005/13675996_3840_2160_30fps.mp4",
+"start": 15.0,
+"dur": 7.884,
+"move": "none",
+"beat": "27:00",
+"fps": 30,
+"tag": "village",
+"t0": 1709.407
+},
+{
+"id": "32083005",
+"url": "https://videos.pexels.com/video-files/32083005/13675996_3840_2160_30fps.mp4",
+"start": 23.0,
+"dur": 7.884,
+"move": "none",
+"beat": "27:00",
+"fps": 30,
+"tag": "village",
+"t0": 1717.291
+},
+{
+"id": "32083005",
+"url": "https://videos.pexels.com/video-files/32083005/13675996_3840_2160_30fps.mp4",
+"start": 31.0,
+"dur": 7.884,
+"move": "none",
+"beat": "27:00",
+"fps": 30,
+"tag": "village",
+"t0": 1725.175
+},
+{
+"id": "32083005",
+"url": "https://videos.pexels.com/video-files/32083005/13675996_3840_2160_30fps.mp4",
+"start": 39.0,
+"dur": 7.884,
+"move": "none",
+"beat": "27:00",
+"fps": 30,
+"tag": "village",
+"t0": 1733.059
+},
+{
+"id": "10986488",
+"url": "https://videos.pexels.com/video-files/10986488/10986488-hd_3840_2160_30fps.mp4",
+"start": 7.5,
+"dur": 7.884,
+"move": "none",
+"beat": "27:00",
+"fps": 30,
+"tag": "canoe",
+"t0": 1740.943
+},
+{
+"id": "32091020",
+"url": "https://videos.pexels.com/video-files/32091020/13679435_3840_2160_60fps.mp4",
+"start": 8.0,
+"dur": 7.884,
+"move": "none",
+"beat": "27:00",
+"fps": 60,
+"tag": "canoe",
+"t0": 1748.827
+},
+{
+"id": "8322883",
+"url": "https://videos.pexels.com/video-files/8322883/8322883-uhd_3840_2160_25fps.mp4",
+"start": 8.5,
+"dur": 7.884,
+"move": "none",
+"beat": "27:00",
+"fps": 25,
+"tag": "riverSunset",
+"t0": 1756.711
+},
+{
+"id": "37009841",
+"url": "https://videos.pexels.com/video-files/37009841/15679980_3840_2160_30fps.mp4",
+"start": 7.5,
+"dur": 8.073,
+"move": "none",
+"beat": "28:00",
+"fps": 30,
+"tag": "market",
+"text": [
+{
+"t": "THE MARKET OF BEL\u00c9N",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1764.595
+},
+{
+"id": "39884407",
+"url": "https://videos.pexels.com/video-files/39884407/17009821_3840_2160_60fps.mp4",
+"start": 8.5,
+"dur": 8.073,
+"move": "none",
+"beat": "28:00",
+"fps": 60,
+"tag": "market",
+"t0": 1772.668
+},
+{
+"id": "37009941",
+"url": "https://videos.pexels.com/video-files/37009941/15679933_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 8.073,
+"move": "none",
+"beat": "28:00",
+"fps": 30,
+"tag": "market",
+"t0": 1780.741
+},
+{
+"id": "34918013",
+"url": "https://videos.pexels.com/video-files/34918013/14791359_3840_2160_25fps.mp4",
+"start": 8.0,
+"dur": 8.073,
+"move": "none",
+"beat": "28:00",
+"fps": 25,
+"tag": "market",
+"t0": 1788.814
+},
+{
+"id": "34697024",
+"url": "https://videos.pexels.com/video-files/34697024/14706326_3840_2160_30fps.mp4",
+"start": 7.0,
+"dur": 8.073,
+"move": "none",
+"beat": "28:00",
+"fps": 30,
+"tag": "market",
+"t0": 1796.887
+},
+{
+"id": "35587323",
+"url": "https://videos.pexels.com/video-files/35587323/15080876_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 8.073,
+"move": "none",
+"beat": "28:00",
+"fps": 30,
+"tag": "campfire",
+"t0": 1804.96
+},
+{
+"id": "5768645",
+"url": "https://videos.pexels.com/video-files/5768645/5768645-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 8.073,
+"move": "none",
+"beat": "28:00",
+"fps": 25,
+"tag": "ants",
+"t0": 1813.033
+},
+{
+"id": "36707151",
+"url": "https://videos.pexels.com/video-files/36707151/15558687_3840_2160_60fps.mp4",
+"start": 7.5,
+"dur": 8.073,
+"move": "none",
+"beat": "28:00",
+"fps": 60,
+"tag": "forestFloor",
+"t0": 1821.106
+},
+{
+"id": "7347571",
+"url": "https://videos.pexels.com/video-files/7347571/7347571-uhd_3840_2160_25fps.mp4",
+"start": 8.0,
+"dur": 7.453,
+"move": "none",
+"beat": "29:00",
+"fps": 25,
+"tag": "book",
+"text": [
+{
+"t": "THE PHARMACY OF THE FOREST",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1829.179
+},
+{
+"id": "6980539",
+"url": "https://videos.pexels.com/video-files/6980539/6980539-uhd_3840_2160_25fps.mp4",
+"start": 7.5,
+"dur": 7.453,
+"move": "none",
+"beat": "29:00",
+"fps": 25,
+"tag": "book",
+"t0": 1836.632
+},
+{
+"id": "31574278",
+"url": "https://videos.pexels.com/video-files/31574278/13455995_3840_2160_60fps.mp4",
+"start": 8.0,
+"dur": 7.453,
+"move": "none",
+"beat": "29:00",
+"fps": 60,
+"tag": "forestFloor",
+"t0": 1844.085
+},
+{
+"id": "29465272",
+"url": "https://videos.pexels.com/video-files/29465272/12683849_3840_2160_30fps.mp4",
+"start": 7.0,
+"dur": 7.453,
+"move": "none",
+"beat": "29:00",
+"fps": 30,
+"tag": "forestFloor",
+"t0": 1851.538
+},
+{
+"id": "31574276",
+"url": "https://videos.pexels.com/video-files/31574276/13455983_3840_2160_60fps.mp4",
+"start": 8.0,
+"dur": 7.453,
+"move": "none",
+"beat": "29:00",
+"fps": 60,
+"tag": "forestFloor",
+"t0": 1858.991
+},
+{
+"id": "32640541",
+"url": "https://videos.pexels.com/video-files/32640541/13918231_3840_2160_60fps.mp4",
+"start": 7.5,
+"dur": 7.453,
+"move": "none",
+"beat": "29:00",
+"fps": 60,
+"tag": "forestFloor",
+"t0": 1866.444
+},
+{
+"id": "37218117",
+"url": "https://videos.pexels.com/video-files/37218117/15766866_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.453,
+"move": "none",
+"beat": "29:00",
+"fps": 30,
+"tag": "archery",
+"t0": 1873.897
+},
+{
+"id": "10632751",
+"url": "https://videos.pexels.com/video-files/10632751/10632751-uhd_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.453,
+"move": "none",
+"beat": "29:00",
+"fps": 30,
+"tag": "lab",
+"t0": 1881.35
+},
+{
+"id": "30770305",
+"url": "https://videos.pexels.com/video-files/30770305/13162099_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.453,
+"move": "none",
+"beat": "29:00",
+"fps": 30,
+"tag": "lab",
+"t0": 1888.803
+},
+{
+"id": "19526510",
+"url": "https://videos.pexels.com/video-files/19526510/19526510-uhd_3840_2160_60fps.mp4",
+"start": 7.5,
+"dur": 7.871,
+"move": "none",
+"beat": "30:00",
+"fps": 60,
+"tag": "canopy",
+"text": [
+{
+"t": "THE PEOPLE WHO SAY NO",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1896.256
+},
+{
+"id": "35969886",
+"url": "https://videos.pexels.com/video-files/35969886/15251199_3840_2160_30fps.mp4",
+"start": 8.5,
+"dur": 7.871,
+"move": "none",
+"beat": "30:00",
+"fps": 30,
+"tag": "canopy",
+"t0": 1904.127
+},
+{
+"id": "3723453",
+"url": "https://videos.pexels.com/video-files/3723453/3723453-uhd_4096_2160_24fps.mp4",
+"start": 15.5,
+"dur": 7.871,
+"move": "none",
+"beat": "30:00",
+"fps": 24,
+"tag": "plane",
+"t0": 1911.998
+},
+{
+"id": "36472040",
+"url": "https://videos.pexels.com/video-files/36472040/15465458_3840_2160_30fps.mp4",
+"start": 7.5,
+"dur": 7.871,
+"move": "none",
+"beat": "30:00",
+"fps": 30,
+"tag": "forestFloor",
+"t0": 1919.869
+},
+{
+"id": "11887276",
+"url": "https://videos.pexels.com/video-files/11887276/11887276-uhd_3840_2160_25fps.mp4",
+"start": 8.5,
+"dur": 7.871,
+"move": "none",
+"beat": "30:00",
+"fps": 25,
+"tag": "forestFloor",
+"t0": 1927.74
+},
+{
+"id": "31210334",
+"url": "https://videos.pexels.com/video-files/31210334/13332021_4096_2160_30fps.mp4",
+"start": 46.0,
+"dur": 7.871,
+"move": "none",
+"beat": "30:00",
+"fps": 30,
+"tag": "stream",
+"t0": 1935.611
+},
+{
+"id": "36382051",
+"url": "https://videos.pexels.com/video-files/36382051/15429396_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.871,
+"move": "none",
+"beat": "30:00",
+"fps": 30,
+"tag": "stream",
+"t0": 1943.482
+},
+{
+"id": "30770305",
+"url": "https://videos.pexels.com/video-files/30770305/13162099_3840_2160_30fps.mp4",
+"start": 15.5,
+"dur": 7.871,
+"move": "none",
+"beat": "30:00",
+"fps": 30,
+"tag": "rain",
+"t0": 1951.353
+},
+{
+"id": "11345330",
+"url": "https://videos.pexels.com/video-files/11345330/11345330-uhd_3840_2160_30fps.mp4",
+"start": 16.0,
+"dur": 7.871,
+"move": "none",
+"beat": "30:00",
+"fps": 30,
+"tag": "riverSunset",
+"t0": 1959.224
+},
+{
+"id": "38911394",
+"url": "https://videos.pexels.com/video-files/38911394/16547224_3840_2160_30fps.mp4",
+"start": 16.0,
+"dur": 7.647,
+"move": "none",
+"beat": "31:00",
+"fps": 30,
+"tag": "lab",
+"text": [
+{
+"t": "THE INVISIBLE ENEMY",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1967.095
+},
+{
+"id": "34918013",
+"url": "https://videos.pexels.com/video-files/34918013/14791359_3840_2160_25fps.mp4",
+"start": 16.5,
+"dur": 7.647,
+"move": "none",
+"beat": "31:00",
+"fps": 25,
+"tag": "lab",
+"t0": 1974.742
+},
+{
+"id": "36382051",
+"url": "https://videos.pexels.com/video-files/36382051/15429396_3840_2160_30fps.mp4",
+"start": 16.0,
+"dur": 7.647,
+"move": "none",
+"beat": "31:00",
+"fps": 30,
+"tag": "road",
+"t0": 1982.389
+},
+{
+"id": "33185346",
+"url": "https://videos.pexels.com/video-files/33185346/14144117_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.647,
+"move": "none",
+"beat": "31:00",
+"fps": 24,
+"tag": "deforest",
+"t0": 1990.036
+},
+{
+"id": "31574274",
+"url": "https://videos.pexels.com/video-files/31574274/13456065_3840_2160_60fps.mp4",
+"start": 16.5,
+"dur": 7.647,
+"move": "none",
+"beat": "31:00",
+"fps": 60,
+"tag": "rain",
+"t0": 1997.683
+},
+{
+"id": "35587323",
+"url": "https://videos.pexels.com/video-files/35587323/15080876_3840_2160_30fps.mp4",
+"start": 16.5,
+"dur": 7.647,
+"move": "none",
+"beat": "31:00",
+"fps": 30,
+"tag": "rain",
+"t0": 2005.33
+},
+{
+"id": "35969886",
+"url": "https://videos.pexels.com/video-files/35969886/15251199_3840_2160_30fps.mp4",
+"start": 16.5,
+"dur": 7.647,
+"move": "none",
+"beat": "31:00",
+"fps": 30,
+"tag": "rain",
+"t0": 2012.977
+},
+{
+"id": "6473383",
+"url": "https://videos.pexels.com/video-files/6473383/6473383-uhd_3840_2160_25fps.mp4",
+"start": 8.0,
+"dur": 7.647,
+"move": "none",
+"beat": "31:00",
+"fps": 25,
+"tag": "hammock",
+"t0": 2020.624
+},
+{
+"id": "19526510",
+"url": "https://videos.pexels.com/video-files/19526510/19526510-uhd_3840_2160_60fps.mp4",
+"start": 15.5,
+"dur": 7.647,
+"move": "none",
+"beat": "31:00",
+"fps": 60,
+"tag": "canopy",
+"t0": 2028.271
+},
+{
+"id": "8522207",
+"url": "https://videos.pexels.com/video-files/8522207/8522207-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.647,
+"move": "none",
+"beat": "31:00",
+"fps": 30,
+"tag": "seeds",
+"t0": 2035.918
+},
+{
+"id": "34209258",
+"url": "https://videos.pexels.com/video-files/34209258/14499419_3840_2160_60fps.mp4",
+"start": 7.5,
+"dur": 7.825,
+"move": "none",
+"beat": "32:00",
+"fps": 60,
+"tag": "river",
+"text": [
+{
+"t": "THE MASHCO PIRO",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 2043.565
+},
+{
+"id": "10779195",
+"url": "https://videos.pexels.com/video-files/10779195/10779195-uhd_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.825,
+"move": "none",
+"beat": "32:00",
+"fps": 30,
+"tag": "river",
+"t0": 2051.39
+},
+{
+"id": "37533932",
+"url": "https://videos.pexels.com/video-files/37533932/15903375_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.825,
+"move": "none",
+"beat": "32:00",
+"fps": 30,
+"tag": "river",
+"t0": 2059.215
+},
+{
+"id": "7779603",
+"url": "https://videos.pexels.com/video-files/7779603/7779603-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.825,
+"move": "none",
+"beat": "32:00",
+"fps": 30,
+"tag": "riverAerial",
+"t0": 2067.04
+},
+{
+"id": "35075537",
+"url": "https://videos.pexels.com/video-files/35075537/14858336_3840_2160_30fps.mp4",
+"start": 8.5,
+"dur": 7.825,
+"move": "none",
+"beat": "32:00",
+"fps": 30,
+"tag": "logging",
+"t0": 2074.865
+},
+{
+"id": "33185346",
+"url": "https://videos.pexels.com/video-files/33185346/14144117_3840_2160_24fps.mp4",
+"start": 8.0,
+"dur": 7.825,
+"move": "none",
+"beat": "32:00",
+"fps": 24,
+"tag": "logging",
+"t0": 2082.69
+},
+{
+"id": "31574277",
+"url": "https://videos.pexels.com/video-files/31574277/13456071_3840_2160_60fps.mp4",
+"start": 15.0,
+"dur": 7.825,
+"move": "none",
+"beat": "32:00",
+"fps": 60,
+"tag": "market",
+"t0": 2090.515
+},
+{
+"id": "10069103",
+"url": "https://videos.pexels.com/video-files/10069103/10069103-uhd_3840_2160_30fps.mp4",
+"start": 15.0,
+"dur": 7.825,
+"move": "none",
+"beat": "32:00",
+"fps": 30,
+"tag": "archery",
+"t0": 2098.34
+},
+{
+"id": "34659069",
+"url": "https://videos.pexels.com/video-files/34659069/14690766_3840_2160_30fps.mp4",
+"start": 7.0,
+"dur": 7.825,
+"move": "none",
+"beat": "32:00",
+"fps": 30,
+"tag": "mist",
+"t0": 2106.165
+},
+{
+"id": "36707151",
+"url": "https://videos.pexels.com/video-files/36707151/15558687_3840_2160_60fps.mp4",
+"start": 16.0,
+"dur": 7.908,
+"move": "none",
+"beat": "33:00",
+"fps": 60,
+"tag": "riverBoat",
+"text": [
+{
+"t": "GIFTS, ARROWS AND A FRAGILE BORDER",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 2113.99
+},
+{
+"id": "2973328",
+"url": "https://videos.pexels.com/video-files/2973328/2973328-uhd_3840_2160_24fps.mp4",
+"start": 16.0,
+"dur": 7.908,
+"move": "none",
+"beat": "33:00",
+"fps": 24,
+"tag": "riverBoat",
+"t0": 2121.898
+},
+{
+"id": "32083005",
+"url": "https://videos.pexels.com/video-files/32083005/13675996_3840_2160_30fps.mp4",
+"start": 47.0,
+"dur": 7.908,
+"move": "none",
+"beat": "33:00",
+"fps": 30,
+"tag": "village",
+"t0": 2129.806
+},
+{
+"id": "37009841",
+"url": "https://videos.pexels.com/video-files/37009841/15679980_3840_2160_30fps.mp4",
+"start": 16.0,
+"dur": 7.908,
+"move": "none",
+"beat": "33:00",
+"fps": 30,
+"tag": "forestFloor",
+"t0": 2137.714
+},
+{
+"id": "25920873",
+"url": "https://videos.pexels.com/video-files/25920873/11920975_3840_2160_60fps.mp4",
+"start": 8.0,
+"dur": 7.908,
+"move": "none",
+"beat": "33:00",
+"fps": 60,
+"tag": "river",
+"t0": 2145.622
+},
+{
+"id": "37767639",
+"url": "https://videos.pexels.com/video-files/37767639/16019426_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.908,
+"move": "none",
+"beat": "33:00",
+"fps": 30,
+"tag": "night",
+"t0": 2153.53
+},
+{
+"id": "5818973",
+"url": "https://videos.pexels.com/video-files/5818973/5818973-uhd_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.908,
+"move": "none",
+"beat": "33:00",
+"fps": 24,
+"tag": "night",
+"t0": 2161.438
+},
+{
+"id": "33185346",
+"url": "https://videos.pexels.com/video-files/33185346/14144117_3840_2160_24fps.mp4",
+"start": 16.0,
+"dur": 7.908,
+"move": "none",
+"beat": "33:00",
+"fps": 24,
+"tag": "deforest",
+"t0": 2169.346
+},
+{
+"id": "32640541",
+"url": "https://videos.pexels.com/video-files/32640541/13918231_3840_2160_60fps.mp4",
+"start": 15.0,
+"dur": 7.908,
+"move": "none",
+"beat": "33:00",
+"fps": 60,
+"tag": "mist",
+"t0": 2177.254
+},
+{
+"id": "3723453",
+"url": "https://videos.pexels.com/video-files/3723453/3723453-uhd_4096_2160_24fps.mp4",
+"start": 23.5,
+"dur": 7.416,
+"move": "none",
+"beat": "34:00",
+"fps": 24,
+"tag": "plane",
+"text": [
+{
+"t": "OPERATION AUCA, 1956",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 2185.162
+},
+{
+"id": "3723453",
+"url": "https://videos.pexels.com/video-files/3723453/3723453-uhd_4096_2160_24fps.mp4",
+"start": 31.0,
+"dur": 7.416,
+"move": "none",
+"beat": "34:00",
+"fps": 24,
+"tag": "plane",
+"t0": 2192.578
+},
+{
+"id": "7700051",
+"url": "https://videos.pexels.com/video-files/7700051/7700051-uhd_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.416,
+"move": "none",
+"beat": "34:00",
+"fps": 30,
+"tag": "river",
+"t0": 2199.994
+},
+{
+"id": "35802404",
+"url": "https://videos.pexels.com/video-files/35802404/15178508_3840_2160_60fps.mp4",
+"start": 7.0,
+"dur": 7.416,
+"move": "none",
+"beat": "34:00",
+"fps": 60,
+"tag": "riverAerial",
+"t0": 2207.41
+},
+{
+"id": "36472040",
+"url": "https://videos.pexels.com/video-files/36472040/15465458_3840_2160_30fps.mp4",
+"start": 15.5,
+"dur": 7.416,
+"move": "none",
+"beat": "34:00",
+"fps": 30,
+"tag": "archery",
+"t0": 2214.826
+},
+{
+"id": "31291127",
+"url": "https://videos.pexels.com/video-files/31291127/13360711_3840_2160_60fps.mp4",
+"start": 15.0,
+"dur": 7.416,
+"move": "none",
+"beat": "34:00",
+"fps": 60,
+"tag": "archery",
+"t0": 2222.242
+},
+{
+"id": "9480802",
+"url": "https://videos.pexels.com/video-files/9480802/9480802-uhd_3840_2160_24fps.mp4",
+"start": 16.0,
+"dur": 7.416,
+"move": "none",
+"beat": "34:00",
+"fps": 24,
+"tag": "archery",
+"t0": 2229.658
+},
+{
+"id": "34697024",
+"url": "https://videos.pexels.com/video-files/34697024/14706326_3840_2160_30fps.mp4",
+"start": 15.5,
+"dur": 7.416,
+"move": "none",
+"beat": "34:00",
+"fps": 30,
+"tag": "typewriter",
+"t0": 2237.074
+},
+{
+"id": "33350902",
+"url": "https://videos.pexels.com/video-files/33350902/14201052_3840_2160_24fps.mp4",
+"start": 8.0,
+"dur": 7.416,
+"move": "none",
+"beat": "34:00",
+"fps": 24,
+"tag": "book",
+"t0": 2244.49
+},
+{
+"id": "10069103",
+"url": "https://videos.pexels.com/video-files/10069103/10069103-uhd_3840_2160_30fps.mp4",
+"start": 23.0,
+"dur": 7.416,
+"move": "none",
+"beat": "34:00",
+"fps": 30,
+"tag": "riverSunset",
+"t0": 2251.906
+},
+{
+"id": "36588980",
+"url": "https://videos.pexels.com/video-files/36588980/15512767_3840_2160_60fps.mp4",
+"start": 16.0,
+"dur": 7.546,
+"move": "none",
+"beat": "35:00",
+"fps": 60,
+"tag": "forestFloor",
+"text": [
+{
+"t": "THE WIDOW WHO MOVED IN",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 2259.322
+},
+{
+"id": "37009941",
+"url": "https://videos.pexels.com/video-files/37009941/15679933_3840_2160_30fps.mp4",
+"start": 16.5,
+"dur": 7.546,
+"move": "none",
+"beat": "35:00",
+"fps": 30,
+"tag": "forestFloor",
+"t0": 2266.868
+},
+{
+"id": "31129970",
+"url": "https://videos.pexels.com/video-files/31129970/13301382_3840_2160_24fps.mp4",
+"start": 16.0,
+"dur": 7.546,
+"move": "none",
+"beat": "35:00",
+"fps": 24,
+"tag": "forestFloor",
+"t0": 2274.414
+},
+{
+"id": "6694070",
+"url": "https://videos.pexels.com/video-files/6694070/6694070-uhd_3840_2160_30fps.mp4",
+"start": 24.0,
+"dur": 7.546,
+"move": "none",
+"beat": "35:00",
+"fps": 30,
+"tag": "village",
+"t0": 2281.96
+},
+{
+"id": "8206285",
+"url": "https://videos.pexels.com/video-files/8206285/8206285-uhd_3840_2160_30fps.mp4",
+"start": 15.0,
+"dur": 7.546,
+"move": "none",
+"beat": "35:00",
+"fps": 30,
+"tag": "village",
+"t0": 2289.506
+},
+{
+"id": "34697024",
+"url": "https://videos.pexels.com/video-files/34697024/14706326_3840_2160_30fps.mp4",
+"start": 23.0,
+"dur": 7.546,
+"move": "none",
+"beat": "35:00",
+"fps": 30,
+"tag": "campfire",
+"t0": 2297.052
+},
+{
+"id": "10986488",
+"url": "https://videos.pexels.com/video-files/10986488/10986488-hd_3840_2160_30fps.mp4",
+"start": 15.5,
+"dur": 7.546,
+"move": "none",
+"beat": "35:00",
+"fps": 30,
+"tag": "canoe",
+"t0": 2304.598
+},
+{
+"id": "35075537",
+"url": "https://videos.pexels.com/video-files/35075537/14858336_3840_2160_30fps.mp4",
+"start": 16.5,
+"dur": 7.546,
+"move": "none",
+"beat": "35:00",
+"fps": 30,
+"tag": "deforest",
+"t0": 2312.144
+},
+{
+"id": "35969886",
+"url": "https://videos.pexels.com/video-files/35969886/15251199_3840_2160_30fps.mp4",
+"start": 24.5,
+"dur": 7.546,
+"move": "none",
+"beat": "35:00",
+"fps": 30,
+"tag": "canopy",
+"t0": 2319.69
+}
+],
+"a0": 1701.523,
+"a1": 2327.236,
+"audio": "audio_ch4.m4a"
+}

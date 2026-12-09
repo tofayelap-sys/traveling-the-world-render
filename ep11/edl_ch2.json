@@ -1,0 +1,877 @@
+{
+"name": "AMAZON_EXTREME_TRIBES_4K_ch2",
+"shots": [
+{
+"id": "16271810",
+"url": "https://videos.pexels.com/video-files/16271810/16271810-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.943,
+"move": "none",
+"beat": "09:00",
+"fps": 25,
+"tag": "stream",
+"text": [
+{
+"t": "THE DANGER HIDING IN THE MUD",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 529.408
+},
+{
+"id": "36693907",
+"url": "https://videos.pexels.com/video-files/36693907/15554764_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.943,
+"move": "none",
+"beat": "09:00",
+"fps": 60,
+"tag": "stream",
+"t0": 537.351
+},
+{
+"id": "19120688",
+"url": "https://videos.pexels.com/video-files/19120688/19120688-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.943,
+"move": "none",
+"beat": "09:00",
+"fps": 25,
+"tag": "stingray",
+"note": "Stingray (illustrative)",
+"t0": 545.294
+},
+{
+"id": "34008228",
+"url": "https://videos.pexels.com/video-files/34008228/14426485_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.943,
+"move": "none",
+"beat": "09:00",
+"fps": 60,
+"tag": "stingray",
+"note": "Stingray (illustrative)",
+"t0": 553.237
+},
+{
+"id": "37796552",
+"url": "https://videos.pexels.com/video-files/37796552/16032358_3840_2160_60fps.mp4",
+"start": 7.0,
+"dur": 7.943,
+"move": "none",
+"beat": "09:00",
+"fps": 60,
+"tag": "fishing",
+"t0": 561.18
+},
+{
+"id": "31129970",
+"url": "https://videos.pexels.com/video-files/31129970/13301382_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.943,
+"move": "none",
+"beat": "09:00",
+"fps": 24,
+"tag": "lab",
+"t0": 569.123
+},
+{
+"id": "11345330",
+"url": "https://videos.pexels.com/video-files/11345330/11345330-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.943,
+"move": "none",
+"beat": "09:00",
+"fps": 30,
+"tag": "riverSunset",
+"t0": 577.066
+},
+{
+"id": "30281924",
+"url": "https://videos.pexels.com/video-files/30281924/12981476_4096_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.943,
+"move": "none",
+"beat": "09:00",
+"fps": 30,
+"tag": "mosquito",
+"t0": 585.009
+},
+{
+"id": "30281924",
+"url": "https://videos.pexels.com/video-files/30281924/12981476_4096_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.631,
+"move": "none",
+"beat": "10:00",
+"fps": 30,
+"tag": "mosquito",
+"text": [
+{
+"t": "THE DEADLIEST ANIMAL ON THE RIVER",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 592.952
+},
+{
+"id": "30281924",
+"url": "https://videos.pexels.com/video-files/30281924/12981476_4096_2160_30fps.mp4",
+"start": 16.0,
+"dur": 7.631,
+"move": "none",
+"beat": "10:00",
+"fps": 30,
+"tag": "mosquito",
+"t0": 600.583
+},
+{
+"id": "26583632",
+"url": "https://videos.pexels.com/video-files/26583632/11964895_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.631,
+"move": "none",
+"beat": "10:00",
+"fps": 60,
+"tag": "riverSunset",
+"t0": 608.214
+},
+{
+"id": "36693907",
+"url": "https://videos.pexels.com/video-files/36693907/15554764_3840_2160_60fps.mp4",
+"start": 8.0,
+"dur": 7.631,
+"move": "none",
+"beat": "10:00",
+"fps": 60,
+"tag": "stream",
+"t0": 615.845
+},
+{
+"id": "38911394",
+"url": "https://videos.pexels.com/video-files/38911394/16547224_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.631,
+"move": "none",
+"beat": "10:00",
+"fps": 30,
+"tag": "lab",
+"t0": 623.476
+},
+{
+"id": "6473383",
+"url": "https://videos.pexels.com/video-files/6473383/6473383-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.631,
+"move": "none",
+"beat": "10:00",
+"fps": 25,
+"tag": "hammock",
+"t0": 631.107
+},
+{
+"id": "29379633",
+"url": "https://videos.pexels.com/video-files/29379633/12656252_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.631,
+"move": "none",
+"beat": "10:00",
+"fps": 30,
+"tag": "night",
+"t0": 638.738
+},
+{
+"id": "35227869",
+"url": "https://videos.pexels.com/video-files/35227869/14924923_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.631,
+"move": "none",
+"beat": "10:00",
+"fps": 30,
+"tag": "night",
+"t0": 646.369
+},
+{
+"id": "25549230",
+"url": "https://videos.pexels.com/video-files/25549230/11902484_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.986,
+"move": "none",
+"beat": "11:00",
+"fps": 30,
+"tag": "mist",
+"text": [
+{
+"t": "THE AIR YOU CAN DRINK",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 654.0
+},
+{
+"id": "34969428",
+"url": "https://videos.pexels.com/video-files/34969428/14813210_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.986,
+"move": "none",
+"beat": "11:00",
+"fps": 30,
+"tag": "rain",
+"t0": 661.986
+},
+{
+"id": "35587323",
+"url": "https://videos.pexels.com/video-files/35587323/15080876_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.986,
+"move": "none",
+"beat": "11:00",
+"fps": 30,
+"tag": "rain",
+"t0": 669.972
+},
+{
+"id": "6132591",
+"url": "https://videos.pexels.com/video-files/6132591/6132591-uhd_4096_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.986,
+"move": "none",
+"beat": "11:00",
+"fps": 25,
+"tag": "fungi",
+"t0": 677.958
+},
+{
+"id": "36382051",
+"url": "https://videos.pexels.com/video-files/36382051/15429396_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.986,
+"move": "none",
+"beat": "11:00",
+"fps": 30,
+"tag": "fungi",
+"t0": 685.944
+},
+{
+"id": "10632751",
+"url": "https://videos.pexels.com/video-files/10632751/10632751-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.986,
+"move": "none",
+"beat": "11:00",
+"fps": 30,
+"tag": "forestFloor",
+"t0": 693.93
+},
+{
+"id": "34082101",
+"url": "https://videos.pexels.com/video-files/34082101/14455739_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.986,
+"move": "none",
+"beat": "11:00",
+"fps": 24,
+"tag": "lab",
+"t0": 701.916
+},
+{
+"id": "30281924",
+"url": "https://videos.pexels.com/video-files/30281924/12981476_4096_2160_30fps.mp4",
+"start": 24.0,
+"dur": 7.986,
+"move": "none",
+"beat": "11:00",
+"fps": 30,
+"tag": "mosquito",
+"t0": 709.902
+},
+{
+"id": "32083005",
+"url": "https://videos.pexels.com/video-files/32083005/13675996_3840_2160_30fps.mp4",
+"start": 7.0,
+"dur": 7.814,
+"move": "none",
+"beat": "12:00",
+"fps": 30,
+"tag": "village",
+"text": [
+{
+"t": "THIRSTY IN THE LARGEST RIVER ON EARTH",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 717.888
+},
+{
+"id": "2405523",
+"url": "https://videos.pexels.com/video-files/2405523/2405523-uhd_3840_2160_24fps.mp4",
+"start": 7.5,
+"dur": 7.814,
+"move": "none",
+"beat": "12:00",
+"fps": 24,
+"tag": "village",
+"t0": 725.702
+},
+{
+"id": "29185902",
+"url": "https://videos.pexels.com/video-files/29185902/12602481_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.814,
+"move": "none",
+"beat": "12:00",
+"fps": 24,
+"tag": "campfire",
+"t0": 733.516
+},
+{
+"id": "31574276",
+"url": "https://videos.pexels.com/video-files/31574276/13455983_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.814,
+"move": "none",
+"beat": "12:00",
+"fps": 60,
+"tag": "lab",
+"t0": 741.33
+},
+{
+"id": "2973328",
+"url": "https://videos.pexels.com/video-files/2973328/2973328-uhd_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.814,
+"move": "none",
+"beat": "12:00",
+"fps": 24,
+"tag": "drought",
+"t0": 749.144
+},
+{
+"id": "37533932",
+"url": "https://videos.pexels.com/video-files/37533932/15903375_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.814,
+"move": "none",
+"beat": "12:00",
+"fps": 30,
+"tag": "drought",
+"t0": 756.958
+},
+{
+"id": "6498490",
+"url": "https://videos.pexels.com/video-files/6498490/6498490-uhd_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.814,
+"move": "none",
+"beat": "12:00",
+"fps": 24,
+"tag": "drought",
+"t0": 764.772
+},
+{
+"id": "30124780",
+"url": "https://videos.pexels.com/video-files/30124780/12919892_3840_2160_30fps.mp4",
+"start": 7.0,
+"dur": 7.814,
+"move": "none",
+"beat": "12:00",
+"fps": 30,
+"tag": "drought",
+"t0": 772.586
+},
+{
+"id": "15546560",
+"url": "https://videos.pexels.com/video-files/15546560/15546560-uhd_3840_2160_25fps.mp4",
+"start": 7.5,
+"dur": 7.814,
+"move": "none",
+"beat": "12:00",
+"fps": 25,
+"tag": "dolphin",
+"note": "Ocean dolphins (illustrative)",
+"t0": 780.4
+},
+{
+"id": "32339835",
+"url": "https://videos.pexels.com/video-files/32339835/13795696_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.308,
+"move": "none",
+"beat": "13:00",
+"fps": 30,
+"tag": "bridge",
+"text": [
+{
+"t": "WHY THERE ARE NO BRIDGES",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 788.214
+},
+{
+"id": "39628459",
+"url": "https://videos.pexels.com/video-files/39628459/16892715_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.308,
+"move": "none",
+"beat": "13:00",
+"fps": 30,
+"tag": "bridge",
+"t0": 795.522
+},
+{
+"id": "32339835",
+"url": "https://videos.pexels.com/video-files/32339835/13795696_3840_2160_30fps.mp4",
+"start": 7.5,
+"dur": 7.308,
+"move": "none",
+"beat": "13:00",
+"fps": 30,
+"tag": "bridge",
+"t0": 802.83
+},
+{
+"id": "19526510",
+"url": "https://videos.pexels.com/video-files/19526510/19526510-uhd_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.308,
+"move": "none",
+"beat": "13:00",
+"fps": 60,
+"tag": "riverAerial",
+"t0": 810.138
+},
+{
+"id": "7700052",
+"url": "https://videos.pexels.com/video-files/7700052/7700052-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.308,
+"move": "none",
+"beat": "13:00",
+"fps": 30,
+"tag": "riverBoat",
+"t0": 817.446
+},
+{
+"id": "31210334",
+"url": "https://videos.pexels.com/video-files/31210334/13332021_4096_2160_30fps.mp4",
+"start": 7.5,
+"dur": 7.308,
+"move": "none",
+"beat": "13:00",
+"fps": 30,
+"tag": "stream",
+"t0": 824.754
+},
+{
+"id": "20256980",
+"url": "https://videos.pexels.com/video-files/20256980/20256980-uhd_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.308,
+"move": "none",
+"beat": "13:00",
+"fps": 24,
+"tag": "city",
+"t0": 832.062
+},
+{
+"id": "15187012",
+"url": "https://videos.pexels.com/video-files/15187012/15187012-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.308,
+"move": "none",
+"beat": "13:00",
+"fps": 30,
+"tag": "port",
+"t0": 839.37
+},
+{
+"id": "16922978",
+"url": "https://videos.pexels.com/video-files/16922978/16922978-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 8.193,
+"move": "none",
+"beat": "14:00",
+"fps": 30,
+"tag": "flooded",
+"text": [
+{
+"t": "THE RIVER THAT RISES TEN METRES",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 846.678
+},
+{
+"id": "32927359",
+"url": "https://videos.pexels.com/video-files/32927359/14033671_3840_2160_24fps.mp4",
+"start": 8.5,
+"dur": 8.193,
+"move": "none",
+"beat": "14:00",
+"fps": 24,
+"tag": "flooded",
+"t0": 854.871
+},
+{
+"id": "16922978",
+"url": "https://videos.pexels.com/video-files/16922978/16922978-uhd_3840_2160_30fps.mp4",
+"start": 8.5,
+"dur": 8.193,
+"move": "none",
+"beat": "14:00",
+"fps": 30,
+"tag": "flooded",
+"t0": 863.064
+},
+{
+"id": "28495821",
+"url": "https://videos.pexels.com/video-files/28495821/12399324_3840_2160_30fps.mp4",
+"start": 7.5,
+"dur": 8.193,
+"move": "none",
+"beat": "14:00",
+"fps": 30,
+"tag": "flooded",
+"t0": 871.257
+},
+{
+"id": "31574274",
+"url": "https://videos.pexels.com/video-files/31574274/13456065_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 8.193,
+"move": "none",
+"beat": "14:00",
+"fps": 60,
+"tag": "rain",
+"t0": 879.45
+},
+{
+"id": "39447081",
+"url": "https://videos.pexels.com/video-files/39447081/16799635_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 8.193,
+"move": "none",
+"beat": "14:00",
+"fps": 60,
+"tag": "andes",
+"t0": 887.643
+},
+{
+"id": "6694070",
+"url": "https://videos.pexels.com/video-files/6694070/6694070-uhd_3840_2160_30fps.mp4",
+"start": 7.5,
+"dur": 8.193,
+"move": "none",
+"beat": "14:00",
+"fps": 30,
+"tag": "village",
+"t0": 895.836
+},
+{
+"id": "6498490",
+"url": "https://videos.pexels.com/video-files/6498490/6498490-uhd_3840_2160_24fps.mp4",
+"start": 8.0,
+"dur": 8.193,
+"move": "none",
+"beat": "14:00",
+"fps": 24,
+"tag": "drought",
+"t0": 904.029
+},
+{
+"id": "37009941",
+"url": "https://videos.pexels.com/video-files/37009941/15679933_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.815,
+"move": "none",
+"beat": "15:00",
+"fps": 30,
+"tag": "riverAerial",
+"text": [
+{
+"t": "THE RIVER THAT EATS ITS OWN BANKS",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 912.222
+},
+{
+"id": "33660407",
+"url": "https://videos.pexels.com/video-files/33660407/14301717_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.815,
+"move": "none",
+"beat": "15:00",
+"fps": 24,
+"tag": "riverAerial",
+"t0": 920.037
+},
+{
+"id": "40430532",
+"url": "https://videos.pexels.com/video-files/40430532/17275979_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.815,
+"move": "none",
+"beat": "15:00",
+"fps": 60,
+"tag": "riverAerial",
+"t0": 927.852
+},
+{
+"id": "28495821",
+"url": "https://videos.pexels.com/video-files/28495821/12399324_3840_2160_30fps.mp4",
+"start": 16.0,
+"dur": 7.815,
+"move": "none",
+"beat": "15:00",
+"fps": 30,
+"tag": "lagoon",
+"t0": 935.667
+},
+{
+"id": "16922978",
+"url": "https://videos.pexels.com/video-files/16922978/16922978-uhd_3840_2160_30fps.mp4",
+"start": 17.0,
+"dur": 7.815,
+"move": "none",
+"beat": "15:00",
+"fps": 30,
+"tag": "flooded",
+"t0": 943.482
+},
+{
+"id": "16922978",
+"url": "https://videos.pexels.com/video-files/16922978/16922978-uhd_3840_2160_30fps.mp4",
+"start": 25.0,
+"dur": 7.815,
+"move": "none",
+"beat": "15:00",
+"fps": 30,
+"tag": "flooded",
+"t0": 951.297
+},
+{
+"id": "6004638",
+"url": "https://videos.pexels.com/video-files/6004638/6004638-uhd_3840_2160_24fps.mp4",
+"start": 7.0,
+"dur": 7.815,
+"move": "none",
+"beat": "15:00",
+"fps": 24,
+"tag": "village",
+"t0": 959.112
+},
+{
+"id": "7700051",
+"url": "https://videos.pexels.com/video-files/7700051/7700051-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.815,
+"move": "none",
+"beat": "15:00",
+"fps": 30,
+"tag": "river",
+"t0": 966.927
+},
+{
+"id": "28495821",
+"url": "https://videos.pexels.com/video-files/28495821/12399324_3840_2160_30fps.mp4",
+"start": 24.0,
+"dur": 7.732,
+"move": "none",
+"beat": "16:00",
+"fps": 30,
+"tag": "flooded",
+"text": [
+{
+"t": "FISH IN THE TREETOPS",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 974.742
+},
+{
+"id": "16922978",
+"url": "https://videos.pexels.com/video-files/16922978/16922978-uhd_3840_2160_30fps.mp4",
+"start": 33.0,
+"dur": 7.732,
+"move": "none",
+"beat": "16:00",
+"fps": 30,
+"tag": "flooded",
+"t0": 982.474
+},
+{
+"id": "29702246",
+"url": "https://videos.pexels.com/video-files/29702246/12773175_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.732,
+"move": "none",
+"beat": "16:00",
+"fps": 24,
+"tag": "flooded",
+"t0": 990.206
+},
+{
+"id": "34918013",
+"url": "https://videos.pexels.com/video-files/34918013/14791359_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.732,
+"move": "none",
+"beat": "16:00",
+"fps": 25,
+"tag": "flooded",
+"t0": 997.938
+},
+{
+"id": "37218117",
+"url": "https://videos.pexels.com/video-files/37218117/15766866_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.732,
+"move": "none",
+"beat": "16:00",
+"fps": 30,
+"tag": "flooded",
+"t0": 1005.67
+},
+{
+"id": "32091020",
+"url": "https://videos.pexels.com/video-files/32091020/13679435_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.732,
+"move": "none",
+"beat": "16:00",
+"fps": 60,
+"tag": "canoe",
+"t0": 1013.402
+},
+{
+"id": "7087889",
+"url": "https://videos.pexels.com/video-files/7087889/7087889-uhd_3840_2160_24fps.mp4",
+"start": 7.0,
+"dur": 7.732,
+"move": "none",
+"beat": "16:00",
+"fps": 24,
+"tag": "fish",
+"t0": 1021.134
+},
+{
+"id": "36588980",
+"url": "https://videos.pexels.com/video-files/36588980/15512767_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.732,
+"move": "none",
+"beat": "16:00",
+"fps": 60,
+"tag": "monkey",
+"t0": 1028.866
+},
+{
+"id": "8950664",
+"url": "https://videos.pexels.com/video-files/8950664/8950664-uhd_3840_2160_30fps.mp4",
+"start": 7.5,
+"dur": 8.001,
+"move": "none",
+"beat": "17:00",
+"fps": 30,
+"tag": "fish",
+"text": [
+{
+"t": "THE FISH THAT PLANTS THE FOREST",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1036.598
+},
+{
+"id": "16012767",
+"url": "https://videos.pexels.com/video-files/16012767/16012767-uhd_3840_2160_30fps.mp4",
+"start": 7.5,
+"dur": 8.001,
+"move": "none",
+"beat": "17:00",
+"fps": 30,
+"tag": "fish",
+"t0": 1044.599
+},
+{
+"id": "36329377",
+"url": "https://videos.pexels.com/video-files/36329377/15407656_3840_2160_25fps.mp4",
+"start": 16.0,
+"dur": 8.001,
+"move": "none",
+"beat": "17:00",
+"fps": 25,
+"tag": "fish",
+"t0": 1052.6
+},
+{
+"id": "11887276",
+"url": "https://videos.pexels.com/video-files/11887276/11887276-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 8.001,
+"move": "none",
+"beat": "17:00",
+"fps": 25,
+"tag": "flooded",
+"t0": 1060.601
+},
+{
+"id": "35969886",
+"url": "https://videos.pexels.com/video-files/35969886/15251199_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 8.001,
+"move": "none",
+"beat": "17:00",
+"fps": 30,
+"tag": "flooded",
+"t0": 1068.602
+},
+{
+"id": "35075537",
+"url": "https://videos.pexels.com/video-files/35075537/14858336_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 8.001,
+"move": "none",
+"beat": "17:00",
+"fps": 30,
+"tag": "seeds",
+"t0": 1076.603
+},
+{
+"id": "9022283",
+"url": "https://videos.pexels.com/video-files/9022283/9022283-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 8.001,
+"move": "none",
+"beat": "17:00",
+"fps": 25,
+"tag": "market",
+"t0": 1084.604
+},
+{
+"id": "39884407",
+"url": "https://videos.pexels.com/video-files/39884407/17009821_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 8.001,
+"move": "none",
+"beat": "17:00",
+"fps": 60,
+"tag": "forestFloor",
+"t0": 1092.605
+}
+],
+"a0": 529.408,
+"a1": 1100.606,
+"audio": "audio_ch2.m4a"
+}

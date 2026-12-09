@@ -1,0 +1,871 @@
+{
+"name": "AMAZON_EXTREME_TRIBES_4K_ch1",
+"shots": [
+{
+"id": "35802404",
+"url": "https://videos.pexels.com/video-files/35802404/15178508_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 6.697,
+"move": "none",
+"beat": "00:00",
+"fps": 60,
+"tag": "riverAerial",
+"fade_in": 1.0,
+"t0": 0
+},
+{
+"id": "35771035",
+"url": "https://videos.pexels.com/video-files/35771035/15165598_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 6.697,
+"move": "none",
+"beat": "00:00",
+"fps": 60,
+"tag": "riverAerial",
+"t0": 6.697
+},
+{
+"id": "32934430",
+"url": "https://videos.pexels.com/video-files/32934430/14036190_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 6.697,
+"move": "none",
+"beat": "00:00",
+"fps": 24,
+"tag": "riverAerial",
+"t0": 13.394
+},
+{
+"id": "30124780",
+"url": "https://videos.pexels.com/video-files/30124780/12919892_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.697,
+"move": "none",
+"beat": "00:00",
+"fps": 30,
+"tag": "riverAerial",
+"t0": 20.091
+},
+{
+"id": "19526511",
+"url": "https://videos.pexels.com/video-files/19526511/19526511-uhd_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 6.697,
+"move": "none",
+"beat": "00:00",
+"fps": 60,
+"tag": "andes",
+"t0": 26.788
+},
+{
+"id": "31574277",
+"url": "https://videos.pexels.com/video-files/31574277/13456071_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 6.697,
+"move": "none",
+"beat": "00:00",
+"fps": 60,
+"tag": "river",
+"t0": 33.485
+},
+{
+"id": "32934427",
+"url": "https://videos.pexels.com/video-files/32934427/14036184_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 6.697,
+"move": "none",
+"beat": "00:00",
+"fps": 24,
+"tag": "village",
+"t0": 40.182
+},
+{
+"id": "8352387",
+"url": "https://videos.pexels.com/video-files/8352387/8352387-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.697,
+"move": "none",
+"beat": "00:00",
+"fps": 30,
+"tag": "market",
+"t0": 46.879
+},
+{
+"id": "29465272",
+"url": "https://videos.pexels.com/video-files/29465272/12683849_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.797,
+"move": "none",
+"beat": "01:00",
+"fps": 30,
+"tag": "canopy",
+"t0": 53.576
+},
+{
+"id": "34697024",
+"url": "https://videos.pexels.com/video-files/34697024/14706326_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.797,
+"move": "none",
+"beat": "01:00",
+"fps": 30,
+"tag": "mist",
+"t0": 60.373
+},
+{
+"id": "8206285",
+"url": "https://videos.pexels.com/video-files/8206285/8206285-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.797,
+"move": "none",
+"beat": "01:00",
+"fps": 30,
+"tag": "canoe",
+"t0": 67.17
+},
+{
+"id": "36618204",
+"url": "https://videos.pexels.com/video-files/36618204/15525120_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 6.797,
+"move": "none",
+"beat": "01:00",
+"fps": 60,
+"tag": "rain",
+"t0": 73.967
+},
+{
+"id": "13294234",
+"url": "https://videos.pexels.com/video-files/13294234/13294234-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 6.797,
+"move": "none",
+"beat": "01:00",
+"fps": 25,
+"tag": "rubber",
+"t0": 80.764
+},
+{
+"id": "16067332",
+"url": "https://videos.pexels.com/video-files/16067332/16067332-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.797,
+"move": "none",
+"beat": "01:00",
+"fps": 30,
+"tag": "piranha",
+"note": "Similar fish (illustrative)",
+"t0": 87.561
+},
+{
+"id": "31081706",
+"url": "https://videos.pexels.com/video-files/31081706/13281566_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.797,
+"move": "none",
+"beat": "01:00",
+"fps": 30,
+"tag": "forestFloor",
+"t0": 94.358
+},
+{
+"id": "3592541",
+"url": "https://videos.pexels.com/video-files/3592541/3592541-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 6.797,
+"move": "none",
+"beat": "01:00",
+"fps": 25,
+"tag": "riverSunset",
+"t0": 101.155
+},
+{
+"id": "34659069",
+"url": "https://videos.pexels.com/video-files/34659069/14690766_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.812,
+"move": "none",
+"beat": "02:00",
+"fps": 30,
+"tag": "mist",
+"text": [
+{
+"t": "MORNING ON THE RIVER",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 107.952
+},
+{
+"id": "6004638",
+"url": "https://videos.pexels.com/video-files/6004638/6004638-uhd_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 6.812,
+"move": "none",
+"beat": "02:00",
+"fps": 24,
+"tag": "village",
+"t0": 114.764
+},
+{
+"id": "31291127",
+"url": "https://videos.pexels.com/video-files/31291127/13360711_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 6.812,
+"move": "none",
+"beat": "02:00",
+"fps": 60,
+"tag": "village",
+"t0": 121.576
+},
+{
+"id": "32083005",
+"url": "https://videos.pexels.com/video-files/32083005/13675996_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.812,
+"move": "none",
+"beat": "02:00",
+"fps": 30,
+"tag": "village",
+"t0": 128.388
+},
+{
+"id": "10740244",
+"url": "https://videos.pexels.com/video-files/10740244/10740244-hd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 6.812,
+"move": "none",
+"beat": "02:00",
+"fps": 25,
+"tag": "village",
+"t0": 135.2
+},
+{
+"id": "35232256",
+"url": "https://videos.pexels.com/video-files/35232256/14926755_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 6.812,
+"move": "none",
+"beat": "02:00",
+"fps": 24,
+"tag": "river",
+"t0": 142.012
+},
+{
+"id": "16067332",
+"url": "https://videos.pexels.com/video-files/16067332/16067332-uhd_3840_2160_30fps.mp4",
+"start": 7.0,
+"dur": 6.812,
+"move": "none",
+"beat": "02:00",
+"fps": 30,
+"tag": "piranha",
+"note": "Similar fish (illustrative)",
+"t0": 148.824
+},
+{
+"id": "4996609",
+"url": "https://videos.pexels.com/video-files/4996609/4996609-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.812,
+"move": "none",
+"beat": "02:00",
+"fps": 30,
+"tag": "crocodile",
+"note": "Crocodilian (illustrative)",
+"t0": 155.636
+},
+{
+"id": "37796552",
+"url": "https://videos.pexels.com/video-files/37796552/16032358_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 6.906,
+"move": "none",
+"beat": "03:00",
+"fps": 60,
+"tag": "fishing",
+"text": [
+{
+"t": "WHY THEY ARE NOT AFRAID",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 162.448
+},
+{
+"id": "7087889",
+"url": "https://videos.pexels.com/video-files/7087889/7087889-uhd_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 6.906,
+"move": "none",
+"beat": "03:00",
+"fps": 24,
+"tag": "fishing",
+"t0": 169.354
+},
+{
+"id": "6922877",
+"url": "https://videos.pexels.com/video-files/6922877/6922877-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 6.906,
+"move": "none",
+"beat": "03:00",
+"fps": 25,
+"tag": "river",
+"t0": 176.26
+},
+{
+"id": "8352904",
+"url": "https://videos.pexels.com/video-files/8352904/8352904-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.906,
+"move": "none",
+"beat": "03:00",
+"fps": 30,
+"tag": "market",
+"t0": 183.166
+},
+{
+"id": "10425839",
+"url": "https://videos.pexels.com/video-files/10425839/10425839-hd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 6.906,
+"move": "none",
+"beat": "03:00",
+"fps": 25,
+"tag": "book",
+"t0": 190.072
+},
+{
+"id": "34143147",
+"url": "https://videos.pexels.com/video-files/34143147/14476468_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 6.906,
+"move": "none",
+"beat": "03:00",
+"fps": 25,
+"tag": "typewriter",
+"t0": 196.978
+},
+{
+"id": "34283393",
+"url": "https://videos.pexels.com/video-files/34283393/14524503_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 6.906,
+"move": "none",
+"beat": "03:00",
+"fps": 30,
+"tag": "plane",
+"t0": 203.884
+},
+{
+"id": "2316940",
+"url": "https://videos.pexels.com/video-files/2316940/2316940-uhd_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 6.906,
+"move": "none",
+"beat": "03:00",
+"fps": 24,
+"tag": "riverBoat",
+"t0": 210.79
+},
+{
+"id": "33660411",
+"url": "https://videos.pexels.com/video-files/33660411/14301773_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 8.122,
+"move": "none",
+"beat": "04:00",
+"fps": 24,
+"tag": "riverAerial",
+"text": [
+{
+"t": "ROOSEVELT AND THE \"MOST FEROCIOUS FISH IN THE WORLD\"",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 217.696
+},
+{
+"id": "32927359",
+"url": "https://videos.pexels.com/video-files/32927359/14033671_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 8.122,
+"move": "none",
+"beat": "04:00",
+"fps": 24,
+"tag": "flooded",
+"t0": 225.818
+},
+{
+"id": "16067332",
+"url": "https://videos.pexels.com/video-files/16067332/16067332-uhd_3840_2160_30fps.mp4",
+"start": 14.0,
+"dur": 8.122,
+"move": "none",
+"beat": "04:00",
+"fps": 30,
+"tag": "piranha",
+"note": "Similar fish (illustrative)",
+"t0": 233.94
+},
+{
+"id": "16067332",
+"url": "https://videos.pexels.com/video-files/16067332/16067332-uhd_3840_2160_30fps.mp4",
+"start": 22.5,
+"dur": 8.122,
+"move": "none",
+"beat": "04:00",
+"fps": 30,
+"tag": "piranha",
+"note": "Similar fish (illustrative)",
+"t0": 242.062
+},
+{
+"id": "12340339",
+"url": "https://videos.pexels.com/video-files/12340339/12340339-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 8.122,
+"move": "none",
+"beat": "04:00",
+"fps": 30,
+"tag": "capybara",
+"t0": 250.184
+},
+{
+"id": "6980916",
+"url": "https://videos.pexels.com/video-files/6980916/6980916-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 8.122,
+"move": "none",
+"beat": "04:00",
+"fps": 25,
+"tag": "typewriter",
+"t0": 258.306
+},
+{
+"id": "6979934",
+"url": "https://videos.pexels.com/video-files/6979934/6979934-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 8.122,
+"move": "none",
+"beat": "04:00",
+"fps": 25,
+"tag": "book",
+"t0": 266.428
+},
+{
+"id": "8322883",
+"url": "https://videos.pexels.com/video-files/8322883/8322883-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 8.122,
+"move": "none",
+"beat": "04:00",
+"fps": 25,
+"tag": "riverSunset",
+"t0": 274.55
+},
+{
+"id": "5239506",
+"url": "https://videos.pexels.com/video-files/5239506/5239506-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.402,
+"move": "none",
+"beat": "05:00",
+"fps": 30,
+"tag": "fishing",
+"text": [
+{
+"t": "THE SPECTACLE THAT MAY HAVE BEEN A SHOW",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 282.672
+},
+{
+"id": "16067332",
+"url": "https://videos.pexels.com/video-files/16067332/16067332-uhd_3840_2160_30fps.mp4",
+"start": 31.0,
+"dur": 7.402,
+"move": "none",
+"beat": "05:00",
+"fps": 30,
+"tag": "piranha",
+"note": "Similar fish (illustrative)",
+"t0": 290.074
+},
+{
+"id": "16012767",
+"url": "https://videos.pexels.com/video-files/16012767/16012767-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.402,
+"move": "none",
+"beat": "05:00",
+"fps": 30,
+"tag": "piranha",
+"t0": 297.476
+},
+{
+"id": "8137681",
+"url": "https://videos.pexels.com/video-files/8137681/8137681-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.402,
+"move": "none",
+"beat": "05:00",
+"fps": 30,
+"tag": "piranha",
+"t0": 304.878
+},
+{
+"id": "12340298",
+"url": "https://videos.pexels.com/video-files/12340298/12340298-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.402,
+"move": "none",
+"beat": "05:00",
+"fps": 30,
+"tag": "capybara",
+"t0": 312.28
+},
+{
+"id": "6980539",
+"url": "https://videos.pexels.com/video-files/6980539/6980539-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.402,
+"move": "none",
+"beat": "05:00",
+"fps": 25,
+"tag": "book",
+"t0": 319.682
+},
+{
+"id": "10069103",
+"url": "https://videos.pexels.com/video-files/10069103/10069103-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.402,
+"move": "none",
+"beat": "05:00",
+"fps": 30,
+"tag": "typewriter",
+"t0": 327.084
+},
+{
+"id": "8327104",
+"url": "https://videos.pexels.com/video-files/8327104/8327104-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.402,
+"move": "none",
+"beat": "05:00",
+"fps": 30,
+"tag": "lab",
+"t0": 334.486
+},
+{
+"id": "8950664",
+"url": "https://videos.pexels.com/video-files/8950664/8950664-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.232,
+"move": "none",
+"beat": "06:00",
+"fps": 30,
+"tag": "piranha",
+"text": [
+{
+"t": "THE PREDATOR THAT IS AFRAID",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 341.888
+},
+{
+"id": "15546560",
+"url": "https://videos.pexels.com/video-files/15546560/15546560-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.232,
+"move": "none",
+"beat": "06:00",
+"fps": 25,
+"tag": "dolphin",
+"note": "Ocean dolphins (illustrative)",
+"t0": 349.12
+},
+{
+"id": "5239506",
+"url": "https://videos.pexels.com/video-files/5239506/5239506-uhd_3840_2160_30fps.mp4",
+"start": 7.5,
+"dur": 7.232,
+"move": "none",
+"beat": "06:00",
+"fps": 30,
+"tag": "heron",
+"t0": 356.352
+},
+{
+"id": "31210334",
+"url": "https://videos.pexels.com/video-files/31210334/13332021_4096_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.232,
+"move": "none",
+"beat": "06:00",
+"fps": 30,
+"tag": "crocodile",
+"note": "Crocodilian (illustrative)",
+"t0": 363.584
+},
+{
+"id": "32402591",
+"url": "https://videos.pexels.com/video-files/32402591/13822273_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.232,
+"move": "none",
+"beat": "06:00",
+"fps": 25,
+"tag": "lab",
+"t0": 370.816
+},
+{
+"id": "6694070",
+"url": "https://videos.pexels.com/video-files/6694070/6694070-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.232,
+"move": "none",
+"beat": "06:00",
+"fps": 30,
+"tag": "village",
+"t0": 378.048
+},
+{
+"id": "2405523",
+"url": "https://videos.pexels.com/video-files/2405523/2405523-uhd_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.232,
+"move": "none",
+"beat": "06:00",
+"fps": 24,
+"tag": "village",
+"t0": 385.28
+},
+{
+"id": "28495821",
+"url": "https://videos.pexels.com/video-files/28495821/12399324_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.232,
+"move": "none",
+"beat": "06:00",
+"fps": 30,
+"tag": "flooded",
+"t0": 392.512
+},
+{
+"id": "36329377",
+"url": "https://videos.pexels.com/video-files/36329377/15407656_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.944,
+"move": "none",
+"beat": "07:00",
+"fps": 25,
+"tag": "fish",
+"text": [
+{
+"t": "A NIGHTMARE WITH VERY LITTLE PROOF",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 399.744
+},
+{
+"id": "36329377",
+"url": "https://videos.pexels.com/video-files/36329377/15407656_3840_2160_25fps.mp4",
+"start": 8.0,
+"dur": 7.944,
+"move": "none",
+"beat": "07:00",
+"fps": 25,
+"tag": "fish",
+"t0": 407.688
+},
+{
+"id": "25920873",
+"url": "https://videos.pexels.com/video-files/25920873/11920975_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.944,
+"move": "none",
+"beat": "07:00",
+"fps": 60,
+"tag": "book",
+"t0": 415.632
+},
+{
+"id": "4114797",
+"url": "https://videos.pexels.com/video-files/4114797/4114797-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.944,
+"move": "none",
+"beat": "07:00",
+"fps": 25,
+"tag": "lab",
+"t0": 423.576
+},
+{
+"id": "30770305",
+"url": "https://videos.pexels.com/video-files/30770305/13162099_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.944,
+"move": "none",
+"beat": "07:00",
+"fps": 30,
+"tag": "lab",
+"t0": 431.52
+},
+{
+"id": "34109251",
+"url": "https://videos.pexels.com/video-files/34109251/14466061_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.944,
+"move": "none",
+"beat": "07:00",
+"fps": 25,
+"tag": "lab",
+"t0": 439.464
+},
+{
+"id": "18410915",
+"url": "https://videos.pexels.com/video-files/18410915/18410915-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.944,
+"move": "none",
+"beat": "07:00",
+"fps": 30,
+"tag": "city",
+"t0": 447.408
+},
+{
+"id": "9278554",
+"url": "https://videos.pexels.com/video-files/9278554/9278554-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.944,
+"move": "none",
+"beat": "07:00",
+"fps": 30,
+"tag": "lightning",
+"t0": 455.352
+},
+{
+"id": "9480802",
+"url": "https://videos.pexels.com/video-files/9480802/9480802-uhd_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.944,
+"move": "none",
+"beat": "07:00",
+"fps": 24,
+"tag": "canoe",
+"t0": 463.296
+},
+{
+"id": "31163984",
+"url": "https://videos.pexels.com/video-files/31163984/13314604_7680_4320_30fps.mp4",
+"start": 0.0,
+"dur": 7.271,
+"move": "none",
+"beat": "08:00",
+"fps": 30,
+"tag": "crocodile",
+"note": "Crocodilian (illustrative)",
+"text": [
+{
+"t": "BLACK CAIMAN, ANACONDA, JAGUAR",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 471.24
+},
+{
+"id": "35232256",
+"url": "https://videos.pexels.com/video-files/35232256/14926755_3840_2160_24fps.mp4",
+"start": 7.0,
+"dur": 7.271,
+"move": "none",
+"beat": "08:00",
+"fps": 24,
+"tag": "crocodile",
+"note": "Crocodilian (illustrative)",
+"t0": 478.511
+},
+{
+"id": "38330469",
+"url": "https://videos.pexels.com/video-files/38330469/16276458_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.271,
+"move": "none",
+"beat": "08:00",
+"fps": 30,
+"tag": "snake",
+"t0": 485.782
+},
+{
+"id": "32091023",
+"url": "https://videos.pexels.com/video-files/32091023/13679417_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.271,
+"move": "none",
+"beat": "08:00",
+"fps": 60,
+"tag": "snake",
+"t0": 493.053
+},
+{
+"id": "32640541",
+"url": "https://videos.pexels.com/video-files/32640541/13918231_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.271,
+"move": "none",
+"beat": "08:00",
+"fps": 60,
+"tag": "jaguar",
+"t0": 500.324
+},
+{
+"id": "36472040",
+"url": "https://videos.pexels.com/video-files/36472040/15465458_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.271,
+"move": "none",
+"beat": "08:00",
+"fps": 30,
+"tag": "jaguar",
+"t0": 507.595
+},
+{
+"id": "37009841",
+"url": "https://videos.pexels.com/video-files/37009841/15679980_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.271,
+"move": "none",
+"beat": "08:00",
+"fps": 30,
+"tag": "jaguar",
+"t0": 514.866
+},
+{
+"id": "10986488",
+"url": "https://videos.pexels.com/video-files/10986488/10986488-hd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.271,
+"move": "none",
+"beat": "08:00",
+"fps": 30,
+"tag": "canoe",
+"t0": 522.137
+}
+],
+"a0": 0,
+"a1": 529.4079999999999,
+"audio": "audio_ch1.m4a"
+}

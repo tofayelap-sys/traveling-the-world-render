@@ -1,0 +1,940 @@
+{
+"name": "AMAZON_EXTREME_TRIBES_4K_ch3",
+"shots": [
+{
+"id": "31291127",
+"url": "https://videos.pexels.com/video-files/31291127/13360711_3840_2160_60fps.mp4",
+"start": 7.0,
+"dur": 7.535,
+"move": "none",
+"beat": "18:00",
+"fps": 60,
+"tag": "village",
+"text": [
+{
+"t": "A LIFE THAT FLOATS",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1100.606
+},
+{
+"id": "6004638",
+"url": "https://videos.pexels.com/video-files/6004638/6004638-uhd_3840_2160_24fps.mp4",
+"start": 15.0,
+"dur": 7.535,
+"move": "none",
+"beat": "18:00",
+"fps": 24,
+"tag": "village",
+"t0": 1108.141
+},
+{
+"id": "29002381",
+"url": "https://videos.pexels.com/video-files/29002381/12542288_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.535,
+"move": "none",
+"beat": "18:00",
+"fps": 30,
+"tag": "capybara",
+"t0": 1115.676
+},
+{
+"id": "10965513",
+"url": "https://videos.pexels.com/video-files/10965513/10965513-hd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.535,
+"move": "none",
+"beat": "18:00",
+"fps": 30,
+"tag": "canoe",
+"t0": 1123.211
+},
+{
+"id": "36618204",
+"url": "https://videos.pexels.com/video-files/36618204/15525120_3840_2160_60fps.mp4",
+"start": 7.0,
+"dur": 7.535,
+"move": "none",
+"beat": "18:00",
+"fps": 60,
+"tag": "sloth",
+"t0": 1130.746
+},
+{
+"id": "36588980",
+"url": "https://videos.pexels.com/video-files/36588980/15512767_3840_2160_60fps.mp4",
+"start": 8.0,
+"dur": 7.535,
+"move": "none",
+"beat": "18:00",
+"fps": 60,
+"tag": "sloth",
+"t0": 1138.281
+},
+{
+"id": "31574278",
+"url": "https://videos.pexels.com/video-files/31574278/13455995_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.535,
+"move": "none",
+"beat": "18:00",
+"fps": 60,
+"tag": "dolphin",
+"t0": 1145.816
+},
+{
+"id": "10632755",
+"url": "https://videos.pexels.com/video-files/10632755/10632755-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.535,
+"move": "none",
+"beat": "18:00",
+"fps": 30,
+"tag": "jaguar",
+"t0": 1153.351
+},
+{
+"id": "38929921",
+"url": "https://videos.pexels.com/video-files/38929921/16557685_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.319,
+"move": "none",
+"beat": "19:00",
+"fps": 60,
+"tag": "riverBoat",
+"text": [
+{
+"t": "THE CITY IN THE MIDDLE OF THE FOREST",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1160.886
+},
+{
+"id": "10069103",
+"url": "https://videos.pexels.com/video-files/10069103/10069103-uhd_3840_2160_30fps.mp4",
+"start": 7.5,
+"dur": 7.319,
+"move": "none",
+"beat": "19:00",
+"fps": 30,
+"tag": "riverSunset",
+"t0": 1168.205
+},
+{
+"id": "34082098",
+"url": "https://videos.pexels.com/video-files/34082098/14455745_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.319,
+"move": "none",
+"beat": "19:00",
+"fps": 24,
+"tag": "canopy",
+"t0": 1175.524
+},
+{
+"id": "37593786",
+"url": "https://videos.pexels.com/video-files/37593786/15932824_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.319,
+"move": "none",
+"beat": "19:00",
+"fps": 30,
+"tag": "city",
+"t0": 1182.843
+},
+{
+"id": "20256980",
+"url": "https://videos.pexels.com/video-files/20256980/20256980-uhd_3840_2160_24fps.mp4",
+"start": 7.5,
+"dur": 7.319,
+"move": "none",
+"beat": "19:00",
+"fps": 24,
+"tag": "port",
+"t0": 1190.162
+},
+{
+"id": "10632755",
+"url": "https://videos.pexels.com/video-files/10632755/10632755-uhd_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.319,
+"move": "none",
+"beat": "19:00",
+"fps": 30,
+"tag": "road",
+"t0": 1197.481
+},
+{
+"id": "3723453",
+"url": "https://videos.pexels.com/video-files/3723453/3723453-uhd_4096_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.319,
+"move": "none",
+"beat": "19:00",
+"fps": 24,
+"tag": "plane",
+"t0": 1204.8
+},
+{
+"id": "7700054",
+"url": "https://videos.pexels.com/video-files/7700054/7700054-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.319,
+"move": "none",
+"beat": "19:00",
+"fps": 30,
+"tag": "riverAerial",
+"t0": 1212.119
+},
+{
+"id": "35771034",
+"url": "https://videos.pexels.com/video-files/35771034/15165561_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.558,
+"move": "none",
+"beat": "20:00",
+"fps": 60,
+"tag": "riverAerial",
+"text": [
+{
+"t": "THE MEETING OF THE WATERS",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1219.438
+},
+{
+"id": "34082099",
+"url": "https://videos.pexels.com/video-files/34082099/14455727_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.558,
+"move": "none",
+"beat": "20:00",
+"fps": 24,
+"tag": "riverAerial",
+"t0": 1226.996
+},
+{
+"id": "40458547",
+"url": "https://videos.pexels.com/video-files/40458547/17288382_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.558,
+"move": "none",
+"beat": "20:00",
+"fps": 60,
+"tag": "river",
+"t0": 1234.554
+},
+{
+"id": "31291128",
+"url": "https://videos.pexels.com/video-files/31291128/13360655_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.558,
+"move": "none",
+"beat": "20:00",
+"fps": 60,
+"tag": "river",
+"t0": 1242.112
+},
+{
+"id": "10779195",
+"url": "https://videos.pexels.com/video-files/10779195/10779195-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.558,
+"move": "none",
+"beat": "20:00",
+"fps": 30,
+"tag": "river",
+"t0": 1249.67
+},
+{
+"id": "35771037",
+"url": "https://videos.pexels.com/video-files/35771037/15165592_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.558,
+"move": "none",
+"beat": "20:00",
+"fps": 60,
+"tag": "river",
+"t0": 1257.228
+},
+{
+"id": "33655185",
+"url": "https://videos.pexels.com/video-files/33655185/14300583_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.558,
+"move": "none",
+"beat": "20:00",
+"fps": 60,
+"tag": "andes",
+"t0": 1264.786
+},
+{
+"id": "6922877",
+"url": "https://videos.pexels.com/video-files/6922877/6922877-uhd_3840_2160_25fps.mp4",
+"start": 7.0,
+"dur": 7.558,
+"move": "none",
+"beat": "20:00",
+"fps": 25,
+"tag": "riverBoat",
+"t0": 1272.344
+},
+{
+"id": "10965513",
+"url": "https://videos.pexels.com/video-files/10965513/10965513-hd_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.558,
+"move": "none",
+"beat": "20:00",
+"fps": 30,
+"tag": "canoe",
+"t0": 1279.902
+},
+{
+"id": "35022920",
+"url": "https://videos.pexels.com/video-files/35022920/14836946_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.328,
+"move": "none",
+"beat": "21:00",
+"fps": 25,
+"tag": "lab",
+"text": [
+{
+"t": "A RIVER UNDER THE RIVER?",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1287.46
+},
+{
+"id": "37891366",
+"url": "https://videos.pexels.com/video-files/37891366/16076810_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.328,
+"move": "none",
+"beat": "21:00",
+"fps": 25,
+"tag": "lab",
+"t0": 1294.788
+},
+{
+"id": "36707151",
+"url": "https://videos.pexels.com/video-files/36707151/15558687_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.328,
+"move": "none",
+"beat": "21:00",
+"fps": 60,
+"tag": "lab",
+"t0": 1302.116
+},
+{
+"id": "17627281",
+"url": "https://videos.pexels.com/video-files/17627281/17627281-uhd_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.328,
+"move": "none",
+"beat": "21:00",
+"fps": 24,
+"tag": "mining",
+"t0": 1309.444
+},
+{
+"id": "36903666",
+"url": "https://videos.pexels.com/video-files/36903666/15632565_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.328,
+"move": "none",
+"beat": "21:00",
+"fps": 60,
+"tag": "andes",
+"t0": 1316.772
+},
+{
+"id": "31210334",
+"url": "https://videos.pexels.com/video-files/31210334/13332021_4096_2160_30fps.mp4",
+"start": 15.0,
+"dur": 7.328,
+"move": "none",
+"beat": "21:00",
+"fps": 30,
+"tag": "stream",
+"t0": 1324.1
+},
+{
+"id": "31210334",
+"url": "https://videos.pexels.com/video-files/31210334/13332021_4096_2160_30fps.mp4",
+"start": 22.5,
+"dur": 7.328,
+"move": "none",
+"beat": "21:00",
+"fps": 30,
+"tag": "stream",
+"t0": 1331.428
+},
+{
+"id": "5283824",
+"url": "https://videos.pexels.com/video-files/5283824/5283824-uhd_4096_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.328,
+"move": "none",
+"beat": "21:00",
+"fps": 24,
+"tag": "book",
+"t0": 1338.756
+},
+{
+"id": "34209258",
+"url": "https://videos.pexels.com/video-files/34209258/14499419_3840_2160_60fps.mp4",
+"start": 0.0,
+"dur": 7.328,
+"move": "none",
+"beat": "21:00",
+"fps": 60,
+"tag": "riverAerial",
+"t0": 1346.084
+},
+{
+"id": "13294234",
+"url": "https://videos.pexels.com/video-files/13294234/13294234-uhd_3840_2160_25fps.mp4",
+"start": 7.0,
+"dur": 7.605,
+"move": "none",
+"beat": "22:00",
+"fps": 25,
+"tag": "rubber",
+"text": [
+{
+"t": "WHITE GOLD",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1353.412
+},
+{
+"id": "13294234",
+"url": "https://videos.pexels.com/video-files/13294234/13294234-uhd_3840_2160_25fps.mp4",
+"start": 15.0,
+"dur": 7.605,
+"move": "none",
+"beat": "22:00",
+"fps": 25,
+"tag": "rubber",
+"t0": 1361.017
+},
+{
+"id": "34969428",
+"url": "https://videos.pexels.com/video-files/34969428/14813210_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.605,
+"move": "none",
+"beat": "22:00",
+"fps": 30,
+"tag": "rubber",
+"t0": 1368.622
+},
+{
+"id": "2973328",
+"url": "https://videos.pexels.com/video-files/2973328/2973328-uhd_3840_2160_24fps.mp4",
+"start": 8.0,
+"dur": 7.605,
+"move": "none",
+"beat": "22:00",
+"fps": 24,
+"tag": "rubber",
+"t0": 1376.227
+},
+{
+"id": "9480802",
+"url": "https://videos.pexels.com/video-files/9480802/9480802-uhd_3840_2160_24fps.mp4",
+"start": 8.0,
+"dur": 7.605,
+"move": "none",
+"beat": "22:00",
+"fps": 24,
+"tag": "forestFloor",
+"t0": 1383.832
+},
+{
+"id": "19526511",
+"url": "https://videos.pexels.com/video-files/19526511/19526511-uhd_3840_2160_60fps.mp4",
+"start": 7.0,
+"dur": 7.605,
+"move": "none",
+"beat": "22:00",
+"fps": 60,
+"tag": "forestFloor",
+"t0": 1391.437
+},
+{
+"id": "35771035",
+"url": "https://videos.pexels.com/video-files/35771035/15165598_3840_2160_60fps.mp4",
+"start": 7.0,
+"dur": 7.605,
+"move": "none",
+"beat": "22:00",
+"fps": 60,
+"tag": "campfire",
+"t0": 1399.042
+},
+{
+"id": "18410915",
+"url": "https://videos.pexels.com/video-files/18410915/18410915-uhd_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.605,
+"move": "none",
+"beat": "22:00",
+"fps": 30,
+"tag": "city",
+"t0": 1406.647
+},
+{
+"id": "4252056",
+"url": "https://videos.pexels.com/video-files/4252056/4252056-uhd_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.605,
+"move": "none",
+"beat": "22:00",
+"fps": 24,
+"tag": "abandoned",
+"t0": 1414.252
+},
+{
+"id": "18410915",
+"url": "https://videos.pexels.com/video-files/18410915/18410915-uhd_3840_2160_30fps.mp4",
+"start": 16.0,
+"dur": 7.819,
+"move": "none",
+"beat": "23:00",
+"fps": 30,
+"tag": "city",
+"text": [
+{
+"t": "THE OPERA HOUSE IN THE RAINFOREST",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1421.857
+},
+{
+"id": "37644973",
+"url": "https://videos.pexels.com/video-files/37644973/15956963_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.819,
+"move": "none",
+"beat": "23:00",
+"fps": 30,
+"tag": "theatre",
+"t0": 1429.676
+},
+{
+"id": "28833161",
+"url": "https://videos.pexels.com/video-files/28833161/12490043_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.819,
+"move": "none",
+"beat": "23:00",
+"fps": 30,
+"tag": "theatre",
+"t0": 1437.495
+},
+{
+"id": "28833161",
+"url": "https://videos.pexels.com/video-files/28833161/12490043_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.819,
+"move": "none",
+"beat": "23:00",
+"fps": 30,
+"tag": "theatre",
+"t0": 1445.314
+},
+{
+"id": "28833161",
+"url": "https://videos.pexels.com/video-files/28833161/12490043_3840_2160_30fps.mp4",
+"start": 16.0,
+"dur": 7.819,
+"move": "none",
+"beat": "23:00",
+"fps": 30,
+"tag": "theatre",
+"t0": 1453.133
+},
+{
+"id": "8206285",
+"url": "https://videos.pexels.com/video-files/8206285/8206285-uhd_3840_2160_30fps.mp4",
+"start": 7.0,
+"dur": 7.819,
+"move": "none",
+"beat": "23:00",
+"fps": 30,
+"tag": "theatre",
+"t0": 1460.952
+},
+{
+"id": "38929921",
+"url": "https://videos.pexels.com/video-files/38929921/16557685_3840_2160_60fps.mp4",
+"start": 7.5,
+"dur": 7.819,
+"move": "none",
+"beat": "23:00",
+"fps": 60,
+"tag": "theatre",
+"t0": 1468.771
+},
+{
+"id": "7700052",
+"url": "https://videos.pexels.com/video-files/7700052/7700052-uhd_3840_2160_30fps.mp4",
+"start": 7.5,
+"dur": 7.819,
+"move": "none",
+"beat": "23:00",
+"fps": 30,
+"tag": "port",
+"t0": 1476.59
+},
+{
+"id": "2316940",
+"url": "https://videos.pexels.com/video-files/2316940/2316940-uhd_3840_2160_24fps.mp4",
+"start": 7.0,
+"dur": 7.819,
+"move": "none",
+"beat": "23:00",
+"fps": 24,
+"tag": "port",
+"t0": 1484.409
+},
+{
+"id": "5866129",
+"url": "https://videos.pexels.com/video-files/5866129/5866129-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.719,
+"move": "none",
+"beat": "24:00",
+"fps": 25,
+"tag": "seeds",
+"text": [
+{
+"t": "THE SEEDS THAT SANK A CITY",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1492.228
+},
+{
+"id": "32091023",
+"url": "https://videos.pexels.com/video-files/32091023/13679417_3840_2160_60fps.mp4",
+"start": 7.5,
+"dur": 7.719,
+"move": "none",
+"beat": "24:00",
+"fps": 60,
+"tag": "port",
+"t0": 1499.947
+},
+{
+"id": "6922877",
+"url": "https://videos.pexels.com/video-files/6922877/6922877-uhd_3840_2160_25fps.mp4",
+"start": 15.0,
+"dur": 7.719,
+"move": "none",
+"beat": "24:00",
+"fps": 25,
+"tag": "port",
+"t0": 1507.666
+},
+{
+"id": "38911394",
+"url": "https://videos.pexels.com/video-files/38911394/16547224_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.719,
+"move": "none",
+"beat": "24:00",
+"fps": 30,
+"tag": "rubber",
+"t0": 1515.385
+},
+{
+"id": "31574274",
+"url": "https://videos.pexels.com/video-files/31574274/13456065_3840_2160_60fps.mp4",
+"start": 8.5,
+"dur": 7.719,
+"move": "none",
+"beat": "24:00",
+"fps": 60,
+"tag": "rubber",
+"t0": 1523.104
+},
+{
+"id": "11765182",
+"url": "https://videos.pexels.com/video-files/11765182/11765182-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.719,
+"move": "none",
+"beat": "24:00",
+"fps": 25,
+"tag": "book",
+"t0": 1530.823
+},
+{
+"id": "33350902",
+"url": "https://videos.pexels.com/video-files/33350902/14201052_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.719,
+"move": "none",
+"beat": "24:00",
+"fps": 24,
+"tag": "book",
+"t0": 1538.542
+},
+{
+"id": "14047047",
+"url": "https://videos.pexels.com/video-files/14047047/14047047-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.719,
+"move": "none",
+"beat": "24:00",
+"fps": 30,
+"tag": "abandoned",
+"t0": 1546.261
+},
+{
+"id": "4252056",
+"url": "https://videos.pexels.com/video-files/4252056/4252056-uhd_3840_2160_24fps.mp4",
+"start": 8.0,
+"dur": 7.719,
+"move": "none",
+"beat": "24:00",
+"fps": 24,
+"tag": "abandoned",
+"t0": 1553.98
+},
+{
+"id": "25549230",
+"url": "https://videos.pexels.com/video-files/25549230/11902484_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.757,
+"move": "none",
+"beat": "25:00",
+"fps": 30,
+"tag": "mist",
+"text": [
+{
+"t": "THE DARK SIDE OF THE BOOM",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1561.699
+},
+{
+"id": "7347571",
+"url": "https://videos.pexels.com/video-files/7347571/7347571-uhd_3840_2160_25fps.mp4",
+"start": 0.0,
+"dur": 7.757,
+"move": "none",
+"beat": "25:00",
+"fps": 25,
+"tag": "book",
+"t0": 1569.456
+},
+{
+"id": "14047047",
+"url": "https://videos.pexels.com/video-files/14047047/14047047-uhd_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.757,
+"move": "none",
+"beat": "25:00",
+"fps": 30,
+"tag": "abandoned",
+"t0": 1577.213
+},
+{
+"id": "31129970",
+"url": "https://videos.pexels.com/video-files/31129970/13301382_3840_2160_24fps.mp4",
+"start": 8.0,
+"dur": 7.757,
+"move": "none",
+"beat": "25:00",
+"fps": 24,
+"tag": "canopy",
+"t0": 1584.97
+},
+{
+"id": "31574277",
+"url": "https://videos.pexels.com/video-files/31574277/13456071_3840_2160_60fps.mp4",
+"start": 7.0,
+"dur": 7.757,
+"move": "none",
+"beat": "25:00",
+"fps": 60,
+"tag": "canopy",
+"t0": 1592.727
+},
+{
+"id": "31210334",
+"url": "https://videos.pexels.com/video-files/31210334/13332021_4096_2160_30fps.mp4",
+"start": 30.0,
+"dur": 7.757,
+"move": "none",
+"beat": "25:00",
+"fps": 30,
+"tag": "stream",
+"t0": 1600.484
+},
+{
+"id": "31210334",
+"url": "https://videos.pexels.com/video-files/31210334/13332021_4096_2160_30fps.mp4",
+"start": 38.0,
+"dur": 7.757,
+"move": "none",
+"beat": "25:00",
+"fps": 30,
+"tag": "stream",
+"t0": 1608.241
+},
+{
+"id": "33660407",
+"url": "https://videos.pexels.com/video-files/33660407/14301717_3840_2160_24fps.mp4",
+"start": 8.0,
+"dur": 7.757,
+"move": "none",
+"beat": "25:00",
+"fps": 24,
+"tag": "fire",
+"t0": 1615.998
+},
+{
+"id": "19929809",
+"url": "https://videos.pexels.com/video-files/19929809/19929809-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
+"dur": 7.757,
+"move": "none",
+"beat": "25:00",
+"fps": 30,
+"tag": "night",
+"t0": 1623.755
+},
+{
+"id": "18410915",
+"url": "https://videos.pexels.com/video-files/18410915/18410915-uhd_3840_2160_30fps.mp4",
+"start": 24.0,
+"dur": 7.779,
+"move": "none",
+"beat": "26:00",
+"fps": 30,
+"tag": "city",
+"text": [
+{
+"t": "IQUITOS: THE CITY NO ROAD CAN REACH",
+"sub": "",
+"at": 0.6
+}
+],
+"t0": 1631.512
+},
+{
+"id": "18410915",
+"url": "https://videos.pexels.com/video-files/18410915/18410915-uhd_3840_2160_30fps.mp4",
+"start": 32.0,
+"dur": 7.779,
+"move": "none",
+"beat": "26:00",
+"fps": 30,
+"tag": "tuktuk",
+"t0": 1639.291
+},
+{
+"id": "38929921",
+"url": "https://videos.pexels.com/video-files/38929921/16557685_3840_2160_60fps.mp4",
+"start": 15.5,
+"dur": 7.779,
+"move": "none",
+"beat": "26:00",
+"fps": 60,
+"tag": "port",
+"t0": 1647.07
+},
+{
+"id": "6004638",
+"url": "https://videos.pexels.com/video-files/6004638/6004638-uhd_3840_2160_24fps.mp4",
+"start": 23.0,
+"dur": 7.779,
+"move": "none",
+"beat": "26:00",
+"fps": 24,
+"tag": "port",
+"t0": 1654.849
+},
+{
+"id": "28880643",
+"url": "https://videos.pexels.com/video-files/28880643/12502660_3840_2160_24fps.mp4",
+"start": 0.0,
+"dur": 7.779,
+"move": "none",
+"beat": "26:00",
+"fps": 24,
+"tag": "plane",
+"t0": 1662.628
+},
+{
+"id": "3723453",
+"url": "https://videos.pexels.com/video-files/3723453/3723453-uhd_4096_2160_24fps.mp4",
+"start": 7.5,
+"dur": 7.779,
+"move": "none",
+"beat": "26:00",
+"fps": 24,
+"tag": "plane",
+"t0": 1670.407
+},
+{
+"id": "14047047",
+"url": "https://videos.pexels.com/video-files/14047047/14047047-uhd_3840_2160_30fps.mp4",
+"start": 16.0,
+"dur": 7.779,
+"move": "none",
+"beat": "26:00",
+"fps": 30,
+"tag": "abandoned",
+"t0": 1678.186
+},
+{
+"id": "6694070",
+"url": "https://videos.pexels.com/video-files/6694070/6694070-uhd_3840_2160_30fps.mp4",
+"start": 16.0,
+"dur": 7.779,
+"move": "none",
+"beat": "26:00",
+"fps": 30,
+"tag": "abandoned",
+"t0": 1685.965
+},
+{
+"id": "11345330",
+"url": "https://videos.pexels.com/video-files/11345330/11345330-uhd_3840_2160_30fps.mp4",
+"start": 8.0,
+"dur": 7.779,
+"move": "none",
+"beat": "26:00",
+"fps": 30,
+"tag": "riverSunset",
+"t0": 1693.744
+}
+],
+"a0": 1100.606,
+"a1": 1701.523,
+"audio": "audio_ch3.m4a"
+}

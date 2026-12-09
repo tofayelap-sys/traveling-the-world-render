@@ -19,7 +19,7 @@ def one(i,s):
     for k,txt in enumerate(s.get('text',[])):  # [{"t":"GRINDELWALD","sub":"1,034 m","at":0.4}]
         a=txt.get('at',0.4); b=d-0.3
         al=f"if(lt(t,{a}),0,if(lt(t,{a+0.6}),(t-{a})/0.6,if(lt(t,{b-0.6}),1,max(0,({b}-t)/0.6))))"
-        vf+=f",drawtext=fontfile={FONT}:text='{esc(txt['t'])}':fontsize=118:fontcolor=white:alpha='{al}':shadowcolor=black@0.6:shadowx=4:shadowy=4:x=170:y=h-430"
+        vf+=f",drawtext=fontfile={FONT}:text='{esc(txt['t'])}':fontsize={min(118,int(3300/(0.64*max(1,len(txt['t'])))))}:fontcolor=white:alpha='{al}':shadowcolor=black@0.6:shadowx=4:shadowy=4:x=170:y=h-430"
         if txt.get('sub'): vf+=f",drawtext=fontfile={FONT}:text='{esc(txt['sub'])}':fontsize=58:fontcolor=white@0.92:alpha='{al}':shadowcolor=black@0.6:shadowx=3:shadowy=3:x=176:y=h-290"
     if s.get('note'):
         vf+=f",drawtext=fontfile={FONT}:text='{esc(s['note'])}':fontsize=34:fontcolor=white@0.78:shadowcolor=black@0.7:shadowx=2:shadowy=2:x=w-tw-90:y=h-110"
@@ -34,8 +34,7 @@ with cf.ThreadPoolExecutor(int(os.environ.get('JOBS','2'))) as ex: segs=list(ex.
 open('seg/list.txt','w').write(''.join(f"file '{os.path.abspath(x)}'\n" for x in segs))
 name=J['name']
 AUD=f'{E}/audio.m4a'
-if 'a0' in J:
-    AUD='seg/aud.m4a'; subprocess.run(['ffmpeg','-v','error','-y','-ss',str(J['a0']),'-t',str(J['a1']-J['a0']),'-i',f'{E}/audio.m4a','-c:a','aac','-b:a','320k',AUD],check=True)
+if 'audio' in J: AUD=f"{E}/{J['audio']}"
 subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','seg/list.txt','-i',AUD,'-map','0:v','-map','1:a','-c:v','copy','-c:a','copy','-shortest','-movflags','+faststart',f'out/{name}.mp4'],check=True)
 subprocess.run(['ffprobe','-v','error','-show_entries','stream=codec_name,width,height,r_frame_rate:format=duration,size,bit_rate','-of','default=nw=1',f'out/{name}.mp4'])
 # QC frames: one per 30 s
