@@ -1,0 +1,13 @@
+toucan|Ramphastos tucanus
+parrots|Amazona amazonica
+oropendola|Psarocolius decumanus
+piha|Lipaugus vociferans
+frogs_night|frog chorus night
+crickets|crickets chirping night
+insects_night|tropical night insects
+surf|ocean waves beach
+fire|fire crackling
+hummingbird|hummingbird wings
+tinamou|Crypturellus undulatus
+dawn_chorus|dawn chorus rainforest
+otter|Pteronura brasiliensis
