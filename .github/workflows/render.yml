@@ -26,9 +26,17 @@ jobs:
         ch: ${{ fromJSON(needs.prep.outputs.chs) }}
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null; nproc; df -h .
-      - run: EDL=edl_ch${{ matrix.ch }}.json MAXRATE=24M JOBS=$(nproc) python3 tools/render.py "${{ inputs.ep }}"
-      - env: {GH_TOKEN: "${{ github.token }}"}
+      - id: have
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          N=$(python3 -c "import json;print(json.load(open('${{ inputs.ep }}/edl_ch${{ matrix.ch }}.json'))['name'])")
+          if gh api "repos/${{ github.repository }}/releases/tags/${{ inputs.ep }}-4k" --jq '.assets[].name' | grep -qx "${N}_lite.mp4"; then echo "skip=1" >> $GITHUB_OUTPUT; fi
+      - if: steps.have.outputs.skip != '1'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null; nproc; df -h .
+      - if: steps.have.outputs.skip != '1'
+        run: EDL=edl_ch${{ matrix.ch }}.json MAXRATE=24M JOBS=$(nproc) python3 tools/render.py "${{ inputs.ep }}"
+      - if: steps.have.outputs.skip != '1'
+        env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           N=$(python3 -c "import json;print(json.load(open('${{ inputs.ep }}/edl_ch${{ matrix.ch }}.json'))['name'])")
           ls -l out; gh release upload "${{ inputs.ep }}-4k" "out/$N.mp4" --clobber
