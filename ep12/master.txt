@@ -1,0 +1,157 @@
+#CH|24 HOURS IN THE AMAZON||cold
+P|sahara|Every year, a desert on the other side of the world sends a gift to the Amazon. Not rain. Not seeds. Dust. Millions of tons of it.
+P|sahara,ocean|It lifts off the Sahara, crosses an entire ocean, and falls on the largest rainforest on Earth. And without it… this jungle might slowly starve.
+P|canopyAerial|By the end of this film, you'll know why. But first, we need to wake up. Because the Amazon has a schedule. Every hour, a different set of creatures takes over.
+P|sloth,toucan,frog|Some move so slowly that algae grows on their fur. Some carry enough poison in their skin to stop a predator cold. And some only come out when you can no longer see your own hands.
+P|riverAerial|This is twenty-four hours in the Amazon. One day, one night, in the most crowded forest on the planet. Let's begin… in the dark.
+BREATH|2.0
+#CH|5:00 AM|The Wake-Up Call|dawn
+P|mist|Five o'clock in the morning. Fog hangs between the trees. The air is so wet you can almost drink it. And then, from somewhere in the canopy… a roar.
+P|mist,canopyAerial|It sounds like a storm, or a big cat, or something that should not exist. It is none of those things. It is a monkey.
+P|canopyAerial|Howler monkeys start almost every day with a dawn chorus. One male begins, and the others answer, troop after troop, across the forest. Under the right conditions, a howl can be heard about three miles away. It is one of the loudest calls made by any land animal.
+P|mist|The secret is in the throat. A male howler has an enlarged, hollow hyoid bone, a kind of built-in echo chamber. He pushes air through it, and the sound rolls out over the treetops.
+P|canopyAerial|But why scream at sunrise? Because fighting is expensive. Howlers live on leaves, a food so poor in energy that they rest for about half of the day. So instead of patrolling borders, they announce them. Every troop knows exactly where every other troop is. The war is fought with sound, so it never has to be fought with teeth.
+P|sunrise|As the light grows, you begin to see the size of the stage.
+P|riverAerial|The Amazon basin covers about two point six million square miles, roughly two thirds of the size of the United States, spread across eight countries and one overseas territory.
+P|canopyAerial|Scientists who counted trees in plot after plot estimated that greater Amazonia holds around three hundred and ninety billion trees, belonging to roughly sixteen thousand species. That is about fifty trees for every person alive today.
+P|canopyAerial,sunrise|And here is the strange part. Just two hundred and twenty-seven of those species make up half of all the trees. The rest, thousands upon thousands of species, are so rare that some of them have only been seen a handful of times.
+P|sunrise|One in every ten known species on Earth lives in this forest. And as the sun clears the horizon, the loudest and brightest of them are already on their way to breakfast.
+BREATH|1.5
+#CH|6:30 AM|The Clay Eaters|macaw
+P|macaw|Six thirty. A flash of red, then blue, then gold. Macaws travel in pairs and small groups, and they are loud enough to announce themselves long before you see them.
+P|macaw|In parts of the western Amazon, in Peru, something extraordinary happens on certain riverbanks. Macaws and other parrots gather by the hundreds… and they eat the dirt.
+P|parrots|They cling to exposed banks of clay and bite off mouthfuls. For years, the leading explanation was medicine. Parrots eat seeds full of bitter plant toxins, and clay can bind those toxins before the body absorbs them.
+P|macaw|But researchers working at Tambopata noticed a problem. Parrots in other parts of the world eat the same kind of toxic food, and they don't visit clay banks at all.
+P|parrots|So the newer idea is salt. The western Amazon is far from the ocean, and heavy rain constantly washes sodium out of the soil. Plants there are low in sodium, and so is everything that eats them. The clay may be the birds' salt shaker.
+P|macaw,parrots|The question is still being studied. But either way, the rainbow on the riverbank is not just beautiful. It's a sign of how hard it is to get the basics, even in a place that looks this rich.
+P|parrots|Hold on to that idea. Rich-looking, but hungry. It's going to come back.
+BREATH|1.5
+#CH|7:30 AM|The Green Skyscraper|layers
+P|sunbeams|Seven thirty. The sun is up, but down here on the forest floor, it's still twilight. To understand why, you have to look up.
+P|bigTree,canopyAerial|A rainforest is built like a skyscraper. At the very top stand the emergent giants, trees that break through the roof of the forest and catch the full force of the sun and the wind.
+P|canopyAerial|Below them is the canopy, a continuous green ceiling of leaves, flowers and fruit. This is where most of the action is. Most of the forest's food grows up here, and so most of its animals live up here too.
+P|sunbeams,rainforest|Under the canopy is the understory, dim and humid, full of young trees waiting for their chance. And at the bottom is the forest floor, where only a small fraction of the sunlight ever arrives.
+P|rainforest|Every plant in this forest is in a race for light. Some never touch the ground at all. Orchids, ferns and bromeliads grow on branches high above, catching rain and falling debris.
+P|frog,rainforest|And some of those plants hold tiny pools of water in their leaves. In parts of the Amazon, small poison frogs carry their tadpoles up into the canopy, on their backs, and drop them into these hanging pools. A nursery, in a plant, high above the ground.
+BREATH|1.5
+#CH|8:30 AM|The Slowest Life in the Jungle|sloth
+P|sloth,canopyAerial|Eight in the morning. While the macaws race through the sky, another animal has barely moved since yesterday.
+P|sloth|A sloth can spend almost its whole life in the canopy, hanging, eating leaves, and sleeping. Its metabolism is so slow that food can take a very long time to pass through its body. Speed is not its weapon. Stillness is.
+P|sloth|Look closely at its fur. That faint green tint is not a trick of the light. It is algae, living in the grooves of the sloth's hair. The sloth is, quite literally, partly a garden.
+P|sloth|And the garden has gardeners. Tiny moths live in the fur too. Researchers found that sloths carrying more moths also carried more nitrogen and more algae. And in one study, that algae, which is rich in fats, turned up in the sloths' stomachs.
+P|sloth,forestFloor|Now comes the most dangerous thing a sloth ever does. About once a week, it climbs all the way down to the forest floor… to go to the bathroom.
+P|sloth,rainforest|It is a long, slow, risky trip. On the ground, a sloth is exposed to predators and burns precious energy. So why do it at all?
+P|sloth,forestFloor|The leading theory is the moths. Sloth moths lay their eggs in sloth dung. The young moths grow up there, then fly up to find a sloth of their own. If the sloth stayed in the treetops, the moths would disappear. And with them, the extra nitrogen, and the algae.
+P|sloth,canopyAerial|So the slowest animal in the jungle may be risking its life once a week… to keep its own private ecosystem alive. Not every scientist agrees. But it's one of the strangest partnerships in the natural world.
+BREATH|1.5
+#CH|9:00 AM|Built for Heat|toucan
+P|toucan|Nine o'clock, and the heat is rising. Few animals are dressed more dramatically for it than the toucan.
+P|toucan|That giant bill looks like it should tip the bird over. But it's light. Mostly a honeycomb of air pockets wrapped in a thin shell. And it hides a secret that scientists only measured in 2009.
+P|toucan|Using an infrared camera, researchers filmed toco toucans and found that the bill works like a radiator. The bird can send warm blood into it to dump heat, or shut the flow down to keep warm. At sunset, the bill can be around twenty degrees Fahrenheit warmer than the surrounding air.
+P|toucan|So the most famous face in the rainforest is also its air conditioner.
+P|hummingbird|Down at flower height, a very different design. Hummingbirds beat their wings so fast that they hum, and they can hover in one spot, fly sideways, and even fly backwards.
+P|hummingbird|To fuel that, they need sugar all day long, nectar from flowers, and at the forest's edge, from feeders people hang for them. A hummingbird lives on a knife edge. Too long without a meal, and it simply runs out of energy.
+P|butterfly,rainforest|And between the flowers, butterflies. Here is something most people never learn. A butterfly tastes with its feet. Sensors on its legs tell it, the moment it lands, whether a plant is worth staying on.
+P|butterfly,forestFloor|For a mother, that matters. Before she lays her eggs, she lands and tastes the leaf, to make sure her caterpillars will be able to eat it. In the rainforest, even a butterfly checks the menu.
+BREATH|1.5
+#CH|10:30 AM|The Farmers|ants
+P|ants|Ten thirty. On the forest floor, a line of green pieces seems to be walking by itself.
+P|ants|These are leafcutter ants. Each worker slices a piece of leaf, lifts it over her head, and carries it home along a trail that can stretch a long way through the forest.
+P|ants|Here's the twist. They don't eat the leaves. Not one bite.
+P|ants|Inside the nest, the ants chew the leaves into a paste and use it to grow a fungus. The fungus is their food. The larvae depend on it completely. These ants have been farmers for millions of years… long before any human planted a seed.
+P|ants|And they run it like a real farm. They weed out other fungi, they keep the garden clean, and they divide the work. There are cutters, carriers, gardeners and soldiers, all of them female.
+P|ants|A single colony can hold millions of ants. One nest can have more than a thousand chambers. One species has been recorded moving more than forty thousand kilograms of soil, about eighty-eight thousand pounds, while digging its nest.
+P|ants|On the surface, it looks like chaos. Underground, it's one of the most organized societies on Earth.
+BREATH|1.5
+#CH|12:00 PM|Small, Bright and Dangerous|frog
+P|poisonFrog,forestFloor|Midday. In the leaf litter, something sits completely still, and it doesn't care who sees it.
+P|poisonFrog,frog|Poison dart frogs are some of the most colorful animals in the Americas, and that color is a warning. Many species carry toxic alkaloids in their skin. Predators that try one learn quickly not to try again.
+P|ants,poisonFrog|But here is what surprises most people. The frogs don't make most of that poison themselves. They get it from what they eat. Tiny ants, termites and mites carry the toxins, and the frogs store them in glands under their skin.
+P|frog,forestFloor|Which leads to a strange fact. Poison frogs raised in captivity, on a diet of fruit flies and crickets, are not poisonous. Take away the jungle, and the danger disappears.
+P|frog,forestFloor|The frog's most powerful weapon was never really the frog's. It was borrowed from the forest floor.
+P|iguana|Above them, the sun-lovers come out. A green iguana stretches along a branch, soaking up heat to power its day. Iguanas eat mostly leaves, and when danger comes, they have an escape plan you might not expect. They drop. Straight off the branch, often into the river below.
+BREATH|1.5
+#CH|1:00 PM|The Middle Kingdom|monkey
+P|squirrelMonkey|One in the afternoon. In the middle levels of the forest, the small monkeys are on the move.
+P|squirrelMonkey|Squirrel monkeys travel in noisy groups, searching leaves and branches for insects and fruit. They are small, quick, and constantly busy, and in this forest busy is how you stay alive.
+P|monkey|The Amazon is home to dozens of kinds of monkeys, and each one has found its own level and its own menu. Some live high in the canopy, some in the tangled middle, some near the rivers.
+P|capuchin|Capuchins are among the cleverest. In some parts of South America, capuchins have been seen using stones as tools to crack hard nuts. A monkey, with a hammer.
+P|marmoset|And among the smallest primates of the region are the marmosets, some of which feed by gnawing holes in tree bark and lapping up the sap that seeps out.
+P|monkey|But every one of them keeps one eye on the sky. Because above the canopy flies one of the most powerful eagles on Earth, the harpy eagle. Its rear talons can be three to four inches long, about the size of a grizzly bear's claws. And on its menu are monkeys and sloths.
+P|canopyAerial|Harpies hunt below the canopy, threading between trunks, and they nest in the tallest trees, around a hundred and thirty feet above the ground. For a monkey, the safest seat in the forest is never quite safe.
+BREATH|1.5
+#CH|2:00 PM|The Storm|rain
+P|clouds|Two in the afternoon. The sky has been building all day. Warm, wet air rises from the forest, cools, and turns into towering clouds.
+P|lightning|And then the sky breaks open.
+P|rain|Afternoon storms are a regular part of life in much of the Amazon. Within minutes, the light drops, the wind picks up, and millions of leaves begin to drip.
+P|rain|For the animals, it is a pause. Birds go quiet. Monkeys hunch together. Frogs, on the other hand, are delighted.
+P|waterfall|On the western edge of the basin, where the land begins to climb toward the Andes, that rain gathers into streams that race over rock and tumble down as waterfalls hidden in the forest.
+P|waterfall|The spray keeps the rocks wet all year, and the mist that hangs around them creates tiny worlds of moss, ferns and orchids. Some of these places are visited by almost no one.
+P|rain,riverAerial|All that water has to go somewhere, and it feeds a river system with about four thousand one hundred miles of main river and countless streams. But the rain also does something less obvious. It washes things away.
+P|rain|Remember the hungry riverbank and the macaws eating clay? Rain steals nutrients from the soil, year after year. Phosphorus, an element that every living thing needs, is constantly being lost to rain and flooding.
+P|sahara|So where does new phosphorus come from? This is where the Sahara comes back into the story.
+P|sahara,ocean|Scientists used NASA's CALIPSO satellite to track dust leaving the Sahara Desert. On average, about one hundred and eighty-two million tons of dust a year blow out past the desert's western edge.
+P|ocean,clouds|The winds carry it about sixteen hundred miles across the Atlantic. And about twenty-seven point seven million tons a year fall over the Amazon basin.
+P|sahara,clouds|Much of the phosphorus in that dust comes from the Bodélé Depression in Chad, an ancient lake bed filled with the remains of dead microorganisms.
+P|canopyAerial|The study estimated that about twenty-two thousand tons of phosphorus land on the Amazon each year, roughly the same amount the rainforest loses to rain and flooding. The greenest place on Earth is being fed, in part, by the driest.
+BREATH|1.5
+#CH|3:30 PM|Giants of the River|river
+P|riverAerial|Three thirty. The storm has passed, and the river is the center of the world again.
+P|capybara|Along the banks, a family of capybaras grazes on fresh grass. This is the largest rodent on Earth. An average adult weighs about a hundred and eight pounds, roughly as much as a full grown wolf.
+P|capybara|Capybaras are built for water. They have webbed feet, and their eyes, ears and nostrils sit high on the head, so they can stay almost completely hidden underwater, watching.
+P|capybara|And they need to watch. Because they are on the menu for almost every big predator in the river.
+P|caiman|The caimans lie motionless in the shallows, looking like logs until the moment they are not.
+P|anaconda|And in the slow, dark backwaters lives the heaviest snake on Earth, the green anaconda. It is a constrictor. It doesn't use venom. It waits in the water, grabs, and squeezes.
+P|anaconda|In 2024, scientists announced a surprise. What everyone had called the green anaconda was actually two species. Genetic tests showed that the northern green anaconda differs from its southern relative by about five and a half percent, and the two lines split almost ten million years ago.
+P|anaconda|The team, led by University of Queensland biologist Bryan Fry, studied anacondas in the Ecuadorian Amazon, in the territory of the Waorani people. One female they measured was six point three meters long, more than twenty feet. A giant that had been hiding in plain sight, inside another name.
+P|arapaima|Below the surface swims something even bigger. The arapaima can grow up to ten feet long and weigh as much as four hundred and forty pounds, one of the largest freshwater fish in the world.
+P|arapaima|And it breathes air. A modified swim bladder lets it gulp oxygen at the surface, which allows it to survive in warm, oxygen-poor water where other fish would struggle. Its tough scales protect it from piranhas and caimans.
+P|piranha|Ah, the piranhas. Their reputation is bigger than their behavior. Most of the time they are cautious shoaling fish, and many piranhas are as much scavengers as hunters.
+P|riverDark|And somewhere in the murky water, out of sight, is the animal that holds a world record. In 2019, Smithsonian scientists described a new species of electric eel, Electrophorus voltai. It can produce a discharge of eight hundred and sixty volts, the strongest electric shock known from any animal.
+P|riverDark|Electric eels must also come up to breathe air, about every ten minutes. Even the river's living battery depends on the surface.
+BREATH|1.5
+#CH|5:30 PM|The Gardeners|tapir
+P|tapir|Five thirty. The light turns gold, and a large, quiet shape steps down to the water.
+P|tapir|This is a tapir, the largest land mammal in South America. It looks a little like a pig with a short trunk, but it is related to horses and rhinos.
+P|tapir,rainforest|Tapirs are excellent swimmers, and they love fruit. They swallow seeds whole, walk for miles, and leave them behind in a pile of fertilizer. Scientists often describe them as gardeners of the forest.
+P|agouti|And then there is the agouti, a rodent the size of a house cat, with a talent that a giant tree depends on.
+P|bigTree,canopyAerial|Brazil nut trees can tower up to two hundred feet tall. Their nuts grow inside a hard, woody pod that can weigh up to five pounds, with up to two dozen seeds inside.
+P|agouti|Very few animals can open that pod. The agouti can, with sharp, chisel-like teeth. It eats some of the seeds and buries the rest for later. The ones it forgets can sprout into new trees.
+P|bigTree,rainforest,canopyAerial|And the tree needs one more partner. Its flowers are pollinated by bees, including orchid bees, whose males depend on orchid scents to attract mates. Brazil nut trees bear fruit in undisturbed forest. Cut the forest around them, and that web can unravel. A breakfast nut on your table depends on a rodent, a bee and an orchid.
+BREATH|1.5
+#CH|6:15 PM|Changing of the Guard|sunset
+P|sunset|Quarter past six. Near the equator, the sun does not linger. It drops fast, and darkness follows quickly.
+P|sunset,riverAerial|For about half an hour, the forest is at its most confused. The day creatures go quiet, and the night creatures have not yet arrived.
+P|bat|Then the bats leave their roosts. The Amazon is home to a huge variety of bats. Some catch insects, some eat fruit and spread seeds, and some pollinate flowers at night.
+P|moon|The moon rises over the canopy. The temperature falls just a little. And the soundscape changes completely.
+P|nightFrog,night|Frogs and insects take over. Each species calls on its own frequency and rhythm, so in a forest with this many voices, every message can still get through.
+P|nightFrog,night|Some frogs here are almost transparent. In 2022, scientists studying glass frogs found that, when the frogs rest, they pull nearly ninety percent of their red blood cells out of circulation and pack them into the liver, making their bodies nearly see-through. Hiding in plain sight… by hiding their own blood.
+BREATH|1.5
+#CH|9:00 PM|Night Hunters|night
+P|spider|Nine at night. On the forest floor, something with eight legs is hunting.
+P|spider|The Goliath birdeater lives in rainforests of northern South America, including the Amazon. With a leg span of up to twelve inches and a weight of up to six ounces, it is the biggest spider on Earth by mass.
+P|spider,night|Despite the name, it doesn't usually eat birds. Mostly it eats insects, worms, frogs and other small animals. And it has a defense you wouldn't guess. It rubs its legs to launch stinging hairs at attackers.
+P|snake|Snakes move through the dark using smell and, in some species, heat-sensing pits. For many small animals, night is not safer. It's just a different set of dangers.
+P|caiman|Down at the river, the caimans are on the move too. Night is when they do much of their hunting.
+P|night|And somewhere in this darkness walks the jaguar. It is the largest cat in the Americas and the third largest in the world, after tigers and lions.
+P|night,riverDark|Most big cats kill with a bite to the throat. The jaguar often bites straight through the skull of its prey, or through a turtle's shell. Its bite is among the strongest of any cat for its size.
+P|riverDark,caiman|And unlike most cats, it loves water. Jaguars are excellent swimmers, and they hunt caimans, turtles and fish in the rivers. The name is often translated from an Indigenous word as "he who kills with one leap."
+P|night,moon|You will almost never see one. Jaguars are masters of staying hidden. But in the Amazon, the jaguar is the top of the food chain, and everything else in the night knows it.
+BREATH|1.5
+#CH|3:00 AM|The Recyclers|fungi
+P|mushroom,night|Three in the morning. The forest is quiet, but it is not still. On fallen logs, mushrooms and fungi are doing the most important work of all.
+P|mushroom,forestFloor,rain|They break down dead wood, fallen leaves and bodies, and turn them back into nutrients. Without them, the forest would be buried in its own leftovers.
+P|forestFloor,rainforest|And this brings us back to the riddle of the morning. The Amazon looks like the richest place on Earth. But much of its soil is poor. Most of the nutrients are not in the ground. They're locked up in living things, and recycled again and again, as fast as they're released.
+P|rain|Every leaf that falls is picked apart within weeks. Every scrap of phosphorus is fought over. And every year, some of it washes away with the rain.
+P|sahara,ocean,clouds|Which is why that dust from Africa matters so much. The forest survives by recycling everything it has… and by catching gifts from the sky.
+BREATH|1.5
+#CH|5:00 AM|The Twist|twist
+P|sunrise|Five in the morning again. A full day has passed. And here is the twist we saw at the very start, but did not understand.
+P|canopyAerial,riverAerial,mist|For a long time, the Amazon was described as one of the planet's great carbon sinks, a forest that soaks up more carbon dioxide than it releases.
+P|aerialFire|But in 2021, a team led by Brazilian scientist Luciana Gatti published a study in the journal Nature. Between 2010 and 2018, they flew small aircraft above four regions of the Brazilian Amazon and took nearly six hundred vertical profiles of the air.
+P|aerialFire|What they found shocked many people. The southeastern Amazon had turned from a carbon sink into a carbon source. It was releasing more carbon than it absorbed.
+P|deforestation|The main reason was fire. Forests are cut in the wet season and burned in the dry season, often to clear land for cattle pasture. Drought and forest degradation made it worse.
+P|canopyAerial,riverAerial|And here's the hopeful part. The lead author said that without the fire emissions, the Amazon would still be a carbon sink. The forest itself is still doing its job. The problem is what is being done to it.
+P|mist|The howlers will roar again in a few minutes. The macaws will fly to the clay. The sloth will make its slow weekly journey down the trunk, and the ants will go back to their gardens.
+P|riverAerial|Twenty-four hours in the Amazon is a story of partnerships. A sloth and a moth. A frog and an ant. A nut, a rodent and a bee. A desert and a forest, an ocean apart.
+P|sunrise|The question is whether we will become the next partner… or the reason the story ends. Thank you for watching. If this journey amazed you, subscribe to Traveling the World, and we'll see you in the next wild place on Earth.
