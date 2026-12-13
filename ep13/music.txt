@@ -1,0 +1,11 @@
+# slug|Commons search (public-domain recordings only; tools/music.py enforces PD/CC0 + composer filter)
+grieg_morning|Grieg Peer Gynt Morning Mood Musopen
+dvorak_largo|Dvorak Symphony 9 Largo Musopen
+smetana_vltava|Smetana Vltava Moldau
+beethoven7|Beethoven Symphony 7 Allegretto Musopen
+debussy_clair|Debussy Clair de lune
+tchaik_swan|Tchaikovsky Swan Lake
+mend_hebrides|Mendelssohn Hebrides overture
+schubert_unfinished|Schubert Symphony 8 Unfinished Musopen
+grieg_aase|Grieg Peer Gynt Aase's Death
+brahms3|Brahms Symphony 3 Poco allegretto

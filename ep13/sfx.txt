@@ -1,0 +1,36 @@
+# slug|Commons audio search — matched to on-screen subjects (owner: sound must match what is shown)
+wind_mountain|wind mountain
+wind_strong|strong wind howling
+waterfall|waterfall sound
+river_gorge|river rapids
+stream|mountain stream water
+rain_forest|rain forest rainfall
+thunder|thunder
+waves_cliff|sea waves rocks
+seagulls|seagull calls
+birds_forest|forest birds song
+rainforest_birds|tropical rainforest birds
+frogs_night|frogs night chorus
+cicadas|cicada song
+crickets|crickets night
+raven|common raven call
+crow|crow call
+hawk|red-tailed hawk call
+swifts|common swift calls
+macaque|macaque monkey call
+goat_bells|goat bells
+horse_bells|horse bells
+temple_bell|temple bell
+church_bells|church bells
+singing_bowl|singing bowl
+chant|monks chanting
+footsteps_stone|footsteps stone
+footsteps_gravel|footsteps gravel
+carabiner|carabiner climbing
+chain|metal chain
+helicopter|helicopter
+elevator|elevator
+fire|fire crackling
+earthquake|earthquake rumble
+rockfall|rockfall
+crowd|crowd ambience

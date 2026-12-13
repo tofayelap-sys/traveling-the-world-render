@@ -1,0 +1,1630 @@
+{
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "INTRO",
+   "start": 1.2,
+   "dur": 14.037,
+   "text": "Imagine a doorway that opens onto nothing. On one side, a wall of rock. On the other, a drop so deep the bottom disappears into cloud. Now imagine someone chose to live here. On purpose."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 15.937,
+   "dur": 14.66
+  },
+  {
+   "id": "P002",
+   "sec": "INTRO",
+   "start": 30.597,
+   "dur": 18.133,
+   "text": "For more than a thousand years, people have built homes, temples and shelters where the ground simply runs out. Hanging off vertical walls, wedged into cracks, balanced on pillars of stone. Every one of them breaks the first rule of building: start on solid ground."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 49.431,
+   "dur": 11.17
+  },
+  {
+   "id": "P003",
+   "sec": "INTRO",
+   "start": 60.601,
+   "dur": 13.163,
+   "text": "Some were built for faith. Some for safety. Some for the thrill. And one of them was hidden inside a mountain until an earthquake tore its face away. Thirty places. Thirty reasons to hold on."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 74.463,
+   "dur": 16.14
+  },
+  {
+   "id": "P004",
+   "sec": "S01",
+   "start": 90.603,
+   "dur": 14.635,
+   "text": "Would you sleep in a glass capsule bolted to a cliff, about four hundred metres above Peru's Sacred Valley? No corridor. No lobby. No ground floor. Just a transparent shell, and the night below you."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 105.938,
+   "dur": 13.67
+  },
+  {
+   "id": "P005",
+   "sec": "S01",
+   "start": 119.608,
+   "dur": 17.131,
+   "text": "Each pod is a capsule of aerospace-grade aluminium and polycarbonate, anchored straight into the granite. Inside there are beds, a small dining area and lights powered by the sun. From the valley road they look like water drops stuck to the rock."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 137.439,
+   "dur": 11.17
+  },
+  {
+   "id": "P006",
+   "sec": "S01",
+   "start": 148.609,
+   "dur": 16.597,
+   "text": "And then there is the bathroom. Its walls are see-through too, so a quiet moment comes with a view straight down. Getting here is the real test: guests climb a via ferrata route of iron rungs and cables, hundreds of metres up the face."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 165.906,
+   "dur": 11.7
+  },
+  {
+   "id": "P007",
+   "sec": "S01",
+   "start": 177.606,
+   "dur": 15.168,
+   "text": "Leaving is faster. A series of zip lines carries guests back across the valley. It is expensive, it is exhausting, and the dates still fill up months ahead. Because for one night, you are not on the mountain. You are part of it."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 193.474,
+   "dur": 13.13
+  },
+  {
+   "id": "P008",
+   "sec": "S02",
+   "start": 206.604,
+   "dur": 15.68,
+   "text": "Would you climb a hundred and twenty metres up a cliff just to buy a bottle of water? In Hunan province, China, there is a shop that asks exactly that. Some call it the most inconvenient convenience store on Earth."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 222.984,
+   "dur": 12.62
+  },
+  {
+   "id": "P009",
+   "sec": "S02",
+   "start": 235.604,
+   "dur": 14.613,
+   "text": "The whole store is a wooden box of about two square metres, fixed to the rock beside the climbing route. Customers stay clipped to the safety cable, lean in, and pay by scanning a code. Shopping, with one hand free."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 250.917,
+   "dur": 13.69
+  },
+  {
+   "id": "P010",
+   "sec": "S02",
+   "start": 264.607,
+   "dur": 17.173,
+   "text": "So who stocks it? Staff carry the drinks and snacks up the route every single day. And here is the surprise: the prices stay close to what you would pay in town. Opened in 2018, it is part shop, part rescue point for tired climbers."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 282.481,
+   "dur": 11.13
+  },
+  {
+   "id": "P011",
+   "sec": "S02",
+   "start": 293.611,
+   "dur": 11.413,
+   "text": "At five in the afternoon, the counter closes. After dark, wet rock and narrow ledges make every movement more dangerous, and no bottle of water is worth that."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 305.724,
+   "dur": 16.89
+  },
+  {
+   "id": "P012",
+   "sec": "S03",
+   "start": 322.614,
+   "dur": 13.845,
+   "text": "Would you step onto a few wooden boards pinned to a granite wall, more than two thousand metres above sea level? This is the plank walk of Mount Huashan, one of China's five sacred mountains."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 337.159,
+   "dur": 14.45
+  },
+  {
+   "id": "P013",
+   "sec": "S03",
+   "start": 351.609,
+   "dur": 18.048,
+   "text": "But why would anyone build a path here? Local tradition says that around seven hundred years ago, in the Yuan dynasty, a Taoist named He Zhizhen cut holes into the cliff and set supports for a route to a cave hermitage, a place to meditate far from the world."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 370.357,
+   "dur": 10.25
+  },
+  {
+   "id": "P014",
+   "sec": "S03",
+   "start": 380.607,
+   "dur": 17.429,
+   "text": "Today walkers wear a harness with two carabiners and shuffle sideways, faces to the rock. The great height has produced plenty of stories of accidents, most of them told and retold with no record behind them. The fear, though, is completely real."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 398.737,
+   "dur": 10.87
+  },
+  {
+   "id": "P015",
+   "sec": "S03",
+   "start": 409.607,
+   "dur": 9.301,
+   "text": "When wind, fog or rain makes the boards slippery, the route is closed. On Huashan, the mountain decides who walks, and when."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 419.608,
+   "dur": 19.0
+  },
+  {
+   "id": "P016",
+   "sec": "S04",
+   "start": 438.608,
+   "dur": 14.699,
+   "text": "High on Monte Cristallo in Italy's Dolomites, at two thousand seven hundred and sixty metres, a tiny shelter clings to a slope of broken rock. It does not feel like a hut. It feels like a foothold."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 454.007,
+   "dur": 13.6
+  },
+  {
+   "id": "P017",
+   "sec": "S04",
+   "start": 467.607,
+   "dur": 17.109,
+   "text": "The only way in is on foot, along the Ivano Dibona via ferrata, a route of ladders, ledges and a swinging bridge. This mountain was a front line in the First World War, and the bivouac stands where soldiers once had their barracks."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 485.416,
+   "dur": 11.19
+  },
+  {
+   "id": "P018",
+   "sec": "S04",
+   "start": 496.606,
+   "dur": 14.677,
+   "text": "Inside, three tiers of bare wooden platforms make room for about eight people. It is always open, it is free, and you cannot book it. Whoever arrives first gets a place. Whoever arrives second sleeps outside."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 511.983,
+   "dur": 13.62
+  },
+  {
+   "id": "P019",
+   "sec": "S04",
+   "start": 525.603,
+   "dur": 14.187,
+   "text": "No mattresses. No blankets. Climbers carry everything they need, sleeping bag, food, water, up the ladders on their backs. Rebuilt in 2022, it is still a simple box in the sky."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 540.49,
+   "dur": 14.11
+  },
+  {
+   "id": "P020",
+   "sec": "S05",
+   "start": 554.6,
+   "dur": 15.915,
+   "text": "Three thousand five hundred and seventy-one metres up, on a rocky summit called the Sphinx, a research station sits on the very top of the Swiss Alps. It is one of the highest buildings in Europe, and it looks like it has been dropped onto the peak."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 571.215,
+   "dur": 12.39
+  },
+  {
+   "id": "P021",
+   "sec": "S05",
+   "start": 583.605,
+   "dur": 11.392,
+   "text": "Getting there is the strange part. From the Jungfraujoch railway station, a lift shoots straight up through the rock, one hundred and eight metres in about twenty-five seconds."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 595.697,
+   "dur": 16.91
+  },
+  {
+   "id": "P022",
+   "sec": "S05",
+   "start": 612.607,
+   "dur": 16.149,
+   "text": "Then the doors open onto a terrace of steel grating, and beneath it lies the Aletsch Glacier, the largest in the Alps, cracked and endless. Up here winds can hit storm force and temperatures stay below freezing for much of the year."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 629.456,
+   "dur": 12.15
+  },
+  {
+   "id": "P023",
+   "sec": "S05",
+   "start": 641.606,
+   "dur": 10.219,
+   "text": "When a storm rolls in, the observatory almost vanishes into white. Scientists still measure the air up here, day after day, at the edge of the sky."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 652.525,
+   "dur": 18.08
+  },
+  {
+   "id": "P024",
+   "sec": "S06",
+   "start": 670.605,
+   "dur": 14.997,
+   "text": "In Gansu province rises a mountain shaped like a haystack, and its face is riddled with caves. Almost two hundred of them, carved into the cliff by Buddhist monks and craftsmen from around sixteen hundred years ago."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 686.302,
+   "dur": 13.3
+  },
+  {
+   "id": "P025",
+   "sec": "S06",
+   "start": 699.602,
+   "dur": 16.427,
+   "text": "How do you sculpt a giant Buddha halfway up a cliff? You build wooden scaffolding up the rock face. And because this stone was too soft for fine carving, the artists drove wooden frames into the mountain and shaped the figures over them in straw and clay."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 716.729,
+   "dur": 11.87
+  },
+  {
+   "id": "P026",
+   "sec": "S06",
+   "start": 728.599,
+   "dur": 16.277,
+   "text": "Then, in the year 734, a powerful earthquake tore the middle of the cliff away and split the caves into an eastern and a western group. And yet many statues on the broken edge held on, and some of the largest still stand today."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 745.576,
+   "dur": 12.02
+  },
+  {
+   "id": "P027",
+   "sec": "S06",
+   "start": 757.596,
+   "dur": 10.773,
+   "text": "Today visitors climb narrow staircases fastened to the rock, tens of metres above the ground, moving from cave to cave through a museum that hangs in the air."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 769.069,
+   "dur": 17.53
+  },
+  {
+   "id": "P028",
+   "sec": "S07",
+   "start": 786.599,
+   "dur": 14.187,
+   "text": "Deep in the rainforests of Papua, the Korowai people are famous for building their homes in the trees. Most stand six to twelve metres above the ground, high enough to look like a house on top of a house."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 801.486,
+   "dur": 14.11
+  },
+  {
+   "id": "P029",
+   "sec": "S07",
+   "start": 815.596,
+   "dur": 17.557,
+   "text": "There are no stairs. People climb a single notched pole, carrying food, water and firewood the same way every day. Walls and floors are lashed together from local timber, rattan and palm leaf, materials that rain and humidity slowly wear away."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 833.853,
+   "dur": 10.74
+  },
+  {
+   "id": "P030",
+   "sec": "S07",
+   "start": 844.593,
+   "dur": 16.256,
+   "text": "Why build so high? Height helps against floods, insects and, in the past, raids between clans. But here is the twist: some of the most spectacular treehouses you may have seen on television were built at extreme heights for film crews."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 861.549,
+   "dur": 12.04
+  },
+  {
+   "id": "P031",
+   "sec": "S07",
+   "start": 873.589,
+   "dur": 13.461,
+   "text": "In 2018 the BBC admitted that one such sequence had been staged. The real homes are lower, but they are still remarkable: everyday life, lived well above the forest floor."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 887.751,
+   "dur": 14.84
+  },
+  {
+   "id": "P032",
+   "sec": "S08",
+   "start": 902.591,
+   "dur": 14.187,
+   "text": "Floating above a sea of cloud in China's Qinling Mountains, a temple sits on a summit so narrow it barely fits. This is Tayun Mountain, whose name means the mountain that treads on clouds."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 917.477,
+   "dur": 14.11
+  },
+  {
+   "id": "P033",
+   "sec": "S08",
+   "start": 931.587,
+   "dur": 14.571,
+   "text": "The highest hall stands one thousand six hundred and sixty-six metres above sea level, with a floor of about six square metres. That is smaller than a parking space. On three sides, the walls end at a sheer drop."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 946.858,
+   "dur": 13.73
+  },
+  {
+   "id": "P034",
+   "sec": "S08",
+   "start": 960.588,
+   "dur": 14.656,
+   "text": "The only way up is a narrow stone stairway along the ridge, and the wind gets louder with every step. Temples have stood on these peaks for more than four hundred years, and they are still a Taoist pilgrimage site today."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 975.944,
+   "dur": 13.64
+  },
+  {
+   "id": "P035",
+   "sec": "S08",
+   "start": 989.584,
+   "dur": 6.656,
+   "text": "Pilgrims come to pray. Climbers come for the feeling of standing in a shrine that seems to hang in the sky."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 996.94,
+   "dur": 21.64
+  },
+  {
+   "id": "P036",
+   "sec": "S09",
+   "start": 1018.58,
+   "dur": 15.957,
+   "text": "In the remote Zanskar region of Ladakh, a Buddhist monastery pours out of a cave in a canyon wall like a frozen waterfall of white houses. This is Phugtal, about three thousand eight hundred and fifty metres above sea level."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1035.237,
+   "dur": 12.34
+  },
+  {
+   "id": "P037",
+   "sec": "S09",
+   "start": 1047.577,
+   "dur": 14.507,
+   "text": "Its present form goes back to the early fifteenth century, though monks may have used the cave far earlier. The buildings are made of sun-dried mud brick, stone and timber, stacked against the cliff and anchored into the rock."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1062.784,
+   "dur": 13.79
+  },
+  {
+   "id": "P038",
+   "sec": "S09",
+   "start": 1076.574,
+   "dur": 12.309,
+   "text": "For most of its history there was no road here at all. Even now, the last stretch is a footpath cut along the side of the gorge, and supplies still travel by foot or pack animal."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1089.583,
+   "dur": 15.99
+  },
+  {
+   "id": "P039",
+   "sec": "S09",
+   "start": 1105.573,
+   "dur": 8.875,
+   "text": "Far below, the Tsarap River cuts through the gorge. Between the river and the monastery there is nothing but rock, and centuries of prayer."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1115.148,
+   "dur": 19.43
+  },
+  {
+   "id": "P040",
+   "sec": "S10",
+   "start": 1134.578,
+   "dur": 10.048,
+   "text": "In the Gheralta mountains of northern Ethiopia, a church is hidden inside a sandstone pinnacle. To reach it, you climb. With your hands."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1145.326,
+   "dur": 18.25
+  },
+  {
+   "id": "P041",
+   "sec": "S10",
+   "start": 1163.576,
+   "dur": 15.232,
+   "text": "Partway up, pilgrims take off their shoes as a sign of respect and continue barefoot. The steepest section is a near-vertical wall with footholds worn smooth by centuries of believers, and very little in the way of ropes."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1179.508,
+   "dur": 13.07
+  },
+  {
+   "id": "P042",
+   "sec": "S10",
+   "start": 1192.578,
+   "dur": 12.16,
+   "text": "Then comes the ledge. It is barely wide enough for one person, with the rock on one side and a drop of around two hundred and fifty metres on the other. Here, you do not look down."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1205.438,
+   "dur": 16.14
+  },
+  {
+   "id": "P043",
+   "sec": "S10",
+   "start": 1221.578,
+   "dur": 12.352,
+   "text": "Inside, painted saints look down from the ceiling, their colours preserved by the dry mountain air. And every Sunday, priests and worshippers still make this climb, simply to pray."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1234.63,
+   "dur": 15.95
+  },
+  {
+   "id": "P044",
+   "sec": "S11",
+   "start": 1250.58,
+   "dur": 13.077,
+   "text": "Above Chamonix, at three thousand six hundred and thirteen metres, a mountain hut sits on a narrow spur of granite surrounded by ice. It is one of the most exposed refuges in the Alps."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1264.357,
+   "dur": 15.22
+  },
+  {
+   "id": "P045",
+   "sec": "S11",
+   "start": 1279.577,
+   "dur": 15.659,
+   "text": "Its name comes from its first job. In the 1940s, this spot hosted a laboratory studying cosmic rays, particles from deep space that strike the atmosphere. At this height, scientists could catch more of them."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1295.936,
+   "dur": 12.64
+  },
+  {
+   "id": "P046",
+   "sec": "S11",
+   "start": 1308.576,
+   "dur": 13.056,
+   "text": "Today it can sleep around one hundred and fifty climbers in the season. But there is no road, so fuel, food and supplies come in by helicopter, swinging beneath the rotor over the glacier."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1322.332,
+   "dur": 15.24
+  },
+  {
+   "id": "P047",
+   "sec": "S11",
+   "start": 1337.572,
+   "dur": 11.627,
+   "text": "To reach it, climbers cross snow slopes and glacier where the weather can turn in minutes. Camping around the hut is tightly controlled to protect this fragile high-mountain world."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1349.899,
+   "dur": 16.67
+  },
+  {
+   "id": "P048",
+   "sec": "S12",
+   "start": 1366.569,
+   "dur": 16.064,
+   "text": "On a cliff about nine hundred metres above the Paro valley, white temples cling to black rock. Bhutanese tradition says Guru Rinpoche flew here on the back of a tigress, and meditated in a cave in this cliff."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1383.333,
+   "dur": 12.24
+  },
+  {
+   "id": "P049",
+   "sec": "S12",
+   "start": 1395.573,
+   "dur": 13.845,
+   "text": "The buildings are not set on flat ground. They are fitted into cracks and ledges in the cliff, with wooden balconies reaching out over open air. Many of the paths and steps around them still have no railings."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1410.118,
+   "dur": 14.45
+  },
+  {
+   "id": "P050",
+   "sec": "S12",
+   "start": 1424.568,
+   "dur": 10.24,
+   "text": "In April 1998, a fire broke out in the main temple and destroyed nearly everything. No fire engine could get anywhere near it."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1435.508,
+   "dur": 18.06
+  },
+  {
+   "id": "P051",
+   "sec": "S12",
+   "start": 1453.568,
+   "dur": 12.779,
+   "text": "So Bhutan rebuilt it the old way, carrying materials up the mountain. By 2005 the temples were restored, and today pilgrims still make the long climb to the nest in the cliff."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1467.047,
+   "dur": 15.52
+  },
+  {
+   "id": "P052",
+   "sec": "S13",
+   "start": 1482.567,
+   "dur": 11.648,
+   "text": "In central Greece, giant pillars of rock rise from the plain, and on top of one of them stands the Holy Trinity Monastery, about four hundred metres above the valley."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1494.915,
+   "dur": 16.65
+  },
+  {
+   "id": "P053",
+   "sec": "S13",
+   "start": 1511.565,
+   "dur": 11.669,
+   "text": "Building began in the fifteenth century. Stone and timber were hauled up the vertical walls with ropes and simple winches, and it took years before the monastery stood complete."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1523.934,
+   "dur": 16.63
+  },
+  {
+   "id": "P054",
+   "sec": "S13",
+   "start": 1540.564,
+   "dur": 12.8,
+   "text": "For centuries, the only way in was to be hauled up in a net, swinging at the end of a rope. Legend says when monks were asked how often the rope was replaced, the answer was: when it breaks."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1554.064,
+   "dur": 15.5
+  },
+  {
+   "id": "P055",
+   "sec": "S13",
+   "start": 1569.564,
+   "dur": 12.736,
+   "text": "In 1925, steps were cut into the rock, about one hundred and forty of them. It is easier now. But for anyone afraid of heights, it is still a climb they will not forget."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1583.0,
+   "dur": 15.56
+  },
+  {
+   "id": "P056",
+   "sec": "S14",
+   "start": 1598.56,
+   "dur": 13.419,
+   "text": "For around fifteen hundred years, a wooden temple has hung on a cliff in Shanxi province, about fifty metres above the ground. From below, it seems to stand on posts as thin as chopsticks."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1612.679,
+   "dur": 14.88
+  },
+  {
+   "id": "P057",
+   "sec": "S14",
+   "start": 1627.559,
+   "dur": 14.699,
+   "text": "But those posts are not really holding it up. The secret is inside the mountain. Wooden crossbeams, treated against rot and insects, were set deep into holes cut in the rock, turning the cliff itself into the frame."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1642.957,
+   "dur": 13.6
+  },
+  {
+   "id": "P058",
+   "sec": "S14",
+   "start": 1656.557,
+   "dur": 16.064,
+   "text": "The temple sits beneath an overhang, so the cliff shelters it from rain, snow and much of the sun. That is one reason it has lasted so long. Unusually, it brings together Buddhist, Taoist and Confucian shrines in one place."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1673.321,
+   "dur": 12.24
+  },
+  {
+   "id": "P059",
+   "sec": "S14",
+   "start": 1685.561,
+   "dur": 11.883,
+   "text": "About forty halls and rooms are linked by narrow wooden corridors and stairs pressed against the rock. Walking them, you are never quite sure where the cliff ends and the building begins."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1698.144,
+   "dur": 16.42
+  },
+  {
+   "id": "P060",
+   "sec": "S15",
+   "start": 1714.564,
+   "dur": 12.459,
+   "text": "In western Georgia, a single limestone tower rises about forty metres out of the forest. On its flat top, barely bigger than a house plot, sits a church and a hermit's cell."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1727.723,
+   "dur": 15.84
+  },
+  {
+   "id": "P061",
+   "sec": "S15",
+   "start": 1743.563,
+   "dur": 11.883,
+   "text": "The rock is the only foundation, and erosion keeps working on it. Medieval ruins were found on top, a sign that hermits lived up here more than a thousand years ago."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1756.145,
+   "dur": 16.42
+  },
+  {
+   "id": "P062",
+   "sec": "S15",
+   "start": 1772.565,
+   "dur": 10.731,
+   "text": "The way up is a steel ladder fixed straight up the rock. Hand over hand, with almost nowhere to rest. Look down and the forest seems a long, long way away."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1783.996,
+   "dur": 17.57
+  },
+  {
+   "id": "P063",
+   "sec": "S15",
+   "start": 1801.566,
+   "dur": 13.355,
+   "text": "From the 1990s, a monk named Maxime Qavtaradze lived up here for years, praying in near-total isolation. Food and supplies came up by winch from the valley below."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1815.621,
+   "dur": 14.95
+  },
+  {
+   "id": "P064",
+   "sec": "S16",
+   "start": 1830.571,
+   "dur": 13.227,
+   "text": "In Arizona, a five-storey building sits in a hollow in a limestone cliff, about ninety feet above the valley. It looks like a castle. It is not. And it has nothing to do with Montezuma."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1844.497,
+   "dur": 15.07
+  },
+  {
+   "id": "P065",
+   "sec": "S16",
+   "start": 1859.567,
+   "dur": 17.109,
+   "text": "Early settlers wrongly linked it to the Aztec emperor. It was actually built by the Sinagua people, around the twelfth century, with about twenty rooms of local limestone, mud and timber. High enough to escape floods on Beaver Creek below."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1877.377,
+   "dur": 11.19
+  },
+  {
+   "id": "P066",
+   "sec": "S16",
+   "start": 1888.567,
+   "dur": 11.008,
+   "text": "There were no stairs. Residents climbed wooden ladders from ledge to ledge, carrying water, crops and children. Every trip home was a climb above open air."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1900.275,
+   "dur": 17.29
+  },
+  {
+   "id": "P067",
+   "sec": "S16",
+   "start": 1917.565,
+   "dur": 11.243,
+   "text": "The overhanging rock shaded the rooms from summer sun and rain, helping them survive for around eight hundred years. The ladders are gone now. The home still hangs there."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1929.507,
+   "dur": 17.06
+  },
+  {
+   "id": "P068",
+   "sec": "S17",
+   "start": 1946.567,
+   "dur": 11.669,
+   "text": "In Turkey's Pontic Mountains, mist drifts through pine forest, and then a monastery appears, glued to a sheer rock face about twelve hundred metres above sea level."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1958.937,
+   "dur": 16.63
+  },
+  {
+   "id": "P069",
+   "sec": "S17",
+   "start": 1975.567,
+   "dur": 13.205,
+   "text": "Tradition says Greek Orthodox monks founded it in the fourth century. The buildings you see today are much later, a complex of chapels, cells, a library and kitchens stretched along the cliff."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 1989.472,
+   "dur": 15.09
+  },
+  {
+   "id": "P070",
+   "sec": "S17",
+   "start": 2004.562,
+   "dur": 13.867,
+   "text": "The danger here comes from above. Falling rocks forced Sumela to close in 2015, and engineers spent years stabilising the cliff with steel netting and anchors before visitors could return."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2019.129,
+   "dur": 14.43
+  },
+  {
+   "id": "P071",
+   "sec": "S17",
+   "start": 2033.559,
+   "dur": 9.664,
+   "text": "At its heart is a natural cave, turned into a church, its rock walls still covered in painted saints, layer upon layer, centuries old."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2043.923,
+   "dur": 18.64
+  },
+  {
+   "id": "P072",
+   "sec": "S18",
+   "start": 2062.563,
+   "dur": 11.669,
+   "text": "Near Golden Lake in Fujian, red sandstone cliffs hide one of the most surprising wooden buildings in China. The path to it squeezes between cliff and forest."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2074.932,
+   "dur": 16.63
+  },
+  {
+   "id": "P073",
+   "sec": "S18",
+   "start": 2091.562,
+   "dur": 9.045,
+   "text": "Inside a huge hollow in the rock, wooden halls are stacked one above another, squeezed into a space that should not hold a building at all."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2101.307,
+   "dur": 19.25
+  },
+  {
+   "id": "P074",
+   "sec": "S18",
+   "start": 2120.557,
+   "dur": 15.125,
+   "text": "Its trick is famous: much of the weight rests on a single great pillar, rising from the cave floor, with the halls branching out from it. Because the cave roof shelters everything, it needed no tiled roofs like other temples."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2136.383,
+   "dur": 13.17
+  },
+  {
+   "id": "P075",
+   "sec": "S18",
+   "start": 2149.553,
+   "dur": 10.944,
+   "text": "It was built in 1146, during the Song dynasty. Rebuilt and repaired over the centuries, it still clings inside its cliff today."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2161.197,
+   "dur": 17.36
+  },
+  {
+   "id": "P076",
+   "sec": "S19",
+   "start": 2178.557,
+   "dur": 13.141,
+   "text": "If you think cliff villages only exist in fantasy films, look at this. In Wangxian Valley in Jiangxi province, wooden houses are stacked on a cliff about one hundred and ten metres high."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2192.398,
+   "dur": 15.16
+  },
+  {
+   "id": "P077",
+   "sec": "S19",
+   "start": 2207.558,
+   "dur": 15.189,
+   "text": "It looks ancient, but most of what you see is new: a tourist village built in traditional style, opened in recent years on the walls of the valley. Getting materials onto these ledges was a construction challenge of its own."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2223.447,
+   "dur": 13.11
+  },
+  {
+   "id": "P078",
+   "sec": "S19",
+   "start": 2236.557,
+   "dur": 10.944,
+   "text": "Visitors move along plank paths and a glass walkway on the cliff, where every step means looking straight down. Below, water falls in layers into the valley."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2248.201,
+   "dur": 17.36
+  },
+  {
+   "id": "P079",
+   "sec": "S19",
+   "start": 2265.561,
+   "dur": 7.595,
+   "text": "At night, thousands of lights come on, and the whole cliff glows gold through the mist, like a city hanging in the dark."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2273.856,
+   "dur": 20.71
+  },
+  {
+   "id": "P080",
+   "sec": "S20",
+   "start": 2294.566,
+   "dur": 16.171,
+   "text": "On a rock wall above Italy's Adige valley, a church seems to grow out of the cliff. The Sanctuary of Madonna della Corona sits about seven hundred and seventy-five metres above sea level, between stone and sky."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2311.437,
+   "dur": 12.13
+  },
+  {
+   "id": "P081",
+   "sec": "S20",
+   "start": 2323.567,
+   "dur": 13.483,
+   "text": "Most visitors arrive from above, walking down a path cut into the mountainside from the village of Spiazzi. Hermits lived on this cliff in the Middle Ages, and a chapel has stood here for centuries."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2337.749,
+   "dur": 14.82
+  },
+  {
+   "id": "P082",
+   "sec": "S20",
+   "start": 2352.569,
+   "dur": 16.981,
+   "text": "Step inside and look to one side. Part of the wall is not a wall at all. It is the bare rock of the mountain. The church was enlarged several times by cutting deeper into the cliff, and rebuilt in its present form in the 1970s."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2370.251,
+   "dur": 11.32
+  },
+  {
+   "id": "P083",
+   "sec": "S20",
+   "start": 2381.571,
+   "dur": 8.661,
+   "text": "Outside, the terrace ends at a sheer drop to the valley, and one glance over the parapet is enough to make many visitors take a step back."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2390.932,
+   "dur": 19.64
+  },
+  {
+   "id": "P084",
+   "sec": "S21",
+   "start": 2410.572,
+   "dur": 13.781,
+   "text": "Like an eagle's nest wedged into a vertical wall, the hermitage of San Colombano hangs above the Leno gorge in northern Italy, about one hundred and twenty metres above the water."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2425.053,
+   "dur": 14.52
+  },
+  {
+   "id": "P085",
+   "sec": "S21",
+   "start": 2439.573,
+   "dur": 10.88,
+   "text": "There is no broad foundation. Much of the building rests on a natural ledge, tucked under a roof of rock, so that from below it almost disappears into the cliff."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2451.153,
+   "dur": 17.42
+  },
+  {
+   "id": "P086",
+   "sec": "S21",
+   "start": 2468.573,
+   "dur": 11.371,
+   "text": "To get there, visitors climb a stairway of one hundred and two steps cut into the rock. Local legend says a dragon once lived in the gorge, until a saint drove it away."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2480.644,
+   "dur": 16.93
+  },
+  {
+   "id": "P087",
+   "sec": "S21",
+   "start": 2497.574,
+   "dur": 9.984,
+   "text": "Records show hermits living here in the Middle Ages. Centuries later, that narrow stair and the open drop beside it still make visitors slow down."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2508.258,
+   "dur": 18.32
+  },
+  {
+   "id": "P088",
+   "sec": "S22",
+   "start": 2526.578,
+   "dur": 12.757,
+   "text": "In the Tzoumerka mountains of Greece, a monastery is pressed deep into a crack in a grey cliff. Founded in the early thirteenth century, it looks less like a church and more like a fortress."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2540.035,
+   "dur": 15.54
+  },
+  {
+   "id": "P089",
+   "sec": "S22",
+   "start": 2555.575,
+   "dur": 11.477,
+   "text": "The way in is across a short wooden bridge over a gap in the rock. In times of danger, the monks could pull it back inside, and the monastery was cut off from the world."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2567.753,
+   "dur": 16.82
+  },
+  {
+   "id": "P090",
+   "sec": "S22",
+   "start": 2584.573,
+   "dur": 7.68,
+   "text": "Inside, the cliff is the ceiling. There is no built roof, only the natural vault of the cave above the frescoes."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2592.953,
+   "dur": 20.62
+  },
+  {
+   "id": "P091",
+   "sec": "S22",
+   "start": 2613.573,
+   "dur": 17.365,
+   "text": "And behind the church, a doorway leads into a natural cave that runs about two hundred and forty metres into the mountain. During centuries of Ottoman rule, it is said to have hidden people in danger. Who walked these tunnels, and why, we will never fully know."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2631.638,
+   "dur": 10.93
+  },
+  {
+   "id": "P092",
+   "sec": "S23",
+   "start": 2642.568,
+   "dur": 10.432,
+   "text": "In southern Spain, a narrow path is pinned to the walls of a gorge. For years it had a reputation as one of the most dangerous walkways in the world."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2653.7,
+   "dur": 17.87
+  },
+  {
+   "id": "P093",
+   "sec": "S23",
+   "start": 2671.57,
+   "dur": 14.293,
+   "text": "It was built between 1901 and 1905 so workers could reach the hydroelectric plants at either end of the gorge. About one metre wide, it was fixed to the rock with concrete and steel."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2686.563,
+   "dur": 14.01
+  },
+  {
+   "id": "P094",
+   "sec": "S23",
+   "start": 2700.573,
+   "dur": 15.595,
+   "text": "Then it was left to decay. Over the decades, whole sections of concrete fell into the gorge, leaving only bare steel beams. Thrill-seekers kept coming anyway, and after several deaths, the path was closed in 2001."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2716.868,
+   "dur": 12.71
+  },
+  {
+   "id": "P095",
+   "sec": "S23",
+   "start": 2729.578,
+   "dur": 10.901,
+   "text": "In 2015 it reopened with a new boardwalk built just above the old one. Look down between your feet, and you can still see the ruined path below."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2741.179,
+   "dur": 17.4
+  },
+  {
+   "id": "P096",
+   "sec": "S24",
+   "start": 2758.579,
+   "dur": 13.269,
+   "text": "In Zhangjiajie, a lift runs up the outside of a sandstone cliff. At three hundred and twenty-six metres, Guinness World Records lists it as the tallest outdoor elevator in the world."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2772.549,
+   "dur": 15.03
+  },
+  {
+   "id": "P097",
+   "sec": "S24",
+   "start": 2787.579,
+   "dur": 10.987,
+   "text": "The lower part of the shaft is hidden inside the mountain. The upper part is an exposed steel tower bolted to the cliff, with glass cabins sliding up its face."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2799.265,
+   "dur": 17.31
+  },
+  {
+   "id": "P098",
+   "sec": "S24",
+   "start": 2816.575,
+   "dur": 12.011,
+   "text": "Step inside, the doors close, and the ground starts falling away. The whole ride takes about a minute and a half. Through the glass, the valley drops deeper and deeper beneath your feet."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2829.286,
+   "dur": 16.29
+  },
+  {
+   "id": "P099",
+   "sec": "S24",
+   "start": 2845.576,
+   "dur": 9.515,
+   "text": "At the top, you are eye to eye with the stone pillars of Wulingyuan, the landscape that inspired the floating mountains of Avatar."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2855.791,
+   "dur": 18.79
+  },
+  {
+   "id": "P100",
+   "sec": "S25",
+   "start": 2874.581,
+   "dur": 12.416,
+   "text": "In Catalonia, an entire medieval town sits on the edge of a basalt cliff about fifty metres high. From the river below, it looks as if the houses grew straight out of the rock."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2887.697,
+   "dur": 15.88
+  },
+  {
+   "id": "P101",
+   "sec": "S25",
+   "start": 2903.577,
+   "dur": 12.48,
+   "text": "The cliff is made of lava. Flows from the volcanoes of Garrotxa filled the valley, and two rivers, the Fluvi\u00e0 and the Toronell, carved them into a narrow ridge."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2916.757,
+   "dur": 15.82
+  },
+  {
+   "id": "P102",
+   "sec": "S25",
+   "start": 2932.577,
+   "dur": 9.536,
+   "text": "Space is so tight that at its narrowest point the town is only about two houses wide. Homes were built shoulder to shoulder, right to the edge."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2942.813,
+   "dur": 18.76
+  },
+  {
+   "id": "P103",
+   "sec": "S25",
+   "start": 2961.573,
+   "dur": 11.285,
+   "text": "Between two rivers and on top of a wall of rock, it was a natural fortress. And it still is, about a kilometre of town, balanced on a ridge of old lava."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2973.558,
+   "dur": 17.01
+  },
+  {
+   "id": "P104",
+   "sec": "S26",
+   "start": 2990.568,
+   "dur": 8.213,
+   "text": "If you want to see a temple where beauty and danger almost touch, look up at Lingtong Mountain in Fujian province."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 2999.481,
+   "dur": 20.09
+  },
+  {
+   "id": "P105",
+   "sec": "S26",
+   "start": 3019.571,
+   "dur": 11.627,
+   "text": "The temple does not stand on open ground. Its halls sit inside a deep recess in the rock face, resting on a natural ledge, with the cliff curving over them like a roof."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3031.898,
+   "dur": 16.67
+  },
+  {
+   "id": "P106",
+   "sec": "S26",
+   "start": 3048.568,
+   "dur": 15.253,
+   "text": "Space is so tight that the front of the temple reaches right to the edge. From a distance, the empty air beneath it is the first thing you notice. And beside it, a waterfall pours down the cliff, soaking rock and wood in spray."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3064.521,
+   "dur": 13.05
+  },
+  {
+   "id": "P107",
+   "sec": "S26",
+   "start": 3077.571,
+   "dur": 9.515,
+   "text": "Pilgrims reach it on a narrow mountain path, step by step, toward a building that seems to hang between cloud, stone and falling water."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3087.786,
+   "dur": 18.79
+  },
+  {
+   "id": "P108",
+   "sec": "S27",
+   "start": 3106.576,
+   "dur": 10.005,
+   "text": "In central Myanmar, a sheer volcanic plug called Taung Kalat rises out of the dry plains, crowned with golden stupas and shrines."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3117.281,
+   "dur": 18.29
+  },
+  {
+   "id": "P109",
+   "sec": "S27",
+   "start": 3135.571,
+   "dur": 14.805,
+   "text": "The rock is the remnant of an ancient volcano, and its summit is so small that pagodas and shrine halls are crowded onto every flat surface. It is a sacred home of the nats, the spirits of Burmese tradition."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3151.077,
+   "dur": 13.49
+  },
+  {
+   "id": "P110",
+   "sec": "S27",
+   "start": 3164.567,
+   "dur": 14.336,
+   "text": "The only way up is a covered staircase of seven hundred and seventy-seven steps, winding around the rock. As at every temple in Myanmar, shoes come off. Barefoot, on steps that can be damp and slippery."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3179.603,
+   "dur": 13.96
+  },
+  {
+   "id": "P111",
+   "sec": "S27",
+   "start": 3193.563,
+   "dur": 13.589,
+   "text": "And then there are the monkeys. Troops of macaques sit on the railings and stairs, waiting for a chance to snatch food, bags, even sunglasses. On the final stretch, you guard your balance, and your belongings."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3207.852,
+   "dur": 14.71
+  },
+  {
+   "id": "P112",
+   "sec": "S28",
+   "start": 3222.562,
+   "dur": 11.051,
+   "text": "On the Black Sea coast of Crimea, a little neo-Gothic castle perches on the very edge of a cliff. It looks like a fairy tale. Its location is a nightmare."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3234.313,
+   "dur": 17.25
+  },
+  {
+   "id": "P113",
+   "sec": "S28",
+   "start": 3251.563,
+   "dur": 13.589,
+   "text": "It stands on Aurora Cliff, about forty metres above the water, where waves pound the rock below. The current castle was built around 1912, replacing an older wooden cottage."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3265.852,
+   "dur": 14.71
+  },
+  {
+   "id": "P114",
+   "sec": "S28",
+   "start": 3280.562,
+   "dur": 8.832,
+   "text": "The terrifying part is the edge. The terrace and parts of the building reach out beyond the cliff, so the castle seems to hang in mid-air."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3290.094,
+   "dur": 19.47
+  },
+  {
+   "id": "P115",
+   "sec": "S28",
+   "start": 3309.564,
+   "dur": 16.917,
+   "text": "In 1927, a powerful earthquake cracked the cliff beneath the castle, leaving part of it hanging. Decades later, engineers anchored it with a reinforced concrete slab and supports, so the castle could keep its grip on the broken rock."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3327.181,
+   "dur": 11.38
+  },
+  {
+   "id": "P116",
+   "sec": "S29",
+   "start": 3338.561,
+   "dur": 11.691,
+   "text": "In southwest Colorado, entire villages were built inside alcoves in the canyon walls. The largest, Cliff Palace, has about one hundred and fifty rooms."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3350.952,
+   "dur": 16.61
+  },
+  {
+   "id": "P117",
+   "sec": "S29",
+   "start": 3367.562,
+   "dur": 17.429,
+   "text": "The Ancestral Pueblo people farmed the mesa tops for centuries. Then, in the late 1100s and 1200s, many moved down into the cliffs, during a time of drought and, archaeologists believe, rising tension."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3385.691,
+   "dur": 10.87
+  },
+  {
+   "id": "P118",
+   "sec": "S29",
+   "start": 3396.561,
+   "dur": 14.912,
+   "text": "Every stone, every beam, every basket of mortar was carried along narrow ledges. Daily life depended on ladders, tight passages, and hand- and toe-holds cut into the sandstone. A single slip could be fatal."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3412.173,
+   "dur": 13.39
+  },
+  {
+   "id": "P119",
+   "sec": "S29",
+   "start": 3425.563,
+   "dur": 13.973,
+   "text": "By around 1300, the people had moved south. The overhang that sheltered their homes is slowly crumbling, and today park staff work constantly to stabilise walls and watch for rockfall."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3440.237,
+   "dur": 14.33
+  },
+  {
+   "id": "P120",
+   "sec": "S30",
+   "start": 3454.567,
+   "dur": 12.075,
+   "text": "Remember the place hidden inside a mountain? This is it. Vardzia, in southern Georgia. Hundreds of rooms, tunnels and chapels, carved into a cliff above the Kura River."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3467.341,
+   "dur": 16.23
+  },
+  {
+   "id": "P121",
+   "sec": "S30",
+   "start": 3483.571,
+   "dur": 16.107,
+   "text": "It was begun under King Giorgi the Third in the twelfth century and expanded under his daughter, Queen Tamar. Up to nineteen levels of caves, linked by tunnels, stairs and water channels, ran some five hundred metres along the rock."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3500.378,
+   "dur": 12.19
+  },
+  {
+   "id": "P122",
+   "sec": "S30",
+   "start": 3512.568,
+   "dur": 16.576,
+   "text": "Originally, most of it was hidden behind the mountain's outer face. Then, in 1283, a great earthquake brought down much of that rock. The secret city was suddenly open to the sky, its rooms hanging over the valley."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3529.844,
+   "dur": 11.72
+  },
+  {
+   "id": "P123",
+   "sec": "S30",
+   "start": 3541.564,
+   "dur": 10.581,
+   "text": "Raids and wars followed, and the monks eventually left. Today it stands as a museum reserve, a city turned inside out, still hanging on the cliff."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3552.845,
+   "dur": 17.72
+  },
+  {
+   "id": "P124",
+   "sec": "OUTRO",
+   "start": 3570.565,
+   "dur": 12.971,
+   "text": "Glass pods and wooden planks. Ladders, nets and staircases. Temples on needles of stone and villages inside the rock. Thirty places that should not exist, and yet they do."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3584.236,
+   "dur": 16.33
+  },
+  {
+   "id": "P125",
+   "sec": "OUTRO",
+   "start": 3600.566,
+   "dur": 11.328,
+   "text": "They remind us that people have always reached for the edge, for faith, for safety, for the view. Which one would you dare to visit? Tell us in the comments, and travel on with us."
+  },
+  {
+   "id": "BREATH",
+   "sec": "",
+   "start": 3612.594,
+   "dur": 15.87
+  }
+ ],
+ "total": 3629.96
+}
