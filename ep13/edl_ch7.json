@@ -222,6 +222,20 @@
 "t0": 1447.445
 },
 {
+"id": "39292014",
+"url": "https://videos.pexels.com/video-files/39292014/16719575_3840_2160_30fps.mp4",
+"start": 12.0,
+"dur": 5.8,
+"move": "none",
+"beat": "P051",
+"fps": 30,
+"tag": "S12",
+"sec": "S12",
+"ch": 7,
+"note": "Himalayan monastery country \u2014 not Phugtal",
+"t0": 1453.245
+},
+{
 "id": "13978398",
 "url": "https://videos.pexels.com/video-files/13978398/13978398-uhd_3840_2160_24fps.mp4",
 "start": 12.0,
@@ -233,7 +247,7 @@
 "sec": "S12",
 "ch": 7,
 "note": "Bhutan landscape \u2014 Tiger's Nest not shown",
-"t0": 1453.245
+"t0": 1459.045
 },
 {
 "id": "13978919",
@@ -247,7 +261,7 @@
 "sec": "S12",
 "ch": 7,
 "note": "Bhutan landscape \u2014 Tiger's Nest not shown",
-"t0": 1459.045
+"t0": 1464.845
 },
 {
 "id": "13978398",
@@ -261,31 +275,17 @@
 "sec": "S12",
 "ch": 7,
 "note": "Bhutan landscape \u2014 Tiger's Nest not shown",
-"t0": 1464.845
+"t0": 1470.645
 },
 {
 "id": "36012591",
 "url": "https://videos.pexels.com/video-files/36012591/15270610_3840_2160_30fps.mp4",
-"start": 0.4,
+"start": 0.0,
 "dur": 5.8,
 "move": "none",
 "beat": "P051",
 "fps": 30,
 "tag": "REUSE",
-"sec": "S12",
-"ch": 7,
-"note": "Bhutan landscape \u2014 Tiger's Nest not shown",
-"t0": 1470.645
-},
-{
-"id": "13978398",
-"url": "https://videos.pexels.com/video-files/13978398/13978398-uhd_3840_2160_24fps.mp4",
-"start": 24.0,
-"dur": 5.8,
-"move": "none",
-"beat": "P051",
-"fps": 24,
-"tag": "S12",
 "sec": "S12",
 "ch": 7,
 "note": "Bhutan landscape \u2014 Tiger's Nest not shown",
@@ -548,7 +548,7 @@
 {
 "id": "20322298",
 "url": "https://videos.pexels.com/video-files/20322298/20322298-uhd_3840_2160_30fps.mp4",
-"start": 1.0,
+"start": 0.5,
 "dur": 5.799,
 "move": "none",
 "beat": "P055",
