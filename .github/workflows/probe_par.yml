@@ -17,7 +17,7 @@ jobs:
       - run: if [ -f "${{ inputs.ep }}/music.txt" ]; then python3 tools/music.py "${{ inputs.ep }}" || true; for f in "${{ inputs.ep }}"/music/*.ogg; do [ -f "$f" ] || continue; if [ $(stat -c %s "$f") -gt 60000000 ]; then ffmpeg -v error -y -i "$f" -vn -c:a libvorbis -q:a 7 /tmp/m.ogg && mv /tmp/m.ogg "$f"; fi; done; fi
       - run: if [ -f "${{ inputs.ep }}/commons_queries.txt" ] && [ ! -f "${{ inputs.ep }}/probe/commons.tsv" ]; then python3 tools/commons_video.py "${{ inputs.ep }}" || true; fi
       - run: if [ -f "${{ inputs.ep }}/sfx.txt" ]; then python3 tools/sfx.py "${{ inputs.ep }}" || true; fi
-      - run: mkdir -p A/${{ inputs.ep }}; cp -r ${{ inputs.ep }}/music ${{ inputs.ep }}/sfx A/${{ inputs.ep }}/ 2>/dev/null; mkdir -p A/${{ inputs.ep }}/probe; cp -r ${{ inputs.ep }}/probe/commons.tsv ${{ inputs.ep }}/probe/c A/${{ inputs.ep }}/probe/ 2>/dev/null; ls -R A | head -50
+      - run: mkdir -p A/${{ inputs.ep }}; cp -r ${{ inputs.ep }}/music ${{ inputs.ep }}/sfx A/${{ inputs.ep }}/ || true; mkdir -p A/${{ inputs.ep }}/probe; cp -r ${{ inputs.ep }}/probe/commons.tsv ${{ inputs.ep }}/probe/c A/${{ inputs.ep }}/probe/ || true; ls -R A | head -50
       - uses: actions/upload-artifact@v4
         with: {name: assets, path: A/}
   probe:
