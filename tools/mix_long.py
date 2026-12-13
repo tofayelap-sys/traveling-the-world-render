@@ -4,8 +4,8 @@
 import json,sys,numpy as np,soundfile as sf,subprocess,os
 ep=sys.argv[1]; SR=48000
 T=json.load(open(f'{ep}/timeline.json')); N=int(T['total']*SR)
-def load(path,ss=0,dur=None):
-    cmd=['ffmpeg','-v','error','-ss',str(max(0,ss)),'-i',path]+(['-t',str(dur)] if dur else [])+['-ac','2','-ar',str(SR),'-f','f32le','-']
+def load(path,ss=0,dur=None,loop=False):
+    cmd=['ffmpeg','-v','error']+(['-stream_loop','-1'] if loop else [])+['-ss',str(max(0,ss)),'-i',path]+(['-t',str(dur)] if dur else [])+['-ac','2','-ar',str(SR),'-f','f32le','-']
     return np.frombuffer(subprocess.run(cmd,capture_output=True,check=True).stdout,dtype=np.float32).reshape(-1,2).copy()
 mix=np.zeros((N,2),np.float32)
 # voice mask at 100 Hz -> ducking gain
@@ -21,7 +21,7 @@ k=35; c=np.cumsum(np.pad(g,(k,k),mode='edge'),dtype=np.float64); g=((c[2*k:]-np.
 X=3.0
 for k2,(fs,fe,f,ss) in enumerate(json.load(open(f'{ep}/music_cues.json'))):
     a0=max(0,fs-X/2); a1=min(T['total'],fe+X/2)
-    a=load(f,ss-(fs-a0),a1-a0); n=len(a)
+    a=load(f,ss-(fs-a0),a1-a0,loop=True); n=len(a)
     if n==0: print('EMPTY',f); continue
     rms=np.sqrt(np.mean(a**2))+1e-9; a*=0.12/rms
     x=min(int(X*SR),n//2); env=np.ones(n,np.float32)
@@ -33,7 +33,7 @@ for k2,(fs,fe,f,ss) in enumerate(json.load(open(f'{ep}/music_cues.json'))):
     print('music',k2,round(fs),round(fe),os.path.basename(f),round(n/SR,1),flush=True)
 if os.path.exists(f'{ep}/amb_cues.json'):
     for (fs,fe,f,ss,vol) in json.load(open(f'{ep}/amb_cues.json')):
-        a=load(f,ss,fe-fs); n=len(a)
+        a=load(f,ss,fe-fs,loop=True); n=len(a)
         if n==0: continue
         x=min(int(0.5*SR),n//3); env=np.ones(n,np.float32); env[:x]=np.linspace(0,1,x); env[-x:]=np.linspace(1,0,x)
         rms=np.sqrt(np.mean(a**2))+1e-9; i=int(fs*SR); m=min(n,N-i); mix[i:i+m]+=(a[:m]*(0.05*vol/rms))*env[:m,None]
