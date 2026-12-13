@@ -3,11 +3,12 @@ on:
   workflow_dispatch:
     inputs:
       ep: {description: "episode dir", required: true}
-      n: {description: "probe chunks", required: false, default: "10"}
+      assets: {description: "fetch music/sfx/commons (1/0)", required: false, default: "1"}
 permissions:
   contents: write
 jobs:
   assets:
+    if: inputs.assets == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
