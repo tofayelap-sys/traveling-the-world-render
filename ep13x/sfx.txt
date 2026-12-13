@@ -1,0 +1,7 @@
+# second pass: sounds missing from ep13/sfx
+macaque|macaque monkey vocalization
+seagulls|seagull calls
+wind_strong|wind blowing
+footsteps_stone|footsteps stone stairs
+rain|rain sound
+rockfall|rockfall
