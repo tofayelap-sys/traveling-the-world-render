@@ -313,13 +313,13 @@
 "t0": 3338.23
 },
 {
-"id": "32292000",
-"url": "https://videos.pexels.com/video-files/32292000/13770721_3840_2160_60fps.mp4",
-"start": 4.3,
+"id": "32332984",
+"url": "https://videos.pexels.com/video-files/32332984/13792804_3840_2160_30fps.mp4",
+"start": 2.3,
 "dur": 5.8,
 "move": "none",
 "beat": "P116",
-"fps": 60,
+"fps": 30,
 "tag": "REUSE",
 "sec": "S29",
 "ch": 15,
@@ -341,9 +341,9 @@
 "t0": 3349.83
 },
 {
-"id": "32292000",
-"url": "https://videos.pexels.com/video-files/32292000/13770721_3840_2160_60fps.mp4",
-"start": 8.6,
+"id": "34305827",
+"url": "https://videos.pexels.com/video-files/34305827/14533462_3840_2160_60fps.mp4",
+"start": 2.0,
 "dur": 5.8,
 "move": "none",
 "beat": "P116",
@@ -369,23 +369,9 @@
 "t0": 3361.43
 },
 {
-"id": "32332984",
-"url": "https://videos.pexels.com/video-files/32332984/13792804_3840_2160_30fps.mp4",
-"start": 4.7,
-"dur": 5.8,
-"move": "none",
-"beat": "P117",
-"fps": 30,
-"tag": "REUSE",
-"sec": "S29",
-"ch": 15,
-"note": "Illustrative footage \u2014 not the actual site",
-"t0": 3367.23
-},
-{
 "id": "32292000",
 "url": "https://videos.pexels.com/video-files/32292000/13770721_3840_2160_60fps.mp4",
-"start": 0.4,
+"start": 3.4,
 "dur": 5.8,
 "move": "none",
 "beat": "P117",
@@ -394,16 +380,30 @@
 "sec": "S29",
 "ch": 15,
 "note": "Illustrative footage \u2014 not the actual site",
-"t0": 3373.03
+"t0": 3367.23
 },
 {
-"id": "32332984",
-"url": "https://videos.pexels.com/video-files/32332984/13792804_3840_2160_30fps.mp4",
-"start": 2.5,
+"id": "11693994",
+"url": "https://videos.pexels.com/video-files/11693994/11693994-uhd_3840_2160_30fps.mp4",
+"start": 3.1,
 "dur": 5.8,
 "move": "none",
 "beat": "P117",
 "fps": 30,
+"tag": "REUSE",
+"sec": "S29",
+"ch": 15,
+"note": "Illustrative footage \u2014 not the actual site",
+"t0": 3373.03
+},
+{
+"id": "13978397",
+"url": "https://videos.pexels.com/video-files/13978397/13978397-uhd_3840_2160_24fps.mp4",
+"start": 2.5,
+"dur": 5.8,
+"move": "none",
+"beat": "P117",
+"fps": 24,
 "tag": "REUSE",
 "sec": "S29",
 "ch": 15,
@@ -413,7 +413,7 @@
 {
 "id": "13978559",
 "url": "https://videos.pexels.com/video-files/13978559/13978559-uhd_3840_2160_24fps.mp4",
-"start": 1.6,
+"start": 8.9,
 "dur": 5.8,
 "move": "none",
 "beat": "P117",
@@ -427,7 +427,7 @@
 {
 "id": "30595191",
 "url": "https://videos.pexels.com/video-files/30595191/13100641_3840_2160_30fps.mp4",
-"start": 16.0,
+"start": 13.2,
 "dur": 5.8,
 "move": "none",
 "beat": "P117",
@@ -439,9 +439,9 @@
 "t0": 3390.43
 },
 {
-"id": "32292000",
-"url": "https://videos.pexels.com/video-files/32292000/13770721_3840_2160_60fps.mp4",
-"start": 3.2,
+"id": "16553463",
+"url": "https://videos.pexels.com/video-files/16553463/16553463-uhd_3840_2160_60fps.mp4",
+"start": 33.6,
 "dur": 5.8,
 "move": "none",
 "beat": "P118",
@@ -453,9 +453,9 @@
 "t0": 3396.23
 },
 {
-"id": "32332984",
-"url": "https://videos.pexels.com/video-files/32332984/13792804_3840_2160_30fps.mp4",
-"start": 4.2,
+"id": "34664530",
+"url": "https://videos.pexels.com/video-files/34664530/14693400_3840_2160_30fps.mp4",
+"start": 9.4,
 "dur": 5.8,
 "move": "none",
 "beat": "P118",
@@ -467,9 +467,9 @@
 "t0": 3402.03
 },
 {
-"id": "34305827",
-"url": "https://videos.pexels.com/video-files/34305827/14533462_3840_2160_60fps.mp4",
-"start": 3.0,
+"id": "39065005",
+"url": "https://videos.pexels.com/video-files/39065005/16624021_3840_2160_60fps.mp4",
+"start": 10.8,
 "dur": 5.8,
 "move": "none",
 "beat": "P118",
@@ -481,13 +481,13 @@
 "t0": 3407.83
 },
 {
-"id": "11693994",
-"url": "https://videos.pexels.com/video-files/11693994/11693994-uhd_3840_2160_30fps.mp4",
-"start": 0.5,
+"id": "15708456",
+"url": "https://videos.pexels.com/video-files/15708456/15708456-uhd_3840_2160_24fps.mp4",
+"start": 6.8,
 "dur": 5.8,
 "move": "none",
 "beat": "P118",
-"fps": 30,
+"fps": 24,
 "tag": "REUSE",
 "sec": "S29",
 "ch": 15,
@@ -495,9 +495,9 @@
 "t0": 3413.63
 },
 {
-"id": "13978561",
-"url": "https://videos.pexels.com/video-files/13978561/13978561-uhd_3840_2160_24fps.mp4",
-"start": 0.1,
+"id": "15708458",
+"url": "https://videos.pexels.com/video-files/15708458/15708458-uhd_3840_2160_24fps.mp4",
+"start": 12.2,
 "dur": 5.8,
 "move": "none",
 "beat": "P118",
@@ -509,9 +509,9 @@
 "t0": 3419.43
 },
 {
-"id": "13978397",
-"url": "https://videos.pexels.com/video-files/13978397/13978397-uhd_3840_2160_24fps.mp4",
-"start": 2.9,
+"id": "35573593",
+"url": "https://videos.pexels.com/video-files/35573593/15073905_3840_2160_24fps.mp4",
+"start": 3.7,
 "dur": 5.801,
 "move": "none",
 "beat": "P119",
@@ -523,9 +523,9 @@
 "t0": 3425.23
 },
 {
-"id": "13978559",
-"url": "https://videos.pexels.com/video-files/13978559/13978559-uhd_3840_2160_24fps.mp4",
-"start": 10.8,
+"id": "35574244",
+"url": "https://videos.pexels.com/video-files/35574244/15074429_3840_2160_24fps.mp4",
+"start": 10.0,
 "dur": 5.801,
 "move": "none",
 "beat": "P119",
@@ -537,9 +537,9 @@
 "t0": 3431.031
 },
 {
-"id": "30595191",
-"url": "https://videos.pexels.com/video-files/30595191/13100641_3840_2160_30fps.mp4",
-"start": 3.0,
+"id": "8955259",
+"url": "https://videos.pexels.com/video-files/8955259/8955259-uhd_3840_2160_30fps.mp4",
+"start": 19.7,
 "dur": 5.801,
 "move": "none",
 "beat": "P119",
@@ -551,13 +551,13 @@
 "t0": 3436.832
 },
 {
-"id": "16553463",
-"url": "https://videos.pexels.com/video-files/16553463/16553463-uhd_3840_2160_60fps.mp4",
-"start": 17.2,
+"id": "8955419",
+"url": "https://videos.pexels.com/video-files/8955419/8955419-uhd_3840_2160_30fps.mp4",
+"start": 1.8,
 "dur": 5.801,
 "move": "none",
 "beat": "P119",
-"fps": 60,
+"fps": 30,
 "tag": "REUSE",
 "sec": "S29",
 "ch": 15,
@@ -565,13 +565,13 @@
 "t0": 3442.633
 },
 {
-"id": "32292000",
-"url": "https://videos.pexels.com/video-files/32292000/13770721_3840_2160_60fps.mp4",
-"start": 3.7,
+"id": "28038216",
+"url": "https://videos.pexels.com/video-files/28038216/12289364_3840_2160_30fps.mp4",
+"start": 1.2,
 "dur": 5.801,
 "move": "none",
 "beat": "P119",
-"fps": 60,
+"fps": 30,
 "tag": "REUSE",
 "sec": "S29",
 "ch": 15,

@@ -82,6 +82,20 @@
 "t0": 461.51
 },
 {
+"id": "34919371",
+"url": "https://videos.pexels.com/video-files/34919371/14792016_3840_2160_30fps.mp4",
+"start": 24.0,
+"dur": 5.8,
+"move": "none",
+"beat": "P017",
+"fps": 30,
+"tag": "S04",
+"sec": "S04",
+"ch": 3,
+"note": "Illustrative footage \u2014 not the actual site",
+"t0": 467.31
+},
+{
 "id": "15708463",
 "url": "https://videos.pexels.com/video-files/15708463/15708463-uhd_3840_2160_24fps.mp4",
 "start": 6.0,
@@ -93,25 +107,11 @@
 "sec": "S04",
 "ch": 3,
 "note": "Dolomites, Italy \u2014 not the bivouac itself",
-"t0": 467.31
+"t0": 473.11
 },
 {
 "id": "34946657",
 "url": "https://videos.pexels.com/video-files/34946657/14803681_3840_2160_30fps.mp4",
-"start": 6.0,
-"dur": 5.8,
-"move": "none",
-"beat": "P017",
-"fps": 30,
-"tag": "S04",
-"sec": "S04",
-"ch": 3,
-"note": "Dolomites, Italy \u2014 not the bivouac itself",
-"t0": 473.11
-},
-{
-"id": "34960655",
-"url": "https://videos.pexels.com/video-files/34960655/14809961_3840_2160_30fps.mp4",
 "start": 6.0,
 "dur": 5.8,
 "move": "none",
@@ -124,6 +124,20 @@
 "t0": 478.91
 },
 {
+"id": "34960655",
+"url": "https://videos.pexels.com/video-files/34960655/14809961_3840_2160_30fps.mp4",
+"start": 6.0,
+"dur": 5.8,
+"move": "none",
+"beat": "P017",
+"fps": 30,
+"tag": "S04",
+"sec": "S04",
+"ch": 3,
+"note": "Dolomites, Italy \u2014 not the bivouac itself",
+"t0": 484.71
+},
+{
 "id": "32070063",
 "url": "https://videos.pexels.com/video-files/32070063/13670449_3840_2160_25fps.mp4",
 "start": 6.0,
@@ -135,21 +149,35 @@
 "sec": "S04",
 "ch": 3,
 "note": "Dolomites, Italy \u2014 not the bivouac itself",
-"t0": 484.71
+"t0": 490.51
 },
 {
 "id": "34900488",
 "url": "https://videos.pexels.com/video-files/34900488/14784734_3840_2160_30fps.mp4",
 "start": 6.0,
-"dur": 5.8,
+"dur": 5.799,
 "move": "none",
-"beat": "P017",
+"beat": "P018",
 "fps": 30,
 "tag": "S04",
 "sec": "S04",
 "ch": 3,
 "note": "Dolomites, Italy \u2014 not the bivouac itself",
-"t0": 490.51
+"t0": 496.31
+},
+{
+"id": "34919371",
+"url": "https://videos.pexels.com/video-files/34919371/14792016_3840_2160_30fps.mp4",
+"start": 30.0,
+"dur": 5.799,
+"move": "none",
+"beat": "P018",
+"fps": 30,
+"tag": "S04",
+"sec": "S04",
+"ch": 3,
+"note": "Illustrative footage \u2014 not the actual site",
+"t0": 502.109
 },
 {
 "id": "15708463",
@@ -163,7 +191,7 @@
 "sec": "S04",
 "ch": 3,
 "note": "Dolomites, Italy \u2014 not the bivouac itself",
-"t0": 496.31
+"t0": 507.908
 },
 {
 "id": "34946657",
@@ -177,39 +205,11 @@
 "sec": "S04",
 "ch": 3,
 "note": "Dolomites, Italy \u2014 not the bivouac itself",
-"t0": 502.109
+"t0": 513.707
 },
 {
 "id": "34960655",
 "url": "https://videos.pexels.com/video-files/34960655/14809961_3840_2160_30fps.mp4",
-"start": 12.0,
-"dur": 5.799,
-"move": "none",
-"beat": "P018",
-"fps": 30,
-"tag": "S04",
-"sec": "S04",
-"ch": 3,
-"note": "Dolomites, Italy \u2014 not the bivouac itself",
-"t0": 507.908
-},
-{
-"id": "32070063",
-"url": "https://videos.pexels.com/video-files/32070063/13670449_3840_2160_25fps.mp4",
-"start": 12.0,
-"dur": 5.799,
-"move": "none",
-"beat": "P018",
-"fps": 25,
-"tag": "S04",
-"sec": "S04",
-"ch": 3,
-"note": "Dolomites, Italy \u2014 not the bivouac itself",
-"t0": 513.707
-},
-{
-"id": "34900488",
-"url": "https://videos.pexels.com/video-files/34900488/14784734_3840_2160_30fps.mp4",
 "start": 12.0,
 "dur": 5.799,
 "move": "none",
@@ -222,13 +222,13 @@
 "t0": 519.506
 },
 {
-"id": "34946657",
-"url": "https://videos.pexels.com/video-files/34946657/14803681_3840_2160_30fps.mp4",
-"start": 18.0,
+"id": "32070063",
+"url": "https://videos.pexels.com/video-files/32070063/13670449_3840_2160_25fps.mp4",
+"start": 12.0,
 "dur": 5.799,
 "move": "none",
 "beat": "P019",
-"fps": 30,
+"fps": 25,
 "tag": "S04",
 "sec": "S04",
 "ch": 3,
@@ -236,9 +236,9 @@
 "t0": 525.305
 },
 {
-"id": "34960655",
-"url": "https://videos.pexels.com/video-files/34960655/14809961_3840_2160_30fps.mp4",
-"start": 18.0,
+"id": "34900488",
+"url": "https://videos.pexels.com/video-files/34900488/14784734_3840_2160_30fps.mp4",
+"start": 12.0,
 "dur": 5.799,
 "move": "none",
 "beat": "P019",
@@ -250,37 +250,9 @@
 "t0": 531.104
 },
 {
-"id": "32070063",
-"url": "https://videos.pexels.com/video-files/32070063/13670449_3840_2160_25fps.mp4",
-"start": 18.0,
-"dur": 5.799,
-"move": "none",
-"beat": "P019",
-"fps": 25,
-"tag": "S04",
-"sec": "S04",
-"ch": 3,
-"note": "Dolomites, Italy \u2014 not the bivouac itself",
-"t0": 536.903
-},
-{
-"id": "34900488",
-"url": "https://videos.pexels.com/video-files/34900488/14784734_3840_2160_30fps.mp4",
-"start": 18.0,
-"dur": 5.799,
-"move": "none",
-"beat": "P019",
-"fps": 30,
-"tag": "S04",
-"sec": "S04",
-"ch": 3,
-"note": "Dolomites, Italy \u2014 not the bivouac itself",
-"t0": 542.702
-},
-{
 "id": "34919371",
 "url": "https://videos.pexels.com/video-files/34919371/14792016_3840_2160_30fps.mp4",
-"start": 24.0,
+"start": 36.0,
 "dur": 5.799,
 "move": "none",
 "beat": "P019",
@@ -289,6 +261,34 @@
 "sec": "S04",
 "ch": 3,
 "note": "Illustrative footage \u2014 not the actual site",
+"t0": 536.903
+},
+{
+"id": "34470558",
+"url": "https://videos.pexels.com/video-files/34470558/14606045_3840_2160_30fps.mp4",
+"start": 30.5,
+"dur": 5.799,
+"move": "none",
+"beat": "P019",
+"fps": 30,
+"tag": "GEN",
+"sec": "S04",
+"ch": 3,
+"note": "Illustrative footage \u2014 not the actual site",
+"t0": 542.702
+},
+{
+"id": "34946657",
+"url": "https://videos.pexels.com/video-files/34946657/14803681_3840_2160_30fps.mp4",
+"start": 18.0,
+"dur": 5.799,
+"move": "none",
+"beat": "P019",
+"fps": 30,
+"tag": "S04",
+"sec": "S04",
+"ch": 3,
+"note": "Dolomites, Italy \u2014 not the bivouac itself",
 "t0": 548.501
 },
 {

@@ -23,7 +23,7 @@ POOL={k:[c for c in v if c in P] for k,v in json.load(open(f'{E}/pool.json')).it
 CARDS=json.load(open(f'{E}/cards.json')); NOTES=json.load(open(f'{E}/notes.json'))
 CH=json.load(open(f'{E}/chapters.json')); sec2ch={s:k+1 for k,g in enumerate(CH) for s in g}
 beats=[b for b in T['beats'] if b['id']!='BREATH']
-USED=collections.defaultdict(list)
+USED=collections.defaultdict(list); SECUSE=collections.Counter()
 def window(c,dd):
     fps,cd,u=P[c]; opts=[x*0.5 for x in range(int(max(0,cd-dd-0.3)/0.5)+1)]
     for st in opts:
@@ -36,16 +36,16 @@ for k,b in enumerate(beats):
     L=e-a; n=max(1,round(L/6.3)); dd=L/n; sec=b['sec']
     for j in range(n):
         got=None
-        for tg in (sec,'GEN'):
-            cands=sorted([c for c in POOL.get(tg,[]) if c!=lastc],key=lambda c:(len(USED[c]),POOL[tg].index(c)))
+        for tg,cap in ((sec,3),('GEN',2),(sec,5),('GEN',3)):
+            cands=sorted([c for c in POOL.get(tg,[]) if c!=lastc and SECUSE[(sec,c)]<cap],key=lambda c:(SECUSE[(sec,c)],len(USED[c]),POOL[tg].index(c)))
             for c in cands:
                 st=window(c,dd)
                 if st is not None: got=(c,st,tg); break
             if got: break
         if not got:
-            c=min([c for c in POOL.get(sec,[])+POOL['GEN'] if P[c][1]>dd+0.3 and c!=lastc],key=lambda c:len(USED[c]))
+            c=min([c for c in POOL.get(sec,[])+POOL['GEN'] if P[c][1]>dd+0.3 and c!=lastc],key=lambda c:(SECUSE[(sec,c)],len(USED[c])))
             got=(c,round(random.uniform(0,P[c][1]-dd-0.3),1),'REUSE'); warn.append(f"reuse {b['id']} {c}")
-        c,st,tg=got; USED[c].append((st,st+dd)); fps,cd,u=P[c]; lastc=c
+        c,st,tg=got; USED[c].append((st,st+dd)); SECUSE[(sec,c)]+=1; fps,cd,u=P[c]; lastc=c
         sh={'id':c,'url':u,'start':st,'dur':round(dd,3),'move':'none','beat':b['id'],'fps':fps,'tag':tg,'sec':sec,'ch':sec2ch[sec]}
         if c in NOTES: sh['note']=NOTES[c]
         shots.append(sh)

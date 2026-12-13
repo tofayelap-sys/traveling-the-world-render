@@ -28,7 +28,7 @@
 {
 "id": "37971929",
 "url": "https://videos.pexels.com/video-files/37971929/16113632_3840_2160_30fps.mp4",
-"start": 1.1,
+"start": 2.0,
 "dur": 5.799,
 "move": "none",
 "beat": "P088",
@@ -40,13 +40,13 @@
 "t0": 2532.054
 },
 {
-"id": "8955433",
-"url": "https://videos.pexels.com/video-files/8955433/8955433-uhd_3840_2160_30fps.mp4",
-"start": 0.0,
+"id": "13978397",
+"url": "https://videos.pexels.com/video-files/13978397/13978397-uhd_3840_2160_24fps.mp4",
+"start": 0.5,
 "dur": 5.799,
 "move": "none",
 "beat": "P088",
-"fps": 30,
+"fps": 24,
 "tag": "REUSE",
 "sec": "S22",
 "ch": 12,
@@ -54,9 +54,9 @@
 "t0": 2537.853
 },
 {
-"id": "37971929",
-"url": "https://videos.pexels.com/video-files/37971929/16113632_3840_2160_30fps.mp4",
-"start": 2.5,
+"id": "6671662",
+"url": "https://videos.pexels.com/video-files/6671662/6671662-uhd_4096_2160_30fps.mp4",
+"start": 6.5,
 "dur": 5.799,
 "move": "none",
 "beat": "P088",
@@ -68,9 +68,9 @@
 "t0": 2543.652
 },
 {
-"id": "8955433",
-"url": "https://videos.pexels.com/video-files/8955433/8955433-uhd_3840_2160_30fps.mp4",
-"start": 0.0,
+"id": "8955264",
+"url": "https://videos.pexels.com/video-files/8955264/8955264-uhd_3840_2160_30fps.mp4",
+"start": 8.6,
 "dur": 5.799,
 "move": "none",
 "beat": "P088",
@@ -82,9 +82,9 @@
 "t0": 2549.451
 },
 {
-"id": "37971929",
-"url": "https://videos.pexels.com/video-files/37971929/16113632_3840_2160_30fps.mp4",
-"start": 0.8,
+"id": "8955419",
+"url": "https://videos.pexels.com/video-files/8955419/8955419-uhd_3840_2160_30fps.mp4",
+"start": 1.5,
 "dur": 5.8,
 "move": "none",
 "beat": "P089",
@@ -96,9 +96,9 @@
 "t0": 2555.25
 },
 {
-"id": "8955433",
-"url": "https://videos.pexels.com/video-files/8955433/8955433-uhd_3840_2160_30fps.mp4",
-"start": 0.0,
+"id": "8955259",
+"url": "https://videos.pexels.com/video-files/8955259/8955259-uhd_3840_2160_30fps.mp4",
+"start": 0.1,
 "dur": 5.8,
 "move": "none",
 "beat": "P089",
@@ -110,9 +110,9 @@
 "t0": 2561.05
 },
 {
-"id": "8955419",
-"url": "https://videos.pexels.com/video-files/8955419/8955419-uhd_3840_2160_30fps.mp4",
-"start": 10.2,
+"id": "28038216",
+"url": "https://videos.pexels.com/video-files/28038216/12289364_3840_2160_30fps.mp4",
+"start": 9.0,
 "dur": 5.8,
 "move": "none",
 "beat": "P089",
@@ -124,9 +124,9 @@
 "t0": 2566.85
 },
 {
-"id": "8955259",
-"url": "https://videos.pexels.com/video-files/8955259/8955259-uhd_3840_2160_30fps.mp4",
-"start": 12.2,
+"id": "34659081",
+"url": "https://videos.pexels.com/video-files/34659081/14690772_3840_2160_30fps.mp4",
+"start": 2.4,
 "dur": 5.8,
 "move": "none",
 "beat": "P089",
@@ -138,9 +138,9 @@
 "t0": 2572.65
 },
 {
-"id": "8955433",
-"url": "https://videos.pexels.com/video-files/8955433/8955433-uhd_3840_2160_30fps.mp4",
-"start": 0.1,
+"id": "34664530",
+"url": "https://videos.pexels.com/video-files/34664530/14693400_3840_2160_30fps.mp4",
+"start": 5.4,
 "dur": 5.8,
 "move": "none",
 "beat": "P089",
@@ -152,13 +152,13 @@
 "t0": 2578.45
 },
 {
-"id": "6671662",
-"url": "https://videos.pexels.com/video-files/6671662/6671662-uhd_4096_2160_30fps.mp4",
-"start": 0.6,
+"id": "39065005",
+"url": "https://videos.pexels.com/video-files/39065005/16624021_3840_2160_60fps.mp4",
+"start": 3.1,
 "dur": 5.8,
 "move": "none",
 "beat": "P090",
-"fps": 30,
+"fps": 60,
 "tag": "REUSE",
 "sec": "S22",
 "ch": 12,
@@ -166,13 +166,13 @@
 "t0": 2584.25
 },
 {
-"id": "37971929",
-"url": "https://videos.pexels.com/video-files/37971929/16113632_3840_2160_30fps.mp4",
-"start": 1.6,
+"id": "15708456",
+"url": "https://videos.pexels.com/video-files/15708456/15708456-uhd_3840_2160_24fps.mp4",
+"start": 9.2,
 "dur": 5.8,
 "move": "none",
 "beat": "P090",
-"fps": 30,
+"fps": 24,
 "tag": "REUSE",
 "sec": "S22",
 "ch": 12,
@@ -180,9 +180,9 @@
 "t0": 2590.05
 },
 {
-"id": "13978397",
-"url": "https://videos.pexels.com/video-files/13978397/13978397-uhd_3840_2160_24fps.mp4",
-"start": 4.1,
+"id": "15708458",
+"url": "https://videos.pexels.com/video-files/15708458/15708458-uhd_3840_2160_24fps.mp4",
+"start": 1.6,
 "dur": 5.8,
 "move": "none",
 "beat": "P090",
@@ -194,9 +194,9 @@
 "t0": 2595.85
 },
 {
-"id": "15708458",
-"url": "https://videos.pexels.com/video-files/15708458/15708458-uhd_3840_2160_24fps.mp4",
-"start": 2.0,
+"id": "35573593",
+"url": "https://videos.pexels.com/video-files/35573593/15073905_3840_2160_24fps.mp4",
+"start": 2.8,
 "dur": 5.8,
 "move": "none",
 "beat": "P090",
@@ -208,9 +208,9 @@
 "t0": 2601.65
 },
 {
-"id": "35573593",
-"url": "https://videos.pexels.com/video-files/35573593/15073905_3840_2160_24fps.mp4",
-"start": 0.0,
+"id": "35574244",
+"url": "https://videos.pexels.com/video-files/35574244/15074429_3840_2160_24fps.mp4",
+"start": 4.4,
 "dur": 5.8,
 "move": "none",
 "beat": "P090",
@@ -222,13 +222,13 @@
 "t0": 2607.45
 },
 {
-"id": "35574244",
-"url": "https://videos.pexels.com/video-files/35574244/15074429_3840_2160_24fps.mp4",
-"start": 11.9,
+"id": "34919371",
+"url": "https://videos.pexels.com/video-files/34919371/14792016_3840_2160_30fps.mp4",
+"start": 36.9,
 "dur": 5.799,
 "move": "none",
 "beat": "P091",
-"fps": 24,
+"fps": 30,
 "tag": "REUSE",
 "sec": "S22",
 "ch": 12,
@@ -236,9 +236,9 @@
 "t0": 2613.25
 },
 {
-"id": "8955264",
-"url": "https://videos.pexels.com/video-files/8955264/8955264-uhd_3840_2160_30fps.mp4",
-"start": 3.0,
+"id": "34470558",
+"url": "https://videos.pexels.com/video-files/34470558/14606045_3840_2160_30fps.mp4",
+"start": 0.5,
 "dur": 5.799,
 "move": "none",
 "beat": "P091",
@@ -250,9 +250,9 @@
 "t0": 2619.049
 },
 {
-"id": "8955419",
-"url": "https://videos.pexels.com/video-files/8955419/8955419-uhd_3840_2160_30fps.mp4",
-"start": 4.8,
+"id": "8955433",
+"url": "https://videos.pexels.com/video-files/8955433/8955433-uhd_3840_2160_30fps.mp4",
+"start": 0.0,
 "dur": 5.799,
 "move": "none",
 "beat": "P091",
@@ -264,9 +264,9 @@
 "t0": 2624.848
 },
 {
-"id": "8955259",
-"url": "https://videos.pexels.com/video-files/8955259/8955259-uhd_3840_2160_30fps.mp4",
-"start": 5.9,
+"id": "37971929",
+"url": "https://videos.pexels.com/video-files/37971929/16113632_3840_2160_30fps.mp4",
+"start": 1.8,
 "dur": 5.799,
 "move": "none",
 "beat": "P091",
@@ -278,13 +278,13 @@
 "t0": 2630.647
 },
 {
-"id": "8955433",
-"url": "https://videos.pexels.com/video-files/8955433/8955433-uhd_3840_2160_30fps.mp4",
-"start": 0.1,
+"id": "13978397",
+"url": "https://videos.pexels.com/video-files/13978397/13978397-uhd_3840_2160_24fps.mp4",
+"start": 11.5,
 "dur": 5.799,
 "move": "none",
 "beat": "P091",
-"fps": 30,
+"fps": 24,
 "tag": "REUSE",
 "sec": "S22",
 "ch": 12,
@@ -315,7 +315,7 @@
 {
 "id": "10663676",
 "url": "https://videos.pexels.com/video-files/10663676/10663676-uhd_3840_2160_30fps.mp4",
-"start": 36.0,
+"start": 30.0,
 "dur": 5.8,
 "move": "none",
 "beat": "P092",
@@ -341,14 +341,14 @@
 "t0": 2653.845
 },
 {
-"id": "15969603",
-"url": "https://videos.pexels.com/video-files/15969603/15969603-uhd_3840_2160_60fps.mp4",
-"start": 2.1,
+"id": "10663676",
+"url": "https://videos.pexels.com/video-files/10663676/10663676-uhd_3840_2160_30fps.mp4",
+"start": 36.0,
 "dur": 5.8,
 "move": "none",
 "beat": "P092",
-"fps": 60,
-"tag": "REUSE",
+"fps": 30,
+"tag": "S23",
 "sec": "S23",
 "ch": 12,
 "note": "Illustrative footage \u2014 not the actual site",
@@ -371,7 +371,7 @@
 {
 "id": "6671662",
 "url": "https://videos.pexels.com/video-files/6671662/6671662-uhd_4096_2160_30fps.mp4",
-"start": 6.9,
+"start": 7.6,
 "dur": 5.801,
 "move": "none",
 "beat": "P093",
@@ -383,9 +383,9 @@
 "t0": 2671.245
 },
 {
-"id": "29862716",
-"url": "https://videos.pexels.com/video-files/29862716/12822022_4096_2160_60fps.mp4",
-"start": 6.5,
+"id": "15969603",
+"url": "https://videos.pexels.com/video-files/15969603/15969603-uhd_3840_2160_60fps.mp4",
+"start": 12.7,
 "dur": 5.801,
 "move": "none",
 "beat": "P093",
@@ -397,9 +397,9 @@
 "t0": 2677.046
 },
 {
-"id": "28038216",
-"url": "https://videos.pexels.com/video-files/28038216/12289364_3840_2160_30fps.mp4",
-"start": 7.5,
+"id": "8955259",
+"url": "https://videos.pexels.com/video-files/8955259/8955259-uhd_3840_2160_30fps.mp4",
+"start": 14.7,
 "dur": 5.801,
 "move": "none",
 "beat": "P093",
@@ -411,13 +411,13 @@
 "t0": 2682.847
 },
 {
-"id": "29862716",
-"url": "https://videos.pexels.com/video-files/29862716/12822022_4096_2160_60fps.mp4",
-"start": 0.1,
+"id": "28038216",
+"url": "https://videos.pexels.com/video-files/28038216/12289364_3840_2160_30fps.mp4",
+"start": 2.7,
 "dur": 5.801,
 "move": "none",
 "beat": "P093",
-"fps": 60,
+"fps": 30,
 "tag": "REUSE",
 "sec": "S23",
 "ch": 12,
@@ -427,7 +427,7 @@
 {
 "id": "34659081",
 "url": "https://videos.pexels.com/video-files/34659081/14690772_3840_2160_30fps.mp4",
-"start": 6.6,
+"start": 0.6,
 "dur": 5.801,
 "move": "none",
 "beat": "P093",
@@ -439,23 +439,9 @@
 "t0": 2694.449
 },
 {
-"id": "29862716",
-"url": "https://videos.pexels.com/video-files/29862716/12822022_4096_2160_60fps.mp4",
-"start": 8.8,
-"dur": 5.801,
-"move": "none",
-"beat": "P094",
-"fps": 60,
-"tag": "REUSE",
-"sec": "S23",
-"ch": 12,
-"note": "Illustrative footage \u2014 not the actual site",
-"t0": 2700.25
-},
-{
 "id": "34664530",
 "url": "https://videos.pexels.com/video-files/34664530/14693400_3840_2160_30fps.mp4",
-"start": 17.4,
+"start": 9.0,
 "dur": 5.801,
 "move": "none",
 "beat": "P094",
@@ -464,12 +450,12 @@
 "sec": "S23",
 "ch": 12,
 "note": "Illustrative footage \u2014 not the actual site",
-"t0": 2706.051
+"t0": 2700.25
 },
 {
 "id": "39065005",
 "url": "https://videos.pexels.com/video-files/39065005/16624021_3840_2160_60fps.mp4",
-"start": 6.0,
+"start": 10.6,
 "dur": 5.801,
 "move": "none",
 "beat": "P094",
@@ -478,12 +464,26 @@
 "sec": "S23",
 "ch": 12,
 "note": "Illustrative footage \u2014 not the actual site",
-"t0": 2711.852
+"t0": 2706.051
 },
 {
 "id": "15708456",
 "url": "https://videos.pexels.com/video-files/15708456/15708456-uhd_3840_2160_24fps.mp4",
-"start": 7.3,
+"start": 11.4,
+"dur": 5.801,
+"move": "none",
+"beat": "P094",
+"fps": 24,
+"tag": "REUSE",
+"sec": "S23",
+"ch": 12,
+"note": "Illustrative footage \u2014 not the actual site",
+"t0": 2711.852
+},
+{
+"id": "15708458",
+"url": "https://videos.pexels.com/video-files/15708458/15708458-uhd_3840_2160_24fps.mp4",
+"start": 5.5,
 "dur": 5.801,
 "move": "none",
 "beat": "P094",
@@ -495,9 +495,9 @@
 "t0": 2717.653
 },
 {
-"id": "15708458",
-"url": "https://videos.pexels.com/video-files/15708458/15708458-uhd_3840_2160_24fps.mp4",
-"start": 14.2,
+"id": "35573593",
+"url": "https://videos.pexels.com/video-files/35573593/15073905_3840_2160_24fps.mp4",
+"start": 4.1,
 "dur": 5.801,
 "move": "none",
 "beat": "P094",
@@ -509,9 +509,9 @@
 "t0": 2723.454
 },
 {
-"id": "35573593",
-"url": "https://videos.pexels.com/video-files/35573593/15073905_3840_2160_24fps.mp4",
-"start": 1.8,
+"id": "35574244",
+"url": "https://videos.pexels.com/video-files/35574244/15074429_3840_2160_24fps.mp4",
+"start": 10.1,
 "dur": 5.8,
 "move": "none",
 "beat": "P095",
@@ -523,13 +523,13 @@
 "t0": 2729.255
 },
 {
-"id": "35574244",
-"url": "https://videos.pexels.com/video-files/35574244/15074429_3840_2160_24fps.mp4",
-"start": 0.4,
+"id": "8955419",
+"url": "https://videos.pexels.com/video-files/8955419/8955419-uhd_3840_2160_30fps.mp4",
+"start": 4.1,
 "dur": 5.8,
 "move": "none",
 "beat": "P095",
-"fps": 24,
+"fps": 30,
 "tag": "REUSE",
 "sec": "S23",
 "ch": 12,
@@ -537,13 +537,13 @@
 "t0": 2735.055
 },
 {
-"id": "15969603",
-"url": "https://videos.pexels.com/video-files/15969603/15969603-uhd_3840_2160_60fps.mp4",
-"start": 13.4,
+"id": "34919371",
+"url": "https://videos.pexels.com/video-files/34919371/14792016_3840_2160_30fps.mp4",
+"start": 26.0,
 "dur": 5.8,
 "move": "none",
 "beat": "P095",
-"fps": 60,
+"fps": 30,
 "tag": "REUSE",
 "sec": "S23",
 "ch": 12,
@@ -551,13 +551,13 @@
 "t0": 2740.855
 },
 {
-"id": "29862716",
-"url": "https://videos.pexels.com/video-files/29862716/12822022_4096_2160_60fps.mp4",
-"start": 16.1,
+"id": "34470558",
+"url": "https://videos.pexels.com/video-files/34470558/14606045_3840_2160_30fps.mp4",
+"start": 33.2,
 "dur": 5.8,
 "move": "none",
 "beat": "P095",
-"fps": 60,
+"fps": 30,
 "tag": "REUSE",
 "sec": "S23",
 "ch": 12,
@@ -567,7 +567,7 @@
 {
 "id": "6671662",
 "url": "https://videos.pexels.com/video-files/6671662/6671662-uhd_4096_2160_30fps.mp4",
-"start": 10.9,
+"start": 3.6,
 "dur": 5.8,
 "move": "none",
 "beat": "P095",

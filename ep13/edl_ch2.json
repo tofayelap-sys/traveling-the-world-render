@@ -110,34 +110,6 @@
 "t0": 241.101
 },
 {
-"id": "30574738",
-"url": "https://videos.pexels.com/video-files/30574738/13092708_3840_2160_60fps.mp4",
-"start": 6.0,
-"dur": 5.801,
-"move": "none",
-"beat": "P009",
-"fps": 60,
-"tag": "S02",
-"sec": "S02",
-"ch": 2,
-"note": "Illustrative footage \u2014 not the actual site",
-"t0": 246.902
-},
-{
-"id": "18028963",
-"url": "https://videos.pexels.com/video-files/18028963/18028963-uhd_3840_2160_30fps.mp4",
-"start": 6.0,
-"dur": 5.801,
-"move": "none",
-"beat": "P009",
-"fps": 30,
-"tag": "S02",
-"sec": "S02",
-"ch": 2,
-"note": "Illustrative footage \u2014 not the actual site",
-"t0": 252.703
-},
-{
 "id": "34659081",
 "url": "https://videos.pexels.com/video-files/34659081/14690772_3840_2160_30fps.mp4",
 "start": 6.0,
@@ -149,12 +121,40 @@
 "sec": "S02",
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
+"t0": 246.902
+},
+{
+"id": "34307732",
+"url": "https://videos.pexels.com/video-files/34307732/14534164_3840_2160_30fps.mp4",
+"start": 13.0,
+"dur": 5.801,
+"move": "none",
+"beat": "P009",
+"fps": 30,
+"tag": "S02",
+"sec": "S02",
+"ch": 2,
+"note": "Illustrative footage \u2014 not the actual site",
+"t0": 252.703
+},
+{
+"id": "30574738",
+"url": "https://videos.pexels.com/video-files/30574738/13092708_3840_2160_60fps.mp4",
+"start": 6.0,
+"dur": 5.801,
+"move": "none",
+"beat": "P009",
+"fps": 60,
+"tag": "S02",
+"sec": "S02",
+"ch": 2,
+"note": "Illustrative footage \u2014 not the actual site",
 "t0": 258.504
 },
 {
-"id": "28038216",
-"url": "https://videos.pexels.com/video-files/28038216/12289364_3840_2160_30fps.mp4",
-"start": 6.5,
+"id": "18028963",
+"url": "https://videos.pexels.com/video-files/18028963/18028963-uhd_3840_2160_30fps.mp4",
+"start": 6.0,
 "dur": 5.801,
 "move": "none",
 "beat": "P010",
@@ -180,9 +180,9 @@
 "t0": 270.106
 },
 {
-"id": "34307732",
-"url": "https://videos.pexels.com/video-files/34307732/14534164_3840_2160_30fps.mp4",
-"start": 13.0,
+"id": "34659081",
+"url": "https://videos.pexels.com/video-files/34659081/14690772_3840_2160_30fps.mp4",
+"start": 12.0,
 "dur": 5.801,
 "move": "none",
 "beat": "P010",
@@ -194,9 +194,9 @@
 "t0": 275.907
 },
 {
-"id": "34659081",
-"url": "https://videos.pexels.com/video-files/34659081/14690772_3840_2160_30fps.mp4",
-"start": 12.0,
+"id": "34307732",
+"url": "https://videos.pexels.com/video-files/34307732/14534164_3840_2160_30fps.mp4",
+"start": 19.0,
 "dur": 5.801,
 "move": "none",
 "beat": "P010",
@@ -222,20 +222,6 @@
 "t0": 287.509
 },
 {
-"id": "34307732",
-"url": "https://videos.pexels.com/video-files/34307732/14534164_3840_2160_30fps.mp4",
-"start": 19.0,
-"dur": 5.801,
-"move": "none",
-"beat": "P011",
-"fps": 30,
-"tag": "S02",
-"sec": "S02",
-"ch": 2,
-"note": "Illustrative footage \u2014 not the actual site",
-"t0": 293.31
-},
-{
 "id": "34659081",
 "url": "https://videos.pexels.com/video-files/34659081/14690772_3840_2160_30fps.mp4",
 "start": 18.0,
@@ -247,21 +233,7 @@
 "sec": "S02",
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
-"t0": 299.111
-},
-{
-"id": "6901756",
-"url": "https://videos.pexels.com/video-files/6901756/6901756-uhd_3840_2160_24fps.mp4",
-"start": 18.0,
-"dur": 5.801,
-"move": "none",
-"beat": "P011",
-"fps": 24,
-"tag": "S02",
-"sec": "S02",
-"ch": 2,
-"note": "China landscape \u2014 illustrative",
-"t0": 304.912
+"t0": 293.31
 },
 {
 "id": "34307732",
@@ -275,16 +247,44 @@
 "sec": "S02",
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
-"t0": 310.713
+"t0": 299.111
 },
 {
-"id": "8955419",
-"url": "https://videos.pexels.com/video-files/8955419/8955419-uhd_3840_2160_30fps.mp4",
-"start": 0.0,
+"id": "34470558",
+"url": "https://videos.pexels.com/video-files/34470558/14606045_3840_2160_30fps.mp4",
+"start": 6.5,
 "dur": 5.801,
 "move": "none",
 "beat": "P011",
 "fps": 30,
+"tag": "GEN",
+"sec": "S02",
+"ch": 2,
+"note": "Illustrative footage \u2014 not the actual site",
+"t0": 304.912
+},
+{
+"id": "34664530",
+"url": "https://videos.pexels.com/video-files/34664530/14693400_3840_2160_30fps.mp4",
+"start": 6.0,
+"dur": 5.801,
+"move": "none",
+"beat": "P011",
+"fps": 30,
+"tag": "GEN",
+"sec": "S02",
+"ch": 2,
+"note": "Illustrative footage \u2014 not the actual site",
+"t0": 310.713
+},
+{
+"id": "15708456",
+"url": "https://videos.pexels.com/video-files/15708456/15708456-uhd_3840_2160_24fps.mp4",
+"start": 6.0,
+"dur": 5.801,
+"move": "none",
+"beat": "P011",
+"fps": 24,
 "tag": "GEN",
 "sec": "S02",
 "ch": 2,
@@ -315,7 +315,7 @@
 {
 "id": "34664530",
 "url": "https://videos.pexels.com/video-files/34664530/14693400_3840_2160_30fps.mp4",
-"start": 6.0,
+"start": 12.0,
 "dur": 5.799,
 "move": "none",
 "beat": "P012",
@@ -327,9 +327,9 @@
 "t0": 328.114
 },
 {
-"id": "34718600",
-"url": "https://videos.pexels.com/video-files/34718600/14716811_3840_2160_24fps.mp4",
-"start": 6.0,
+"id": "6901756",
+"url": "https://videos.pexels.com/video-files/6901756/6901756-uhd_3840_2160_24fps.mp4",
+"start": 18.0,
 "dur": 5.799,
 "move": "none",
 "beat": "P012",
@@ -337,17 +337,17 @@
 "tag": "S03",
 "sec": "S03",
 "ch": 2,
-"note": "Illustrative footage \u2014 not the actual site",
+"note": "China landscape \u2014 illustrative",
 "t0": 333.913
 },
 {
-"id": "34664530",
-"url": "https://videos.pexels.com/video-files/34664530/14693400_3840_2160_30fps.mp4",
-"start": 12.0,
+"id": "34718600",
+"url": "https://videos.pexels.com/video-files/34718600/14716811_3840_2160_24fps.mp4",
+"start": 6.0,
 "dur": 5.799,
 "move": "none",
 "beat": "P012",
-"fps": 30,
+"fps": 24,
 "tag": "S03",
 "sec": "S03",
 "ch": 2,
@@ -355,60 +355,32 @@
 "t0": 339.712
 },
 {
-"id": "34718600",
-"url": "https://videos.pexels.com/video-files/34718600/14716811_3840_2160_24fps.mp4",
-"start": 12.0,
+"id": "34919371",
+"url": "https://videos.pexels.com/video-files/34919371/14792016_3840_2160_30fps.mp4",
+"start": 6.0,
 "dur": 5.799,
 "move": "none",
 "beat": "P012",
-"fps": 24,
-"tag": "S03",
+"fps": 30,
+"tag": "GEN",
 "sec": "S03",
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
 "t0": 345.511
 },
 {
-"id": "34470558",
-"url": "https://videos.pexels.com/video-files/34470558/14606045_3840_2160_30fps.mp4",
-"start": 6.5,
-"dur": 5.8,
-"move": "none",
-"beat": "P013",
-"fps": 30,
-"tag": "GEN",
-"sec": "S03",
-"ch": 2,
-"note": "Illustrative footage \u2014 not the actual site",
-"t0": 351.31
-},
-{
-"id": "15708456",
-"url": "https://videos.pexels.com/video-files/15708456/15708456-uhd_3840_2160_24fps.mp4",
-"start": 6.0,
+"id": "34718600",
+"url": "https://videos.pexels.com/video-files/34718600/14716811_3840_2160_24fps.mp4",
+"start": 12.0,
 "dur": 5.8,
 "move": "none",
 "beat": "P013",
 "fps": 24,
-"tag": "GEN",
+"tag": "S03",
 "sec": "S03",
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
-"t0": 357.11
-},
-{
-"id": "34919371",
-"url": "https://videos.pexels.com/video-files/34919371/14792016_3840_2160_30fps.mp4",
-"start": 6.0,
-"dur": 5.8,
-"move": "none",
-"beat": "P013",
-"fps": 30,
-"tag": "GEN",
-"sec": "S03",
-"ch": 2,
-"note": "Illustrative footage \u2014 not the actual site",
-"t0": 362.91
+"t0": 351.31
 },
 {
 "id": "35574244",
@@ -422,7 +394,7 @@
 "sec": "S03",
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
-"t0": 368.71
+"t0": 357.11
 },
 {
 "id": "8955259",
@@ -436,7 +408,7 @@
 "sec": "S03",
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
-"t0": 374.51
+"t0": 362.91
 },
 {
 "id": "8955419",
@@ -444,13 +416,13 @@
 "start": 6.0,
 "dur": 5.8,
 "move": "none",
-"beat": "P014",
+"beat": "P013",
 "fps": 30,
 "tag": "GEN",
 "sec": "S03",
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
-"t0": 380.31
+"t0": 368.71
 },
 {
 "id": "34470558",
@@ -458,13 +430,13 @@
 "start": 12.5,
 "dur": 5.8,
 "move": "none",
-"beat": "P014",
+"beat": "P013",
 "fps": 30,
 "tag": "GEN",
 "sec": "S03",
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
-"t0": 386.11
+"t0": 374.51
 },
 {
 "id": "15708456",
@@ -478,11 +450,39 @@
 "sec": "S03",
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
-"t0": 391.91
+"t0": 380.31
 },
 {
 "id": "34919371",
 "url": "https://videos.pexels.com/video-files/34919371/14792016_3840_2160_30fps.mp4",
+"start": 12.0,
+"dur": 5.8,
+"move": "none",
+"beat": "P014",
+"fps": 30,
+"tag": "GEN",
+"sec": "S03",
+"ch": 2,
+"note": "Illustrative footage \u2014 not the actual site",
+"t0": 386.11
+},
+{
+"id": "8955259",
+"url": "https://videos.pexels.com/video-files/8955259/8955259-uhd_3840_2160_30fps.mp4",
+"start": 12.0,
+"dur": 5.8,
+"move": "none",
+"beat": "P014",
+"fps": 30,
+"tag": "GEN",
+"sec": "S03",
+"ch": 2,
+"note": "Illustrative footage \u2014 not the actual site",
+"t0": 391.91
+},
+{
+"id": "8955419",
+"url": "https://videos.pexels.com/video-files/8955419/8955419-uhd_3840_2160_30fps.mp4",
 "start": 12.0,
 "dur": 5.8,
 "move": "none",
@@ -495,9 +495,9 @@
 "t0": 397.71
 },
 {
-"id": "8955259",
-"url": "https://videos.pexels.com/video-files/8955259/8955259-uhd_3840_2160_30fps.mp4",
-"start": 12.0,
+"id": "34470558",
+"url": "https://videos.pexels.com/video-files/34470558/14606045_3840_2160_30fps.mp4",
+"start": 18.5,
 "dur": 5.8,
 "move": "none",
 "beat": "P014",
@@ -507,34 +507,6 @@
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
 "t0": 403.51
-},
-{
-"id": "8955419",
-"url": "https://videos.pexels.com/video-files/8955419/8955419-uhd_3840_2160_30fps.mp4",
-"start": 12.0,
-"dur": 5.8,
-"move": "none",
-"beat": "P015",
-"fps": 30,
-"tag": "GEN",
-"sec": "S03",
-"ch": 2,
-"note": "Illustrative footage \u2014 not the actual site",
-"t0": 409.31
-},
-{
-"id": "34470558",
-"url": "https://videos.pexels.com/video-files/34470558/14606045_3840_2160_30fps.mp4",
-"start": 18.5,
-"dur": 5.8,
-"move": "none",
-"beat": "P015",
-"fps": 30,
-"tag": "GEN",
-"sec": "S03",
-"ch": 2,
-"note": "Illustrative footage \u2014 not the actual site",
-"t0": 415.11
 },
 {
 "id": "34919371",
@@ -548,7 +520,7 @@
 "sec": "S03",
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
-"t0": 420.91
+"t0": 409.31
 },
 {
 "id": "8955259",
@@ -562,7 +534,7 @@
 "sec": "S03",
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
-"t0": 426.71
+"t0": 415.11
 },
 {
 "id": "34470558",
@@ -576,6 +548,34 @@
 "sec": "S03",
 "ch": 2,
 "note": "Illustrative footage \u2014 not the actual site",
+"t0": 420.91
+},
+{
+"id": "7976610",
+"url": "https://videos.pexels.com/video-files/7976610/7976610-uhd_3840_2160_30fps.mp4",
+"start": 1.1,
+"dur": 5.8,
+"move": "none",
+"beat": "P015",
+"fps": 30,
+"tag": "REUSE",
+"sec": "S03",
+"ch": 2,
+"note": "Illustrative footage \u2014 not the actual site",
+"t0": 426.71
+},
+{
+"id": "34742267",
+"url": "https://videos.pexels.com/video-files/34742267/14728429_3840_2160_25fps.mp4",
+"start": 2.7,
+"dur": 5.8,
+"move": "none",
+"beat": "P015",
+"fps": 25,
+"tag": "REUSE",
+"sec": "S03",
+"ch": 2,
+"note": "China landscape \u2014 illustrative",
 "t0": 432.51
 }
 ]
