@@ -29,7 +29,7 @@ c('26595807 31920203',[('river_gorge',.5),('wind_mountain',.4),('raven',.2)])
 SEC={'INTRO':[('wind_strong',.8)],'S01':[('wind_mountain',.7),('hawk',.25)],'S02':[('wind_mountain',.6),('birds_forest',.3)],
 'S03':[('wind_strong',.8),('chain',.3)],'S04':[('wind_strong',.9)],'S05':[('wind_strong',.8)],'S06':[('wind_mountain',.5),('swifts',.3)],
 'S07':[('rainforest_birds',.8),('cicadas',.3)],'S08':[('wind_strong',.7),('temple_bell',.3)],'S09':[('wind_mountain',.6),('chant',.35)],
-'S10':[('wind_mountain',.6),('chant',.3)],'S11':[('wind_strong',.9)],'S12':[('river_gorge',.4),('chant',.3),('raven',.2)],
+'S10':[('wind_mountain',.6),('hawk',.3)],'S11':[('wind_strong',.9)],'S12':[('river_gorge',.4),('chant',.3),('raven',.2)],
 'S13':[('wind_mountain',.5),('church_bells',.3),('swifts',.25)],'S14':[('wind_mountain',.5),('temple_bell',.35)],
 'S15':[('wind_mountain',.6),('raven',.3)],'S16':[('wind_mountain',.5),('cicadas',.35),('crow',.25)],'S17':[('river_gorge',.4),('birds_forest',.4)],
 'S18':[('rain',.4),('temple_bell',.3)],'S19':[('waterfall',.4),('birds_forest',.35)],'S20':[('church_bells',.4),('wind_mountain',.4)],
