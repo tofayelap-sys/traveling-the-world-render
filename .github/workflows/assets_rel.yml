@@ -18,7 +18,7 @@ jobs:
         run: |
           du -sh A/$E/* ; ls A/$E/music A/$E/sfx | head -80
           gh release view "$E-assets" >/dev/null 2>&1 || gh release create "$E-assets" --title "$E-assets" --notes "music/sfx (PD/CC) for $E"
-          cd A/$E; for d in music sfx; do [ -d $d ] && for f in $d/*; do case "$f" in *.tsv) ;; *) gh release view "$E-assets" --json assets --jq ".assets[].name" | grep -qx "$(basename $f)" || gh release upload "$E-assets" "$f";; esac; done; done; cd -
+          cd A/$E; for d in music sfx; do [ -d $d ] && for f in $d/*; do case "$f" in *.tsv) ;; *) gh release view "$E-assets" --json assets --jq ".assets[].name" | grep -qx "$(basename $f)" || gh release upload "$E-assets" "$f" || true;; esac; done; done; cd -
           mkdir -p $E/music $E/sfx $E/probe; cp A/$E/music/*.tsv $E/music/ || true; cp A/$E/sfx/*.tsv $E/sfx/ || true
           ls A/$E/music A/$E/sfx > $E/assets_list.txt; cp A/$E/probe/commons.tsv $E/probe/ || true; cp -r A/$E/probe/c $E/probe/ || true
           git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
