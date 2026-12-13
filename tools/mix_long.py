@@ -15,8 +15,9 @@ for b in T['beats']:
     if b['id']=='BREATH': continue
     a=load(f"{ep}/tts/{b['id']}.wav"); i=int(b['start']*SR); m=min(len(a),N-i); mix[i:i+m]+=a[:m]
     vm[int(b['start']*H):int((b['start']+b['dur'])*H)+1]=1
-mix*=0.89/np.max(np.abs(mix))
-g=np.where(vm>0,10**(-19/20),10**(-5/20)).astype(np.float32)
+vi=vm[(np.arange(0,N,SR//100)*H//SR).clip(0,M-1)]>0
+vs=mix[::SR//100][vi]; mix*=0.1/(np.sqrt(np.mean(vs**2))+1e-9)  # speech RMS -> -20 dBFS
+g=np.where(vm>0,10**(-20/20),10**(-9/20)).astype(np.float32)
 k=35; c=np.cumsum(np.pad(g,(k,k),mode='edge'),dtype=np.float64); g=((c[2*k:]-np.concatenate([[0],c[:-2*k-1]]))/(2*k+1)).astype(np.float32)[:M]
 X=3.0
 for k2,(fs,fe,f,ss) in enumerate(json.load(open(f'{ep}/music_cues.json'))):
@@ -41,7 +42,8 @@ if os.path.exists(f'{ep}/amb_cues.json'):
         a=load(f,ss,fe-fs,loop=not short); n=len(a)
         if n==0: continue
         x=min(int(0.5*SR),n//3); env=np.ones(n,np.float32); env[:x]=np.linspace(0,1,x); env[-x:]=np.linspace(1,0,x)
-        rms=np.sqrt(np.mean(a**2))+1e-9; i=int(fs*SR); m=min(n,N-i); mix[i:i+m]+=(a[:m]*(0.05*vol/rms))*env[:m,None]
+        rms=np.sqrt(np.mean(a**2))+1e-9; i=int(fs*SR); m=min(n,N-i); ga=np.interp((np.arange(m)+i)/SR*H,np.arange(M),np.where(g<0.2,0.4,1.0)).astype(np.float32)
+        mix[i:i+m]+=(a[:m]*(0.05*vol/rms))*(env[:m]*ga)[:,None]
 fo=int(3*SR); mix[-fo:]*=np.linspace(1,0,fo,dtype=np.float32)[:,None]
 mix/=max(1.0,float(np.max(np.abs(mix)))/0.97)
 sf.write(f'{ep}/audio_mix.wav',mix,SR,subtype='FLOAT')

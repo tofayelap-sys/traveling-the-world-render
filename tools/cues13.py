@@ -15,11 +15,11 @@ c('28965702 33609004 40066487',[('helicopter',.9),('wind_mountain',.3)])
 c('35587322 36965355 36999631 37009941 38098984 34509724 37218117',[('rainforest_birds',.8),('cicadas',.35),('frogs_night',.15)])
 c('13978398 13978913 13978917 13978919',[('river_gorge',.9)])
 c('31242054 36012591 36506323 39292014',[('wind_strong',.6),('temple_bell',.25)])
-c('7976610 9529899 34718600',[('wind_strong',.7),('carabiner',.5),('footsteps_stone',.3)])
+c('7976610 9529899 34718600',[('wind_strong',.7),('carabiner',.5),('footsteps_gravel',.3)])
 c('15739000',[('wind_strong',.8)])
 c('36742529',[('elevator',.4),('wind_mountain',.5)])
 c('31243201 36362942 16478477 34307732 31801694',[('temple_bell',.6),('wind_mountain',.3)])
-c('30574738 8497384',[('footsteps_stone',.5),('temple_bell',.35),('crowd',.2)])
+c('30574738 8497384',[('footsteps_gravel',.5),('temple_bell',.35),('crowd',.2)])
 c('30288192',[('temple_bell',.5),('birds_forest',.3)])
 c('8436034 8436035 8436036 35964784',[('church_bells',.5),('waves_cliff',.2)])
 c('15969603 10663676 6671662 8955264',[('river_gorge',.7),('swifts',.3)])
@@ -32,7 +32,7 @@ SEC={'INTRO':[('wind_strong',.8)],'S01':[('wind_mountain',.7),('hawk',.25)],'S02
 'S10':[('wind_mountain',.6),('chant',.3)],'S11':[('wind_strong',.9)],'S12':[('river_gorge',.4),('chant',.3),('raven',.2)],
 'S13':[('wind_mountain',.5),('church_bells',.3),('swifts',.25)],'S14':[('wind_mountain',.5),('temple_bell',.35)],
 'S15':[('wind_mountain',.6),('raven',.3)],'S16':[('wind_mountain',.5),('cicadas',.35),('crow',.25)],'S17':[('river_gorge',.4),('birds_forest',.4)],
-'S18':[('rain_forest',.4),('temple_bell',.3)],'S19':[('waterfall',.4),('birds_forest',.35)],'S20':[('church_bells',.4),('wind_mountain',.4)],
+'S18':[('rain',.4),('temple_bell',.3)],'S19':[('waterfall',.4),('birds_forest',.35)],'S20':[('church_bells',.4),('wind_mountain',.4)],
 'S21':[('river_gorge',.5),('church_bells',.25)],'S22':[('stream',.5),('goat_bells',.35)],'S23':[('river_gorge',.7),('swifts',.35)],
 'S24':[('elevator',.35),('wind_mountain',.5)],'S25':[('river_gorge',.5),('birds_forest',.35)],'S26':[('waterfall',.6),('temple_bell',.25)],
 'S27':[('macaque',.4),('temple_bell',.35)],'S28':[('waves_cliff',.8),('seagulls',.4)],'S29':[('wind_mountain',.6),('raven',.35)],
