@@ -32,8 +32,13 @@ for k2,(fs,fe,f,ss) in enumerate(json.load(open(f'{ep}/music_cues.json'))):
     mix[i:i+m]+=a[:m]*(env[:m]*gi)[:,None]
     print('music',k2,round(fs),round(fe),os.path.basename(f),round(n/SR,1),flush=True)
 if os.path.exists(f'{ep}/amb_cues.json'):
+    DUR={}
     for (fs,fe,f,ss,vol) in json.load(open(f'{ep}/amb_cues.json')):
-        a=load(f,ss,fe-fs,loop=True); n=len(a)
+        if f not in DUR: DUR[f]=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout or 0)
+        short=DUR[f]<6
+        if short: ss=0
+        elif ss>DUR[f]-2: ss=ss%max(1,DUR[f]-2)
+        a=load(f,ss,fe-fs,loop=not short); n=len(a)
         if n==0: continue
         x=min(int(0.5*SR),n//3); env=np.ones(n,np.float32); env[:x]=np.linspace(0,1,x); env[-x:]=np.linspace(1,0,x)
         rms=np.sqrt(np.mean(a**2))+1e-9; i=int(fs*SR); m=min(n,N-i); mix[i:i+m]+=(a[:m]*(0.05*vol/rms))*env[:m,None]
