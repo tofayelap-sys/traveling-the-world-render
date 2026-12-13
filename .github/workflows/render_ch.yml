@@ -1,0 +1,63 @@
+name: render_ch
+on:
+  workflow_dispatch:
+    inputs:
+      ep: {description: "episode dir", required: true}
+permissions:
+  contents: write
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    outputs:
+      chs: ${{ steps.c.outputs.chs }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: echo "chs=$(ls ${{ inputs.ep }}/edl_ch*.json | sed 's/.*edl_ch\([0-9]*\).json/\1/' | sort -n | python3 -c 'import sys,json;print(json.dumps([int(x) for x in sys.stdin.read().split()]))')" >> $GITHUB_OUTPUT
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh release view "${{ inputs.ep }}-4k" >/dev/null 2>&1 || gh release create "${{ inputs.ep }}-4k" --title "${{ inputs.ep }}-4k" --notes "4K chapters"
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        ch: ${{ fromJSON(needs.prep.outputs.chs) }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: have
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          N=$(python3 -c "import json;print(json.load(open('${{ inputs.ep }}/edl_ch${{ matrix.ch }}.json'))['name'])")
+          if gh api "repos/${{ github.repository }}/releases/tags/${{ inputs.ep }}-4k" --jq '.assets[].name' | grep -qx "${N}_lite.mp4"; then echo "skip=1" >> $GITHUB_OUTPUT; fi
+      - if: steps.have.outputs.skip != '1'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null; nproc; df -h .
+      - if: steps.have.outputs.skip != '1'
+        run: EDL=edl_ch${{ matrix.ch }}.json MAXRATE=24M JOBS=$(nproc) python3 tools/render.py "${{ inputs.ep }}"
+      - if: steps.have.outputs.skip != '1'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          N=$(python3 -c "import json;print(json.load(open('${{ inputs.ep }}/edl_ch${{ matrix.ch }}.json'))['name'])")
+          ls -l out; gh release upload "${{ inputs.ep }}-4k" "out/$N.mp4" --clobber
+          if [ -f "${{ inputs.ep }}/audio_full.m4a" ]; then
+            ffmpeg -v error -y -i "out/$N.mp4" -map 0:v -c:v libx264 -preset faster -b:v 9000k -maxrate 11M -bufsize 22M -pix_fmt yuv420p -profile:v high -level 5.1 -x264-params keyint=50:min-keyint=25 -an "out/${N}_lite.mp4"
+            gh release upload "${{ inputs.ep }}-4k" "out/${N}_lite.mp4" --clobber
+          fi
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add "${{ inputs.ep }}/qc"; git commit -qm "qc ch${{ matrix.ch }}" || true
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((RANDOM%20+5)); done
+  join:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - env: {GH_TOKEN: "${{ github.token }}", EP: "${{ inputs.ep }}"}
+        run: |
+          test -f "$EP/audio_full.m4a" || exit 0
+          mkdir -p dl; gh release download "$EP-4k" -p '*_lite.mp4' -D dl; ls -l dl
+          python3 tools/join.py "$EP" single; rm -rf dl
+          mkdir -p dl; gh release download "$EP-4k" -p '*_ch?.mp4' -D dl; gh release download "$EP-4k" -p '*_ch??.mp4' -D dl || true; ls -l dl
+          python3 tools/join.py "$EP" parts
