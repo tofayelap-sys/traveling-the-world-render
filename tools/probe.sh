@@ -7,7 +7,8 @@ grep -v '^#' $E/candidates.txt | awk '{print $1, $2}' | grep -E '^(px)?[0-9]+' >
 while read id purl; do
   grep -q "^$id	" $T && continue
   if [[ "$id" == px* ]]; then
-    loc="$purl"; read W H F <<< $(ffprobe -v error -user_agent "$UA" -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of csv=p=0:s=" " "$loc" < /dev/null | awk '{split($3,a,"/"); printf "%s %s %d", $1, $2, (a[2]?a[1]/a[2]:a[1])+0.5}')
+    loc="$purl"; IFS=, read W H R <<< "$(ffprobe -v error -user_agent "$UA" -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of csv=p=0 "$loc" < /dev/null)"
+    F=$(python3 -c "r='${R:-0/1}'.split('/'); print(round(float(r[0])/float(r[1] if len(r)>1 else 1)))" 2>/dev/null)
     W=${W:-0}; H=${H:-0}; F=${F:-0}
   else
   loc=$(curl -sS -I -L -A "$UA" "https://www.pexels.com/download/video/$id/" | tr -d '\r' | awk 'tolower($1)=="location:"{l=$2} END{print l}')
