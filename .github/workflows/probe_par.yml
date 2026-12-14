@@ -33,7 +33,7 @@ jobs:
       - run: |
           E=${{ inputs.ep }}; grep -v '^#' $E/candidates.txt | grep -E '^(px)?[0-9]+' | awk -v k=${{ matrix.k }} 'NR%10==k' > /tmp/c.txt
           mkdir -p W/$E; cp /tmp/c.txt W/$E/candidates.txt; wc -l /tmp/c.txt
-          bash tools/probe.sh W/$E
+          MINW=$(cat $E/minw.txt 2>/dev/null || echo 3840) bash tools/probe.sh W/$E
           mkdir -p P/f; cp W/$E/probe/probe.tsv P/probe_${{ matrix.k }}.tsv; cp W/$E/probe/f/*.jpg P/f/ 2>/dev/null || true
       - uses: actions/upload-artifact@v4
         with: {name: "probe${{ matrix.k }}", path: P/}
