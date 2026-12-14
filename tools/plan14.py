@@ -40,6 +40,7 @@ NEWMAP={'riverBoat':['boat','river'],'junglePath':['hiking','rainforest'],'cloud
  'cacao':['cacao'],'machete':['hiking'],'swamp':['swamp','river'],'canoe':['canoe','river'],'drought':['drought'],
  'steam':['steam'],'cattle':['cattle','deforestation'],'eel':['eel'],'otter':['otter'],'digging':['digging','soil']}
 # ---- clip library
+NT=json.load(open(f'{E}/newtags.json'))
 P={};TAGS=collections.defaultdict(set)
 for i,v in json.load(open(f'{E}/lib_old.json')).items():
     try: d=float(v['dur'] or 0)
@@ -47,13 +48,12 @@ for i,v in json.load(open(f'{E}/lib_old.json')).items():
     if d<5.5: continue
     P[i]=(int(float(v['fps'])),d,v['url'])
     for t in v['tags']: TAGS[i].update(classify(t.replace('POOL:','').replace('-',' ')) or [])
-NT=json.load(open(f'{E}/newtags.json'))
 try:
     for l in open(f'{E}/probe/probe.tsv'):
         x=l.rstrip('\n').split('\t')
         if len(x)<6: continue
         try:
-            if int(x[1])>=3840 and int(x[2])>=2160 and int(x[1])>int(x[2]) and float(x[4] or 0)>=5.5: P[x[0]]=(int(float(x[3])),float(x[4]),x[5])
+            if (int(x[1])>=3840 or (int(x[1])>=1920 and 'jaguar' in NT.get(x[0],[]))) and int(x[1])>int(x[2]) and float(x[4] or 0)>=5.5: P[x[0]]=(int(float(x[3])),float(x[4]),x[5])
         except ValueError: pass
 except FileNotFoundError: pass
 for i,ts in NT.items():
