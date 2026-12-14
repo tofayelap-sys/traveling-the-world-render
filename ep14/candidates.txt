@@ -1,193 +1,77 @@
-19210129 # jaguar
-30835588 # jaguar
-30835589 # jaguar
-35552958 # ruinsJungle
-16319491 # ruinsJungle
-19315887 # ruinsJungle
-19315888 # ruinsJungle
-19156053 # ruinsJungle
-29104180 # ruinsJungle
-29089384 # ruinsJungle
-7575433 # carving
-35611685 # campfire
-11210466 # campfire
-10287038 # campfire
-36425432 # campfire
-31902529 # campfire
-6282533 # campfire
-11210467 # campfire
-39872733 # helicopter
-28099488 # helicopter
-35273526 # helicopter
-30891659 # helicopter
-28832105 # helicopter
-39973180 # helicopter
-27759109 # helicopter
-27759081 # helicopter
-9733033 # pottery
-6693577 # pottery
-12681572 # pottery
-5633940 # pottery
-6610397 # pottery
-40353668 # pottery
-7948428 # pottery
-5514651 # digging
-12935502 # digging
-19241051 # digging
-10831361 # otter
-2554576 # otter
-39515317 # otter
-37203691 # otter
-27731504 # otter
-12151832 # tarantula
-38273092 # tarantula
-27834542 # hiking
-18761161 # hiking
-27223231 # hiking
-7815810 # hiking
-27834537 # hiking
-11637005 # hiking
-38165571 # hiking
-27630414 # hiking
-31984994 # hiking
-7815808 # hiking
-27630388 # hiking
-3059549 # hiking
-14248875 # cattle
-4196251 # cattle
-7437123 # cattle
-9873617 # cattle
-9873616 # cattle
-13158904 # cattle
-9906472 # cattle
-40817121 # cattle
-41024231 # steam
-1849430 # steam
-29686188 # steam
-36273365 # eel
-4073624 # eel
-33897156 # eel
-2558631 # eel
-10106765 # eel
-7036652 # eel
-11402642 # eel
-31232658 # eel
-37682943 # canoe
-35639472 # canoe
-27788200 # canoe
-34685234 # canoe
-34685260 # canoe
-38494588 # canoe
-6922881 # canoe
-17952791 # canoe
-34659663 # flashlight
-34226579 # flashlight
-18359613 # flashlight
-18359612 # flashlight
-2894897 # flashlight
-18573526 # flashlight
-12656868 # flashlight
-11792113 # flashlight
-36249169 # drought
-18657863 # drought
-18657861 # drought
-18658909 # drought
-37533724 # drought
-10624116 # drought
-8505961 # cacao
-3995569 # cacao
-39910268 # cacao
-3756145 # cacao
-10666740 # compass
-7235862 # compass
-7010553 # compass
-1793418 # compass
-7235654 # compass
-7010148 # compass
-7235653 # compass
-9292894 # compass
-31084229 # earth
-20481076 # earth
-20548607 # earth
-15164036 # earth
-27645922 # swamp
-26857548 # swamp
-27770603 # swamp
-35150724 # swamp
-26861311 # swamp
-6993167 # swamp
-12334809 # swamp
-26893674 # swamp
-18353089 # swamp
-30143731 # piranha
-39073348 # piranha
-11292266 # airplane
-35236537 # airplane
-19917421 # airplane
-33299649 # airplane
-38965935 # airplane
-40951800 # airplane
-7606352 # map
-7010549 # map
-7235856 # map
-8829568 # map
-7429438 # map
-40707354 # fireflies
-11964603 # fireflies
-34223309 # machete
-29499143 # machete
-31721829 # machete
-10892763 # machete
-31889357 # machete
-16436235 # weaving
-32655899 # weaving
-39797321 # weaving
-33350906 # weaving
-13752603 # weaving
-1114655 # weaving
-35437413 # anaconda
-38546574 # storm
-4677086 # storm
-39621812 # storm
-17367728 # junglePath
-39387426 # junglePath
-36657221 # junglePath
-37813849 # junglePath
-36657219 # junglePath
-29636628 # junglePath
-34811319 # junglePath
-8233026 # cloudForest
-12858363 # cloudForest
-13920857 # cloudForest
-29282637 # cloudForest
-29282683 # cloudForest
-15463260 # cloudForest
-20698169 # cloudForest
-29069469 # cloudForest
-7960318 # cloudForest
-4091137 # cloudForest
-14867190 # cloudForest
-28499216 # cloudForest
-31546677 # cloudForest
-37274515 # cloudForest
-32457244 # cloudForest
-39055503 # cloudForest
-30449771 # cloudForest
-16289322 # cloudForest
-31546659 # cloudForest
-38274393 # cloudForest
-36079586 # cloudForest
-13236837 # cloudForest
-30703586 # cloudForest
-35097206 # cloudForest
-25916165 # riverAerial
-34459936 # riverBoat
-32339980 # riverBoat
-27781479 # riverBoat
-35527402 # riverBoat
-32181910 # riverBoat
-40983469 # riverBoat
-35527397 # riverBoat
-19869864 # riverBoat
-27824178 # riverBoat
-40983471 # riverBoat
+px180698 https://cdn.pixabay.com/video/2023/09/15/180698-864967757_large.mp4 # jaguar
+px264375 https://cdn.pixabay.com/video/2025/03/13/264375_large.mp4 # jaguar
+px264376 https://cdn.pixabay.com/video/2025/03/13/264376_large.mp4 # jaguar
+px264377 https://cdn.pixabay.com/video/2025/03/13/264377_large.mp4 # jaguar
+px180817 https://cdn.pixabay.com/video/2023/09/16/180817-865216780_large.mp4 # jaguar
+px4762 https://cdn.pixabay.com/video/2016/08/22/4762-179741133_large.mp4 # jaguar
+px154708 https://cdn.pixabay.com/video/2023/03/14/154708-808169668_large.mp4 # jaguar
+px172331 https://cdn.pixabay.com/video/2023/07/20/172331-847111430_large.mp4 # jaguar
+px336373 https://cdn.pixabay.com/video/2026/02/23/336373_large.mp4 # jaguar
+px31049 https://cdn.pixabay.com/video/2020/01/08/31049-384242129_large.mp4 # jaguar
+px347489 https://cdn.pixabay.com/video/2026/04/18/347489_large.mp4 # jaguar
+px37399 https://cdn.pixabay.com/video/2020/04/27/37399-413555993_large.mp4 # rainforest
+px43768 https://cdn.pixabay.com/video/2020/07/03/43768-436252273_large.mp4 # rainforest
+px381553 https://cdn.pixabay.com/video/2026/10/08/381553_large.mp4 # rainforest
+px335224 https://cdn.pixabay.com/video/2026/02/18/335224_large.mp4 # rainforest
+px37597 https://cdn.pixabay.com/video/2020/04/29/37597-414086223_large.mp4 # rainforest
+px37400 https://cdn.pixabay.com/video/2020/04/27/37400-413555990_large.mp4 # rainforest
+px40175 https://cdn.pixabay.com/video/2020/05/25/40175-424930071_large.mp4 # rainforest
+px87476 https://cdn.pixabay.com/video/2021/09/04/87476-601149398_large.mp4 # rainforest
+px150146 https://cdn.pixabay.com/video/2023/02/11/150146-797999293_large.mp4 # rainforest
+px29584 https://cdn.pixabay.com/video/2019/11/28/29584-376565649_large.mp4 # rainforest
+px39386 https://cdn.pixabay.com/video/2020/05/18/39386-422737365_large.mp4 # rainforest
+px39424 https://cdn.pixabay.com/video/2020/05/18/39424-422737429_large.mp4 # rainforest
+px39387 https://cdn.pixabay.com/video/2020/05/18/39387-422737360_large.mp4 # rainforest
+px148042 https://cdn.pixabay.com/video/2023/01/26/148042-793525159_large.mp4 # rainforest
+px78685 https://cdn.pixabay.com/video/2021/06/23/78685-566794379_large.mp4 # rainforest
+px136435 https://cdn.pixabay.com/video/2022/10/25/136435-764388091_large.mp4 # rainforest
+px40177 https://cdn.pixabay.com/video/2020/05/25/40177-424930083_large.mp4 # rainforest
+px40518 https://cdn.pixabay.com/video/2020/05/29/40518-425837070_large.mp4 # rainforest
+px40517 https://cdn.pixabay.com/video/2020/05/29/40517-425837083_large.mp4 # rainforest
+px84882 https://cdn.pixabay.com/video/2021/08/13/84882-587646629_large.mp4 # rainforest
+px85526 https://cdn.pixabay.com/video/2021/08/18/85526-589164621_large.mp4 # rain
+px150144 https://cdn.pixabay.com/video/2023/02/11/150144-797999285_large.mp4 # rain
+px189080 https://cdn.pixabay.com/video/2023/11/14/189080-884476556_large.mp4 # rain
+px146460 https://cdn.pixabay.com/video/2023/01/14/146460-789533954_large.mp4 # mist
+px265333 https://cdn.pixabay.com/video/2025/03/17/265333_large.mp4 # mist
+px158516 https://cdn.pixabay.com/video/2023/04/12/158516-816999684_large.mp4 # mist
+px381966 https://cdn.pixabay.com/video/2026/10/10/381966_large.mp4 # canopyAerial
+px216058 https://cdn.pixabay.com/video/2024/06/10/216058_large.mp4 # canopyAerial
+px216060 https://cdn.pixabay.com/video/2024/06/10/216060_large.mp4 # canopyAerial
+px216712 https://cdn.pixabay.com/video/2024/06/14/216712_large.mp4 # canopyAerial
+px216402 https://cdn.pixabay.com/video/2024/06/12/216402_large.mp4 # riverAerial
+px330508 https://cdn.pixabay.com/video/2026/01/26/330508_large.mp4 # riverAerial
+px216718 https://cdn.pixabay.com/video/2024/06/14/216718_large.mp4 # riverAerial
+px39661 https://cdn.pixabay.com/video/2020/05/20/39661-423320491_large.mp4 # hiking
+px151685 https://cdn.pixabay.com/video/2023/02/22/151685-801443637_large.mp4 # village
+px267371 https://cdn.pixabay.com/video/2025/03/25/267371_large.mp4 # parrots
+px379748 https://cdn.pixabay.com/video/2026/09/29/379748_large.mp4 # parrots
+px46026 https://cdn.pixabay.com/video/2020/07/30/46026-447087782_large.mp4 # parrots
+px21309 https://cdn.pixabay.com/video/2019/02/11/21309-316747301_large.mp4 # parrots
+px44016 https://cdn.pixabay.com/video/2020/07/06/44016-437624489_large.mp4 # parrots
+px29529 https://cdn.pixabay.com/video/2019/11/27/29529-376565555_large.mp4 # parrots
+px28785 https://cdn.pixabay.com/video/2019/11/06/28785-372045664_large.mp4 # parrots
+px47300 https://cdn.pixabay.com/video/2020/08/16/47300-451163962_large.mp4 # macaw
+px77788 https://cdn.pixabay.com/video/2021/06/15/77788-564423260_large.mp4 # toucan
+px77786 https://cdn.pixabay.com/video/2021/06/15/77786-564423256_large.mp4 # toucan
+px94468 https://cdn.pixabay.com/video/2021/11/03/94468-643067856_large.mp4 # toucan
+px113631 https://cdn.pixabay.com/video/2022/04/11/113631-698820445_large.mp4 # toucan
+px156143 https://cdn.pixabay.com/video/2023/03/26/156143-811878125_large.mp4 # piranha
+px212433 https://cdn.pixabay.com/video/2024/05/18/212433_large.mp4 # snake
+px329420 https://cdn.pixabay.com/video/2026/01/22/329420_large.mp4 # snake
+px267701 https://cdn.pixabay.com/video/2025/03/26/267701_large.mp4 # snake
+px174311 https://cdn.pixabay.com/video/2023/08/02/174311-851138252_large.mp4 # eagle
+px174312 https://cdn.pixabay.com/video/2023/08/02/174312-851138255_large.mp4 # eagle
+px174317 https://cdn.pixabay.com/video/2023/08/02/174317-851138281_large.mp4 # eagle
+px65595 https://cdn.pixabay.com/video/2021/02/18/65595-515085078_large.mp4 # otter
+px251835 https://cdn.pixabay.com/video/2025/01/10/251835_large.mp4 # otter
+px314 https://cdn.pixabay.com/video/2015/08/11/314-135984948_large.mp4 # waterfall
+px141153 https://cdn.pixabay.com/video/2022/12/01/141153-777088823_large.mp4 # waterfall
+px281171 https://cdn.pixabay.com/video/2025/05/23/281171_large.mp4 # waterfall
+px216139 https://cdn.pixabay.com/video/2024/06/10/216139_large.mp4 # waterfall
+px212254 https://cdn.pixabay.com/video/2024/05/16/212254_large.mp4 # waterfall
+px166697 https://cdn.pixabay.com/video/2023/06/10/166697-835224043_large.mp4 # lightning
+px283737 https://cdn.pixabay.com/video/2025/06/05/283737_large.mp4 # lightning
+px21876 https://cdn.pixabay.com/video/2019/03/08/21876-322605067_large.mp4 # lightning
+px89769 https://cdn.pixabay.com/video/2021/09/26/89769-615423174_large.mp4 # drought
+px348057 https://cdn.pixabay.com/video/2026/04/21/348057_large.mp4 # steam

@@ -1,0 +1,810 @@
+M00S1	rain	rain	0	16271810	Low fast drone flight over unbroken rainforest canopy. A thin green la
+M00S2	rain	rain	0	31291127	Aerial: mist lifting off a forested valley, river glinting
+M00S3	bigTree	bigTree	0	36707151	Forest floor: giant buttress roots, light shafts through humid air, sl
+M00S4	jaguar	hiking	1	8206285	Jaguar walking toward camera, close and slow
+M00S5	anaconda	anaconda	0	38330469	Anaconda gliding through dark water
+M00S6	eel	river	1	35097199	Murky river surface; an electric eel moves through brown water
+M00S7	lightning	lightning	0	9278554	Storm clouds rolling over the rainforest, lightning flash
+M00S8	riverAerial	riverAerial	0	31574276	High aerial of the river's giant snaking meanders
+M00S9	night	night	0	29445511	Slow push down a dark jungle trail into shadow. Title fades in: **THE 
+M01S1	mist	mist	0	30770305	Cloud forest on Andes foothills, clouds sliding over ridges. On-screen
+M01S2	mist	mist	0	32640541	Snow-capped volcano rising above jungle and clouds
+M01S3	airplane	airplane	0	34283393	Small aircraft flying over forest, seen from the side
+M01S4	rain	rain	0	8397411	Top-down drone over dense canopy; graphic overlay "peels" the trees in
+M01S5	canopyAerial	canopyAerial	0	35969886	Overlay continues: hundreds of rectangular platforms light up, one by 
+M01S6	soil	soil	0	31145794	Long straight dirt track cutting through forest, seen from a drone
+M01S7	digging	digging	0	37019468	Hands brushing soil from a buried object at an excavation
+M01S8	mining	mining	0	17627281	Vast forest at golden hour, slow lateral drone move
+M01S9	mist	mist	0	33227529	Fog rolling through the trees at dawn, slow dolly
+M02S1	rain	rain	0	35587323	Endless rainforest to the horizon, high drone
+M02S2	river	river	0	32091023	Wide brown river cutting through green forest
+M02S3	rain	rain	0	8110359	Heavy rain falling on large jungle leaves, close-up
+M02S4	soil	soil	0	31145801	Hands lifting rich black soil, crumbling it
+M02S5	campfire	campfire	0	29185902	Small cooking fire with smouldering charcoal
+M02S6	cacao	bigTree	1	13294234	Cacao pods on the tree / açaí palms in the forest
+M02S7	night	night	0	11319504	Deep shadowed understory, camera creeping forward
+M02S8	jaguar	forestFloor	1	34008228	Jaguar's eyes through leaves, very close
+M02S9	jaguar	hiking	1	10965513	Jaguar slowly stalking along a riverbank
+M03S1	jaguar	rainforest	1	31129970	Jaguar face close-up, staring
+M03S2	jaguar	rainforest	1	29465272	Jaguar yawning, full canines visible
+M03S3	jaguar	hiking	1	8206285	Jaguar walking along a sandy riverbank, full body
+M03S4	jaguar	river	1	34209258	Jaguar swimming across a river
+M03S5	caiman	caiman	0	31210334	Caiman basking on a muddy bank, mouth open
+M03S6	caiman	caiman	0	27588715	Caiman sliding into water
+M03S7	jaguar	bigTree	2	28495821	Jaguar resting on a tree branch, tail flicking
+M03S8	hiking	hiking	0	10965513	POV through dense foliage, slow push, nothing visible
+M03S9	jaguar	rainforest	1	9328701	Jaguar turns its head straight to camera
+M04S1	swamp	swamp	0	32927359	Flat, still swamp water reflecting the trees
+M04S2	anaconda	anaconda	0	29216619	Anaconda head breaking the surface
+M04S3	anaconda	anaconda	0	34918013	Thick anaconda body coiling on a bank
+M04S4	anaconda	anaconda	0	35022920	Anaconda swimming slowly in a river
+M04S5	capybara	capybara	0	37121924	Capybaras chilling in the water, one blinking (light, funny beat)
+M04S6	capybara	capybara	0	29002381	Capybara at the water's edge, suddenly alert, ears up
+M04S7	swamp	swamp	0	16922978	Slow pan over a flooded forest
+M04S8	anaconda	anaconda	0	35232256	Anaconda eye and scales, extreme close-up
+M04S9	anaconda	anaconda	0	34918013	Anaconda sliding off the bank into dark water
+M05S1	boat	boat	0	6922877	Aerial of a vast brown river with a wooden boat crossing
+M05S2	fish	fish	0	8352387	Dark, cloudy water under the surface, sunbeams fading
+M05S3	eel	rainforest	1	2973328	Electric eel swimming, side view
+M05S4	eel	rainforest	1	29702246	Electric eel turning close to camera
+M05S5	piranha	piranha	0	16012767	School of red-bellied piranhas
+M05S6	village	village	0	32934430	Riverside town of wooden houses on stilts, boats moored
+M05S7	caiman	caiman	0	31163984	Night river, flashlight beam catching a caiman's eyes
+M05S8	drought	drought	0	30124780	Cracked, dried riverbed; stranded boats on mud
+M05S9	drought	drought	0	6498490	Rocks emerging from the low river; camera slowly pushes toward the sto
+M06S1	swamp	swamp	0	32927359	Aerial: flat wetland, water channels shining between forest islands. T
+M06S2	swamp	swamp	0	28495821	Wide drone glide over flooded grassland and forest patches
+M06S3	helicopter	rainforest	1	10632751	Helicopter flying low over forest
+M06S4	canopyAerial	canopyAerial	0	37009841	Forest-covered low hill rising from the plain
+M06S5	rain	rain	0	26621653	Top-down aerial with graphic points lighting up across it (ILLUSTRATIO
+M06S6	canopyAerial	canopyAerial	0	37009941	Huge open plain with tree islands to the horizon
+M06S7	otter	otter	0	39993996	Excavation: brush revealing pottery fragments
+M06S8	sunset	sunset	0	31574277	Green conical hill at sunset, slow push
+M06S9	canopyAerial	canopyAerial	0	39884407	Drone climbing up a forested hill, revealing the plain behind
+M07S1	swamp	swamp	0	16922978	Raised straight track crossing a wetland, from above
+M07S2	canopyAerial	canopyAerial	0	19526510	Long straight embankment road vanishing into distance
+M07S3	soil	soil	0	31145801	People walking along a dirt road, wide shot
+M07S4	river	river	0	36693907	Canal or channel of still water from a drone
+M07S5	rainforest	rainforest	0	10632755	Maize field in wind
+M07S6	canopyAerial	canopyAerial	0	34082099	Forest edge meeting farmland, aerial
+M07S7	canopyAerial	canopyAerial	0	33655185	American suburb from a drone: cul-de-sacs, lawns
+M07S8	rain	rain	0	38911394	Back to vast green forest aerial
+M07S9	sunset	sunset	0	4718945	Big river at dusk, slow drift
+M08S1	boat	boat	0	38929921	Old wooden boat drifting on a wide brown river
+M08S2	boat	boat	0	6004638	POV from a boat moving downriver, forest on both banks
+M08S3	campfire	campfire	0	29379633	Hand writing with a quill by candlelight
+M08S4	fire	fire	0	33660407	Smoke rising from the riverbank forest
+M08S5	river	river	0	35771037	Path leading from the river into the forest
+M08S6	rainforest	rainforest	0	36382051	Bow drawn, arrow released (archer in forest)
+M08S7	rapids	lightning	1	32943917	Storm on the river, waves and rain
+M08S8	sunset	sunset	0	4718945	Empty, quiet riverbank at dusk
+M08S9	night	night	0	36492190	Dark forest at night, slow push
+M09S1	map	map	0	34143147	Old map unrolled on a table, slow move
+M09S2	rainforest	rainforest	0	34082098	Dense, wild, tangled forest
+M09S3	lab	lab	0	4114797	Scientist looking into a microscope
+M09S4	lab	lab	0	32402591	Microscope view of moving cells / microorganisms
+M09S5	rainforest	rainforest	0	4779387	Empty thatched hut in the forest
+M09S6	ruins	bigTree	1	13294234	Overgrown ruins swallowed by roots
+M09S7	bigTree	bigTree	0	36707151	Young trees and vines growing over a clearing
+M09S8	rain	rain	0	31574274	Lush canopy in sunlight
+M09S9	rain	rain	0	34969428	Top-down canopy drone with scan line (ILLUSTRATION)
+M10S1	deforestation	deforestation	0	36472040	Aerial: forest edge cut sharply into cleared land
+M10S2	cattle	deforestation	1	34082101	Cattle pasture with lone trees, from above. Text: *ACRE, BRAZIL*
+M10S3	digging	canopyAerial	1	19526511	Circular / geometric earthwork from a drone. On-screen note if a stand
+M10S4	digging	rainforest	1	40430532	Long trench cutting across grassland
+M10S5	digging	hiking	1	8206285	Person standing in a deep ditch for scale
+M10S6	canopyAerial	canopyAerial	0	25920873	Huge open grass field, drone rising
+M10S7	bigTree	bigTree	0	13294234	Old tree standing in a field
+M10S8	rainforest	rainforest	0	13699618	Empty, flat field, slow push (nothing there)
+M10S9	sunset	sunset	0	31574277	Evening light over the field, long shadows
+M11S1	campfire	fire	1	33660411	Bonfire at night, sparks rising
+M11S2	campfire	fire	1	38367187	Torch-lit path at dusk / flames close
+M11S3	canopyAerial	canopyAerial	0	20256980	Intact forest around a small clearing
+M11S4	mining	mining	0	7779603	Scientist examining a soil core / sample in a lab
+M11S5	rainforest	rainforest	0	11887276	Bamboo forest swaying
+M11S6	rain	rain	0	4685052	Palm trees in rainforest
+M11S7	deforestation	deforestation	0	33185346	Chainsaw cutting into a tree
+M11S8	cattle	deforestation	1	35075537	Wide cattle pasture where forest used to be
+M11S9	soil	night	1	40983417	Hands crumbling very dark soil, slow motion
+M12S1	soil	rainforest	1	36588980	Pale, sandy red tropical soil, close
+M12S2	soil	hiking	1	10965513	Hands lifting deep black soil
+M12S3	fire	fire	0	35461543	Charcoal pieces in a fire pit
+M12S4	otter	otter	0	12690275	Broken pottery pieces in dirt
+M12S5	fire	fire	0	31129970	Smoke drifting from a smouldering field fire
+M12S6	soil	night	1	36492194	Green crops growing strongly in dark soil
+M12S7	digging	night	1	9083215	Shovel digging into dark earth
+M12S8	soil	rainforest	1	31574278	Bags of soil / potted plants on a garden shelf
+M12S9	night	night	0	10779195	Aerial: dark river through endless forest
+M13S1	rain	rain	0	933704	Slow tilt up a giant rainforest tree
+M13S2	drought	drought	0	37533932	Brazil nut tree, or nuts being cracked open
+M13S3	cacao	bigTree	1	28495821	Cacao pods on a tree
+M13S4	rainforest	rainforest	0	34109251	Açaí palm with fruit bunches
+M13S5	river	river	0	39628459	Forest path near a river
+M13S6	hiking	hiking	0	10965513	Hand picking fruit from a tree
+M13S7	rain	rain	0	36618204	Wide aerial: forest to the horizon
+M13S8	parrots	parrots	0	30252366	Parrots eating fruit in a tree
+M13S9	riverAerial	riverAerial	0	9480802	River curving deep into the forest, drone follows
+M14S1	riverAerial	riverAerial	0	32091020	Clear river winding through forest. Text: *UPPER XINGU, BRAZIL*
+M14S2	digging	rainforest	1	12999335	Archaeologist with GPS / survey instrument in the field
+M14S3	village	village	0	18410915	Large open circular clearing / village plaza from above
+M14S4	rainforest	rainforest	0	34697024	Straight path through forest, low tracking
+M14S5	sunrise	sunrise	0	38500577	Sunrise over the forest
+M14S6	digging	bigTree	1	36707151	Ditch or ravine in forest ground
+M14S7	fish	fish	0	31704799	Fish ponds / still water in forest
+M14S8	canopyAerial	canopyAerial	0	39447081	Aerial: forest patches and fields
+M14S9	fish	fish	0	16067332	River at golden hour, a fishing canoe
+M15S1	sunrise	sunrise	0	5353978	Canoe gliding on calm river at dawn
+M15S2	fish	fish	0	35552250	Fishing net thrown over a river
+M15S3	fish	fish	0	8352904	Fish being pulled from a net
+M15S4	bigTree	rainforest	1	6132609	Manioc / cassava roots being peeled
+M15S5	village	village	0	32934427	Open village clearing from the air
+M15S6	map	lab	1	8327104	Hands holding an old map / research papers
+M15S7	fire	fire	0	31129970	Smoke rising from a village fire at dusk
+M15S8	mining	mining	0	40458547	Golden light through trees
+M15S9	mining	mining	0	17627281	Glittering gold flakes in a pan / gold nuggets
+M16S1	mining	mining	0	36693907	Gold nuggets glinting in water
+M16S2	mist	mist	0	3177845	Mountain lake in mist (Andes). Text: *LEGEND*
+M16S3	mining	mining	0	17627281	Gold dust / glitter falling in light
+M16S4	boat	boat	0	2316940	Explorers' tall ship on ocean
+M16S5	hiking	hiking	0	8206285	Thick jungle, machete cutting vines
+M16S6	rain	rain	0	35771035	Rain-soaked jungle, dark
+M16S7	campfire	night	1	31574276	Candle blown out in darkness
+M16S8	mist	mist	0	9010840	Jungle mountains in cloud
+M16S9	mist	mist	0	5019813	Mist closing over forest
+M17S1	night	night	0	36492194	Dark jungle, slow push toward a gap in the leaves
+M17S2	eagle	eagle	0	36517197	Harpy eagle (or large eagle) staring
+M17S3	caiman	caiman	0	4996609	Caiman at night, eyes glowing
+M17S4	otter	otter	0	12690275	Giant otters swimming as a family
+M17S5	ants	ants	0	13456423	Large ant walking on a leaf, macro
+M17S6	frog	frog	0	34917744	Bright blue poison dart frog
+M17S7	snake	snake	0	7980062	Snake moving through leaves
+M17S8	jaguar	night	1	36492190	Jaguar walking past at night
+M17S9	canopyAerial	canopyAerial	0	35802404	Canopy from below, slow spin, then cut to black
+M18S1	eagle	eagle	0	36517198	Harpy eagle face, crest raised
+M18S2	eagle	eagle	0	15527620	Eagle spreading huge wings on a branch
+M18S3	sloth	sloth	0	18233941	Sloth hanging in a tree
+M18S4	monkey	monkey	0	18496789	Monkeys leaping through the canopy
+M18S5	eagle	eagle	0	33199262	Eagle talons gripping a branch, close-up
+M18S6	digging	rainforest	1	37218117	Grizzly bear paw / claws digging
+M18S7	bigTree	bigTree	0	28495821	Giant kapok / ceiba tree towering over forest
+M18S8	parrots	parrots	0	20758496	Large bird nest high in a tree
+M18S9	eagle	eagle	0	36503072	Eagle taking off and gliding down toward a river
+M19S1	caiman	caiman	0	27588732	Caiman eyes and snout just above the water
+M19S2	caiman	caiman	0	31210334	Large dark caiman on a riverbank
+M19S3	night	night	0	35969886	Night river, flashlight beam over the surface
+M19S4	capybara	capybara	0	37121925	Capybara drinking at the edge of the water
+M19S5	caiman	caiman	0	4996609	Crocodilian lunging out of the water
+M19S6	rainforest	rainforest	0	35587323	Leather goods / tannery hides (stand-in for skins trade)
+M19S7	caiman	caiman	0	27588732	Caimans basking together
+M19S8	caiman	caiman	0	35232256	Caiman with jaws open, a bird beside it
+M19S9	otter	otter	0	12690275	Otter heads popping up in a river
+M20S1	otter	rainforest	1	2973328	Giant otters swimming fast in a group
+M20S2	otter	rainforest	1	6132609	Otter close-up, wet whiskers
+M20S3	otter	rainforest	1	10632755	Otter family on a bank
+M20S4	otter	fish	1	8950664	Otter diving and surfacing with a fish
+M20S5	otter	fish	1	34917978	Otter loudly crunching a fish, head-on (funny)
+M20S6	otter	rainforest	1	4779387	Otters calling, mouths open
+M20S7	caiman	caiman	0	31210334	Caiman sliding away from the bank
+M20S8	otter	rainforest	1	39884407	Otters resting on a log
+M20S9	ants	ants	0	35810246	Large ant on a leaf, macro push
+M21S1	ants	ants	0	14098007	Big black ant on a leaf, extreme macro
+M21S2	ants	ants	0	5768645	Ant walking up a tree trunk
+M21S3	butterfly	butterfly	0	4166074	Scientist in a field notebook / magnifying glass on insects
+M21S4	campfire	rainforest	3	36472040	Glowing hot charcoal / embers
+M21S5	hiking	hiking	0	8206285	Clock hands moving
+M21S6	ants	ants	0	12999335	Ants swarming at the base of a tree
+M21S7	ants	ants	0	13456423	Ant close-up, mandibles open
+M21S8	weaving	hiking	1	10965513	Hands weaving palm leaves
+M21S9	mist	mist	0	9540152	Forest at dawn, mist
+M22S1	sunrise	sunrise	0	26829488	River and forest at morning (no people identified)
+M22S2	weaving	hiking	1	10965513	Woven palm-leaf craft in hands
+M22S3	weaving	forestFloor	1	8110359	Leaves being woven together, close-up
+M22S4	hiking	hiking	0	10965513	Hands drumming on a hand drum
+M22S5	hiking	hiking	0	8206285	Hand clenching into a fist, close-up
+M22S6	sunset	sunset	0	4718945	Silhouettes walking at sunset
+M22S7	rain	rain	0	38929921	Sunrise over the forest canopy
+M22S8	frog	frog	0	36426152	Bright red frog on a leaf
+M22S9	frog	frog	0	34917744	Blue poison dart frog hopping
+M23S1	frog	forestFloor	1	5768645	Yellow-and-black poison frog, macro
+M23S2	frog	forestFloor	1	13699618	Red-and-blue frog on moss
+M23S3	ants	ants	0	35810246	Tiny ants and mites on a leaf, macro
+M23S4	frog	rainforest	1	9480802	Frog in a glass terrarium
+M23S5	rainforest	rainforest	0	34082098	Blowgun / bamboo tube (or dart)
+M23S6	bigTree	rainforest	1	32640541	Thick lianas twisting up a tree
+M23S7	fire	night	2	10779195	Dark liquid simmering in a pot over fire
+M23S8	monkey	monkey	0	35232253	Monkey high in a tree
+M23S9	rainforest	rainforest	0	30770305	Surgeons in an operating room
+M24S1	rainforest	rainforest	0	9328701	Syringe being prepared, close-up
+M24S2	rainforest	rainforest	0	29465272	Anesthesiologist checking monitors
+M24S3	canopyAerial	canopyAerial	0	31291128	Surgical lights switching on above a table
+M24S4	lab	rainforest	1	11887276	Lab vials on a rack, pipette
+M24S5	bigTree	bigTree	0	36707151	Liana vine climbing a trunk, slow tilt
+M24S6	rainforest	rainforest	0	34697024	Old apothecary bottles on shelves
+M24S7	bigTree	bigTree	0	28495821	Bark peeling from a tree trunk
+M24S8	rain	rain	0	35771035	Rainforest interior with sunbeams
+M24S9	snake	snake	0	37214359	Snake sliding through dead leaves
+M25S1	snake	snake	0	38330469	Pit viper coiled on the forest floor
+M25S2	snake	snake	0	37214359	Snake head close-up, tongue flicking
+M25S3	hiking	hiking	0	10965513	Thermal-camera footage (people / animals in heat colors)
+M25S4	night	night	0	29445511	Rodent on the forest floor at night
+M25S5	snake	snake	0	7980062	Snake strike, slow motion
+M25S6	snake	snake	0	37214359	Eggs in leaf litter
+M25S7	hiking	hiking	0	10965513	Hiker's boots on a jungle trail
+M25S8	night	night	0	40983417	Headlamp beam moving through dark jungle
+M25S9	spider	spider	0	8458569	Huge hairy tarantula emerging from a burrow
+M26S1	spider	spider	0	5000135	Giant tarantula walking toward camera
+M26S2	spider	spider	0	33305860	Tarantula next to a hand or object for scale
+M26S3	spider	spider	0	8458648	Tarantula raising front legs (threat pose)
+M26S4	spider	rainforest	1	37218117	Close-up of tarantula hairs
+M26S5	parrots	parrots	0	17683385	Hummingbird hovering
+M26S6	rainforest	rainforest	0	36588980	Old illustrated book pages turning
+M26S7	soil	rainforest	1	40430532	Earthworm in soil
+M26S8	spider	spider	0	8458648	Tarantula backing into its burrow (funny)
+M26S9	parrots	parrots	0	30252363	Wide jungle shot, birds calling everywhere
+M27S1	macaw	macaw	0	30049204	Macaws flying over canopy
+M27S2	butterfly	river	1	28633949	Butterflies on a riverbank (puddling)
+M27S3	toucan	toucan	0	30049885	Toucan on a branch
+M27S4	butterfly	iguana	1	14097807	Lizard / insect camouflaged on bark
+M27S5	butterfly	rainforest	1	37009841	Mantis catching an insect
+M27S6	map	rainforest	2	36382051	Scientist with a notebook in the forest
+M27S7	parrots	parrots	0	30252367	Rare colorful bird in the canopy
+M27S8	mist	mist	0	11115722	Fog over the canopy
+M27S9	jaguar	river	1	7700054	Jaguar drinking from a river
+M28S1	jaguar	rainforest	1	34969428	Jaguar crouched, staring
+M28S2	anaconda	anaconda	0	38330469	Anaconda coiled in shallow water
+M28S3	jaguar	rainforest	1	31574274	Jaguar's jaws close-up
+M28S4	jaguar	river	1	35771034	Jaguar wading into water
+M28S5	snake	snake	0	7980062	Snake moving away fast through water
+M28S6	anaconda	anaconda	0	34918013	Anaconda head close, still
+M28S7	jaguar	hiking	1	10965513	Jaguar walking away along the bank
+M28S8	river	river	0	7700052	Wide river, still and empty
+M28S9	piranha	piranha	0	16067332	Piranhas swirling
+M29S1	piranha	piranha	0	34917978	Piranha close-up, teeth visible
+M29S2	steam	boat	1	7700051	Old steamboat / riverboat on a river
+M29S3	rainforest	rainforest	0	34082101	Old book with a typewriter
+M29S4	cattle	river	1	2405523	Cattle crossing a river
+M29S5	fish	fish	0	11402819	Fish feeding frenzy
+M29S6	fish	fish	0	27379212	Fishing net with hundreds of fish
+M29S7	piranha	piranha	0	16012767	Calm piranhas swimming peacefully in a tank (funny)
+M29S8	hiking	hiking	0	10965513	Person swimming in a calm Amazon river
+M29S9	piranha	piranha	0	16067332	Piranha school turning at once
+M30S1	piranha	piranha	0	16012767	Red-bellied piranhas swimming toward camera
+M30S2	drought	drought	0	2405523	Shrinking river, exposed sandbanks
+M30S3	fish	fish	0	37796552	Dense fish packed in shallow water
+M30S4	piranha	piranha	0	34917978	Piranha nest guarding / piranhas circling
+M30S5	river	river	0	10986488	Swimmers splashing at a river beach
+M30S6	fish	fish	0	27379210	Fisherman unhooking a fish carefully
+M30S7	piranha	piranha	0	16067332	Piranha jaw close-up
+M30S8	sunset	sunset	0	4718945	Calm river at sunset, empty
+M30S9	fish	fish	0	19120688	Tiny thin fish in murky water
+M31S1	river	river	0	32339835	Murky brown water, close to the surface
+M31S2	fish	fish	0	36329377	Small slim catfish in an aquarium
+M31S3	fish	fish	0	35552249	Large fish gills opening and closing
+M31S4	hiking	hiking	0	10965513	Person wading into a river
+M31S5	hiking	river	1	4231749	Man quickly stepping back out of the water (funny)
+M31S6	map	rainforest	1	31574278	Doctor reading medical papers
+M31S7	lab	rainforest	1	37009941	Microscope / research lab
+M31S8	mist	mist	0	5304548	Peaceful river at morning
+M31S9	eel	night	1	40983417	Electric eel gliding through dark water
+M32S1	eel	rainforest	1	19526510	Electric eel swimming, side view
+M32S2	riverAerial	riverAerial	0	37533932	Clear tributary river from above
+M32S3	eel	fish	1	37279512	Several eels / long fish moving together
+M32S4	fish	fish	0	37796552	Small silver fish schooling tightly
+M32S5	fish	fish	0	35552250	Fish ball / baitball close
+M32S6	lightning	lightning	0	30487402	Lightning flash in the sky (metaphor cut)
+M32S7	fish	fish	0	31704799	Fish jumping out of the water in panic
+M32S8	eel	rainforest	1	36618204	Electric eel surfacing to gulp air
+M32S9	fish	fish	0	19120688	Shark fin cutting through brown water
+M33S1	fish	fish	0	35552249	Bull shark swimming, underwater
+M33S2	riverAerial	riverAerial	0	32091020	Ocean meeting a river mouth, aerial
+M33S3	village	village	0	15187012	River city skyline from the water / port
+M33S4	fish	fish	0	11402819	Shark side profile, close
+M33S5	fish	fish	0	8950664	Diagram-free: shark slowly turning
+M33S6	fish	fish	0	36329377	Murky river water, dim light
+M33S7	fish	fish	0	27379210	Fishermen in a canoe
+M33S8	fish	fish	0	27379212	Shark jaws / teeth
+M33S9	rapids	river	1	30281924	Huge brown wave rolling up a river
+M34S1	rapids	river	1	7700051	Tidal bore wave rolling up a river
+M34S2	night	night	0	36492194	Full moon rising over water
+M34S3	soil	river	2	30281924	Muddy wave breaking along a riverbank
+M34S4	rapids	rainforest	2	10632751	Wave pushing through trees at the edge
+M34S5	cattle	river	2	18410915	Wave with debris and branches
+M34S6	rapids	rainforest	1	38911394	Surfer riding a long wave
+M34S7	rainforest	rainforest	0	19526511	Surfer close-up, crouched on the board
+M34S8	rapids	river	1	4231749	Wave fading into calm water
+M34S9	steam	river	1	32091023	Steam rising off a jungle river
+M35S1	steam	river	1	35771037	Steam drifting over a forest river
+M35S2	hiking	rainforest	1	4685052	Boy listening to a story / old man talking (generic)
+M35S3	mist	mist	0	4525344	Jungle river with mist
+M35S4	steam	rainforest	2	31291127	Hiker walking through jungle toward steam
+M35S5	steam	river	1	35097199	Hot water bubbling over rocks
+M35S6	lab	river	1	28633949	Thermometer in water / scientist measuring
+M35S7	steam	rainforest	2	16922978	Steam rising through trees in light
+M35S8	night	night	0	35969886	Dark rock and hot water flowing
+M35S9	frog	river	2	34209258	Small frog on a rock beside steaming water
+M36S1	steam	sunrise	1	5353978	Steam over a river at dawn
+M36S2	rain	rain	0	26621653	Rain falling on a mountain forest
+M36S3	rainforest	rainforest	0	36472040	Cracks and faults in rock
+M36S4	steam	river	1	32339835	Hot spring water pouring into a river
+M36S5	frog	rainforest	1	36588980	Frog sitting on a wet rock
+M36S6	steam	river	1	6922877	Close steam over water, slow motion
+M36S7	river	river	0	10986488	Healing plants / leaves in hot water
+M36S8	river	river	0	2316940	Forest with soft light around a river
+M36S9	dolphin	dolphin	0	15546560	Pink river dolphin surfacing
+M37S1	dolphin	rainforest	1	34697024	Pink dolphin breaking the surface
+M37S2	dolphin	fish	1	33199262	River dolphin underwater, long snout
+M37S3	dolphin	dolphin	0	15546560	Dolphin turning its flexible neck
+M37S4	night	night	0	36492190	Village festival lights at night / music
+M37S5	night	night	0	29445511	Man in a white hat walking away at night
+M37S6	rainforest	rainforest	0	11887276	Hat on a table / close-up of a hat
+M37S7	night	night	0	35969886	River at night, moonlight
+M37S8	dolphin	rainforest	1	8110359	Dolphin diving, tail up
+M37S9	fish	fish	0	36329377	Huge fish rising to gulp air at the surface
+M38S1	fish	fish	0	27379210	Arapaima swimming, side view
+M38S2	fish	fish	0	27379212	Arapaima close-up, scales
+M38S3	fish	fish	0	31704799	Fish surfacing to gulp air
+M38S4	fish	fish	0	34917978	Fisherman with a harpoon in a canoe
+M38S5	river	river	0	30124780	Empty lake, still
+M38S6	hiking	river	1	38911394	Community meeting / people counting by a lake
+M38S7	fish	fish	0	11402819	Fishermen in canoe watching the water
+M38S8	fish	fish	0	27379210	Healthy lake with fish surfacing
+M38S9	dolphin	river	1	37533932	Dolphin floating in hot, shallow lake water
+M39S1	drought	drought	0	6498490	Shallow, sun-baked lake
+M39S2	drought	drought	0	37533932	Aerial: low water, sandbanks. Text: *LAKE TEFÉ, BRAZIL*
+M39S3	rainforest	rainforest	0	32640541	Thermometer in hot sun
+M39S4	steam	river	1	32339835	Hot tub / steaming water (comparison)
+M39S5	fish	fish	0	16012767	Dead fish on a dry shore
+M39S6	boat	boat	0	6004638	Rescuers in a boat on a lake
+M39S7	lab	river	1	28633949	Scientist with clipboard by water
+M39S8	drought	drought	0	6498490	Cracked dry riverbed, slow push
+M39S9	drought	drought	0	37533932	Rocks emerging from a low river
+M40S1	drought	drought	0	2405523	Rocky riverbank exposed at low water
+M40S2	night	night	0	36492190	Dark and light rivers meeting side by side
+M40S3	village	village	0	37593786	City of Manaus skyline from the river
+M40S4	hiking	rainforest	1	9328701	Hand touching a rock surface with grooves
+M40S5	river	river	0	31574278	Smooth grooves in rock with water
+M40S6	digging	rainforest	2	4685052	Archaeologist on rocks with a notebook
+M40S7	drought	drought	0	6498490	River in 2010-style drought, aerial
+M40S8	sunset	river	1	6922877	Sunset over the river, rocks in silhouette
+M40S9	river	river	0	7700051	Water rising back over the stones
+M41S1	rain	rain	0	30770305	Clouds forming above the canopy, timelapse
+M41S2	rain	rain	0	31574274	Mist rising from trees after rain
+M41S3	rain	rain	0	31291127	Leaf with water droplets, macro
+M41S4	mist	mist	0	4364654	Huge cloud bank moving over forest
+M41S5	rain	rain	0	38929921	Rain shower sweeping across the canopy
+M41S6	rain	rain	0	35587323	Farmland and fields in rain (south)
+M41S7	drought	drought	0	6498490	Cleared land with dust
+M41S8	rain	rain	0	4779387	Sunset over the canopy
+M41S9	map	rainforest	2	36382051	Explorer's old hat and compass on a map (vintage look)
+M42S1	map	rainforest	1	12999335	Old compass on a vintage map
+M42S2	map	rainforest	1	9480802	Vintage leather journal, pen writing
+M42S3	hiking	hiking	0	10965513	Three people walking into jungle (back view)
+M42S4	rainforest	rainforest	0	37009941	Dense jungle in Mato Grosso-like terrain
+M42S5	rainforest	rainforest	0	10632755	Letter being sealed / envelope
+M42S6	campfire	night	2	40983417	Campfire burning out at night
+M42S7	night	night	0	36492190	Jungle swallowing a trail, push into darkness
+M42S8	map	rainforest	1	2973328	Newspaper printing press (period-style)
+M42S9	map	rainforest	1	37009841	Map with a red circle / pin pushed in
+M43S1	rainforest	rainforest	0	13699618	Old manuscript pages
+M43S2	campfire	rainforest	1	19526510	Candlelit old document
+M43S3	ruins	rainforest	1	6132609	Stone ruins overgrown (generic)
+M43S4	rainforest	rainforest	0	8110359	Earth-built mound in forest
+M43S5	riverAerial	riverAerial	0	32091020	Clear river winding through forest aerial
+M43S6	rainforest	rainforest	0	31210334	Straight path in forest
+M43S7	canopyAerial	canopyAerial	0	36903666	Open plaza / clearing from above
+M43S8	rainforest	rainforest	0	16922978	Book on a table, close-up (generic)
+M43S9	hiking	river	1	34209258	Search party boots crossing a stream
+M44S1	canoe	canoe	0	10986488	Expedition canoe loaded with gear
+M44S2	rainforest	rainforest	0	2973328	Vintage-style film camera
+M44S3	rapids	river	1	18410915	Rapids on a jungle river
+M44S4	sunset	rainforest	1	38911394	Jungle at dusk, empty camp
+M44S5	forestFloor	forestFloor	0	5768645	Old bones on the forest floor
+M44S6	rainforest	rainforest	0	9480802	Modern expedition gear: GPS, backpack
+M44S7	river	river	0	31574277	Gear piled on a riverbank (funny/light)
+M44S8	mist	mist	0	13236825	River fog, empty
+M44S9	riverAerial	riverAerial	0	32091020	Wild unknown river from above
+M45S1	riverAerial	riverAerial	0	35969886	Narrow river through dense jungle, aerial
+M45S2	canoe	canoe	0	10986488	Old canoes / dugout canoe
+M45S3	map	rainforest	1	37009941	Two men looking at a map (back view)
+M45S4	riverAerial	riverAerial	0	32091020	River sign / unknown river bend
+M45S5	rapids	rainforest	1	30770305	Violent rapids
+M45S6	village	village	0	10740244	Men carrying a canoe overland (portage)
+M45S7	fire	rainforest	1	32640541	Food running low: empty pot
+M45S8	rain	rain	0	26621653	Rain pounding a jungle camp
+M45S9	sunset	night	1	40983417	Dark river at dusk
+M46S1	rapids	rainforest	1	34697024	Rapids crashing over rocks
+M46S2	drought	drought	0	37533932	Leg in shallow water against rocks
+M46S3	rainforest	rainforest	0	36472040	Fever: sweating face, low light (generic)
+M46S4	night	night	0	40983417	Medicine bottle on a dark table
+M46S5	hiking	rainforest	1	8110359	Hands holding firm, close-up
+M46S6	canoe	canoe	0	10986488	Canoe drifting downstream
+M46S7	sunrise	sunrise	0	26829488	Thin man silhouette at sunrise
+M46S8	river	river	0	30281924	River widening into calm water
+M46S9	mining	mining	0	17627281	Wide river aerial at golden hour. Text: *RIO ROOSEVELT*
+M47S1	rainforest	rainforest	0	31210334	Vintage Ford Model T driving
+M47S2	bigTree	rainforest	1	38911394	Rubber tree tapped, latex dripping
+M47S3	riverAerial	riverAerial	0	9480802	Wide river (Tapajós-like) aerial
+M47S4	village	village	0	20256980	White wooden houses with porches
+M47S5	rainforest	rainforest	0	2973328	Ice cream scoop / vintage diner
+M47S6	bigTree	rainforest	1	37009941	Rows of trees in a plantation
+M47S7	forestFloor	forestFloor	0	5768645	Diseased leaves with spots
+M47S8	rainforest	rainforest	0	32640541	Broken plates / crowd noise (riot hint)
+M47S9	bigTree	rainforest	1	30770305	Abandoned building overgrown with vines
+M48S1	fire	rainforest	2	16922978	Old steam locomotive puffing smoke
+M48S2	rapids	river	1	28633949	River rapids blocking a river
+M48S3	rainforest	rainforest	0	36472040	Rusty railway tracks through forest
+M48S4	rainforest	rainforest	0	34697024	Workers' tools: sledgehammer on rail spike
+M48S5	forestFloor	forestFloor	0	5768645	Mosquito on skin, macro
+M48S6	mist	mist	0	856429	Graveyard crosses in mist
+M48S7	rainforest	rainforest	0	8110359	First train crossing a bridge (vintage-style)
+M48S8	forestFloor	forestFloor	0	5768645	Abandoned railway station, leaves blowing
+M48S9	rainforest	rainforest	0	30770305	Abandoned locomotive rusting in jungle
+M49S1	rain	rain	0	26621653	Endless canopy, aerial, early morning
+M49S2	fire	canopyAerial	1	31291128	Smoke rising from deep in the canopy
+M49S3	airplane	rainforest	1	31210334	Small plane flying over forest (wide)
+M49S4	canopyAerial	canopyAerial	0	25920873	Forest clearing with gardens from above
+M49S5	river	river	0	38330469	River through untouched forest
+M49S6	soil	river	1	7700051	Footprints in river mud
+M49S7	deforestation	deforestation	0	33185346	Logging truck / felled trees
+M49S8	mining	canopyAerial	1	38500577	Gold mining pit in jungle, aerial
+M49S9	sunset	rainforest	1	34697024	Lonely forest clearing with a single hut silhouette at dusk
+M50S1	rainforest	rainforest	0	16922978	Dense forest, one shaft of light
+M50S2	canopyAerial	canopyAerial	0	36903666	Forest in Rondônia-like terrain, aerial. Text: *RONDÔNIA, BRAZIL*
+M50S3	hiking	rainforest	1	9480802	Hole in the earth, dug by hand (generic)
+M50S4	rainforest	rainforest	0	30770305	Thatched hut
+M50S5	rainforest	rainforest	0	38911394	Forest garden: corn and manioc
+M50S6	hiking	rainforest	1	30770305	Rangers walking in forest (back view)
+M50S7	rainforest	rainforest	0	38911394	Hammock hanging in a hut, still
+M50S8	macaw	macaw	0	29579469	Macaw feathers close-up
+M50S9	sunset	canopyAerial	1	35802404	Wide forest at dusk
+M51S1	hiking	rainforest	1	34697024	Two hands shaking, close
+M51S2	hiking	rainforest	1	30770305	Person sneezing / cold symptoms (generic)
+M51S3	lab	rainforest	1	8110359	Microscope view of cells
+M51S4	riverAerial	riverAerial	0	37533932	River in Panará-like region, aerial
+M51S5	canopyAerial	canopyAerial	0	39447081	Road cutting through forest, aerial
+M51S6	village	village	0	18410915	Empty village clearing
+M51S7	canoe	canoe	0	32091020	Survivors' symbol: canoe on a calm river
+M51S8	rainforest	rainforest	0	30770305	Forest with protected-area feel
+M51S9	rain	rain	0	26621653	Sun dropping below the canopy
+M52S1	night	night	0	40983417	Jungle at blue hour, dark
+M52S2	frog	rainforest	2	30770305	Tree frog calling, vocal sac inflating
+M52S3	butterfly	forestFloor	1	5768645	Cicada / katydid on a leaf
+M52S4	rainforest	canopyAerial	1	5353978	Owl turning its head
+M52S5	flashlight	rainforest	1	30770305	Headlamp in jungle, POV
+M52S6	spider	night	1	40983417	Spider eyes reflecting light / spider web with dew
+M52S7	bat	bat	0	7181542	Bats flying at dusk
+M52S8	fire	canopyAerial	3	36903666	Fireflies glowing
+M52S9	mushroom	night	2	40983417	Glowing fungi / mushrooms in darkness
+M53S1	mushroom	mushroom	0	34409411	Glowing mushrooms, timelapse
+M53S2	mushroom	mushroom	0	37891366	Fungi on rotten wood, close
+M53S3	butterfly	forestFloor	3	5768645	Small beetle walking toward the glow
+M53S4	mushroom	canopyAerial	2	35802404	Rotting log covered in fungi
+M53S5	forestFloor	forestFloor	0	5768645	Leaf litter, close, decomposing
+M53S6	bigTree	canopyAerial	2	5353978	Roots and fungal threads (mycelium)
+M53S7	night	canopyAerial	3	35802404	Wide night forest
+M53S8	bat	bat	0	7181542	Bat hanging upside down
+M53S9	bat	canopyAerial	2	5353978	Bat flying toward camera, slow motion
+M54S1	bat	bat	0	7181542	Bat flying at night, slow motion
+M54S2	cattle	deforestation	1	35075537	Cattle resting at night in a pasture
+M54S3	bat	canopyAerial	3	5353978	Bat crawling on the ground (vampires walk)
+M54S4	bat	canopyAerial	2	37533932	Bat face close-up
+M54S5	bat	REUSE	99	28495821	Bats roosting together in a cave
+M54S6	bat	canopyAerial	2	37533932	Bats huddled, grooming each other
+M54S7	lab	REUSE	99	31574274	Lab pipette with red liquid
+M54S8	lab	canopyAerial	2	37533932	Medical research lab
+M54S9	frog	forestFloor	1	5768645	Transparent glass frog on a leaf, from below
+M55S1	frog	canopyAerial	3	37533932	Glass frog on a leaf, close
+M55S2	frog	REUSE	99	16922978	Frog belly view, organs visible
+M55S3	frog	forestFloor	1	5768645	Frog resting on the underside of a leaf
+M55S4	forestFloor	canopyAerial	2	37533932	Leaf with light passing through
+M55S5	lab	REUSE	99	35969886	Red blood cells under a microscope
+M55S6	frog	canopyAerial	2	37533932	Frog close, completely still
+M55S7	frog	REUSE	99	11887276	Frog waking and moving
+M55S8	lab	REUSE	99	31129970	Medical scan screen / researcher
+M55S9	butterfly	forestFloor	1	5768645	A "leaf" that moves (leaf katydid)
+M56S1	butterfly	REUSE	99	40430532	Leaf katydid walking on a branch
+M56S2	butterfly	forestFloor	1	5768645	Katydid close-up, leaf veins on wings
+M56S3	butterfly	REUSE	99	933704	Stick insect on a twig
+M56S4	parrots	parrots	0	30252365	Potoo bird on a branch, looking like wood
+M56S5	rainforest	REUSE	99	10632755	Potoo, eyes closed, motionless
+M56S6	rainforest	REUSE	99	31129970	Potoo opening its huge mouth (funny)
+M56S7	butterfly	REUSE	99	38911394	Moth flying at night near a light
+M56S8	night	REUSE	99	13699618	Potoo calling at night (or owl-like call)
+M56S9	ants	ants	0	14098007	Army ants marching in a column
+M57S1	ants	ants	0	13456423	Army ant column on the forest floor
+M57S2	ants	ants	0	14098007	Ants pouring over leaves
+M57S3	ants	ants	0	35810246	Ants carrying prey
+M57S4	butterfly	REUSE	99	8206285	Insects fleeing / cricket jumping
+M57S5	parrots	parrots	0	30252371	Small birds hopping near the forest floor
+M57S6	ants	ants	0	35810246	Ants forming a bridge with their bodies
+M57S7	ants	ants	0	13456423	Ant cluster (bivouac)
+M57S8	ants	ants	0	35810246	Ants on a tree trunk at night
+M57S9	village	village	0	18410915	Palm tree on stilt roots
+M58S1	village	REUSE	99	36382051	Walking palm with stilt roots, low angle
+M58S2	village	REUSE	99	31129970	Roots close-up, spiky stilts
+M58S3	bigTree	forestFloor	1	5768645	Fallen tree trunk on the floor
+M58S4	hiking	REUSE	99	19526511	Tour group walking in jungle
+M58S5	bigTree	REUSE	99	35969886	Tape measure / ruler at the base of a tree
+M58S6	mist	mist	0	4525344	Palm standing still, timelapse with clouds
+M58S7	rain	rain	0	26621653	Roots in rain
+M58S8	hiking	REUSE	99	31210334	Guide laughing / people laughing (funny)
+M58S9	monkey	monkey	0	27038104	Mist at dawn, monkeys silhouetted
+M59S1	monkey	monkey	0	11334952	Howler monkey roaring in a treetop
+M59S2	monkey	monkey	0	32510068	Howler monkey close-up, throat swelling
+M59S3	monkey	monkey	0	19853888	Troop of howlers in a tree
+M59S4	monkey	monkey	0	32510069	Monkey yawning (funny)
+M59S5	monkey	monkey	0	27038106	Monkey eating leaves lazily
+M59S6	monkey	monkey	0	6434170	Monkey sleeping on a branch
+M59S7	rain	sunrise	1	3177845	Sunrise breaking over the canopy
+M59S8	fire	mist	1	13236825	Mist burning off the forest
+M59S9	sloth	REUSE	99	31129970	Sloth slowly turning its head (funny)
+M60S1	sloth	REUSE	99	6132609	Sloth hanging, slowly reaching
+M60S2	sloth	forestFloor	1	5768645	Sloth eating leaves
+M60S3	sloth	REUSE	99	34082098	Sloth close-up, smiling face
+M60S4	sloth	REUSE	99	34082098	Green-tinted sloth fur, close
+M60S5	sloth	REUSE	99	36588980	Sloth climbing down a trunk
+M60S6	sloth	REUSE	99	37009941	Sloth on the ground, crawling awkwardly
+M60S7	jaguar	REUSE	99	30770305	Jaguar walking (reminder of danger)
+M60S8	sloth	REUSE	99	8110359	Sloth climbing back up, slow, victorious (funny)
+M60S9	parrots	parrots	0	30252369	Odd bird with a spiky crest on a branch (hoatzin)
+M61S1	parrots	parrots	0	29983633	Hoatzin close-up, punk crest
+M61S2	parrots	parrots	0	17482886	Hoatzins in a group by a river
+M61S3	parrots	parrots	0	30252370	Hoatzin eating leaves
+M61S4	cattle	REUSE	99	39884407	Cow chewing cud (comparison, funny)
+M61S5	parrots	parrots	0	30252364	Bird nest over water
+M61S6	parrots	parrots	0	35023119	Young bird climbing a branch
+M61S7	parrots	parrots	0	29983633	Hoatzin spreading wings
+M61S8	parrots	parrots	0	30252370	Hoatzin flying clumsily (funny)
+M61S9	macaw	macaw	0	29579469	Hundreds of macaws on a clay cliff
+M62S1	macaw	macaw	0	35023119	Macaws on a clay cliff
+M62S2	macaw	REUSE	99	34082098	Macaws flying in, red and blue
+M62S3	macaw	macaw	0	17482886	Macaw beak scraping clay, close
+M62S4	cattle	REUSE	99	34082101	Seeds and fruit on a branch
+M62S5	rainforest	REUSE	99	35969886	Salt crystals / mineral close-up
+M62S6	macaw	parrots	1	20758496	Macaws taking off all at once
+M62S7	macaw	REUSE	99	31210334	Macaw pair together on a branch
+M62S8	lightning	lightning	0	5116864	Dark storm clouds building
+M62S9	lightning	REUSE	99	34082098	Lightning over the rainforest
+M63S1	mist	mist	0	5019813	Propeller airliner in cloudy sky
+M63S2	village	REUSE	99	38911394	Airport departure (vintage feel)
+M63S3	lightning	lightning	0	5116864	Plane window view into storm
+M63S4	lightning	mist	1	4364654	Lightning in clouds, close
+M63S5	mist	mist	0	11115722	Turbulent clouds rushing past
+M63S6	rain	REUSE	99	28495821	Looking straight down at the canopy from high up
+M63S7	canopyAerial	REUSE	99	31574278	Canopy rushing up (drone diving)
+M63S8	rain	forestFloor	1	5768645	Forest floor, quiet, rain dripping
+M63S9	rainforest	REUSE	99	16922978	Blurry view of jungle (out-of-focus shot)
+M64S1	river	river	0	32339835	Small trickling stream in the forest
+M64S2	river	river	0	30281924	Stream growing into a creek
+M64S3	hiking	river	1	38330469	Wading feet in a shallow creek
+M64S4	fish	fish	0	31704799	Stingray in shallow water
+M64S5	rainforest	REUSE	99	38929921	Vultures circling
+M64S6	rainforest	REUSE	99	9328701	Wrapped candy / small bag of sweets
+M64S7	rain	REUSE	99	29702246	Rain pouring, night
+M64S8	airplane	REUSE	99	10632755	Search plane flying over canopy, far
+M64S9	forestFloor	forestFloor	0	5768645	Flies buzzing over a leaf, close
+M65S1	boat	boat	0	6004638	Boat tied at a riverbank
+M65S2	rainforest	REUSE	99	35587323	Fuel being poured
+M65S3	river	river	0	7700051	Small wooden hut by the river
+M65S4	hiking	river	1	16012767	Men walking along a riverbank / loggers
+M65S5	canoe	canoe	0	10986488	Canoe heading downstream
+M65S6	rainforest	REUSE	99	39884407	Hospital corridor
+M65S7	lab	REUSE	99	34082098	Research station / cabin in jungle
+M65S8	lab	REUSE	99	9328701	Scientist walking through forest
+M65S9	rain	REUSE	99	28495821	Sunlit protected forest, aerial
+M66S1	airplane	REUSE	99	34918013	Small single-engine plane flying over jungle
+M66S2	airplane	REUSE	99	32640541	Endless canopy below a plane wing
+M66S3	lightning	lightning	0	5116864	Storm-dark forest from above
+M66S4	cattle	forestFloor	1	5768645	Jungle floor, broken branches
+M66S5	rain	REUSE	99	29702246	Rain on jungle leaves
+M66S6	rainforest	REUSE	99	29465272	Narrow path through thick forest
+M66S7	night	REUSE	99	11887276	Huge trees and darkness under the canopy
+M66S8	helicopter	REUSE	99	30770305	Helicopter over the jungle
+M66S9	soil	REUSE	99	29702246	Footprints in jungle mud
+M67S1	hiking	REUSE	99	39884407	Hands holding cassava flour
+M67S2	bigTree	REUSE	99	35587323	Fruit hanging in a tree
+M67S3	forestFloor	REUSE	99	35587323	Seeds on the forest floor
+M67S4	sunrise	river	1	28633949	Calm jungle river at morning
+M67S5	cattle	REUSE	99	30770305	Shelter of branches and leaves
+M67S6	forestFloor	REUSE	99	32640541	Leaves forming a small hut
+M67S7	soil	REUSE	99	35022920	Small footprints on a muddy trail
+M67S8	rain	REUSE	99	32640541	Night jungle, rain
+M67S9	hiking	REUSE	99	40430532	Soldiers walking through jungle (generic, back view)
+M68S1	rainforest	REUSE	99	37218117	Soldiers moving in single file through jungle
+M68S2	helicopter	REUSE	99	28495821	Helicopter dropping supplies / hovering
+M68S3	map	REUSE	99	35969886	Paper flyers falling from the sky / leaflets
+M68S4	rainforest	REUSE	99	30770305	Loudspeaker / megaphone
+M68S5	rainforest	REUSE	99	11887276	Echoing jungle, slow push
+M68S6	rainforest	REUSE	99	35022920	Belgian Shepherd dog in the forest
+M68S7	rainforest	REUSE	99	39884407	Dog running into thick jungle
+M68S8	night	REUSE	99	36618204	Searchers with flashlights at night
+M68S9	sunrise	REUSE	99	30770305	Sunrise breaking into the jungle
+M69S1	hiking	REUSE	99	36618204	Military radio / walkie-talkie
+M69S2	helicopter	REUSE	99	10632751	Helicopter lifting off over trees
+M69S3	hiking	REUSE	99	36588980	Thermal blanket rustling (hands)
+M69S4	rainforest	REUSE	99	35587323	Hospital exterior / ambulance lights
+M69S5	hiking	REUSE	99	34082099	Two hands holding each other (generic)
+M69S6	soil	REUSE	99	11887276	Dog paw prints in mud
+M69S7	rainforest	REUSE	99	34969428	Empty jungle trail
+M69S8	rainforest	REUSE	99	19526510	Forest with soft light
+M69S9	hiking	river	1	30281924	Backpacker hiking along a river (back view)
+M70S1	hiking	REUSE	99	34109251	Four silhouettes walking into jungle
+M70S2	map	REUSE	99	34969428	Map and backpack
+M70S3	rapids	river	1	28633949	River canyon with rapids
+M70S4	river	river	0	16012767	Raft on a fast river
+M70S5	waterfall	waterfall	0	28633949	Waterfall / violent rapids
+M70S6	hiking	river	1	10986488	Man alone on a riverbank (back view)
+M70S7	rainforest	REUSE	99	19526511	Jungle closing in, slow push
+M70S8	rainforest	REUSE	99	8110359	Film clapperboard (Hollywood hook)
+M70S9	ants	ants	0	35810246	Fire ants on a log, macro
+M71S1	rain	REUSE	99	10632751	Rain pounding, night
+M71S2	soil	river	1	16012767	Feet in muddy water
+M71S3	ants	ants	0	14098007	Ants biting / swarming
+M71S4	boat	river	1	10986488	Motorboat on a jungle river
+M71S5	canoe	boat	1	6004638	Local boatman steering a long canoe
+M71S6	boat	REUSE	99	31574276	Boat approaching a riverbank
+M71S7	sunset	REUSE	99	16922978	Empty jungle river at dusk
+M71S8	hiking	REUSE	99	37009941	Hands holding fresh water
+M71S9	fire	REUSE	99	37009941	Smoke rising over the canopy, aerial
+M72S1	deforestation	deforestation	0	35075537	Edge of forest meeting cleared land, aerial
+M72S2	rain	REUSE	99	13699618	Rain falling over canopy
+M72S3	rainforest	REUSE	99	35022920	Felled logs stacked
+M72S4	drought	drought	0	6498490	Dry, stressed trees with brown leaves
+M72S5	bigTree	REUSE	99	19526510	Grassland with scattered trees (savanna)
+M72S6	lab	REUSE	99	34082098	Two scientists reading data on a laptop in the field
+M72S7	cattle	deforestation	1	33185346	Chart-free: forest-to-pasture boundary, wide
+M72S8	canopyAerial	REUSE	99	34697024	Wide cleared landscape
+M72S9	fire	REUSE	99	34082099	Smoke plumes rising from the forest, aerial
+M73S1	earth	REUSE	99	9480802	Earth from space, slow rotation (NASA)
+M73S2	fire	REUSE	99	34109251	Smoke haze over a huge area, aerial
+M73S3	fire	REUSE	99	8110359	Flames moving through the understory
+M73S4	fire	REUSE	99	34082099	Burning trees at night
+M73S5	fire	REUSE	99	933704	Charred trunks, smoke
+M73S6	fire	REUSE	99	8206285	City under orange smoke sky
+M73S7	fire	REUSE	99	31574276	Firefighters spraying water on flames
+M73S8	drought	REUSE	99	36588980	Cracked dry riverbed
+M73S9	forestFloor	REUSE	99	31574278	Ash falling on a burned forest floor
+M74S1	airplane	REUSE	99	34082098	Small plane flying low over forest
+M74S2	lab	REUSE	99	33660411	Scientist with air sample canister
+M74S3	canopyAerial	REUSE	99	35587323	Canopy breathing in wind
+M74S4	fire	REUSE	99	31210334	Smoke rising above a cleared area
+M74S5	fire	REUSE	99	40430532	Chimney smoke / exhaust (comparison)
+M74S6	cattle	REUSE	99	34697024	Dying tree, bare branches
+M74S7	earth	REUSE	99	34082098	Satellite / dish (data)
+M74S8	bigTree	REUSE	99	8206285	Young trees growing on cleared land
+M74S9	rain	REUSE	99	31291127	Green forest at sunrise
+M75S1	rain	REUSE	99	933704	Lush, intact forest aerial
+M75S2	earth	REUSE	99	31574274	Satellite in orbit (NASA/ESA footage)
+M75S3	rain	REUSE	99	35232256	Forest canopy close, healthy
+M75S4	boat	REUSE	99	16271810	Rangers in a boat on patrol
+M75S5	cattle	REUSE	99	34109251	Cattle ranch, fewer clearings
+M75S6	cattle	deforestation	1	35075537	Forest regrowing on old pasture
+M75S7	hiking	REUSE	99	31129970	Seedlings being planted by hands
+M75S8	riverAerial	REUSE	99	35771035	Wide river with forest on both banks
+M75S9	sunrise	REUSE	99	31574274	Canoe on a river at sunrise
+M76S1	canopyAerial	REUSE	99	34969428	Aerial: dense forest bordering farmland, sharp line
+M76S2	canopyAerial	REUSE	99	31291127	Wide intact forest
+M76S3	hiking	REUSE	99	34697024	Forest path patrolled (people walking, back view)
+M76S4	hiking	REUSE	99	34082101	Phone / GPS in hand in forest
+M76S5	bigTree	REUSE	99	39884407	Garden with manioc and fruit trees
+M76S6	river	REUSE	99	6132609	Kids swimming in a river (generic, wide, not identifiable)
+M76S7	hiking	REUSE	99	37218117	Old tree with a hand touching bark
+M76S8	rain	REUSE	99	33660411	Wide canopy, drone moving forward
+M76S9	rain	REUSE	99	4779387	Canopy with laser scan line (ILLUSTRATION)
+M77S1	rain	REUSE	99	6132609	Canopy aerial with scan overlay (ILLUSTRATION)
+M77S2	airplane	REUSE	99	10632755	Plane flying over forest
+M77S3	lab	REUSE	99	8397411	Data on screens / scientist at computer
+M77S4	rain	REUSE	99	4685052	Top-down canopy, slow
+M77S5	rain	mist	1	5304548	Rain, temperature: clouds over river
+M77S6	rain	REUSE	99	40430532	Vast forest to the horizon
+M77S7	cacao	REUSE	99	9328701	Brazil nuts / cacao again
+M77S8	earth	REUSE	99	37218117	Earth from space, NASA (space station view)
+M77S9	night	REUSE	99	38929921	Slow push into dark forest
+M78S1	rain	REUSE	99	11887276	Canopy aerial with scan line (ILLUSTRATION), callback
+M78S2	sunset	REUSE	99	9480802	Earth mound / conical hill, callback
+M78S3	jaguar	REUSE	99	39884407	Jaguar, callback
+M78S4	eel	REUSE	99	11887276	Electric eel, callback
+M78S5	steam	REUSE	99	31210334	Steaming river, callback
+M78S6	drought	REUSE	99	19526511	Rocks at low water, callback
+M78S7	river	REUSE	99	11887276	Survivors' stream, callback
+M78S8	rain	REUSE	99	33660407	Wide forest, slow
+M78S9	canopyAerial	REUSE	99	10632755	Push into canopy gap, light pouring down
+M79S1	rainforest	REUSE	99	16271810	Old rock wall covered in lichen
+M79S2	mist	mist	0	13236825	River at dawn with mist
+M79S3	soil	REUSE	99	33660407	Black soil in hands, callback
+M79S4	cacao	REUSE	99	10632755	Cacao / açaí trees
+M79S5	rainforest	REUSE	99	36588980	Straight path in forest, callback
+M79S6	ruins	REUSE	99	10632755	Forest swallowing ruins / roots over stone
+M79S7	rainforest	REUSE	99	30770305	Dense regrowth
+M79S8	hiking	REUSE	99	12999335	Explorer's boots on trail (period-style)
+M79S9	jaguar	REUSE	99	37009941	Jaguar walking out of the trees
+M80S1	jaguar	REUSE	99	35232256	Jaguar on a riverbank
+M80S2	eagle	eagle	0	36503072	Harpy eagle, callback
+M80S3	otter	REUSE	99	34109251	Giant otters, callback
+M80S4	macaw	REUSE	99	36472040	Macaws flying
+M80S5	parrots	parrots	0	30252366	Forest garden with birds feeding
+M80S6	deforestation	deforestation	0	33185346	Modern bulldozer clearing land
+M80S7	cattle	deforestation	1	35075537	Empty pasture
+M80S8	cattle	REUSE	99	19526510	Forest and pasture side by side, aerial
+M80S9	drought	REUSE	99	34082101	Dry cracked riverbed, callback
+M81S1	drought	REUSE	99	2973328	Stones emerging from a low river
+M81S2	soil	REUSE	99	19526510	Boats stranded on mud
+M81S3	hiking	REUSE	99	34082099	People carrying water containers
+M81S4	fish	fish	0	27379212	Dead fish on a shore, callback
+M81S5	river	REUSE	99	10632751	Hot sun over a river
+M81S6	rainforest	REUSE	99	11887276	Face-like rock surface close-up
+M81S7	river	REUSE	99	34082099	Water slowly returning over rocks
+M81S8	rain	REUSE	99	36382051	Rain arriving over the river
+M81S9	soil	REUSE	99	9328701	Hands holding dark soil, callback
+M82S1	soil	REUSE	99	34918013	Charcoal pieces, macro
+M82S2	soil	REUSE	99	35587323	Biochar / charcoal being mixed into soil
+M82S3	rainforest	REUSE	99	19526510	Farmer checking crops
+M82S4	soil	REUSE	99	38911394	Carbon locked: close-up of black soil layers
+M82S5	bigTree	REUSE	99	31574274	Agroforestry: crops under trees
+M82S6	rainforest	REUSE	99	37009941	Açaí being harvested by a climber
+M82S7	village	REUSE	99	6132609	Market stall with Amazon fruits
+M82S8	river	REUSE	99	10632751	Rangers / community meeting by a river
+M82S9	cacao	REUSE	99	33660407	Chocolate bar breaking
+M83S1	cacao	REUSE	99	30770305	Chocolate melting / hot cocoa pour
+M83S2	cacao	REUSE	99	11887276	Cacao pod split open, white pulp
+M83S3	rainforest	REUSE	99	11887276	Açaí bowl being topped (funny/light)
+M83S4	rainforest	REUSE	99	35232256	Brazil nuts in a bowl / mixed nuts
+M83S5	forestFloor	REUSE	99	31291127	Bee on a flower, macro
+M83S6	rainforest	REUSE	99	35969886	Agouti eating / burying a nut
+M83S7	rainforest	REUSE	99	34697024	Agouti running off (funny)
+M83S8	bigTree	REUSE	99	30770305	Tall Brazil nut tree, tilt up
+M83S9	jaguar	mist	1	11115722	Jaguar at dawn, mist
+M84S1	mist	mist	0	5019813	Mist over a river at sunrise
+M84S2	dolphin	REUSE	99	12999335	Pink dolphin surfacing in golden light
+M84S3	macaw	REUSE	99	33660407	Macaws crossing the sunrise
+M84S4	monkey	monkey	0	3765235	Howler monkeys calling at dawn
+M84S5	fish	fish	0	27379212	Fisherman casting a net at dawn
+M84S6	caiman	REUSE	99	29702246	Caiman sinking under the surface
+M84S7	canopyAerial	REUSE	99	12999335	Sun rays through the canopy
+M84S8	rain	REUSE	99	9328701	Drone rising above the canopy into sunlight
+M84S9	rain	REUSE	99	29465272	Top-down canopy with scan line (ILLUSTRATION)
+M85S1	mining	REUSE	99	31574278	Slow push across the canopy at golden hour
+M85S2	mist	mist	0	11115722	Fog filling a valley
+M85S3	riverAerial	REUSE	99	35022920	River tributary snaking into unknown forest
+M85S4	airplane	REUSE	99	31574278	Survey aircraft on a runway preparing
+M85S5	digging	REUSE	99	36472040	Archaeologist brushing soil, callback
+M85S6	otter	REUSE	99	31129970	Pottery fragment in dirt, close
+M85S7	otter	REUSE	99	10632755	Hand lifting a clay shard into the light
+M85S8	canopyAerial	REUSE	99	35232256	Canopy seen from below, spinning slowly
+M85S9	night	REUSE	99	34109251	Dark forest gap, light at the end
+M86S1	deforestation	deforestation	0	35075537	Deforested land revealing shapes, aerial
+M86S2	cattle	REUSE	99	30770305	Cattle pasture, callback to geoglyphs
+M86S3	mining	REUSE	99	11887276	Illegal gold mining pit, aerial
+M86S4	deforestation	deforestation	0	35075537	Bulldozer pushing soil
+M86S5	airplane	REUSE	99	8397411	Plane over intact forest
+M86S6	rain	REUSE	99	31574278	Top-down canopy with scan (ILLUSTRATION)
+M86S7	lab	REUSE	99	29702246	Scientists and local people together by a river (generic)
+M86S8	rainforest	REUSE	99	33660407	Forest regrowing, green
+M86S9	jaguar	REUSE	99	38911394	Jaguar looking straight at camera, callback
+M87S1	sunset	REUSE	99	8397411	Vast river and forest at sunset
+M87S2	rain	REUSE	99	35232256	Rain falling on the canopy
+M87S3	frog	REUSE	99	12999335	Glass frog, callback
+M87S4	soil	REUSE	99	8110359	Black soil, callback
+M87S5	canoe	REUSE	99	34082098	Canoe on river, people paddling (wide)
+M87S6	lightning	REUSE	99	35969886	Lightning storm over forest, callback
+M87S7	rainforest	REUSE	99	10632751	Burned forest, callback
+M87S8	rain	REUSE	99	30770305	Sunlight breaking through after rain
+M87S9	rain	REUSE	99	36382051	Drone rising over endless canopy
+M88S1	rain	REUSE	99	39884407	Canopy scan, callback
+M88S2	drought	REUSE	99	36618204	Rocks at low water, callback
+M88S3	jaguar	REUSE	99	34918013	Jaguar swimming, callback
+M88S4	eagle	eagle	0	15527620	Harpy eagle taking off, callback
+M88S5	rapids	REUSE	99	16922978	Tidal bore, callback
+M88S6	steam	REUSE	99	9328701	Steaming river, callback
+M88S7	river	REUSE	99	33660411	Forest stream, callback
+M88S8	sloth	REUSE	99	11887276	Sloth smiling, callback (light)
+M88S9	mining	REUSE	99	34918013	Wide aerial: river through forest at golden hour
+M89S1	sunset	REUSE	99	34082101	Slow push into the forest at dusk
+M89S2	mist	mist	0	11115722	Canopy at sunset, fog
+M89S3	map	REUSE	99	35232256	Map / compass, callback
+M89S4	night	REUSE	99	30770305	River at night under stars
+M89S5	night	REUSE	99	9328701	Night sky timelapse over trees
+M89S6	fire	REUSE	99	4685052	Fireflies in the dark forest
+M89S7	night	REUSE	99	33660411	Black screen with title fading in: **THE LOST WORLD UNDER THE TREES** 
+M89S8	riverAerial	REUSE	99	29465272	End card: channel name **TRAVELING THE WORLD** + two video slots, over
+M89S9	rainforest	REUSE	99	36382051	Fade to black
