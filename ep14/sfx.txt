@@ -1,41 +1,14 @@
 # slug|Commons audio search (PD / CC0 / CC BY only; sound must match what is shown)
-jaguar|jaguar Panthera onca roar
-jaguar2|jaguar growl
-footsteps_leaves|footsteps dry leaves forest
-footsteps_mud|footsteps mud
-splash|water splash
-underwater|underwater bubbles
-waterfall|waterfall sound
-rapids|river rapids
-rain_forest|rain forest rainfall
-forest_birds|tropical rainforest birds
-frogs|frogs chorus
-insects_night|insects night tropical
-helicopter|helicopter
-cattle|cow mooing
-monkey|monkey call
-capuchin|capuchin monkey
-eagle|harpy eagle call
-hawk|hawk call
-bats|bat echolocation
-steam|steam hiss
-paddle|canoe paddle
-outboard|outboard motor boat
-shovel|shovel digging soil
-pencil|pencil writing paper
-page|paper page turn
-clock|clock ticking
-camera|camera shutter
-fly_swarm|flies buzzing
-bees|bees buzzing
-wings|bird wings flapping
-branch|branch snapping
-wood_creak|wood creak
-thunder2|thunder rumble distant
-storm|thunderstorm heavy rain
-hoatzin|Opisthocomus hoatzin
-caiman|caiman
-frog_tree|tree frog call
-kingfisher|kingfisher call
-crowd|crowd ambience
-machete|machete chopping
+jaguar|Panthera onca vocalization
+jaguar|big cat growl
+jaguar|leopard growl
+jaguar|tiger growl
+footsteps_leaves|walking on leaves
+footsteps_leaves|footsteps forest
+branch|twig snap
+branch|stick breaking
+wings|wings flapping
+wings|pigeon flying
+shovel|digging soil
+shovel|shovel digging
+machete|machete
