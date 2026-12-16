@@ -13,7 +13,7 @@ def one(i,s):
     elif mv=='pan_l': pre=f"scale=4032:2268:force_original_aspect_ratio=increase,crop=4032:2268,crop=3840:2160:x='(iw-ow)*(1-t/{d})':y='(ih-oh)/2'"
     elif mv=='rise': pre=f"scale=4032:2268:force_original_aspect_ratio=increase,crop=4032:2268,crop=3840:2160:x='(iw-ow)/2':y='(ih-oh)*(1-t/{d})'"
     else: pre="scale=3840:2160:force_original_aspect_ratio=increase,crop=3840:2160"
-    vf=f"fps=25,{pre},setsar=1,{GRADE}"
+    sp=float(s.get('speed',1)); vf=(f"setpts=PTS/{sp}," if sp!=1 else "")+f"fps=25,{pre},setsar=1,{GRADE}"
     if s.get('fade_in'): vf+=f",fade=t=in:st=0:d={s['fade_in']}"
     if s.get('fade_out'): vf+=f",fade=t=out:st={d-s['fade_out']:.3f}:d={s['fade_out']}"
     for k,txt in enumerate(s.get('text',[])):  # [{"t":"GRINDELWALD","sub":"1,034 m","at":0.4}]
@@ -23,7 +23,7 @@ def one(i,s):
         if txt.get('sub'): vf+=f",drawtext=fontfile={FONT}:text='{esc(txt['sub'])}':fontsize=58:fontcolor=white@0.92:alpha='{al}':shadowcolor=black@0.6:shadowx=3:shadowy=3:x=176:y=h-290"
     if s.get('note'):
         vf+=f",drawtext=fontfile={FONT}:text='{esc(s['note'])}':fontsize=34:fontcolor=white@0.78:shadowcolor=black@0.7:shadowx=2:shadowy=2:x=w-tw-90:y=h-110"
-    cmd=['ffmpeg','-v','error','-y','-ss',str(s['start']),'-t',str(d+0.5),'-i',s['url'],'-an','-vf',vf,'-t',str(d),'-r','25',
+    cmd=['ffmpeg','-v','error','-y','-ss',str(s['start']),'-t',str(round(d*sp+0.5,3)),'-i',s['url'],'-an','-vf',vf,'-t',str(d),'-r','25',
          '-c:v','libx264','-preset','fast','-crf','18','-maxrate',os.environ.get('MAXRATE','27M'),'-bufsize','54M','-pix_fmt','yuv420p','-profile:v','high','-level','5.1',
          '-x264-params','keyint=50:min-keyint=25','-movflags','+faststart',out+'.tmp.mp4']
     for a in range(3):
