@@ -1,0 +1,807 @@
+P000|M00S1|Beneath this canopy, lasers just found a lost world.
+P001|M00S2|Cities. Thousands of platforms. Roads cut straight through the jungle.
+P002|M00S3|Built around two and a half thousand years ago, then swallowed whole by the forest.
+P003|M00S4|Its builders lived beside a cat that kills with a bite to the skull.
+P004|M00S5|Beside a snake that can outweigh a grown man.
+P005|M00S6|And beside rivers where a fish can hit you with eight hundred and sixty volts.
+P006|M00S7|This is the Amazon. Not the postcard version. The real one.
+P007|M00S8|Lost cities. Apex predators. Rivers that kill. And mysteries nobody has solved.
+P008|M00S9|Stay to the end. The biggest secret here is still buried.
+P009|M01S1|January 2024. A study in the journal Science rewrites the map of the Amazon.
+P010|M01S2|The place: Ecuador's Upano Valley, in the shadow of the Sangay volcano.
+P011|M01S3|A survey plane fires millions of laser pulses through the canopy.
+P012|M01S4|Some pulses reach the ground. Strip away the trees, and the ground talks.
+P013|M01S5|More than six thousand earthen platforms.
+P014|M01S6|Plazas. Farm terraces. Drainage channels. And wide, straight roads tying it all together.
+P015|M01S7|Digs date the oldest work to roughly five hundred B.C.
+P016|M01S8|Older than any similar city network known in the Amazon.
+P017|M01S9|So here's the question you should be asking: if people built cities here… where did they go?
+P018|M02S1|For a century, scientists said this jungle was too poor to feed a city.
+P019|M02S2|The rainforest covers about two million square miles. Two-thirds of the lower forty-eight.
+P020|M02S3|And this rain washes most of the nutrients out of the soil.
+P021|M02S4|But near old sites, there's black, fertile earth: terra preta. Made by people.
+P022|M02S5|Charcoal, broken pottery and food waste, worked into the ground for centuries.
+P023|M02S6|Some researchers say the forest is partly a garden, planted by people.
+P024|M02S7|So these weren't lost people struggling in the wild.
+P025|M02S8|They were engineers. And they shared their world with predators that still rule it today.
+P026|M02S9|Let's start with the one at the very top.
+P027|M03S1|Lions and tigers usually kill by the throat. The jaguar often doesn't bother.
+P028|M03S2|For its size, the strongest bite of any big cat. Enough to crack a skull.
+P029|M03S3|It is the largest cat in the Americas.
+P030|M03S4|And unlike most cats, it loves water. It crosses rivers without a second thought.
+P031|M03S5|Which is bad news for this: the caiman.
+P032|M03S6|Jaguars have been filmed dragging caimans out of the water by the head.
+P033|M03S7|It hunts by ambush, mostly at dawn, dusk and night.
+P034|M03S8|You will almost never see one. But it has very likely already seen you.
+P035|M03S9|Yet the jaguar isn't what fishermen fear most. That one lives in the water.
+P036|M04S1|Watch the surface. The most dangerous thing in this swamp doesn't make a ripple.
+P037|M04S2|The green anaconda. The heaviest snake on Earth.
+P038|M04S3|Big females can pass seventeen feet and two hundred pounds.
+P039|M04S4|No venom. It doesn't need any. It waits in the shallows, strikes, and coils.
+P040|M04S5|The capybara: the world's biggest rodent, and the internet's calmest animal.
+P041|M04S6|Out here, it's on the menu. So are deer, and even caimans.
+P042|M04S7|And in 2024, scientists announced something nobody expected.
+P043|M04S8|The northern green anaconda is its own species, split off roughly ten million years ago.
+P044|M04S9|Even the Amazon's most famous animal was hiding a secret in plain sight. Now, the water itself.
+P045|M05S1|Step into this river, and the rules change again.
+P046|M05S2|And in its dark side channels lives a fish that's basically a living battery.
+P047|M05S3|In 2019, scientists described a brand-new species of electric eel.
+P048|M05S4|Its shock: eight hundred sixty volts. The strongest of any known animal.
+P049|M05S5|Piranhas? Mostly overhyped. Mostly.
+P050|M05S6|But bull sharks have turned up thousands of miles upriver, as far as Iquitos, in Peru.
+P051|M05S7|At night, the flashlight finds black caimans. Some pass fifteen feet.
+P052|M05S8|In 2023 and 2024, drought dropped the Rio Negro to its lowest in 120 years.
+P053|M05S9|As the water fell, carved faces appeared in the rocks, possibly two thousand years old. Who made them?
+P054|M06S1|Those faces aren't the only thing the Amazon was hiding.
+P055|M06S2|Far to the south, in Bolivia, lasers found a second lost civilization.
+P056|M06S3|Scientists call it the Casarabe culture.
+P057|M06S4|It flourished from around 500 to 1400 A.D.
+P058|M06S5|The lasers revealed twenty-six sites. Eleven had never been seen before.
+P059|M06S6|Clusters of towns, some spread over almost two hundred square miles.
+P060|M06S7|At the center, two big towns: Cotoca and Landívar.
+P061|M06S8|Rising above them, cone-shaped earthen pyramids, on top of man-made terraces.
+P062|M06S9|Pyramids in the Amazon. Built of earth, not stone, which is exactly why the jungle could hide them.
+P063|M07S1|These weren't villages. They were planned.
+P064|M07S2|Raised causeways ran for miles, dead straight, across the flood plains.
+P065|M07S3|Wide enough for crowds, and built to stay dry in flood season.
+P066|M07S4|Between the towns, canals and reservoirs stored water.
+P067|M07S5|Around them, fields. They grew maize.
+P068|M07S6|Archaeologists call it low-density urbanism: city and farmland woven together.
+P069|M07S7|If that sounds familiar, it should. Basically, suburbs.
+P070|M07S8|Except these suburbs ran on earth, water and trees, for nearly nine hundred years.
+P071|M07S9|So how did the world forget them? The answer starts with a boat, in 1542.
+P072|M08S1|1542. A Spanish expedition drifts down the largest river on Earth.
+P073|M08S2|Its leader, Francisco de Orellana, becomes the first European to travel its length.
+P074|M08S3|On board, a friar named Gaspar de Carvajal keeps a chronicle.
+P075|M08S4|He describes riverbanks crowded with villages, for days on end.
+P076|M08S5|Roads leading inland. Large, organized settlements.
+P077|M08S6|And fierce battles, with warrior women. That's how the river got its name: the Amazon.
+P078|M08S7|Then the Spaniards left. For a long time, almost no one followed.
+P079|M08S8|Later travelers found a quiet forest and small, scattered villages.
+P080|M08S9|So historians decided Carvajal had exaggerated, or simply lied. Had he?
+P081|M09S1|For centuries, the verdict stood: the Amazon was always empty.
+P082|M09S2|A 'green hell', too harsh for any civilization.
+P083|M09S3|But the chronicle left out something nobody could see.
+P084|M09S4|Smallpox, measles and flu arrived with Europeans, and spread faster than the explorers.
+P085|M09S5|Disease could race up the rivers ahead of any boat.
+P086|M09S6|Across the Americas, epidemics killed huge shares of Indigenous populations.
+P087|M09S7|Fields went wild. Villages emptied. And the forest moved back in.
+P088|M09S8|How many people lived here before 1492 is still hotly debated.
+P089|M09S9|But every new laser survey pushes the estimates up. The friar may have been telling the truth.
+P090|M10S1|Cut the forest down, and the ground starts drawing shapes.
+P091|M10S2|In Brazil's Acre state, ranchers clearing land kept exposing giant ditches.
+P092|M10S3|Perfect squares. Perfect circles. Some with several rings.
+P093|M10S4|More than four hundred fifty of them, across five thousand square miles.
+P094|M10S5|Ditches up to thirteen feet deep and thirty-six feet wide.
+P095|M10S6|Enclosures up to a thousand feet across.
+P096|M10S7|Some were dug around two thousand years ago.
+P097|M10S8|And here's the strange part: inside them, archaeologists found almost nothing.
+P098|M10S9|No houses. Almost no trash. As if these places were kept ritually clean.
+P099|M11S1|So if nobody lived inside them, what were they for?
+P100|M11S2|The leading idea: ceremonial gathering places. Public spaces for ritual.
+P101|M11S3|And here's the twist.
+P102|M11S4|Soil and pollen studies show the builders never cleared the whole forest.
+P103|M11S5|They opened small, temporary clearings, and managed the rest.
+P104|M11S6|They favored useful plants, like palms, for thousands of years.
+P105|M11S7|The forest survived them. What finally exposed their work was us.
+P106|M11S8|Modern cattle ranching, in just the last few decades.
+P107|M11S9|And the builders left something even more valuable than earthworks: soil that shouldn't exist.
+P108|M12S1|Most Amazon soil is poor: thin, acidic, washed out by rain.
+P109|M12S2|This one is black, rich and loaded with carbon. People call it black gold.
+P110|M12S3|Its secret ingredients: charcoal, ash and fish bones.
+P111|M12S4|Broken pottery, shells, food scraps, manure. Centuries of village life.
+P112|M12S5|Burned slowly, not to ash, but to charcoal.
+P113|M12S6|Hundreds of years later, it's still fertile. Farmers still plant in it.
+P114|M12S7|And in parts of Brazil, it's dug out and sold as potting soil.
+P115|M12S8|Yes, ancient Amazon garbage, in someone's flower pot.
+P116|M12S9|Scientists estimate patches of it cover thousands of square miles. Which means a lot of people once lived here.
+P117|M13S1|Some of the trees you're looking at right now may have been planted.
+P118|M13S2|In 2017, scientists mapped where certain trees dominate the Amazon.
+P119|M13S3|Cacao. The tree behind chocolate.
+P120|M13S4|Açaí. Brazil nuts. Rubber trees. Palms.
+P121|M13S5|Species people domesticated are far more common near ancient sites.
+P122|M13S6|People favored them, planted them, and protected them for thousands of years.
+P123|M13S7|So the 'untouched' Amazon may be one of the biggest gardens on Earth.
+P124|M13S8|Animals feed on those trees today. The harvest is still going.
+P125|M13S9|And deep on one of its rivers, the gardeners' towns are still in the ground.
+P126|M14S1|On Brazil's Xingu River, there were towns with roads, plazas and defensive ditches.
+P127|M14S2|Anthropologist Michael Heckenberger mapped them with GPS, in the 1990s and 2000s.
+P128|M14S3|Towns of around a hundred and fifty acres, built around big central plazas.
+P129|M14S4|Wide roads linked them in a regular pattern, like a grid.
+P130|M14S5|The main roads were aligned with the sun on the solstice.
+P131|M14S6|Some towns were ringed with deep ditches, probably for defense.
+P132|M14S7|They had ponds, wetlands and orchards, all managed.
+P133|M14S8|Heckenberger called them 'garden cities'.
+P134|M14S9|They peaked from about 1250 to 1650 A.D. But here's the part most people miss.
+P135|M15S1|The builders didn't all vanish. Their descendants still live here.
+P136|M15S2|The Kuikuro people trace their roots to these towns.
+P137|M15S3|Today, fish is still their main source of protein.
+P138|M15S4|Manioc is still their staple crop, just as it was centuries ago.
+P139|M15S5|Their villages are still built around a central plaza.
+P140|M15S6|A Kuikuro leader even co-authored the scientific paper about his ancestors.
+P141|M15S7|So this was never a lost world. It was a world nobody asked about.
+P142|M15S8|But Europeans weren't looking for garden cities.
+P143|M15S9|They were looking for gold. A whole city of it.
+P144|M16S1|El Dorado got an English knight's head cut off. Here's how.
+P145|M16S2|The legend began in the Andes, with a chief covered in gold dust.
+P146|M16S3|Said to wash it off in a sacred lake, as an offering.
+P147|M16S4|Over time, the golden man became a golden city. And it moved, always deeper into the jungle.
+P148|M16S5|Expedition after expedition hacked into the forest looking for it.
+P149|M16S6|In 1617, Sir Walter Raleigh led his second expedition to South America.
+P150|M16S7|It failed. Back in England, he was executed in 1618.
+P151|M16S8|Others chased Paititi, a lost Inca city said to hide in Peru's rainforest.
+P152|M16S9|No one has ever found a city of gold. The real treasure was the forest, and something was guarding it.
+P153|M17S1|The forest kept its secrets. It also kept its guardians.
+P154|M17S2|An eagle that snatches monkeys out of the treetops.
+P155|M17S3|A caiman that can pass fifteen feet.
+P156|M17S4|Otters that hunt in packs, and scare off predators twice their size.
+P157|M17S5|An ant with the most painful sting on the planet.
+P158|M17S6|A frog that warns you in neon colors.
+P159|M17S7|And a snake that finds you by your body heat, in total darkness.
+P160|M17S8|Each one is a master of this place.
+P161|M17S9|Let's meet them, starting at the very top of the canopy.
+P162|M18S1|This eagle hunts monkeys and sloths in the treetops.
+P163|M18S2|The harpy eagle. Wingspan: up to six and a half feet.
+P164|M18S3|Its favorite meals? Sloths and monkeys.
+P165|M18S4|It flies under the canopy, weaving between branches at speed.
+P166|M18S5|Its back talons can reach five inches.
+P167|M18S6|That's longer than a grizzly bear's claws.
+P168|M18S7|It nests in giant kapok trees, high above everything.
+P169|M18S8|A pair raises just one chick, every two to three years.
+P170|M18S9|But in the water below, a much bigger hunter is waiting.
+P171|M19S1|The biggest predator in the Amazon basin hunts in the dark.
+P172|M19S2|The black caiman can pass fifteen feet. Its dark skin vanishes at night.
+P173|M19S3|It hunts mostly after sunset.
+P174|M19S4|Fish. Capybaras. Deer. Anything that comes down to drink.
+P175|M19S5|It strikes in a fraction of a second.
+P176|M19S6|In the 1900s, hunters killed huge numbers for their skins.
+P177|M19S7|Protection let them return across much of their range.
+P178|M19S8|Today it rules the flooded forest.
+P179|M19S9|Almost. Because one animal here regularly bullies it.
+P180|M20S1|Meet the river wolves.
+P181|M20S2|Giant otters can grow to six feet long.
+P182|M20S3|They live in family groups, and hunt as a team.
+P183|M20S4|Each one can eat up to nine pounds of fish a day.
+P184|M20S5|Table manners: none.
+P185|M20S6|They're loud, with more than twenty different calls.
+P186|M20S7|They've been seen mobbing caimans, and even killing anacondas.
+P187|M20S8|Hunted almost to extinction for their fur, they're now endangered, and slowly coming back.
+P188|M20S9|Now, from the biggest bully to something tiny. And far more painful.
+P189|M21S1|This ant's sting sits at the top of the insect pain scale.
+P190|M21S2|The bullet ant. Named because the sting feels like being shot.
+P191|M21S3|Entomologist Justin Schmidt ranked insect stings by pain. This one hit the top.
+P192|M21S4|He compared it to walking on flaming charcoal, with a nail in your heel.
+P193|M21S5|The pain can last up to a full day.
+P194|M21S6|Colonies nest at the base of rainforest trees.
+P195|M21S7|One sting is bad enough.
+P196|M21S8|Now imagine a glove woven with dozens of them. Worn on purpose.
+P197|M21S9|For one Amazon people, that's a rite of passage.
+P198|M22S1|In Brazil, boys put their hands into gloves full of bullet ants, to become men.
+P199|M22S2|This is a tradition of the Sateré-Mawé people. The ants are first sedated with herbs.
+P200|M22S3|Then woven into gloves, stingers facing in.
+P201|M22S4|The young man wears them for minutes, dancing and singing to stay strong.
+P202|M22S5|Hands swell. Some shake for hours.
+P203|M22S6|And it's repeated many times, over months or years.
+P204|M22S7|The point: proving you can carry pain without breaking.
+P205|M22S8|Speaking of things you should never touch…
+P206|M22S9|…meet the brightest warning signs in the jungle.
+P207|M23S1|Bright colors in the Amazon mean one thing: don't touch.
+P208|M23S2|Poison frogs carry toxins in their skin.
+P209|M23S3|Many get that poison from the ants and mites they eat.
+P210|M23S4|Raised in captivity on a different diet, many lose their toxicity.
+P211|M23S5|And the famous poison darts? Mostly a story from Colombia.
+P212|M23S6|Across much of the Amazon, hunters used a plant instead: curare.
+P213|M23S7|Bark from certain vines, boiled down into a dark paste.
+P214|M23S8|It relaxes muscles completely, so prey drops from the trees.
+P215|M23S9|And that jungle poison ended up in operating rooms across North America.
+P216|M24S1|1942, Montreal. A doctor injects jungle poison into a patient, on purpose.
+P217|M24S2|A purified form of curare relaxes the muscles during surgery.
+P218|M24S3|Surgeons could now operate with lighter anesthesia.
+P219|M24S4|Its active compound, tubocurarine, became the model for modern muscle relaxants.
+P220|M24S5|From a hunter's vine, to the hospital.
+P221|M24S6|It's not the only one. Quinine, the first malaria drug, came from tree bark.
+P222|M24S7|The cinchona tree, from the Andes' forest slopes.
+P223|M24S8|Scientists believe countless plants here have never been tested at all.
+P224|M24S9|But not everything in this forest heals. Some of it kills in the dark.
+P225|M25S1|The longest venomous snake in the Americas can find you in total darkness.
+P226|M25S2|The bushmaster. It can reach around ten feet.
+P227|M25S3|Pits on its face sense body heat. It 'sees' warmth.
+P228|M25S4|It waits beside animal trails, sometimes for days.
+P229|M25S5|When it strikes, it delivers a large dose of venom.
+P230|M25S6|Odd fact: unlike other pit vipers in the Americas, it lays eggs.
+P231|M25S7|Bites are rare. It avoids people.
+P232|M25S8|But locals still watch every step at night.
+P233|M25S9|And they watch the holes in the ground too, for a spider named after eating birds.
+P234|M26S1|A spider the size of a dinner plate. And its name is only half true.
+P235|M26S2|The Goliath birdeater. Leg span up to about a foot.
+P236|M26S3|Threatened, it hisses by rubbing its legs together.
+P237|M26S4|And it flicks barbed hairs that itch like fiberglass.
+P238|M26S5|So, does it eat birds?
+P239|M26S6|The name comes from a 1705 illustration of one eating a hummingbird.
+P240|M26S7|In real life? Mostly worms, insects and frogs.
+P241|M26S8|Fearsome name. Picky eater.
+P242|M26S9|Why are the animals here so extreme? Because there are so many of them.
+P243|M27S1|About one in ten known species on Earth lives in the Amazon.
+P244|M27S2|Thousands of kinds of trees. Thousands of fish. Millions of insects.
+P245|M27S3|That means more competition for every meal.
+P246|M27S4|Hide better, or get eaten.
+P247|M27S5|Strike faster, or starve.
+P248|M27S6|And scientists keep finding new ones. Some years, a new species every few days.
+P249|M27S7|New birds, frogs, fish, monkeys.
+P250|M27S8|Even large animals can hide here for centuries.
+P251|M27S9|Which brings us to the fight everyone asks about. Jaguar versus anaconda.
+P252|M28S1|Jaguar versus anaconda. Who really wins?
+P253|M28S2|On paper, it's close. The snake can be heavier than the cat.
+P254|M28S3|But the jaguar has that skull-crushing bite.
+P255|M28S4|And jaguars do hunt in water, without fear.
+P256|M28S5|Field researchers have recorded jaguars killing anacondas.
+P257|M28S6|The reverse? Reports of an anaconda killing an adult jaguar are extremely rare.
+P258|M28S7|So the cat usually wins.
+P259|M28S8|Usually. Because in the water, the snake has home-field advantage.
+P260|M28S9|And the water holds the Amazon's most famous fish, with a reputation built on a lie.
+P261|M29S1|The piranha's killer reputation started with an American president.
+P262|M29S2|In 1913, Theodore Roosevelt traveled to South America.
+P263|M29S3|In his book, he called piranhas the most ferocious fish in the world.
+P264|M29S4|He described them stripping a cow to the bone.
+P265|M29S5|Readers in America loved it. Hollywood loved it more.
+P266|M29S6|The catch? Locals had netted the piranhas earlier, and starved them.
+P267|M29S7|It was a show. A very convincing one.
+P268|M29S8|Today, people swim in piranha waters every day.
+P269|M29S9|So are they harmless? Not exactly.
+P270|M30S1|Piranhas rarely kill. But there's one season when they bite.
+P271|M30S2|In the dry season, rivers shrink into crowded pools.
+P272|M30S3|Fish get trapped. Food runs out.
+P273|M30S4|And piranhas guarding their nests get defensive.
+P274|M30S5|That's when swimmers get bitten, usually a quick nip on a foot or hand.
+P275|M30S6|Fishermen get bitten too, mostly while taking them off the hook.
+P276|M30S7|Those teeth are razor sharp. The bite is real.
+P277|M30S8|But deaths are rare, and often happen after a person has already drowned.
+P278|M30S9|The fish people fear the most in the Amazon is far smaller. And it may not deserve its reputation.
+P279|M31S1|There's a story every tourist hears about a tiny fish. It's mostly a myth.
+P280|M31S2|The candiru: a small, parasitic catfish.
+P281|M31S3|It really does feed on other fish, slipping into their gills.
+P282|M31S4|The legend says it can swim up into a human body, while you pee in the river.
+P283|M31S5|Yes. That story.
+P284|M31S6|In over a century of stories, there's just one modern medical case, from 1997.
+P285|M31S7|And researchers doubt even that one.
+P286|M31S8|Verdict: real fish, exaggerated legend.
+P287|M31S9|But the next fish? Every word is true. And it doesn't hunt alone.
+P288|M32S1|Eight hundred sixty volts. And they hunt in packs.
+P289|M32S2|On Brazil's Iriri River, scientists watched something no one had documented before.
+P290|M32S3|More than a hundred electric eels, gathered in one lake.
+P291|M32S4|At dusk, they swim in circles, herding small fish into a tight ball.
+P292|M32S5|Then a small group breaks off and attacks together.
+P293|M32S6|Combined shocks of thousands of volts.
+P294|M32S7|Stunned fish fly out of the water.
+P295|M32S8|Odd fact: electric eels breathe air. They come up every few minutes.
+P296|M32S9|And they're not the strangest hunters in this river. That would be the shark.
+P297|M33S1|A shark, two and a half thousand miles from the ocean.
+P298|M33S2|Bull sharks can leave the sea and swim up big rivers.
+P299|M33S3|In the Amazon, they've been reported as far as Iquitos, in Peru.
+P300|M33S4|Most sharks die in fresh water. Their bodies swell with water.
+P301|M33S5|Bull sharks adjust their kidneys and glands to keep their salt balance.
+P302|M33S6|They like murky water, where prey can't see them coming.
+P303|M33S7|Sightings that far upriver are rare.
+P304|M33S8|But they are one of the sharks most often involved in attacks on people worldwide.
+P305|M33S9|Now, here's something even stranger: a wave that runs up the river, against the current.
+P306|M34S1|Twice a month, the Amazon flows backwards, in a wave.
+P307|M34S2|Around the new and full moon, the Atlantic tide surges into the river's mouth.
+P308|M34S3|It forms a wall of water called the pororoca.
+P309|M34S4|The name is said to come from a local word for 'great roar'.
+P310|M34S5|Locals say you hear it before you see it.
+P311|M34S6|And surfers come from around the world to ride it.
+P312|M34S7|In 2003, a Brazilian surfer rode it for thirty-seven minutes.
+P313|M34S8|One wave, more than seven miles.
+P314|M34S9|But in Peru, there's a river that doesn't roar. It boils.
+P315|M35S1|In Peru, there's a river hot enough to cook anything that falls in.
+P316|M35S2|Geoscientist Andrés Ruzo first heard about it as a boy, from his grandfather.
+P317|M35S3|Part of a legend about a lost city of gold.
+P318|M35S4|In 2011, he went looking for it, and found it.
+P319|M35S5|Its hot section runs almost four miles.
+P320|M35S6|Water temperatures reach over two hundred degrees Fahrenheit.
+P321|M35S7|Locals call it Shanay-timpishka: 'boiled by the heat of the sun'.
+P322|M35S8|But it's not the sun. And it's not a volcano.
+P323|M35S9|So what heats it? And what happens to the animals that fall in?
+P324|M36S1|No volcano for hundreds of miles. So why is this river boiling?
+P325|M36S2|Ruzo's answer: rain falls far away and sinks deep underground.
+P326|M36S3|Heated by the Earth itself, it rises back up through faults.
+P327|M36S4|Hot springs pour it into the river. A natural geothermal system.
+P328|M36S5|Frogs, snakes, small mammals: animals that fall in are cooked.
+P329|M36S6|Ruzo writes that their eyes turn milky white first.
+P330|M36S7|Local healers consider it sacred, and use its water in healing.
+P331|M36S8|A shaman's community, Mayantuyacu, lives beside it.
+P332|M36S9|And on the rivers below lives an animal that locals say can turn into a man.
+P333|M37S1|According to legend, this pink dolphin walks into villages at night, as a man.
+P334|M37S2|The boto, or Amazon river dolphin. The largest river dolphin on Earth.
+P335|M37S3|Its neck bends, so it can weave between flooded trees.
+P336|M37S4|The story says it comes ashore to parties, as a handsome stranger.
+P337|M37S5|Dressed in white. Always wearing a hat.
+P338|M37S6|Why the hat? To hide the blowhole on top of his head.
+P339|M37S7|By morning, he's gone, back into the river.
+P340|M37S8|That legend, in a strange way, protected them. Many fishermen feared harming one.
+P341|M37S9|But one giant of these rivers had no legend to protect it. It nearly vanished.
+P342|M38S1|One of the biggest freshwater fish on Earth will drown if it can't reach the air.
+P343|M38S2|The arapaima, or pirarucu. It can pass ten feet.
+P344|M38S3|It surfaces every few minutes to gulp air.
+P345|M38S4|And that gulp gave it away to every fisherman with a harpoon.
+P346|M38S5|By the late 1900s, many lakes were empty.
+P347|M38S6|Then fishing communities tried something new: they started counting them.
+P348|M38S7|Counting each fish by the sound and sight of its breath.
+P349|M38S8|They set limits. In managed lakes, the numbers multiplied.
+P350|M38S9|A comeback story. But in 2023, another giant of these waters started dying.
+P351|M39S1|September 2023. Dolphins start dying in a Brazilian lake.
+P352|M39S2|Lake Tefé, deep in the Amazon, during a record drought.
+P353|M39S3|Water temperatures passed one hundred and two degrees Fahrenheit.
+P354|M39S4|Hotter than most hot tubs.
+P355|M39S5|Fish died first.
+P356|M39S6|Then, in about a week, more than a hundred river dolphins.
+P357|M39S7|Scientists linked the deaths to extreme heat and low water.
+P358|M39S8|And the river kept falling, all across the Amazon.
+P359|M39S9|Which is how the river gave back the faces we saw earlier.
+P360|M40S1|Remember the faces carved in the rocks? Here's what we know.
+P361|M40S2|The site is Ponta das Lajes, near where the Rio Negro meets the Solimões.
+P362|M40S3|Right on the edge of the city of Manaus.
+P363|M40S4|Carved faces. Some smiling. Some looking sad.
+P364|M40S5|And smooth grooves, where people likely sharpened arrows and spears.
+P365|M40S6|Archaeologists estimate one to two thousand years old.
+P366|M40S7|Some were first seen in the 2010 drought. In 2023, more appeared.
+P367|M40S8|They were made long before Europeans arrived. By whom, exactly? Still unknown.
+P368|M40S9|When the rain returned, the faces sank again. Waiting for the next drought.
+P369|M41S1|The biggest river in the Amazon isn't on the ground. It's in the sky.
+P370|M41S2|Every tree pulls water from the soil, and breathes it out through its leaves.
+P371|M41S3|Billions of trees, doing it all day.
+P372|M41S4|One estimate: around twenty billion tons of water a day, rising into the air.
+P373|M41S5|That moisture travels as 'flying rivers'.
+P374|M41S6|It carries rain far south, to farms and cities across South America.
+P375|M41S7|Cut down too much forest, and the sky river weakens.
+P376|M41S8|So this forest doesn't just live in the rain. It makes the rain.
+P377|M41S9|Next: the explorer who walked into this forest in 1925, and was never seen again.
+P378|M42S1|May 1925. The world's most famous explorer sends one last message from the jungle.
+P379|M42S2|Colonel Percy Fawcett, a British surveyor and adventurer.
+P380|M42S3|With him: his son Jack, and Jack's friend Raleigh Rimell.
+P381|M42S4|Their target: a lost city he called simply 'Z'.
+P382|M42S5|His last letter said: you need have no fear of any failure.
+P383|M42S6|Then, nothing.
+P384|M42S7|They were never seen again.
+P385|M42S8|Newspapers around the world covered the mystery for years.
+P386|M42S9|So what was 'Z'? And what if Fawcett wasn't completely wrong?
+P387|M43S1|Fawcett was mocked for believing in a lost city. Then the Xingu earthworks turned up.
+P388|M43S2|Part of his belief came from an old Portuguese document, describing ruins in the interior.
+P389|M43S3|He imagined stone streets and temples.
+P390|M43S4|He was wrong about the stone. Amazon builders used earth and wood.
+P391|M43S5|But his search area was near the Upper Xingu.
+P392|M43S6|The same region where Heckenberger later mapped roads, plazas and ditches.
+P393|M43S7|Not a golden city. Something more interesting: real towns.
+P394|M43S8|Writer David Grann traced this link in 'The Lost City of Z'. Hollywood made it a film.
+P395|M43S9|But first, the search for Fawcett became deadly in its own right.
+P396|M44S1|Looking for Fawcett turned into its own kind of danger.
+P397|M44S2|In 1928, an American, George Dyott, led a search. He found no trace.
+P398|M44S3|Over the decades, more searchers went in.
+P399|M44S4|Some never came back. One popular estimate puts the toll near a hundred, but no one can confirm it.
+P400|M44S5|Bones were found and claimed to be his. Tests didn't match.
+P401|M44S6|In 1996, a Brazilian expedition went looking.
+P402|M44S7|Local villagers held them until they handed over their equipment.
+P403|M44S8|Fawcett's fate is still officially unknown.
+P404|M44S9|Eleven years before he vanished, an American president nearly died on a river no map had drawn.
+P405|M45S1|1914. Theodore Roosevelt goes down a river no outsider had ever mapped.
+P406|M45S2|Just months after losing a run for a third term as president.
+P407|M45S3|His partner: Brazil's legendary explorer, Cândido Rondon.
+P408|M45S4|Its name? The River of Doubt. Because no one knew where it went.
+P409|M45S5|Rapids smashed their dugout canoes.
+P410|M45S6|They dragged boats through the jungle for days at a time.
+P411|M45S7|Food ran out.
+P412|M45S8|Fever and insects attacked every night.
+P413|M45S9|Then the president got hurt. And the jungle started to win.
+P414|M46S1|A former president of the United States asked his own son to leave him behind.
+P415|M46S2|Roosevelt gashed his leg on a rock while saving canoes.
+P416|M46S3|It got infected. Malaria hit at the same time.
+P417|M46S4|He carried a vial of morphine, and considered using it so the others could move faster.
+P418|M46S5|His son Kermit refused to leave him.
+P419|M46S6|Three men died on the expedition.
+P420|M46S7|Roosevelt lost about a quarter of his body weight.
+P421|M46S8|But they made it. The river was put on the map.
+P422|M46S9|Today it's called the Rio Roosevelt. He never fully recovered, and died five years later.
+P423|M47S1|Henry Ford built a Michigan town in the middle of the Amazon.
+P424|M47S2|1928. He needed rubber for car tires, and wanted his own supply.
+P425|M47S3|He bought land on the Tapajós River the size of a small US state.
+P426|M47S4|He named it Fordlândia. American houses, a hospital, even square dances.
+P427|M47S5|Hamburgers. Ice cream. American rules.
+P428|M47S6|Rubber trees were planted close together, in neat rows.
+P429|M47S7|A leaf fungus spread from tree to tree.
+P430|M47S8|In 1930, workers rioted over the food and the rules.
+P431|M47S9|Ford sank millions into it. He never visited. And the jungle won again.
+P432|M48S1|They called it the Devil's Railway. Legend says it cost a life for every crosstie.
+P433|M48S2|The goal: carry Bolivian rubber around deadly rapids on the Madeira River.
+P434|M48S3|The Madeira-Mamoré Railway. About two hundred and thirty miles of track.
+P435|M48S4|Workers came from dozens of countries, including many from the Caribbean.
+P436|M48S5|Malaria and yellow fever tore through the camps.
+P437|M48S6|Estimates of the dead run from over a thousand to several thousand.
+P438|M48S7|It opened in 1912.
+P439|M48S8|Just as the rubber boom collapsed. Asian plantations had undercut it.
+P440|M48S9|The jungle reclaimed the line. But it hides people that history never reached at all.
+P441|M49S1|Right now, there are people in this forest who have never been contacted.
+P442|M49S2|Brazil's government tracks more than a hundred records of isolated groups.
+P443|M49S3|Some are confirmed from the air, by their clearings and gardens.
+P444|M49S4|They know the outside world exists. Many choose to stay away from it.
+P445|M49S5|Since 1987, Brazil's policy has been: no contact unless they seek it.
+P446|M49S6|Officials protect their land, watching for loggers and miners.
+P447|M49S7|Because the biggest threat comes from outside.
+P448|M49S8|Illegal miners and loggers push deeper every year.
+P449|M49S9|And one man showed the world what's at stake, by living completely alone for twenty-six years.
+P450|M50S1|For twenty-six years, one man lived alone. The last of his people.
+P451|M50S2|In Brazil's Rondônia state, his community was wiped out by outsiders, the last of them in the 1990s.
+P452|M50S3|Officials called him 'the Man of the Hole'.
+P453|M50S4|In every hut he built, he dug a deep hole, maybe to hide, maybe to trap animals.
+P454|M50S5|He grew corn and manioc. He hunted. He avoided contact.
+P455|M50S6|Government agents protected his land, and left him food and tools.
+P456|M50S7|In August 2022, he was found dead in his hammock.
+P457|M50S8|He had covered himself in macaw feathers, as if he knew it was time.
+P458|M50S9|His language died with him. No outsider ever learned a single word.
+P459|M51S1|For isolated people, a handshake can be more dangerous than a jaguar.
+P460|M51S2|They've never been exposed to common colds or flu.
+P461|M51S3|Their immune systems have no defense against them.
+P462|M51S4|In 1973, Brazil contacted the Panará people while building a highway.
+P463|M51S5|Within two years, most of them had died.
+P464|M51S6|Disease, not violence, did most of the killing.
+P465|M51S7|The Panará survived, and later won back part of their land.
+P466|M51S8|That history is why distance is now the rule.
+P467|M51S9|And when the sun goes down, this forest gets a whole new set of owners.
+P468|M52S1|At night, the Amazon gets louder, not quieter.
+P469|M52S2|Frogs call to find mates. Each species with its own song.
+P470|M52S3|Insects add a wall of sound.
+P471|M52S4|Owls take the night shift from the eagles.
+P472|M52S5|Walk with a flashlight, and the forest stares back.
+P473|M52S6|Spider eyes glitter like diamonds in the beam.
+P474|M52S7|Bats take to the air by the thousands.
+P475|M52S8|Fireflies flash coded messages.
+P476|M52S9|And on the forest floor, something else is glowing. It's not an animal.
+P477|M53S1|Some mushrooms here glow in the dark. Scientists think they're advertising.
+P478|M53S2|Bioluminescent fungi make light through a chemical reaction.
+P479|M53S3|One idea: the glow attracts insects, which carry their spores away.
+P480|M53S4|Fungi are the forest's recyclers, breaking down fallen trees.
+P481|M53S5|Without them, the floor would be buried in dead wood.
+P482|M53S6|Underground, fungal threads link up with roots, trading nutrients.
+P483|M53S7|A hidden network under every step.
+P484|M53S8|But not everything out here at night is so peaceful.
+P485|M53S9|Some of it is looking for blood. And it has surprisingly good manners.
+P486|M54S1|Vampire bats are real. And they share their dinner.
+P487|M54S2|They mostly feed on sleeping animals, like cattle and birds.
+P488|M54S3|They land nearby and walk over, on their wings and feet.
+P489|M54S4|A tiny bite. They lap the blood, about two tablespoons.
+P490|M54S5|Miss a meal for two or three nights, and a vampire bat can starve.
+P491|M54S6|So roost-mates share, passing blood to hungry friends.
+P492|M54S7|Their saliva keeps blood from clotting.
+P493|M54S8|Scientists even tested a drug based on it to treat strokes.
+P494|M54S9|Now look at this frog from below. You can see its heart beating.
+P495|M55S1|This frog is see-through. And while it sleeps, it hides its own blood.
+P496|M55S2|Glass frogs have clear skin on their bellies.
+P497|M55S3|By day, they sleep on the underside of leaves.
+P498|M55S4|From above, they almost disappear against the green.
+P499|M55S5|But red blood would give them away.
+P500|M55S6|In 2022, scientists found where it goes: packed into the liver.
+P501|M55S7|Almost all of it. Then, when the frog wakes, it flows back.
+P502|M55S8|How it does that without clotting? Doctors would love to know.
+P503|M55S9|Speaking of disappearing acts, that leaf just walked away.
+P504|M56S1|That leaf just walked away.
+P505|M56S2|Leaf-mimic katydids copy veins, holes, even fake mold spots.
+P506|M56S3|Stick insects pretend to be twigs, and sway like them in the wind.
+P507|M56S4|And this? It's not a broken branch. It's a bird.
+P508|M56S5|The potoo sits frozen all day, pretending to be wood.
+P509|M56S6|Until it opens its mouth.
+P510|M56S7|At night it catches moths and beetles in that giant gape.
+P511|M56S8|And its call is one of the eeriest sounds in the jungle.
+P512|M56S9|But the scariest thing on the night floor isn't one animal. It's a million.
+P513|M57S1|A swarm of hundreds of thousands of hunters is moving through the forest.
+P514|M57S2|Army ants. One colony can hold hundreds of thousands of workers.
+P515|M57S3|They don't build nests. They raid.
+P516|M57S4|Insects, spiders, scorpions flee ahead of the swarm.
+P517|M57S5|And birds follow, picking off whatever jumps out.
+P518|M57S6|They build bridges out of their own bodies.
+P519|M57S7|At night, they even build a living nest: a ball of ants.
+P520|M57S8|Locals sometimes welcome them. They clean the house of pests.
+P521|M57S9|And this palm, people say, can walk. Can it?
+P522|M58S1|Tour guides swear this palm walks across the forest. Let's check.
+P523|M58S2|The walking palm stands on tall stilt roots.
+P524|M58S3|The story: when a tree falls on it, it grows new roots toward the light.
+P525|M58S4|And slowly 'walks' away. Some say several feet a year.
+P526|M58S5|Scientists measured it.
+P527|M58S6|It doesn't walk. The trunk stays put.
+P528|M58S7|The stilts likely help it stand in soggy soil.
+P529|M58S8|Still, it's the best story a tree has ever had.
+P530|M58S9|Before dawn, the jungle gets the loudest alarm clock on the continent.
+P531|M59S1|This roar can carry about three miles. It's a monkey.
+P532|M59S2|Howler monkeys have an enlarged bone in the throat that amplifies the sound.
+P533|M59S3|They're among the loudest land animals on Earth.
+P534|M59S4|The point? Telling the neighbors: this tree is taken.
+P535|M59S5|After all that shouting, they spend most of the day resting.
+P536|M59S6|Leaves are low in energy. So, lots of naps.
+P537|M59S7|Then the sun rises. And the day shift begins.
+P538|M59S8|The night hunters disappear.
+P539|M59S9|And the slowest mammal in the forest starts its very long commute.
+P540|M60S1|Once a week, a sloth risks its life to go to the bathroom.
+P541|M60S2|Sloths live on leaves. Low energy, slow digestion.
+P542|M60S3|So they move slowly, and save every calorie.
+P543|M60S4|Algae grow in their fur, giving them a green camouflage.
+P544|M60S5|But about once a week, a sloth climbs all the way down.
+P545|M60S6|To relieve itself on the ground. The most dangerous moment of its week.
+P546|M60S7|Down here, predators are waiting.
+P547|M60S8|Why risk it? Scientists are still arguing.
+P548|M60S9|But the strangest bird in the Amazon has a weirder secret. It smells like a cow.
+P549|M61S1|This bird digests like a cow, and its chicks have claws on their wings.
+P550|M61S2|The hoatzin. Locals call it the stinkbird.
+P551|M61S3|It eats almost only leaves, and ferments them in its gut, like a cow.
+P552|M61S4|The result: it smells like fresh manure.
+P553|M61S5|They nest on branches right above the water.
+P554|M61S6|If danger comes, chicks drop into the river, then climb back up using claws on their wings.
+P555|M61S7|Like a little dinosaur.
+P556|M61S8|And yes, it's a terrible flier.
+P557|M61S9|But nothing beats this: hundreds of macaws, eating dirt.
+P558|M62S1|Every morning, hundreds of macaws gather on a riverbank, to eat clay.
+P559|M62S2|Scarlet macaws, blue-and-yellow macaws, parrots.
+P560|M62S3|They bite off chunks of the cliff.
+P561|M62S4|One theory: the clay soaks up toxins from the unripe seeds they eat.
+P562|M62S5|Another: it gives them sodium, which is rare this far from the sea.
+P563|M62S6|A hawk shows up, and the whole wall explodes into color.
+P564|M62S7|Macaws often stay with one partner for life.
+P565|M62S8|But the beauty here can turn violent in minutes.
+P566|M62S9|Storms here are among the most electric on Earth. And on Christmas Eve 1971, one of them hit a plane.
+P567|M63S1|Christmas Eve, 1971. Lightning hits a passenger plane over the Peruvian Amazon.
+P568|M63S2|LANSA Flight 508, Lima to Pucallpa. Ninety-two people on board.
+P569|M63S3|Among them, seventeen-year-old Juliane Koepcke and her mother.
+P570|M63S4|The plane flies into a thunderstorm. Lightning strikes.
+P571|M63S5|The aircraft breaks apart in the air.
+P572|M63S6|Juliane falls about two miles, still strapped into her row of seats.
+P573|M63S7|She later said the forest below looked like broccoli.
+P574|M63S8|She wakes up on the forest floor. Alone.
+P575|M63S9|Broken collarbone. One eye swollen shut. Her glasses gone. One sandal.
+P576|M64S1|Her father had taught her one rule. It saved her life.
+P577|M64S2|Find water. Follow it downstream. Streams become rivers, and rivers lead to people.
+P578|M64S3|Her parents were biologists. She'd lived at a research station in this jungle.
+P579|M64S4|She knew to shuffle her feet, to scare off stingrays.
+P580|M64S5|She heard king vultures, and knew what they meant. Crash victims nearby.
+P581|M64S6|She found a bag of sweets. That was her food.
+P582|M64S7|Every night it rained. She couldn't sleep.
+P583|M64S8|She heard rescue planes overhead. They couldn't see her through the trees.
+P584|M64S9|And a cut on her arm was getting worse. Something was moving inside it.
+P585|M65S1|On day ten, she found a boat. And a can of gasoline.
+P586|M65S2|Maggots had infested the wound on her arm. She poured gasoline on it.
+P587|M65S3|She sheltered in a hut by the river. She didn't take the boat.
+P588|M65S4|The next day, local forest workers came back to the hut.
+P589|M65S5|They cleaned her wounds, and took her downriver by boat.
+P590|M65S6|She was the only survivor of ninety-two people.
+P591|M65S7|And here's the twist.
+P592|M65S8|She became a biologist, and went back to the same jungle.
+P593|M65S9|Today she leads Panguana, the research station her parents founded, protecting the forest that almost killed her.
+P594|M66S1|May 1, 2023. A small plane goes down in the Colombian Amazon, with four children on board.
+P595|M66S2|A Cessna, flying from Araracuara to San José del Guaviare.
+P596|M66S3|Engine failure. It crashes into the trees.
+P597|M66S4|The three adults on board die, including the children's mother.
+P598|M66S5|The children walk away from the wreck.
+P599|M66S6|Lesly, thirteen. Soleiny, nine. Tien, four. And Cristin, eleven months old.
+P600|M66S7|In a forest full of jaguars, snakes and floods.
+P601|M66S8|The wreck isn't found for more than two weeks.
+P602|M66S9|And when rescuers reach it, the children are gone. But they've left clues.
+P603|M67S1|A thirteen-year-old kept three younger children alive in the jungle. Here's how.
+P604|M67S2|First, fariña, a cassava flour, and fruit from the plane.
+P605|M67S3|When that ran out, they ate seeds and wild fruit.
+P606|M67S4|They're Huitoto. Their grandmother had taught them what the forest offers.
+P607|M67S5|They built shelters from branches and leaves.
+P608|M67S6|Rescuers later found a baby bottle, and a pair of scissors.
+P609|M67S7|And small footprints, moving away.
+P610|M67S8|Night after night, in some of the heaviest rain of the year.
+P611|M67S9|Outside, Colombia launched one of the biggest searches in its history.
+P612|M68S1|Soldiers and Indigenous trackers, searching side by side.
+P613|M68S2|Operation Hope. About a hundred and fifty soldiers, with dogs, and dozens of Indigenous volunteers.
+P614|M68S3|Helicopters dropped food and leaflets.
+P615|M68S4|And played a recorded message from the children's grandmother.
+P616|M68S5|In their language: stay where you are.
+P617|M68S6|A rescue dog named Wilson picked up the trail.
+P618|M68S7|Then Wilson ran into the forest, and vanished.
+P619|M68S8|Weeks went by. Hope was fading.
+P620|M68S9|Then, on day forty, a radio message came in, in code.
+P621|M69S1|'Miracle, miracle, miracle, miracle.' One word for each child found alive.
+P622|M69S2|June 9, 2023. Forty days after the crash.
+P623|M69S3|Thin, bitten by insects, dehydrated. But alive.
+P624|M69S4|Flown to a hospital in Bogotá.
+P625|M69S5|Lesly had carried her baby sister the whole way.
+P626|M69S6|Searchers believe Wilson had been with the children for a while.
+P627|M69S7|Wilson was never found.
+P628|M69S8|The children survived because they knew the forest, and the forest fed them.
+P629|M69S9|But four decades earlier, a backpacker with none of that knowledge got lost in Bolivia.
+P630|M70S1|1981. Four men go into the Bolivian Amazon. Two will never be seen again.
+P631|M70S2|Israeli traveler Yossi Ghinsberg, a Swiss friend, an American photographer, and a guide.
+P632|M70S3|The trip falls apart. The group splits in two.
+P633|M70S4|Ghinsberg and the photographer, Kevin Gale, build a raft.
+P634|M70S5|Near a waterfall, the current tears them apart.
+P635|M70S6|Gale makes it to shore. Ghinsberg is swept away, alone.
+P636|M70S7|No map. Little food. Weeks of rain ahead.
+P637|M70S8|His story later became the movie 'Jungle', starring Daniel Radcliffe.
+P638|M70S9|Alone, he did something desperate: he let fire ants sting him on purpose.
+P639|M71S1|Nineteen days alone. And the man who refused to give up on him.
+P640|M71S2|Ghinsberg had trench foot. Insects laid larvae in his skin.
+P641|M71S3|He said the ant stings distracted him from the worse pain.
+P642|M71S4|Meanwhile, Gale had survived. He refused to stop looking, first by plane, then by boat.
+P643|M71S5|With help from local people who knew the river.
+P644|M71S6|He spotted Ghinsberg on a riverbank. Barely alive.
+P645|M71S7|The other two men were never found.
+P646|M71S8|Three survivors, three lessons: water, knowledge, and someone who doesn't quit.
+P647|M71S9|But the biggest survival story in this film isn't about one person. It's about the forest itself.
+P648|M72S1|Scientists warn this forest has a breaking point. And we may be close to it.
+P649|M72S2|Remember: much of the Amazon's rain is recycled by its own trees.
+P650|M72S3|Remove enough trees, and there's less rain.
+P651|M72S4|Less rain means drier forest. And drier forest burns.
+P652|M72S5|Past a certain point, parts of the rainforest could turn into dry savanna.
+P653|M72S6|In 2018, scientists Thomas Lovejoy and Carlos Nobre estimated that tipping point.
+P654|M72S7|Twenty to twenty-five percent of the forest lost.
+P655|M72S8|Close to a fifth is already gone.
+P656|M72S9|And every dry season, you can watch the danger from space.
+P657|M73S1|From orbit, fire season in the Amazon looks like a war zone.
+P658|M73S2|Satellites track thousands of fires across the basin every year.
+P659|M73S3|Most are set by people, to clear land for cattle and crops.
+P660|M73S4|In a healthy rainforest, fires usually die out. It's too wet to burn.
+P661|M73S5|But in drought years, fire escapes into standing forest.
+P662|M73S6|Smoke has darkened skies over cities hundreds of miles away.
+P663|M73S7|Firefighters and Indigenous brigades fight it on the ground.
+P664|M73S8|And 2023 and 2024 brought record drought, the same drought that revealed the faces.
+P665|M73S9|Which led to a discovery that shocked climate scientists.
+P666|M74S1|Parts of the Amazon now release more carbon than they absorb.
+P667|M74S2|For nearly ten years, scientist Luciana Gatti's team flew planes over the forest, sampling the air.
+P668|M74S3|A healthy rainforest pulls carbon dioxide out of the air.
+P669|M74S4|But in the southeast, where clearing and fires are worst, the forest had flipped.
+P670|M74S5|Published in Nature in 2021: it had become a source of carbon.
+P671|M74S6|Hotter, drier, more cut. The forest was struggling to breathe.
+P672|M74S7|That's the bad news.
+P673|M74S8|Now here's a number moving the other way.
+P674|M74S9|One you probably haven't heard on the news.
+P675|M75S1|In 2026, Brazil's Amazon deforestation hit its lowest level since records began.
+P676|M75S2|Official satellite data, August 2025 to July 2026: about thirteen hundred square miles cleared.
+P677|M75S3|The lowest since monitoring started in 1988.
+P678|M75S4|More enforcement. Satellite alerts. Fines. Pressure from buyers.
+P679|M75S5|Thirteen hundred square miles is still huge. Bigger than Rhode Island.
+P680|M75S6|But it shows the trend can turn, fast.
+P681|M75S7|And forests can grow back, if they're left alone long enough.
+P682|M75S8|But the best guards of this forest aren't satellites.
+P683|M75S9|They've been here for thousands of years.
+P684|M76S1|On satellite maps, Indigenous lands show up as green islands in a sea of cleared land.
+P685|M76S2|Studies keep finding far less forest loss inside Indigenous territories.
+P686|M76S3|Communities patrol their land, and report invaders.
+P687|M76S4|Some use drones, GPS and phones to document illegal logging.
+P688|M76S5|Their farming leaves the forest standing, like the builders we met earlier.
+P689|M76S6|Their kids grow up knowing the forest, like Lesly did.
+P690|M76S7|Knowledge passed down for generations.
+P691|M76S8|Which brings us back to the start of this film.
+P692|M76S9|Back to the lasers. Because they're just getting started.
+P693|M77S1|Scientists estimate more than ten thousand ancient earthworks are still hidden under the Amazon.
+P694|M77S2|In 2023, a team published a study in Science.
+P695|M77S3|They scanned strips of forest across the basin with LiDAR.
+P696|M77S4|And found twenty-four earthworks no one had ever recorded.
+P697|M77S5|Then they modeled where others should be, using soil, rain and distance to water.
+P698|M77S6|Their estimate: more than ten thousand still hidden.
+P699|M77S7|And many line up with the trees people planted: Brazil nut, cacao.
+P700|M77S8|NASA even measures the forest's structure from the space station, with a laser.
+P701|M77S9|Which means the biggest discoveries in the Amazon may still be ahead of us.
+P702|M78S1|Lost cities. Killer rivers. Apex predators. Now here's what ties them together.
+P703|M78S2|Earth pyramids in Bolivia. Laser-found cities in Ecuador.
+P704|M78S3|Jaguars that crush skulls.
+P705|M78S4|Eels with eight hundred sixty volts.
+P706|M78S5|A river that boils.
+P707|M78S6|Faces carved in stone, rising out of a drought.
+P708|M78S7|Children who lived forty days in the jungle.
+P709|M78S8|It all points to one idea most of us were never taught.
+P710|M78S9|The Amazon was never empty.
+P711|M79S1|The 'untouched wilderness'? It was somebody's home for over ten thousand years.
+P712|M79S2|People have lived in the Amazon since the end of the last Ice Age.
+P713|M79S3|They made soil.
+P714|M79S4|They planted forests.
+P715|M79S5|They built roads, towns and pyramids of earth.
+P716|M79S6|Then disease and conquest broke those societies apart.
+P717|M79S7|The forest grew back over them.
+P718|M79S8|And later outsiders saw only trees, and called it wilderness.
+P719|M79S9|But here's what's even more surprising. The animals never left.
+P720|M80S1|The jaguars outlived the cities. The river outlived the roads.
+P721|M80S2|Millions of people lived here, and the harpy eagle still ruled the canopy.
+P722|M80S3|The river wolves still hunted.
+P723|M80S4|Macaws still filled the sky.
+P724|M80S5|The builders didn't destroy the forest. They lived inside it.
+P725|M80S6|Modern clearing works differently. It removes the forest completely.
+P726|M80S7|No jaguar can live in a pasture.
+P727|M80S8|That's the difference between living with a forest, and replacing it.
+P728|M80S9|And the river itself has started sending us a message.
+P729|M81S1|Those carved faces only appear when the river is dying.
+P730|M81S2|In 2023 and 2024, river towns were cut off. Boats sat on mud.
+P731|M81S3|Communities queued for drinking water, in the world's biggest river system.
+P732|M81S4|Fish died. Dolphins died.
+P733|M81S5|Scientists linked it to a strong El Niño and a warming climate.
+P734|M81S6|The ancient carvers left their faces at the water's edge.
+P735|M81S7|They knew this river in flood and in drought.
+P736|M81S8|Maybe their faces are simply saying: we were here.
+P737|M81S9|And they left us something useful. A recipe.
+P738|M82S1|Scientists are now trying to copy a soil recipe that's more than a thousand years old.
+P739|M82S2|Terra preta inspired 'biochar': charcoal mixed into farm soil.
+P740|M82S3|It can help soil hold water and nutrients.
+P741|M82S4|And it can lock carbon in the ground for centuries.
+P742|M82S5|Farmers in the Amazon are also bringing back forest gardens.
+P743|M82S6|Açaí, cacao and fruit trees, grown inside the forest instead of replacing it.
+P744|M82S7|Income from a standing forest.
+P745|M82S8|Exactly like the arapaima fishermen. Manage it, don't empty it.
+P746|M82S9|And here's how close this story is to your kitchen.
+P747|M83S1|The chocolate in your pantry started in the Amazon, more than five thousand years ago.
+P748|M83S2|Archaeologists found traces of cacao on pottery in Ecuador's upper Amazon, about fifty-three hundred years old.
+P749|M83S3|That açaí bowl? Amazon palm.
+P750|M83S4|Brazil nuts come almost entirely from wild forest trees.
+P751|M83S5|Plantations struggle. The trees need big forest bees to pollinate them.
+P752|M83S6|And a rodent called the agouti, which buries the seeds and forgets some.
+P753|M83S7|A forgetful rodent, planting the next forest.
+P754|M83S8|No forest, no bees, no agoutis. No Brazil nuts.
+P755|M83S9|So let's go back to where we started. Dawn, on the river.
+P756|M84S1|Every morning, the Amazon starts over, and every morning it's still hiding something.
+P757|M84S2|The dolphins rise.
+P758|M84S3|The macaws head for the clay.
+P759|M84S4|The howlers shout their claim.
+P760|M84S5|The fishermen go out, as their ancestors did.
+P761|M84S6|The night hunters slip under the water.
+P762|M84S7|Light reaches the forest floor.
+P763|M84S8|And somewhere below all of this…
+P764|M84S9|…the next lost city is waiting.
+P765|M85S1|Somewhere in this forest, there's a city no living person has seen.
+P766|M85S2|Remember: more than ten thousand earthworks, still hidden.
+P767|M85S3|Most of the Amazon has never been scanned.
+P768|M85S4|Each new survey has found something.
+P769|M85S5|Roads. Platforms. Towns.
+P770|M85S6|And every one rewrites the story a little more.
+P771|M85S7|Who were these people? What did they believe?
+P772|M85S8|Why did some cities empty long before Europeans arrived?
+P773|M85S9|Those answers are still under the trees. And time may be running out to find them.
+P774|M86S1|Here's the irony: we often find these places only after the forest is gone.
+P775|M86S2|The geoglyphs of Acre appeared when ranchers cleared the trees.
+P776|M86S3|Mining pits and new roads can destroy sites before anyone records them.
+P777|M86S4|A thousand years of history, gone in an afternoon.
+P778|M86S5|LiDAR changes that.
+P779|M86S6|It finds the past without cutting a single tree.
+P780|M86S7|And when local communities lead the work, it protects their land too.
+P781|M86S8|The forest protects the history. The history protects the forest.
+P782|M86S9|Which leaves one last twist. And it's about you.
+P783|M87S1|The real lost world isn't the one under the trees. It's the one we could still lose.
+P784|M87S2|A forest that makes its own rain.
+P785|M87S3|Animals we're still discovering.
+P786|M87S4|Soil that remembers ancient towns.
+P787|M87S5|People who still know how to live here.
+P788|M87S6|It survived the fall of the cities.
+P789|M87S7|The question is whether it survives us.
+P790|M87S8|The numbers say it still can.
+P791|M87S9|If we treat it the way its first builders did: as a home, not a frontier.
+P792|M88S1|From lasers in the sky…
+P793|M88S2|…to faces in the stone.
+P794|M88S3|From the jaguar in the river…
+P795|M88S4|…to the eagle in the canopy.
+P796|M88S5|A river that runs backwards.
+P797|M88S6|A river that boils.
+P798|M88S7|Survivors who followed the water home.
+P799|M88S8|And a sloth, still taking its time.
+P800|M88S9|This is the Amazon. And we've only just started to understand it.
+P801|M89S1|One last question for you.
+P802|M89S2|If you could fly that laser over any part of the Amazon, where would you look?
+P803|M89S3|Tell me in the comments.
+P804|M89S4|And if you want more stories like this, about the places the world forgot…
+P805|M89S5|…subscribe to Traveling the World.
+P806|M89S6|The next journey is already waiting.

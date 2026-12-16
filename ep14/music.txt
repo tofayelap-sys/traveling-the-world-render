@@ -1,0 +1,12 @@
+# slug|Commons search (Musopen / PD recordings)
+bald_mountain|Mussorgsky Night on Bald Mountain
+mountain_king|Grieg In the Hall of the Mountain King
+dvorak9_finale|Dvorak Symphony 9 Allegro con fuoco Musopen
+beethoven5|Beethoven Symphony 5 Allegro con brio Musopen
+danse_macabre|Saint-Saens Danse macabre
+aquarium|Carnival of the Animals Aquarium
+elephant|Carnival of the Animals Elephant
+fossils|Carnival of the Animals Fossils
+vltava|Smetana Vltava Moldau
+grieg_morning|Grieg Peer Gynt Morning Mood Musopen
+dvorak_largo|Dvorak Symphony 9 Largo Musopen

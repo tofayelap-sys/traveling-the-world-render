@@ -20,11 +20,16 @@ for line in open(f'{E}/sfx.txt'):
     slug,q=line.split('|',1)
     import glob
     if glob.glob(f'{E}/sfx/{slug}.*'): continue
-    rr=api(action='query',list='search',srnamespace=6,srsearch=q+' filetype:audio',srlimit=15); res=rr.get('query',{}).get('search',[])
+    for _ in range(8):
+        rr=api(action='query',list='search',srnamespace=6,srsearch=q+' filetype:audio',srlimit=15)
+        if 'too-busy' not in str(rr.get('error','')): break
+        time.sleep(25)
+    time.sleep(3); res=rr.get('query',{}).get('search',[])
     if not res: print('no results',q,str(rr)[:300]); continue
     ok=None
     for r in res:
         t=r['title']
+        if t.startswith('File:LL-'): continue
         ii=api(action='query',titles=t,prop='imageinfo',iiprop='url|size|extmetadata').get('query',{}).get('pages',{})
         if not ii: continue
         info=list(ii.values())[0]['imageinfo'][0]; md=info.get('extmetadata',{})
@@ -34,7 +39,7 @@ for line in open(f'{E}/sfx.txt'):
         if re.search(r'public domain|^pd|cc0|cc by(-sa)? ?[234]',lic,re.I) and not re.search(r'-nc|-nd',lic,re.I):
             ok=(t,lic,art,info['url'],info['descriptionurl']); break
     if not ok: print('NO PD FILE for',slug); continue
-    dst=f'{E}/sfx/{slug}'+os.path.splitext(ok[3])[1]
+    dst=f'{E}/sfx/{slug}'+os.path.splitext(ok[3].split('?')[0])[1]
     for i in range(6):
         try:
             open(dst,'wb').write(urllib.request.urlopen(urllib.request.Request(ok[3],headers=UA),timeout=300).read()); break

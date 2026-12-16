@@ -1,0 +1,1 @@
+-vf scale=1920:1080:flags=lanczos -c:v libx264 -preset slow -b:v 2500k -maxrate 3500k -bufsize 7000k -pix_fmt yuv420p -profile:v high -level 4.2
