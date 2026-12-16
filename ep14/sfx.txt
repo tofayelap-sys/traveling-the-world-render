@@ -6,15 +6,15 @@ river|river stream water
 fountain|fountain water
 crowd_market|market crowd ambience
 city_traffic|city street ambience
-seagulls|seagull
-ship_horn|ship horn
+seagulls|seagulls sound
+ship_horn|ship foghorn
 church_bells|church bells
 fire_crackle|fire crackling
 footsteps_stone|footsteps stone
 cave_drip|water dripping cave
 thunder|thunder storm
 cannon|cannon shot
-horses|horse gallop
+horses|horse hooves
 birds_morning|birds morning
 cat_meow|cat meow
 tea_pour|pouring tea

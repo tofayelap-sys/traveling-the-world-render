@@ -6,10 +6,12 @@ E=sys.argv[1]; os.makedirs(f'{E}/music',exist_ok=True)
 UA={'User-Agent':'TravelingTheWorldRender/1.0 (documentary production; github.com/tofayelap-sys)'}
 def api(**p):
     p.update(format='json')
-    for i in range(6):
+    for i in range(12):
         try:
             r=urllib.request.urlopen(urllib.request.Request('https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(p),headers=UA),timeout=60)
-            return json.load(r)
+            j=json.load(r)
+            if 'too-busy' in str(j.get('error',{}).get('code','')): print('busy, sleep 60'); time.sleep(60); continue
+            time.sleep(2); return j
         except urllib.error.HTTPError as e:
             ra=int(e.headers.get('Retry-After','30')); print('HTTP',e.code,'sleep',ra); time.sleep(ra+5)
     raise SystemExit('api failed')

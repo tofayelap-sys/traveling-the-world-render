@@ -6,10 +6,12 @@ E=sys.argv[1]; os.makedirs(f'{E}/sfx',exist_ok=True)
 UA={'User-Agent':'TravelingTheWorldRender/1.0 (documentary production; github.com/tofayelap-sys)'}
 def api(**p):
     p.update(format='json')
-    for i in range(6):
+    for i in range(12):
         try:
             r=urllib.request.urlopen(urllib.request.Request('https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(p),headers=UA),timeout=60)
-            return json.load(r)
+            j=json.load(r)
+            if 'too-busy' in str(j.get('error',{}).get('code','')): print('busy, sleep 60'); time.sleep(60); continue
+            time.sleep(2); return j
         except urllib.error.HTTPError as e:
             ra=int(e.headers.get('Retry-After','30')); print('HTTP',e.code,'sleep',ra); time.sleep(ra+5)
     raise SystemExit('api failed')
@@ -34,7 +36,7 @@ for line in open(f'{E}/sfx.txt'):
         if re.search(r'public domain|^pd|cc0|cc by(-sa)? ?[234]',lic,re.I) and not re.search(r'-nc|-nd',lic,re.I):
             ok=(t,lic,art,info['url'],info['descriptionurl']); break
     if not ok: print('NO PD FILE for',slug); continue
-    dst=f'{E}/sfx/{slug}'+os.path.splitext(ok[3])[1]
+    dst=f'{E}/sfx/{slug}'+os.path.splitext(ok[3].split('?')[0])[1]
     for i in range(6):
         try:
             open(dst,'wb').write(urllib.request.urlopen(urllib.request.Request(ok[3],headers=UA),timeout=300).read()); break
