@@ -14,6 +14,8 @@ def api(**p):
             ra=int(e.headers.get('Retry-After','30')); print('HTTP',e.code,'sleep',ra); time.sleep(ra+5)
     raise SystemExit('api failed')
 out=open(f'{E}/music/licences.tsv','a')
+XF=open(f'{E}/music_filter.txt').read().strip() if os.path.exists(f'{E}/music_filter.txt') else 'musopen'
+
 for line in open(f'{E}/music.txt'):
     line=line.strip()
     if not line or line.startswith('#'): continue
@@ -30,7 +32,7 @@ for line in open(f'{E}/music.txt'):
         lic=md.get('LicenseShortName',{}).get('value','')
         art=re.sub('<[^>]+>','',md.get('Artist',{}).get('value',''))
         print(slug,'|',t,'|',lic,'|',art[:60])
-        if re.search(r'public domain|^pd|cc0',lic,re.I) and re.search(r'musopen|rossini|beethoven|dvorak|dvořák|smetana|grieg|vltava|moldau|peer gynt|debussy|tchaikovsky|mendelssohn|schubert|chopin|dvorak|brahms|wagner|valkyr',t+art,re.I) and not re.search(r'NBC|Toscanini|Hmv',t):
+        if re.search(r'public domain|^pd|cc0',lic,re.I) and (re.search(XF,t+art,re.I) or re.search(r'musopen|rossini|beethoven|dvorak|dvořák|smetana|grieg|vltava|moldau|peer gynt|debussy|tchaikovsky|mendelssohn|schubert|chopin|dvorak|brahms|wagner|valkyr',t+art,re.I)) and not re.search(r'NBC|Toscanini|Hmv',t):
             ok=(t,lic,art,info['url'],info['descriptionurl']); break
     if not ok: print('NO PD FILE for',slug); continue
     dst=f'{E}/music/{slug}.ogg'

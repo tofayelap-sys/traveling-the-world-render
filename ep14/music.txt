@@ -1,0 +1,16 @@
+# slug|Commons search (PD/CC0 only; music_filter.txt widens the title filter for Turkish/Ottoman material)
+mozart_turca|Mozart Rondo alla Turca
+beethoven_turkish|Beethoven Turkish March Ruins of Athens
+mozart_seraglio|Mozart Entführung aus dem Serail overture
+tanburi_cemil|Tanburi Cemil Bey
+ottoman_78|Ottoman music 78 rpm
+turkish_taksim|Turkish taksim
+ney_sufi|ney flute
+mehter|mehter marsi
+scheherazade_sea|Rimsky-Korsakov Scheherazade Musopen
+scheherazade_prince|Scheherazade young prince princess
+borodin_steppes|Borodin In the Steppes of Central Asia
+borodin_dances|Borodin Polovtsian Dances
+mozart_violin5|Mozart Violin Concerto 5 Turkish
+dvorak_largo|Dvorak Symphony 9 Largo Musopen
+grieg_morning|Grieg Peer Gynt Morning Mood Musopen

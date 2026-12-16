@@ -1,0 +1,20 @@
+# slug|Commons audio search — matched to on-screen subjects
+wind_desert|wind desert
+wind_mountain|wind mountain
+waves_sea|sea waves beach
+river|river stream water
+fountain|fountain water
+crowd_market|market crowd ambience
+city_traffic|city street ambience
+seagulls|seagull
+ship_horn|ship horn
+church_bells|church bells
+fire_crackle|fire crackling
+footsteps_stone|footsteps stone
+cave_drip|water dripping cave
+thunder|thunder storm
+cannon|cannon shot
+horses|horse gallop
+birds_morning|birds morning
+cat_meow|cat meow
+tea_pour|pouring tea
