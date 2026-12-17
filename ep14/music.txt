@@ -1,16 +1,7 @@
-# slug|Commons search (PD/CC0 only)
-scheherazade_sea|Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 01
-scheherazade_kalender|Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 02
-scheherazade_festival|Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 04
-ketelbey_persian|Ketelbey In a Persian Market
-saintsaens_bacchanale|Saint-Saëns Bacchanale Samson et Dalila
-ippolitov_caucasian|Ippolitov-Ivanov Caucasian Sketches
-tanburi|Tanburi Cemil Bey
-hafiz_burhan|Hafız Burhan
-turkish_78|Turkish 78 rpm
-ottoman_classical|Ottoman classical music
-mozart_seraglio|Entführung aus dem Serail Ouvertüre
-beethoven_ruins|Ruinen von Athen Beethoven
-borodin_sym2|Borodin Symphony No. 2 Musopen
-tchaik_arabian|Tchaikovsky Nutcracker Arabian Dance
-grieg_aase|Grieg Peer Gynt Aase's Death Musopen
+ottoman_semai|Husseyni Saz Semayissi
+ottoman_pesrev|peşrev
+ottoman_semai2|saz semaisi
+ottoman_hicaz|hicaz Turkish
+ottoman_ussak|uşşak
+ottoman_78|Turkish 78 rpm record
+ottoman_mehter|mehter
