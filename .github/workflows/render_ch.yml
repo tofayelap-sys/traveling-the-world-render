@@ -29,6 +29,7 @@ jobs:
         ch: ${{ fromJSON(needs.prep.outputs.chs) }}
     steps:
       - uses: actions/checkout@v4
+      - run: E="${{ inputs.ep }}"; if ls $E/audio_full.m4a.part_* >/dev/null 2>&1; then cat $E/audio_full.m4a.part_* > $E/audio_full.m4a; ls -l $E/audio_full.m4a; fi
       - id: have
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
@@ -56,6 +57,7 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+      - run: E="${{ inputs.ep }}"; if ls $E/audio_full.m4a.part_* >/dev/null 2>&1; then cat $E/audio_full.m4a.part_* > $E/audio_full.m4a; ls -l $E/audio_full.m4a; fi
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - env: {GH_TOKEN: "${{ github.token }}", EP: "${{ inputs.ep }}"}
         run: |
