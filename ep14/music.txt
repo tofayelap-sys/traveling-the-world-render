@@ -1,16 +1,16 @@
-# slug|Commons search (PD/CC0 only; music_filter.txt widens the title filter for Turkish/Ottoman material)
-mozart_turca|Mozart Rondo alla Turca
-beethoven_turkish|Beethoven Turkish March Ruins of Athens
-mozart_seraglio|Mozart Entführung aus dem Serail overture
-tanburi_cemil|Tanburi Cemil Bey
-ottoman_78|Ottoman music 78 rpm
-turkish_taksim|Turkish taksim
-ney_sufi|ney flute
-mehter|mehter marsi
-scheherazade_sea|Rimsky-Korsakov Scheherazade Musopen
-scheherazade_prince|Scheherazade young prince princess
-borodin_steppes|Borodin In the Steppes of Central Asia
-borodin_dances|Borodin Polovtsian Dances
-mozart_violin5|Mozart Violin Concerto 5 Turkish
-dvorak_largo|Dvorak Symphony 9 Largo Musopen
-grieg_morning|Grieg Peer Gynt Morning Mood Musopen
+# slug|Commons search (PD/CC0 only)
+scheherazade_sea|Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 01
+scheherazade_kalender|Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 02
+scheherazade_festival|Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 04
+ketelbey_persian|Ketelbey In a Persian Market
+saintsaens_bacchanale|Saint-Saëns Bacchanale Samson et Dalila
+ippolitov_caucasian|Ippolitov-Ivanov Caucasian Sketches
+tanburi|Tanburi Cemil Bey
+hafiz_burhan|Hafız Burhan
+turkish_78|Turkish 78 rpm
+ottoman_classical|Ottoman classical music
+mozart_seraglio|Entführung aus dem Serail Ouvertüre
+beethoven_ruins|Ruinen von Athen Beethoven
+borodin_sym2|Borodin Symphony No. 2 Musopen
+tchaik_arabian|Tchaikovsky Nutcracker Arabian Dance
+grieg_aase|Grieg Peer Gynt Aase's Death Musopen
