@@ -35,7 +35,7 @@ jobs:
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           N=$(python3 -c "import json;print(json.load(open('${{ inputs.ep }}/edl_ch${{ matrix.ch }}.json'))['name'])")
-          if gh api "repos/${{ github.repository }}/releases/tags/${{ inputs.ep }}-4k" --jq '.assets[].name' | grep -qx "${N}_lite.mp4"; then echo "skip=1" >> $GITHUB_OUTPUT; fi
+          if gh api "repos/${{ github.repository }}/releases/tags/${{ inputs.ep }}-4k" --jq '.assets[].name' | grep -qx "${N}_lite.mp4" && [ -z "${{ inputs.only }}" ]; then echo "skip=1" >> $GITHUB_OUTPUT; fi
       - if: steps.have.outputs.skip != '1'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null; nproc; df -h .
       - if: steps.have.outputs.skip != '1'
