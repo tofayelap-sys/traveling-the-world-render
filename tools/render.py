@@ -30,6 +30,19 @@ def one(i,s):
         r=subprocess.run(cmd)
         if r.returncode==0: os.rename(out+'.tmp.mp4',out); print('ok',i,s['id'],d,flush=True); return out
     raise SystemExit(f'segment {i} failed {s}')
+# Wikimedia refuses many parallel range requests (429): fetch each Commons file once, slowly, then read it locally
+import hashlib,time
+os.makedirs('cache',exist_ok=True)
+for u in sorted({x['url'] for x in J['shots'] if 'wikimedia.org' in x['url']}):
+    f='cache/'+hashlib.md5(u.encode()).hexdigest()+os.path.splitext(u.split('?')[0])[1]
+    for a in range(10):
+        if os.path.exists(f) and os.path.getsize(f)>100000: break
+        r=subprocess.run(['curl','-sSfL','--retry','3','-A','TravelingTheWorldRender/1.0 (documentary production; github.com/tofayelap-sys)','-o',f,u])
+        if r.returncode==0: break
+        time.sleep(30*(a+1))
+    for x in J['shots']:
+        if x['url']==u: x['url']=os.path.abspath(f)
+    print('cached',u[:90],os.path.getsize(f) if os.path.exists(f) else 0,flush=True)
 with cf.ThreadPoolExecutor(int(os.environ.get('JOBS','2'))) as ex: segs=list(ex.map(lambda a:one(*a),enumerate(J['shots'])))
 open('seg/list.txt','w').write(''.join(f"file '{os.path.abspath(x)}'\n" for x in segs))
 name=J['name']
