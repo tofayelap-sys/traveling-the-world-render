@@ -28,9 +28,10 @@ for s in EDL['shots']:
         else: amb.append([a,b,f,round(a%45,2),v])
 # music: ordered PD pieces per chapter (music/order.txt lists slugs in chapter order)
 pieces={os.path.splitext(os.path.basename(p))[0]:os.path.abspath(p) for p in glob.glob(f'{A}/music/*') if not p.endswith(('.tsv','.txt'))}
-order=[l.strip() for l in open(f'{E}/music_order.txt') if l.strip() and l.strip() in pieces] if os.path.exists(f'{E}/music_order.txt') else sorted(pieces)
+OL=[l.split() for l in open(f'{E}/music_order.txt') if l.strip()] if os.path.exists(f'{E}/music_order.txt') else [[k] for k in sorted(pieces)]
+order=[(x[0],float(x[1]) if len(x)>1 else 0) for x in OL if x[0] in pieces]
 chs={}
 for s in EDL['shots']: chs.setdefault(s['ch'],[s['t0'],0]); chs[s['ch']][1]=s['t0']+s['dur']
-mus=[[a,b,pieces[order[(c-1)%len(order)]],0 if c<=len(order) else 200] for c,(a,b) in sorted(chs.items())]
+mus=[[a,b,pieces[order[(c-1)%len(order)][0]],order[(c-1)%len(order)][1]] for c,(a,b) in sorted(chs.items())]
 json.dump(amb,open(f'{E}/amb_cues.json','w')); json.dump(mus,open(f'{E}/music_cues.json','w'))
 print(len(amb),'amb cues',len(mus),'music cues','missing sfx:',sorted(miss)); print([os.path.basename(m[2]) for m in mus])
