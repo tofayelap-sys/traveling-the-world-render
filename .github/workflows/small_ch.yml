@@ -1,0 +1,35 @@
+name: small_ch
+# Playable 4K chapter parts with audio, small enough for YouTube upload tools (~3.5 Mbit/s video).
+on:
+  workflow_dispatch:
+    inputs:
+      ep: {description: "episode dir", required: true}
+      vbr: {description: "video max bitrate", required: false, default: "3500k"}
+permissions:
+  contents: write
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    outputs:
+      chs: ${{ steps.c.outputs.chs }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: echo "chs=$(ls ${{ inputs.ep }}/edl_ch*.json | sed 's/.*edl_ch\([0-9]*\).json/\1/' | sort -n | python3 -c 'import sys,json;print(json.dumps([int(x) for x in sys.stdin.read().split()]))')" >> $GITHUB_OUTPUT
+  small:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        ch: ${{ fromJSON(needs.prep.outputs.chs) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - env: {GH_TOKEN: "${{ github.token }}", E: "${{ inputs.ep }}", C: "${{ matrix.ch }}", VBR: "${{ inputs.vbr }}"}
+        run: |
+          N=$(python3 -c "import json;print(json.load(open('$E/edl_ch$C.json'))['name'])")
+          gh release download "$E-4k" -p "${N}_lite.mp4" -D dl
+          ffmpeg -v error -y -i dl/${N}_lite.mp4 -i $E/audio_ch$C.m4a -map 0:v -map 1:a -c:v libx264 -preset medium -crf 23 -maxrate $VBR -bufsize 7000k -pix_fmt yuv420p -profile:v high -level 5.1 -x264-params keyint=50:min-keyint=25 -c:a aac -b:a 192k -shortest -movflags +faststart out_${N}_small.mp4
+          ls -l out_*; gh release upload "$E-4k" "out_${N}_small.mp4" --clobber
