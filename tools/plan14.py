@@ -38,35 +38,39 @@ beats=[b for b in T['beats'] if b['id']!='BREATH']
 USED=collections.defaultdict(list); LAST={}
 def SP(c): f=P[c][0]; return 0.6 if f>=48 else (0.85 if f>=29 else 1.0)
 def window(c,dd):
-    fps,cd,u=P[c]; st=0.3; dd=dd*SP(c)
+    fps,cd,u=P[c]; st=4.0 if c.startswith('C') else 0.3; dd=dd*SP(c)
     while st+dd<=cd-0.2:
         ok=True
         for a,b in USED[c]:
             if not (st+dd<=a or st>=b): ok=False; st=b+0.1; break
         if ok: return round(st,2)
     return None
-shots=[]; warn=[]; k=0
+PRIO=['CH09','CH10','OPEN','CH13','CH08','CH07B','CH07','CH06','CH05','CH04','CH12','CH11','CH05B','CH03','CH02','CH01']
+slots=[]
 for n_b,b in enumerate(beats):
     a=0 if n_b==0 else b['start']-0.3
     e=total if n_b==len(beats)-1 else beats[n_b+1]['start']-0.3
     L=e-a; n=max(1,round(L/6.6)); dd=L/n
-    tags=BT[b['id']]
-    for j in range(n):
-        got=None
-        for gap in (25,12,4,1):
-            for tg in tags+[t for t in SCENIC if t not in tags]:
-                cands=sorted([c for c in POOL.get(tg,[]) if k-LAST.get(c,-99)>=gap],key=lambda c:(len(USED[c]),-P[c][1]))
-                for c in cands:
-                    st=window(c,dd)
-                    if st is not None: got=(c,st,tg); break
-                if got: break
+    for j in range(n): slots.append((b,dd))
+POS=collections.defaultdict(list); res={}; warn=[]
+order=sorted(range(len(slots)),key=lambda i:(PRIO.index(slots[i][0]['sec']) if slots[i][0]['sec'] in PRIO else 99,i))
+for k in order:
+    b,dd=slots[k]; tags=BT[b['id']]; got=None
+    for gap in (25,12,4,1):
+        for tg in tags+[t for t in SCENIC if t not in tags]:
+            cands=sorted([c for c in POOL.get(tg,[]) if all(abs(k-q)>=gap for q in POS[c])],key=lambda c:(len(USED[c]),-P[c][1]))
+            for c in cands:
+                st=window(c,dd)
+                if st is not None: got=(c,st,tg); break
             if got: break
-        if not got: warn.append(f"NO FOOTAGE {b['id']}"); continue
-        c,st,tg=got; USED[c].append((st,st+dd*SP(c))); LAST[c]=k; k+=1; fps,cd,u=P[c]
-        sh={'id':c,'url':u,'start':st,'dur':round(dd,3),'move':'none','beat':b['id'],'fps':fps,'speed':SP(c),'tag':tg,'sec':b['sec'],'ch':sec2ch[b['sec']]}
-        if c in NOTE: sh['note']=NOTE[c]
-        if tg not in tags: warn.append(f"off-tag {b['id']} {tags[0]} -> {tg}")
-        shots.append(sh)
+        if got: break
+    if not got: warn.append(f"NO FOOTAGE {b['id']}"); continue
+    c,st,tg=got; USED[c].append((st,st+dd*SP(c))); POS[c].append(k); fps,cd,u=P[c]
+    sh={'id':c,'url':u,'start':st,'dur':round(dd,3),'move':'none','beat':b['id'],'fps':fps,'speed':SP(c),'tag':tg,'sec':b['sec'],'ch':sec2ch[b['sec']]}
+    if c in NOTE: sh['note']=NOTE[c]
+    if tg not in tags: warn.append(f"off-tag {b['id']} {tags[0]} -> {tg}")
+    res[k]=sh
+shots=[res[k] for k in sorted(res)]
 seen=set()
 for s in shots:
     if s['sec'] not in seen:
