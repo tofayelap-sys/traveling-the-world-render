@@ -7,7 +7,7 @@
 {
 "id": "38083685",
 "url": "https://videos.pexels.com/video-files/38083685/16169365_3840_2160_30fps.mp4",
-"start": 18.81,
+"start": 12.29,
 "dur": 6.212,
 "move": "none",
 "beat": "P151",
@@ -28,7 +28,7 @@
 {
 "id": "19722743",
 "url": "https://videos.pexels.com/video-files/19722743/19722743-uhd_3840_2160_60fps.mp4",
-"start": 18.32,
+"start": 13.69,
 "dur": 6.212,
 "move": "none",
 "beat": "P151",
@@ -940,20 +940,6 @@
 "t0": 3947.898
 },
 {
-"id": "37705857",
-"url": "https://videos.pexels.com/video-files/37705857/15988973_3840_2160_24fps.mp4",
-"start": 0.3,
-"dur": 5.892,
-"move": "none",
-"beat": "P169",
-"fps": 24,
-"speed": 1.0,
-"tag": "coffee",
-"sec": "CH07",
-"ch": 9,
-"t0": 3953.912
-},
-{
 "id": "28677009",
 "url": "https://videos.pexels.com/video-files/28677009/12450219_3840_2160_30fps.mp4",
 "start": 0.3,
@@ -965,7 +951,7 @@
 "tag": "coffee",
 "sec": "CH07",
 "ch": 9,
-"t0": 3959.804
+"t0": 3953.912
 },
 {
 "id": "28677018",
@@ -979,7 +965,7 @@
 "tag": "coffee",
 "sec": "CH07",
 "ch": 9,
-"t0": 3965.696
+"t0": 3959.804
 },
 {
 "id": "28677013",
@@ -993,11 +979,25 @@
 "tag": "coffee",
 "sec": "CH07",
 "ch": 9,
-"t0": 3971.588
+"t0": 3965.696
 },
 {
 "id": "28677012",
 "url": "https://videos.pexels.com/video-files/28677012/12450165_3840_2160_30fps.mp4",
+"start": 5.95,
+"dur": 5.892,
+"move": "none",
+"beat": "P169",
+"fps": 30,
+"speed": 0.85,
+"tag": "coffee",
+"sec": "CH07",
+"ch": 9,
+"t0": 3971.588
+},
+{
+"id": "28677016",
+"url": "https://videos.pexels.com/video-files/28677016/12450218_3840_2160_30fps.mp4",
 "start": 5.95,
 "dur": 6.692,
 "move": "none",
@@ -1010,15 +1010,15 @@
 "t0": 3977.48
 },
 {
-"id": "28677016",
-"url": "https://videos.pexels.com/video-files/28677016/12450218_3840_2160_30fps.mp4",
-"start": 5.95,
+"id": "39896796",
+"url": "https://videos.pexels.com/video-files/39896796/17019266_3840_2160_25fps.mp4",
+"start": 12.17,
 "dur": 6.692,
 "move": "none",
 "beat": "P170",
-"fps": 30,
-"speed": 0.85,
-"tag": "coffee",
+"fps": 25,
+"speed": 1.0,
+"tag": "night",
 "sec": "CH07",
 "ch": 9,
 "t0": 3984.172
@@ -1038,13 +1038,13 @@
 "t0": 3990.864
 },
 {
-"id": "39896796",
-"url": "https://videos.pexels.com/video-files/39896796/17019266_3840_2160_25fps.mp4",
-"start": 19.83,
+"id": "30493711",
+"url": "https://videos.pexels.com/video-files/30493711/13066256_3840_2160_24fps.mp4",
+"start": 12.55,
 "dur": 6.692,
 "move": "none",
 "beat": "P170",
-"fps": 25,
+"fps": 24,
 "speed": 1.0,
 "tag": "night",
 "sec": "CH07",

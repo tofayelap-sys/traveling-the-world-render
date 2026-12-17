@@ -31,6 +31,8 @@ POOL=collections.defaultdict(list)
 for i in P: POOL[TAG[i]].append(i)
 BT={l.split('\t')[0]:l.rstrip('\n').split('\t')[2].split(',') for l in open(f'{E}/beat_tags.tsv')}
 SCENIC=['istanbul','cappadocia','coast','antalya','blacksea','village','kas','mountains','night','sea']
+SECFB={'CH05':['hagia','cistern','mosaic','galata','roman','rumeli','sea','night','mosque','edirne'],'CH05B':['konya','bursa','mardin','mosque','edirne','horses','village','mountains'],
+'CH06':['rumeli','battle','sea','hagia','galata','night','mosque','topkapi','dolmabahce','edirne','flag'],'CH07':['mosque','topkapi','edirne','dolmabahce','night','sea'],'CH07B':['topkapi','dolmabahce','mosque','night'],'CH12':['rescue','village','mountains','flag','ankara','night']}
 CARDS=json.load(open(f'{E}/cards.json'))
 secs=[]; [secs.append(b['sec']) for b in T['beats'] if b['id']!='BREATH' and b['sec'] not in secs]
 sec2ch={s:k+1 for k,s in enumerate(secs)}
@@ -57,7 +59,8 @@ order=sorted(range(len(slots)),key=lambda i:(PRIO.index(slots[i][0]['sec']) if s
 for k in order:
     b,dd=slots[k]; tags=BT[b['id']]; got=None
     for gap in (25,12,4,1):
-        for tg in tags+[t for t in SCENIC if t not in tags]:
+        fb=[t for t in SECFB.get(b['sec'],[]) if t not in tags]
+        for tg in tags+fb+[t for t in SCENIC if t not in tags+fb]:
             cands=sorted([c for c in POOL.get(tg,[]) if all(abs(k-q)>=gap for q in POS[c])],key=lambda c:(len(USED[c]),-P[c][1]))
             for c in cands:
                 st=window(c,dd)

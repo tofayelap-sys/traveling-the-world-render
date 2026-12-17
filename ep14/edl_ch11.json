@@ -82,6 +82,20 @@
 "t0": 4525.31
 },
 {
+"id": "34474523",
+"url": "https://videos.pexels.com/video-files/34474523/14608118_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 5.79,
+"move": "none",
+"beat": "P191",
+"fps": 24,
+"speed": 1.0,
+"tag": "night",
+"sec": "CH08",
+"ch": 11,
+"t0": 4531.1
+},
+{
 "id": "39896796",
 "url": "https://videos.pexels.com/video-files/39896796/17019266_3840_2160_25fps.mp4",
 "start": 6.28,
@@ -93,7 +107,7 @@
 "tag": "night",
 "sec": "CH08",
 "ch": 11,
-"t0": 4531.1
+"t0": 4536.89
 },
 {
 "id": "34432926",
@@ -104,20 +118,6 @@
 "beat": "P191",
 "fps": 24,
 "speed": 1.0,
-"tag": "night",
-"sec": "CH08",
-"ch": 11,
-"t0": 4536.89
-},
-{
-"id": "5767251",
-"url": "https://videos.pexels.com/video-files/5767251/5767251-uhd_3840_2160_30fps.mp4",
-"start": 5.39,
-"dur": 5.79,
-"move": "none",
-"beat": "P191",
-"fps": 30,
-"speed": 0.85,
 "tag": "night",
 "sec": "CH08",
 "ch": 11,
@@ -152,6 +152,20 @@
 "t0": 4555.055
 },
 {
+"id": "5767251",
+"url": "https://videos.pexels.com/video-files/5767251/5767251-uhd_3840_2160_30fps.mp4",
+"start": 5.39,
+"dur": 6.585,
+"move": "none",
+"beat": "P192",
+"fps": 30,
+"speed": 0.85,
+"tag": "night",
+"sec": "CH08",
+"ch": 11,
+"t0": 4561.64
+},
+{
 "id": "20209229",
 "url": "https://videos.pexels.com/video-files/20209229/20209229-uhd_3840_2160_50fps.mp4",
 "start": 3.93,
@@ -160,20 +174,6 @@
 "beat": "P192",
 "fps": 50,
 "speed": 0.6,
-"tag": "night",
-"sec": "CH08",
-"ch": 11,
-"t0": 4561.64
-},
-{
-"id": "30493711",
-"url": "https://videos.pexels.com/video-files/30493711/13066256_3840_2160_24fps.mp4",
-"start": 6.52,
-"dur": 6.585,
-"move": "none",
-"beat": "P192",
-"fps": 24,
-"speed": 1.0,
 "tag": "night",
 "sec": "CH08",
 "ch": 11,
@@ -236,6 +236,20 @@
 "t0": 4592.18
 },
 {
+"id": "34788539",
+"url": "https://videos.pexels.com/video-files/34788539/14749744_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 5.801,
+"move": "none",
+"beat": "P194",
+"fps": 60,
+"speed": 0.6,
+"tag": "flag",
+"sec": "CH08",
+"ch": 11,
+"t0": 4597.97
+},
+{
 "id": "40312714",
 "url": "https://videos.pexels.com/video-files/40312714/17221669_3840_2160_50fps.mp4",
 "start": 0.3,
@@ -247,7 +261,7 @@
 "tag": "flag",
 "sec": "CH08",
 "ch": 11,
-"t0": 4597.97
+"t0": 4603.771
 },
 {
 "id": "28967103",
@@ -261,25 +275,11 @@
 "tag": "flag",
 "sec": "CH08",
 "ch": 11,
-"t0": 4603.771
-},
-{
-"id": "2681576",
-"url": "https://videos.pexels.com/video-files/2681576/2681576-uhd_3840_2160_30fps.mp4",
-"start": 5.81,
-"dur": 5.801,
-"move": "none",
-"beat": "P194",
-"fps": 30,
-"speed": 0.85,
-"tag": "flag",
-"sec": "CH08",
-"ch": 11,
 "t0": 4609.572
 },
 {
-"id": "34788539",
-"url": "https://videos.pexels.com/video-files/34788539/14749744_3840_2160_60fps.mp4",
+"id": "34788521",
+"url": "https://videos.pexels.com/video-files/34788521/14749846_3840_2160_60fps.mp4",
 "start": 4.22,
 "dur": 5.801,
 "move": "none",
@@ -290,6 +290,20 @@
 "sec": "CH08",
 "ch": 11,
 "t0": 4615.373
+},
+{
+"id": "2681576",
+"url": "https://videos.pexels.com/video-files/2681576/2681576-uhd_3840_2160_30fps.mp4",
+"start": 5.81,
+"dur": 6.079,
+"move": "none",
+"beat": "P195",
+"fps": 30,
+"speed": 0.85,
+"tag": "flag",
+"sec": "CH08",
+"ch": 11,
+"t0": 4621.174
 },
 {
 "id": "38405979",
@@ -303,7 +317,7 @@
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
-"t0": 4621.174
+"t0": 4627.253
 },
 {
 "id": "29047658",
@@ -317,7 +331,7 @@
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
-"t0": 4627.253
+"t0": 4633.332
 },
 {
 "id": "27782379",
@@ -331,31 +345,17 @@
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
-"t0": 4633.332
+"t0": 4639.411
 },
 {
 "id": "38838462",
 "url": "https://videos.pexels.com/video-files/38838462/16510427_3840_2160_50fps.mp4",
 "start": 0.3,
-"dur": 6.079,
-"move": "none",
-"beat": "P195",
-"fps": 50,
-"speed": 0.6,
-"tag": "dolmabahce",
-"sec": "CH08",
-"ch": 11,
-"t0": 4639.411
-},
-{
-"id": "29047526",
-"url": "https://videos.pexels.com/video-files/29047526/12556956_3840_2160_30fps.mp4",
-"start": 0.3,
 "dur": 5.966,
 "move": "none",
 "beat": "P196",
-"fps": 30,
-"speed": 0.85,
+"fps": 50,
+"speed": 0.6,
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
@@ -404,6 +404,20 @@
 "t0": 4663.388
 },
 {
+"id": "30493711",
+"url": "https://videos.pexels.com/video-files/30493711/13066256_3840_2160_24fps.mp4",
+"start": 6.52,
+"dur": 5.929,
+"move": "none",
+"beat": "P197",
+"fps": 24,
+"speed": 1.0,
+"tag": "night",
+"sec": "CH08",
+"ch": 11,
+"t0": 4669.354
+},
+{
 "id": "34474522",
 "url": "https://videos.pexels.com/video-files/34474522/14608090_3840_2160_24fps.mp4",
 "start": 6.52,
@@ -415,7 +429,7 @@
 "tag": "night",
 "sec": "CH08",
 "ch": 11,
-"t0": 4669.354
+"t0": 4675.283
 },
 {
 "id": "34433064",
@@ -429,26 +443,12 @@
 "tag": "night",
 "sec": "CH08",
 "ch": 11,
-"t0": 4675.283
+"t0": 4681.212
 },
 {
 "id": "34433049",
 "url": "https://videos.pexels.com/video-files/34433049/14589139_3840_2160_24fps.mp4",
 "start": 6.52,
-"dur": 5.929,
-"move": "none",
-"beat": "P197",
-"fps": 24,
-"speed": 1.0,
-"tag": "night",
-"sec": "CH08",
-"ch": 11,
-"t0": 4681.212
-},
-{
-"id": "30493717",
-"url": "https://videos.pexels.com/video-files/30493717/13066262_3840_2160_24fps.mp4",
-"start": 7.44,
 "dur": 5.929,
 "move": "none",
 "beat": "P197",
@@ -474,22 +474,22 @@
 "t0": 4693.07
 },
 {
-"id": "33301974",
-"url": "https://videos.pexels.com/video-files/33301974/14183995_3840_2160_60fps.mp4",
+"id": "29047526",
+"url": "https://videos.pexels.com/video-files/29047526/12556956_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 5.966,
 "move": "none",
 "beat": "P198",
-"fps": 60,
-"speed": 0.6,
+"fps": 30,
+"speed": 0.85,
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
 "t0": 4699.036
 },
 {
-"id": "36393407",
-"url": "https://videos.pexels.com/video-files/36393407/15433568_3840_2160_60fps.mp4",
+"id": "33301974",
+"url": "https://videos.pexels.com/video-files/33301974/14183995_3840_2160_60fps.mp4",
 "start": 0.3,
 "dur": 5.966,
 "move": "none",
@@ -502,14 +502,14 @@
 "t0": 4705.002
 },
 {
-"id": "33294986",
-"url": "https://videos.pexels.com/video-files/33294986/14181171_3840_2160_30fps.mp4",
+"id": "36393407",
+"url": "https://videos.pexels.com/video-files/36393407/15433568_3840_2160_60fps.mp4",
 "start": 0.3,
 "dur": 5.966,
 "move": "none",
 "beat": "P198",
-"fps": 30,
-"speed": 0.85,
+"fps": 60,
+"speed": 0.6,
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
@@ -558,6 +558,20 @@
 "t0": 4731.864
 },
 {
+"id": "33294986",
+"url": "https://videos.pexels.com/video-files/33294986/14181171_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 7.649,
+"move": "none",
+"beat": "P200",
+"fps": 30,
+"speed": 0.85,
+"tag": "dolmabahce",
+"sec": "CH08",
+"ch": 11,
+"t0": 4739.329
+},
+{
 "id": "38877899",
 "url": "https://videos.pexels.com/video-files/38877899/16528153_3840_2160_25fps.mp4",
 "start": 0.3,
@@ -569,30 +583,16 @@
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
-"t0": 4739.329
-},
-{
-"id": "33294985",
-"url": "https://videos.pexels.com/video-files/33294985/14181164_3840_2160_30fps.mp4",
-"start": 0.3,
-"dur": 7.649,
-"move": "none",
-"beat": "P200",
-"fps": 30,
-"speed": 0.85,
-"tag": "dolmabahce",
-"sec": "CH08",
-"ch": 11,
 "t0": 4746.978
 },
 {
-"id": "40312714",
-"url": "https://videos.pexels.com/video-files/40312714/17221669_3840_2160_50fps.mp4",
+"id": "34788539",
+"url": "https://videos.pexels.com/video-files/34788539/14749744_3840_2160_60fps.mp4",
 "start": 3.88,
 "dur": 7.649,
 "move": "none",
 "beat": "P200",
-"fps": 50,
+"fps": 60,
 "speed": 0.6,
 "tag": "flag",
 "sec": "CH08",
@@ -628,8 +628,8 @@
 "t0": 4768.355
 },
 {
-"id": "30681170",
-"url": "https://videos.pexels.com/video-files/30681170/13128769_3840_2160_60fps.mp4",
+"id": "40968307",
+"url": "https://videos.pexels.com/video-files/40968307/17522662_3840_2160_60fps.mp4",
 "start": 0.3,
 "dur": 6.079,
 "move": "none",
@@ -642,8 +642,8 @@
 "t0": 4774.434
 },
 {
-"id": "30681166",
-"url": "https://videos.pexels.com/video-files/30681166/13128763_3840_2160_60fps.mp4",
+"id": "30681170",
+"url": "https://videos.pexels.com/video-files/30681170/13128769_3840_2160_60fps.mp4",
 "start": 0.3,
 "dur": 6.079,
 "move": "none",
@@ -656,8 +656,8 @@
 "t0": 4780.513
 },
 {
-"id": "30635084",
-"url": "https://videos.pexels.com/video-files/30635084/13112233_3840_2160_60fps.mp4",
+"id": "30681174",
+"url": "https://videos.pexels.com/video-files/30681174/13128756_3840_2160_60fps.mp4",
 "start": 0.3,
 "dur": 6.079,
 "move": "none",
@@ -726,22 +726,22 @@
 "t0": 4811.355
 },
 {
-"id": "28967103",
-"url": "https://videos.pexels.com/video-files/28967103/12532199_3840_2160_30fps.mp4",
-"start": 10.84,
+"id": "40312714",
+"url": "https://videos.pexels.com/video-files/40312714/17221669_3840_2160_50fps.mp4",
+"start": 3.88,
 "dur": 5.812,
 "move": "none",
 "beat": "P203",
-"fps": 30,
-"speed": 0.85,
+"fps": 50,
+"speed": 0.6,
 "tag": "flag",
 "sec": "CH08",
 "ch": 11,
 "t0": 4817.583
 },
 {
-"id": "2681576",
-"url": "https://videos.pexels.com/video-files/2681576/2681576-uhd_3840_2160_30fps.mp4",
+"id": "28967103",
+"url": "https://videos.pexels.com/video-files/28967103/12532199_3840_2160_30fps.mp4",
 "start": 10.84,
 "dur": 5.812,
 "move": "none",
@@ -754,8 +754,8 @@
 "t0": 4823.395
 },
 {
-"id": "34788539",
-"url": "https://videos.pexels.com/video-files/34788539/14749744_3840_2160_60fps.mp4",
+"id": "34788521",
+"url": "https://videos.pexels.com/video-files/34788521/14749846_3840_2160_60fps.mp4",
 "start": 7.8,
 "dur": 5.812,
 "move": "none",
@@ -768,15 +768,15 @@
 "t0": 4829.207
 },
 {
-"id": "10804451",
-"url": "https://videos.pexels.com/video-files/10804451/10804451-uhd_3840_2160_30fps.mp4",
-"start": 0.3,
+"id": "2681576",
+"url": "https://videos.pexels.com/video-files/2681576/2681576-uhd_3840_2160_30fps.mp4",
+"start": 11.08,
 "dur": 5.812,
 "move": "none",
 "beat": "P203",
 "fps": 30,
 "speed": 0.85,
-"tag": "ankara",
+"tag": "flag",
 "sec": "CH08",
 "ch": 11,
 "t0": 4835.019
@@ -810,8 +810,8 @@
 "t0": 4846.766
 },
 {
-"id": "33294984",
-"url": "https://videos.pexels.com/video-files/33294984/14181153_3840_2160_30fps.mp4",
+"id": "33294985",
+"url": "https://videos.pexels.com/video-files/33294985/14181164_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 5.935,
 "move": "none",
@@ -824,18 +824,32 @@
 "t0": 4852.701
 },
 {
-"id": "38838461",
-"url": "https://videos.pexels.com/video-files/38838461/16510409_3840_2160_50fps.mp4",
+"id": "33294984",
+"url": "https://videos.pexels.com/video-files/33294984/14181153_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 5.935,
 "move": "none",
 "beat": "P204",
+"fps": 30,
+"speed": 0.85,
+"tag": "dolmabahce",
+"sec": "CH08",
+"ch": 11,
+"t0": 4858.636
+},
+{
+"id": "38838461",
+"url": "https://videos.pexels.com/video-files/38838461/16510409_3840_2160_50fps.mp4",
+"start": 0.3,
+"dur": 6.739,
+"move": "none",
+"beat": "P205",
 "fps": 50,
 "speed": 0.6,
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
-"t0": 4858.636
+"t0": 4864.571
 },
 {
 "id": "36393412",
@@ -849,7 +863,7 @@
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
-"t0": 4864.571
+"t0": 4871.31
 },
 {
 "id": "31733735",
@@ -863,7 +877,7 @@
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
-"t0": 4871.31
+"t0": 4878.049
 },
 {
 "id": "38405979",
@@ -877,21 +891,21 @@
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
-"t0": 4878.049
+"t0": 4884.788
 },
 {
 "id": "29047658",
 "url": "https://videos.pexels.com/video-files/29047658/12557004_3840_2160_30fps.mp4",
 "start": 5.57,
-"dur": 6.739,
+"dur": 5.849,
 "move": "none",
-"beat": "P205",
+"beat": "P206",
 "fps": 30,
 "speed": 0.85,
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
-"t0": 4884.788
+"t0": 4891.527
 },
 {
 "id": "27782379",
@@ -905,12 +919,12 @@
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
-"t0": 4891.527
+"t0": 4897.376
 },
 {
 "id": "38838462",
 "url": "https://videos.pexels.com/video-files/38838462/16510427_3840_2160_50fps.mp4",
-"start": 4.05,
+"start": 3.98,
 "dur": 5.849,
 "move": "none",
 "beat": "P206",
@@ -919,35 +933,35 @@
 "tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
-"t0": 4897.376
-},
-{
-"id": "29047526",
-"url": "https://videos.pexels.com/video-files/29047526/12556956_3840_2160_30fps.mp4",
-"start": 5.47,
-"dur": 5.849,
-"move": "none",
-"beat": "P206",
-"fps": 30,
-"speed": 0.85,
-"tag": "dolmabahce",
-"sec": "CH08",
-"ch": 11,
 "t0": 4903.225
 },
 {
-"id": "33301974",
-"url": "https://videos.pexels.com/video-files/33301974/14183995_3840_2160_60fps.mp4",
-"start": 3.98,
+"id": "34788539",
+"url": "https://videos.pexels.com/video-files/34788539/14749744_3840_2160_60fps.mp4",
+"start": 8.57,
 "dur": 5.849,
 "move": "none",
 "beat": "P206",
 "fps": 60,
 "speed": 0.6,
-"tag": "dolmabahce",
+"tag": "flag",
 "sec": "CH08",
 "ch": 11,
 "t0": 4909.074
+},
+{
+"id": "10804451",
+"url": "https://videos.pexels.com/video-files/10804451/10804451-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.689,
+"move": "none",
+"beat": "P207",
+"fps": 30,
+"speed": 0.85,
+"tag": "ankara",
+"sec": "CH08",
+"ch": 11,
+"t0": 4914.923
 },
 {
 "id": "34762061",
@@ -961,7 +975,7 @@
 "tag": "ankara",
 "sec": "CH08",
 "ch": 11,
-"t0": 4914.923
+"t0": 4921.612
 },
 {
 "id": "34892306",
@@ -975,60 +989,46 @@
 "tag": "ankara",
 "sec": "CH08",
 "ch": 11,
-"t0": 4921.612
-},
-{
-"id": "36393407",
-"url": "https://videos.pexels.com/video-files/36393407/15433568_3840_2160_60fps.mp4",
-"start": 3.98,
-"dur": 6.689,
-"move": "none",
-"beat": "P207",
-"fps": 60,
-"speed": 0.6,
-"tag": "dolmabahce",
-"sec": "CH08",
-"ch": 11,
 "t0": 4928.301
 },
 {
-"id": "38083685",
-"url": "https://videos.pexels.com/video-files/38083685/16169365_3840_2160_30fps.mp4",
-"start": 12.29,
+"id": "29047526",
+"url": "https://videos.pexels.com/video-files/29047526/12556956_3840_2160_30fps.mp4",
+"start": 5.47,
 "dur": 7.557,
 "move": "none",
 "beat": "P208",
 "fps": 30,
 "speed": 0.85,
-"tag": "sea",
+"tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
 "t0": 4934.99
 },
 {
-"id": "19722743",
-"url": "https://videos.pexels.com/video-files/19722743/19722743-uhd_3840_2160_60fps.mp4",
-"start": 13.69,
+"id": "33301974",
+"url": "https://videos.pexels.com/video-files/33301974/14183995_3840_2160_60fps.mp4",
+"start": 3.98,
 "dur": 7.557,
 "move": "none",
 "beat": "P208",
 "fps": 60,
 "speed": 0.6,
-"tag": "sea",
+"tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
 "t0": 4942.547
 },
 {
-"id": "39896796",
-"url": "https://videos.pexels.com/video-files/39896796/17019266_3840_2160_25fps.mp4",
-"start": 12.17,
+"id": "36393407",
+"url": "https://videos.pexels.com/video-files/36393407/15433568_3840_2160_60fps.mp4",
+"start": 3.98,
 "dur": 7.557,
 "move": "none",
 "beat": "P208",
-"fps": 25,
-"speed": 1.0,
-"tag": "night",
+"fps": 60,
+"speed": 0.6,
+"tag": "dolmabahce",
 "sec": "CH08",
 "ch": 11,
 "t0": 4950.104
@@ -1076,22 +1076,22 @@
 "t0": 4970.883
 },
 {
-"id": "28967103",
-"url": "https://videos.pexels.com/video-files/28967103/12532199_3840_2160_30fps.mp4",
-"start": 15.88,
+"id": "36403075",
+"url": "https://videos.pexels.com/video-files/36403075/15437143_3840_2160_50fps.mp4",
+"start": 4.19,
 "dur": 7.55,
 "move": "none",
 "beat": "P210",
-"fps": 30,
-"speed": 0.85,
-"tag": "flag",
+"fps": 50,
+"speed": 0.6,
+"tag": "bazaar",
 "sec": "CH08",
 "ch": 11,
 "t0": 4977.494
 },
 {
-"id": "2681576",
-"url": "https://videos.pexels.com/video-files/2681576/2681576-uhd_3840_2160_30fps.mp4",
+"id": "28967103",
+"url": "https://videos.pexels.com/video-files/28967103/12532199_3840_2160_30fps.mp4",
 "start": 15.88,
 "dur": 7.55,
 "move": "none",
@@ -1104,8 +1104,8 @@
 "t0": 4985.044
 },
 {
-"id": "34788539",
-"url": "https://videos.pexels.com/video-files/34788539/14749744_3840_2160_60fps.mp4",
+"id": "34788521",
+"url": "https://videos.pexels.com/video-files/34788521/14749846_3840_2160_60fps.mp4",
 "start": 11.39,
 "dur": 7.55,
 "move": "none",
@@ -1118,15 +1118,15 @@
 "t0": 4992.594
 },
 {
-"id": "33294986",
-"url": "https://videos.pexels.com/video-files/33294986/14181171_3840_2160_30fps.mp4",
-"start": 5.47,
+"id": "37662251",
+"url": "https://videos.pexels.com/video-files/37662251/15965680_3840_2160_59fps.mp4",
+"start": 0.3,
 "dur": 6.109,
 "move": "none",
 "beat": "P211",
-"fps": 30,
-"speed": 0.85,
-"tag": "dolmabahce",
+"fps": 59,
+"speed": 0.6,
+"tag": "mosque",
 "sec": "CH08",
 "ch": 11,
 "t0": 5000.144
@@ -1160,41 +1160,41 @@
 "t0": 5012.362
 },
 {
-"id": "37662251",
-"url": "https://videos.pexels.com/video-files/37662251/15965680_3840_2160_59fps.mp4",
+"id": "39315599",
+"url": "https://videos.pexels.com/video-files/39315599/16729053_3840_2160_25fps.mp4",
 "start": 0.3,
 "dur": 6.109,
 "move": "none",
 "beat": "P211",
-"fps": 59,
-"speed": 0.6,
+"fps": 25,
+"speed": 1.0,
 "tag": "mosque",
 "sec": "CH08",
 "ch": 11,
 "t0": 5018.471
 },
 {
-"id": "38838461",
-"url": "https://videos.pexels.com/video-files/38838461/16510409_3840_2160_50fps.mp4",
-"start": 3.96,
+"id": "16192402",
+"url": "https://videos.pexels.com/video-files/16192402/16192402-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
 "dur": 6.109,
 "move": "none",
 "beat": "P211",
-"fps": 50,
-"speed": 0.6,
-"tag": "dolmabahce",
+"fps": 30,
+"speed": 0.85,
+"tag": "mosque",
 "sec": "CH08",
 "ch": 11,
 "t0": 5024.58
 },
 {
-"id": "36393412",
-"url": "https://videos.pexels.com/video-files/36393412/15433552_3840_2160_60fps.mp4",
+"id": "38838461",
+"url": "https://videos.pexels.com/video-files/38838461/16510409_3840_2160_50fps.mp4",
 "start": 4.44,
 "dur": 6.109,
 "move": "none",
 "beat": "P211",
-"fps": 60,
+"fps": 50,
 "speed": 0.6,
 "tag": "dolmabahce",
 "sec": "CH08",

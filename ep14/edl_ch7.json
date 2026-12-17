@@ -96,9 +96,9 @@
 "t0": 2657.56
 },
 {
-"id": "30485446",
-"url": "https://videos.pexels.com/video-files/30485446/13063701_3840_2160_30fps.mp4",
-"start": 6.79,
+"id": "30485791",
+"url": "https://videos.pexels.com/video-files/30485791/13064015_3840_2160_30fps.mp4",
+"start": 6.48,
 "dur": 6.649,
 "move": "none",
 "beat": "P115",
@@ -111,14 +111,14 @@
 "t0": 2664.209
 },
 {
-"id": "17843646",
-"url": "https://videos.pexels.com/video-files/17843646/17843646-uhd_3840_2160_60fps.mp4",
-"start": 4.05,
+"id": "30547198",
+"url": "https://videos.pexels.com/video-files/30547198/13084491_3840_2160_30fps.mp4",
+"start": 6.48,
 "dur": 6.649,
 "move": "none",
 "beat": "P115",
-"fps": 60,
-"speed": 0.6,
+"fps": 30,
+"speed": 0.85,
 "tag": "ancient",
 "sec": "CH05B",
 "ch": 7,
@@ -126,14 +126,14 @@
 "t0": 2670.858
 },
 {
-"id": "31428107",
-"url": "https://videos.pexels.com/video-files/31428107/13405835_3840_2160_60fps.mp4",
-"start": 4.05,
+"id": "30110241",
+"url": "https://videos.pexels.com/video-files/30110241/12914553_3840_2160_30fps.mp4",
+"start": 6.48,
 "dur": 6.137,
 "move": "none",
 "beat": "P116",
-"fps": 60,
-"speed": 0.6,
+"fps": 30,
+"speed": 0.85,
 "tag": "ancient",
 "sec": "CH05B",
 "ch": 7,
@@ -141,9 +141,9 @@
 "t0": 2677.507
 },
 {
-"id": "30402964",
-"url": "https://videos.pexels.com/video-files/30402964/13029910_3840_2160_30fps.mp4",
-"start": 11.36,
+"id": "30485433",
+"url": "https://videos.pexels.com/video-files/30485433/13063681_3840_2160_30fps.mp4",
+"start": 6.13,
 "dur": 6.137,
 "move": "none",
 "beat": "P116",
@@ -156,9 +156,9 @@
 "t0": 2683.644
 },
 {
-"id": "30485785",
-"url": "https://videos.pexels.com/video-files/30485785/13063987_3840_2160_30fps.mp4",
-"start": 11.36,
+"id": "30546576",
+"url": "https://videos.pexels.com/video-files/30546576/13084126_3840_2160_30fps.mp4",
+"start": 6.13,
 "dur": 6.137,
 "move": "none",
 "beat": "P116",
@@ -171,9 +171,9 @@
 "t0": 2689.781
 },
 {
-"id": "30485791",
-"url": "https://videos.pexels.com/video-files/30485791/13064015_3840_2160_30fps.mp4",
-"start": 11.36,
+"id": "30546574",
+"url": "https://videos.pexels.com/video-files/30546574/13084137_3840_2160_30fps.mp4",
+"start": 6.13,
 "dur": 6.137,
 "move": "none",
 "beat": "P116",
@@ -186,24 +186,24 @@
 "t0": 2695.918
 },
 {
-"id": "C007",
-"url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Aizonai_Temple_of_Zeus_%284K%29_-_TURKEY.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"start": 38.41,
+"id": "30546578",
+"url": "https://videos.pexels.com/video-files/30546578/13084195_3840_2160_30fps.mp4",
+"start": 6.82,
 "dur": 6.532,
 "move": "none",
 "beat": "P117",
-"fps": 25,
-"speed": 1.0,
-"tag": "roman",
+"fps": 30,
+"speed": 0.85,
+"tag": "ancient",
 "sec": "CH05B",
 "ch": 7,
-"note": "Aizanoi, T\u00fcrkiye",
+"note": "Illustrative footage \u2014 not the actual site",
 "t0": 2702.055
 },
 {
-"id": "30547198",
-"url": "https://videos.pexels.com/video-files/30547198/13084491_3840_2160_30fps.mp4",
-"start": 11.69,
+"id": "30485786",
+"url": "https://videos.pexels.com/video-files/30485786/13064009_3840_2160_30fps.mp4",
+"start": 6.82,
 "dur": 6.532,
 "move": "none",
 "beat": "P117",
@@ -216,9 +216,9 @@
 "t0": 2708.587
 },
 {
-"id": "30110241",
-"url": "https://videos.pexels.com/video-files/30110241/12914553_3840_2160_30fps.mp4",
-"start": 12.82,
+"id": "30402963",
+"url": "https://videos.pexels.com/video-files/30402963/13029814_3840_2160_30fps.mp4",
+"start": 6.82,
 "dur": 6.532,
 "move": "none",
 "beat": "P117",
@@ -231,9 +231,9 @@
 "t0": 2715.119
 },
 {
-"id": "30485433",
-"url": "https://videos.pexels.com/video-files/30485433/13063681_3840_2160_30fps.mp4",
-"start": 12.5,
+"id": "30546582",
+"url": "https://videos.pexels.com/video-files/30546582/13084221_3840_2160_30fps.mp4",
+"start": 5.34,
 "dur": 6.532,
 "move": "none",
 "beat": "P117",
@@ -246,14 +246,14 @@
 "t0": 2721.651
 },
 {
-"id": "30546576",
-"url": "https://videos.pexels.com/video-files/30546576/13084126_3840_2160_30fps.mp4",
-"start": 12.5,
+"id": "32317033",
+"url": "https://videos.pexels.com/video-files/32317033/13783722_3840_2160_60fps.mp4",
+"start": 3.89,
 "dur": 6.515,
 "move": "none",
 "beat": "P118",
-"fps": 30,
-"speed": 0.85,
+"fps": 60,
+"speed": 0.6,
 "tag": "ancient",
 "sec": "CH05B",
 "ch": 7,
@@ -261,9 +261,9 @@
 "t0": 2728.183
 },
 {
-"id": "30546574",
-"url": "https://videos.pexels.com/video-files/30546574/13084137_3840_2160_30fps.mp4",
-"start": 12.15,
+"id": "30616219",
+"url": "https://videos.pexels.com/video-files/30616219/13106970_3840_2160_30fps.mp4",
+"start": 5.34,
 "dur": 6.515,
 "move": "none",
 "beat": "P118",
@@ -276,18 +276,18 @@
 "t0": 2734.698
 },
 {
-"id": "30546578",
-"url": "https://videos.pexels.com/video-files/30546578/13084195_3840_2160_30fps.mp4",
-"start": 12.15,
+"id": "C007",
+"url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Aizonai_Temple_of_Zeus_%284K%29_-_TURKEY.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"start": 38.04,
 "dur": 6.515,
 "move": "none",
 "beat": "P118",
-"fps": 30,
-"speed": 0.85,
-"tag": "ancient",
+"fps": 25,
+"speed": 1.0,
+"tag": "roman",
 "sec": "CH05B",
 "ch": 7,
-"note": "Illustrative footage \u2014 not the actual site",
+"note": "Aizanoi, T\u00fcrkiye",
 "t0": 2741.213
 },
 {
@@ -347,9 +347,9 @@
 "t0": 2767.851
 },
 {
-"id": "30485786",
-"url": "https://videos.pexels.com/video-files/30485786/13064009_3840_2160_30fps.mp4",
-"start": 12.03,
+"id": "10207167",
+"url": "https://videos.pexels.com/video-files/10207167/10207167-hd_3840_2160_30fps.mp4",
+"start": 5.34,
 "dur": 6.804,
 "move": "none",
 "beat": "P119",
@@ -362,8 +362,8 @@
 "t0": 2774.655
 },
 {
-"id": "36463401",
-"url": "https://videos.pexels.com/video-files/36463401/15461848_3840_2160_50fps.mp4",
+"id": "36326062",
+"url": "https://videos.pexels.com/video-files/36326062/15406001_3840_2160_50fps.mp4",
 "start": 11.9,
 "dur": 6.446,
 "move": "none",
@@ -376,9 +376,9 @@
 "t0": 2781.459
 },
 {
-"id": "36326062",
-"url": "https://videos.pexels.com/video-files/36326062/15406001_3840_2160_50fps.mp4",
-"start": 11.35,
+"id": "36463401",
+"url": "https://videos.pexels.com/video-files/36463401/15461848_3840_2160_50fps.mp4",
+"start": 15.62,
 "dur": 6.446,
 "move": "none",
 "beat": "P120",
@@ -432,9 +432,9 @@
 "t0": 2807.243
 },
 {
-"id": "30402963",
-"url": "https://videos.pexels.com/video-files/30402963/13029814_3840_2160_30fps.mp4",
-"start": 12.72,
+"id": "30546580",
+"url": "https://videos.pexels.com/video-files/30546580/13084166_3840_2160_30fps.mp4",
+"start": 6.2,
 "dur": 6.1,
 "move": "none",
 "beat": "P121",
@@ -447,9 +447,9 @@
 "t0": 2813.343
 },
 {
-"id": "30546582",
-"url": "https://videos.pexels.com/video-files/30546582/13084221_3840_2160_30fps.mp4",
-"start": 12.72,
+"id": "30616220",
+"url": "https://videos.pexels.com/video-files/30616220/13106930_3840_2160_30fps.mp4",
+"start": 6.2,
 "dur": 6.1,
 "move": "none",
 "beat": "P121",
@@ -462,14 +462,14 @@
 "t0": 2819.443
 },
 {
-"id": "32317033",
-"url": "https://videos.pexels.com/video-files/32317033/13783722_3840_2160_60fps.mp4",
-"start": 8.82,
+"id": "30595312",
+"url": "https://videos.pexels.com/video-files/30595312/13100697_3840_2160_30fps.mp4",
+"start": 5.77,
 "dur": 6.1,
 "move": "none",
 "beat": "P121",
-"fps": 60,
-"speed": 0.6,
+"fps": 30,
+"speed": 0.85,
 "tag": "ancient",
 "sec": "CH05B",
 "ch": 7,
@@ -477,9 +477,9 @@
 "t0": 2825.543
 },
 {
-"id": "30616219",
-"url": "https://videos.pexels.com/video-files/30616219/13106970_3840_2160_30fps.mp4",
-"start": 10.81,
+"id": "30546581",
+"url": "https://videos.pexels.com/video-files/30546581/13084106_3840_2160_30fps.mp4",
+"start": 5.77,
 "dur": 6.249,
 "move": "none",
 "beat": "P122",
@@ -492,9 +492,9 @@
 "t0": 2831.643
 },
 {
-"id": "10207167",
-"url": "https://videos.pexels.com/video-files/10207167/10207167-hd_3840_2160_30fps.mp4",
-"start": 10.81,
+"id": "30402976",
+"url": "https://videos.pexels.com/video-files/30402976/13029766_3840_2160_30fps.mp4",
+"start": 5.77,
 "dur": 6.249,
 "move": "none",
 "beat": "P122",
@@ -507,9 +507,9 @@
 "t0": 2837.892
 },
 {
-"id": "30546580",
-"url": "https://videos.pexels.com/video-files/30546580/13084166_3840_2160_30fps.mp4",
-"start": 10.81,
+"id": "30402965",
+"url": "https://videos.pexels.com/video-files/30402965/13029805_3840_2160_30fps.mp4",
+"start": 5.77,
 "dur": 6.249,
 "move": "none",
 "beat": "P122",
@@ -522,14 +522,14 @@
 "t0": 2844.141
 },
 {
-"id": "30616220",
-"url": "https://videos.pexels.com/video-files/30616220/13106930_3840_2160_30fps.mp4",
-"start": 10.81,
+"id": "17843645",
+"url": "https://videos.pexels.com/video-files/17843645/17843645-uhd_3840_2160_60fps.mp4",
+"start": 4.19,
 "dur": 6.249,
 "move": "none",
 "beat": "P122",
-"fps": 30,
-"speed": 0.85,
+"fps": 60,
+"speed": 0.6,
 "tag": "ancient",
 "sec": "CH05B",
 "ch": 7,
@@ -539,7 +539,7 @@
 {
 "id": "C003",
 "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/One_Day_in_Istanbul_4K.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"start": 100.65,
+"start": 91.7,
 "dur": 5.838,
 "move": "none",
 "beat": "P123",
@@ -593,9 +593,9 @@
 "t0": 2874.153
 },
 {
-"id": "31801057",
-"url": "https://videos.pexels.com/video-files/31801057/13548078_3840_2160_60fps.mp4",
-"start": 0.3,
+"id": "31801053",
+"url": "https://videos.pexels.com/video-files/31801053/13548144_3840_2160_60fps.mp4",
+"start": 4.42,
 "dur": 5.924,
 "move": "none",
 "beat": "P124",
@@ -607,9 +607,9 @@
 "t0": 2879.991
 },
 {
-"id": "31787203",
-"url": "https://videos.pexels.com/video-files/31787203/13541337_3840_2160_60fps.mp4",
-"start": 0.3,
+"id": "31774009",
+"url": "https://videos.pexels.com/video-files/31774009/13535786_3840_2160_60fps.mp4",
+"start": 4.42,
 "dur": 5.924,
 "move": "none",
 "beat": "P124",
@@ -621,9 +621,9 @@
 "t0": 2885.915
 },
 {
-"id": "31801116",
-"url": "https://videos.pexels.com/video-files/31801116/13547866_3840_2160_60fps.mp4",
-"start": 0.3,
+"id": "31815445",
+"url": "https://videos.pexels.com/video-files/31815445/13555569_3840_2160_60fps.mp4",
+"start": 4.42,
 "dur": 5.924,
 "move": "none",
 "beat": "P124",
@@ -635,9 +635,9 @@
 "t0": 2891.839
 },
 {
-"id": "31815493",
-"url": "https://videos.pexels.com/video-files/31815493/13555425_3840_2160_60fps.mp4",
-"start": 0.3,
+"id": "31787194",
+"url": "https://videos.pexels.com/video-files/31787194/13541385_3840_2160_60fps.mp4",
+"start": 4.27,
 "dur": 5.924,
 "move": "none",
 "beat": "P124",
@@ -651,7 +651,7 @@
 {
 "id": "10804451",
 "url": "https://videos.pexels.com/video-files/10804451/10804451-uhd_3840_2160_30fps.mp4",
-"start": 10.93,
+"start": 11.68,
 "dur": 6.873,
 "move": "none",
 "beat": "P125",
@@ -747,32 +747,18 @@
 "t0": 2945.127
 },
 {
-"id": "36463401",
-"url": "https://videos.pexels.com/video-files/36463401/15461848_3840_2160_50fps.mp4",
-"start": 15.87,
-"dur": 6.974,
-"move": "none",
-"beat": "P126",
-"fps": 50,
-"speed": 0.6,
-"tag": "bazaar",
-"sec": "CH05B",
-"ch": 7,
-"t0": 2952.101
-},
-{
 "id": "35033956",
 "url": "https://videos.pexels.com/video-files/35033956/14840732_3840_2160_30fps.mp4",
 "start": 24.47,
-"dur": 6.807,
+"dur": 6.974,
 "move": "none",
-"beat": "P127",
+"beat": "P126",
 "fps": 30,
 "speed": 0.85,
 "tag": "konya",
 "sec": "CH05B",
 "ch": 7,
-"t0": 2959.075
+"t0": 2952.101
 },
 {
 "id": "35033955",
@@ -786,7 +772,7 @@
 "tag": "konya",
 "sec": "CH05B",
 "ch": 7,
-"t0": 2965.882
+"t0": 2959.075
 },
 {
 "id": "35033958",
@@ -800,12 +786,27 @@
 "tag": "konya",
 "sec": "CH05B",
 "ch": 7,
+"t0": 2965.882
+},
+{
+"id": "30485435",
+"url": "https://videos.pexels.com/video-files/30485435/13063722_3840_2160_30fps.mp4",
+"start": 5.77,
+"dur": 6.807,
+"move": "none",
+"beat": "P127",
+"fps": 30,
+"speed": 0.85,
+"tag": "ancient",
+"sec": "CH05B",
+"ch": 7,
+"note": "Illustrative footage \u2014 not the actual site",
 "t0": 2972.689
 },
 {
-"id": "30595312",
-"url": "https://videos.pexels.com/video-files/30595312/13100697_3840_2160_30fps.mp4",
-"start": 12.18,
+"id": "30768968",
+"url": "https://videos.pexels.com/video-files/30768968/13161877_3840_2160_30fps.mp4",
+"start": 5.77,
 "dur": 6.807,
 "move": "none",
 "beat": "P127",

@@ -647,23 +647,23 @@
 "t0": 5868.459
 },
 {
-"id": "30402964",
-"url": "https://videos.pexels.com/video-files/30402964/13029910_3840_2160_30fps.mp4",
+"id": "38075016",
+"url": "https://videos.pexels.com/video-files/38075016/16164020_3840_2160_60fps.mp4",
 "start": 0.3,
 "dur": 6.761,
 "move": "none",
 "beat": "P246",
-"fps": 30,
-"speed": 0.85,
-"tag": "ancient",
+"fps": 60,
+"speed": 0.6,
+"tag": "gobekli",
 "sec": "CH10",
 "ch": 13,
-"note": "Illustrative footage \u2014 not the actual site",
+"note": "Bal\u0131kl\u0131g\u00f6l, \u015eanl\u0131urfa",
 "t0": 5875.22
 },
 {
-"id": "30485785",
-"url": "https://videos.pexels.com/video-files/30485785/13063987_3840_2160_30fps.mp4",
+"id": "30402964",
+"url": "https://videos.pexels.com/video-files/30402964/13029910_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 6.761,
 "move": "none",
@@ -677,8 +677,8 @@
 "t0": 5881.981
 },
 {
-"id": "30485791",
-"url": "https://videos.pexels.com/video-files/30485791/13064015_3840_2160_30fps.mp4",
+"id": "30485785",
+"url": "https://videos.pexels.com/video-files/30485785/13063987_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 6.761,
 "move": "none",

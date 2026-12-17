@@ -273,6 +273,20 @@
 "t0": 120.669
 },
 {
+"id": "34788521",
+"url": "https://videos.pexels.com/video-files/34788521/14749846_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.362,
+"move": "none",
+"beat": "P007",
+"fps": 60,
+"speed": 0.6,
+"tag": "flag",
+"sec": "OPEN",
+"ch": 1,
+"t0": 127.031
+},
+{
 "id": "2681576",
 "url": "https://videos.pexels.com/video-files/2681576/2681576-uhd_3840_2160_30fps.mp4",
 "start": 0.3,
@@ -281,20 +295,6 @@
 "beat": "P007",
 "fps": 30,
 "speed": 0.85,
-"tag": "flag",
-"sec": "OPEN",
-"ch": 1,
-"t0": 127.031
-},
-{
-"id": "34788539",
-"url": "https://videos.pexels.com/video-files/34788539/14749744_3840_2160_60fps.mp4",
-"start": 0.3,
-"dur": 6.362,
-"move": "none",
-"beat": "P007",
-"fps": 60,
-"speed": 0.6,
 "tag": "flag",
 "sec": "OPEN",
 "ch": 1,
