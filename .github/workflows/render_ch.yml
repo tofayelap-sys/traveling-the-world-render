@@ -4,6 +4,7 @@ on:
     inputs:
       ep: {description: "episode dir", required: true}
       fresh: {description: "1 = delete old release assets first", required: false, default: "0"}
+      only: {description: "optional JSON list of chapters, e.g. [2,3]", required: false, default: ""}
 permissions:
   contents: write
 jobs:
@@ -14,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: c
-        run: echo "chs=$(ls ${{ inputs.ep }}/edl_ch*.json | sed 's/.*edl_ch\([0-9]*\).json/\1/' | sort -n | python3 -c 'import sys,json;print(json.dumps([int(x) for x in sys.stdin.read().split()]))')" >> $GITHUB_OUTPUT
+        run: if [ -n "${{ inputs.only }}" ]; then echo "chs=${{ inputs.only }}" >> $GITHUB_OUTPUT; exit 0; fi; echo "chs=$(ls ${{ inputs.ep }}/edl_ch*.json | sed 's/.*edl_ch\([0-9]*\).json/\1/' | sort -n | python3 -c 'import sys,json;print(json.dumps([int(x) for x in sys.stdin.read().split()]))')" >> $GITHUB_OUTPUT
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           if [ "${{ inputs.fresh }}" = "1" ]; then for id in $(gh api "repos/${{ github.repository }}/releases/tags/${{ inputs.ep }}-4k" --jq '.assets[].id' 2>/dev/null); do gh api -X DELETE "repos/${{ github.repository }}/releases/assets/$id"; done; fi
