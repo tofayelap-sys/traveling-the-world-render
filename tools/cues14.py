@@ -6,13 +6,13 @@ def snd(slug):
 CITY=[('city_hum',.55),('waves',.2)]; MARKET=[('crowd_murmur',.6),('city_hum',.25)]; INSIDE=[('cave_room',.55)]
 SEA=[('waves',.8),('wind_soft',.2)]; LAND=[('wind_soft',.6)]; HIGH=[('wind_strong',.6)]
 TAGS={'istanbul':CITY,'galata':CITY,'dolmabahce':CITY,'bursa':CITY,'edirne':LAND,'ankara':HIGH,'flag':HIGH,
-'bazaar':MARKET,'simit':MARKET,'cats':CITY+[('cat_meow',.3)],'kebab':MARKET+[('fire',.25)],'tea':MARKET+[('tea_pour',.4)],'coffee':MARKET,'sweets':MARKET,'carpet':MARKET,
+'bazaar':MARKET,'simit':MARKET,'cats':CITY,'kebab':MARKET+[('fire',.25)],'tea':MARKET+[('tea_pour',.4)],'coffee':MARKET,'sweets':MARKET,'carpet':MARKET,
 'mosque':[('city_hum',.25),('wind_soft',.2)],'islam':[('cave_room',.3)],'dervish':[('cave_room',.3)],'konya':CITY,
 'hagia':[('city_hum',.4),('wind_soft',.2)],'mosaic':INSIDE,'cistern':INSIDE,'tunnel':INSIDE,'cave':INSIDE,'topkapi':[('city_hum',.35),('wind_soft',.25)],'hammam':INSIDE,
 'coast':SEA,'kas':SEA,'kekova':SEA,'antalya':SEA,'sea':[('waves',1.0),('wind_strong',.4)],'lycia':SEA,
 'cappadocia':LAND,'ancient':LAND,'gobekli':LAND,'nemrut':HIGH,'roman':LAND,'ephesus':LAND,'pamukkale':LAND,'mardin':LAND,'village':LAND,'horses':LAND,'tulip':LAND,
 'mountains':HIGH,'stars':[('wind_soft',.35)],'carving':LAND,'blacksea':[('wind_soft',.4),('river',.35)],'sumela':[('wind_soft',.4),('river',.3)],
-'battle':[('wind_strong',.45),('fire',.3),('thunder',.35)],'rumeli':[('waves',.4),('wind_soft',.3),('ship_horn',.2)],'canakkale':[('wind_strong',.5),('waves',.3)],
+'battle':[('wind_strong',.45),('fire',.3),('thunder',.35)],'rumeli':[('waves',.4),('wind_soft',.3)],'canakkale':[('wind_strong',.5),('waves',.3)],
 'night':[('city_hum',.4)],'rescue':[('wind_strong',.4),('thunder',.25)],'paraglide':HIGH}
 CLIP={}
 for i in '8860809 13061902 18239670 12749864'.split(): CLIP[i]=[('river',.9)]
