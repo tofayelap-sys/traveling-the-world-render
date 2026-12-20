@@ -58,7 +58,7 @@ for s in secs:
         sh=dict(id=i,key=k,url=probe[i]['url'],start=round(st,2),dur=d,move=['none','pan_r','none','pan_l','rise'][len(shots)%5] if probe[i]['w']>=3840 else 'none',
                 fps=probe[i]['fps'],speed=0.8 if probe[i]['fps']>=50 else 1.0,sec=s['sec'],t0=round(t,3))
         if j==0 and sp_.get('card'): sh['text']=[dict(t=sp_['card'][0],sub=sp_['card'][1],at=0.5)]
-        if k in standin: sh['note']='Illustrative footage: related species'
+        if k in standin: sh['note']=P.get('stand_in_note','Illustrative footage: related species')
         shots.append(sh); t+=d
 if shots: shots[0]['fade_in']=1.5; shots[-1]['fade_out']=2.5
 # chapters
