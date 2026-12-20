@@ -109,13 +109,13 @@
 "t0": 631.008
 },
 {
-"id": "8083244",
-"key": "snk5",
-"url": "https://videos.pexels.com/video-files/8083244/8083244-hd_1920_1080_25fps.mp4",
+"id": "37214359",
+"key": "snk1",
+"url": "https://videos.pexels.com/video-files/37214359/15764885_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 6.181,
-"move": "none",
-"fps": 25,
+"move": "pan_l",
+"fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 2: THE LANCEHEAD",
 "t0": 637.903,
@@ -129,9 +129,9 @@
 "note": "Illustrative footage: related species"
 },
 {
-"id": "37214359",
-"key": "snk1",
-"url": "https://videos.pexels.com/video-files/37214359/15764885_3840_2160_30fps.mp4",
+"id": "41723962",
+"key": "xsnk3",
+"url": "https://videos.pexels.com/video-files/41723962/17875877_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 6.181,
 "move": "rise",
@@ -142,9 +142,9 @@
 "note": "Illustrative footage: related species"
 },
 {
-"id": "37214359",
-"key": "snk1",
-"url": "https://videos.pexels.com/video-files/37214359/15764885_3840_2160_30fps.mp4",
+"id": "41723962",
+"key": "xsnk3",
+"url": "https://videos.pexels.com/video-files/41723962/17875877_3840_2160_30fps.mp4",
 "start": 6.98,
 "dur": 6.181,
 "move": "none",
@@ -155,9 +155,9 @@
 "note": "Illustrative footage: related species"
 },
 {
-"id": "41723962",
-"key": "xsnk3",
-"url": "https://videos.pexels.com/video-files/41723962/17875877_3840_2160_30fps.mp4",
+"id": "4408526",
+"key": "xsnk4",
+"url": "https://videos.pexels.com/video-files/4408526/4408526-uhd_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 6.181,
 "move": "pan_r",
@@ -168,9 +168,9 @@
 "note": "Illustrative footage: related species"
 },
 {
-"id": "4408526",
-"key": "xsnk4",
-"url": "https://videos.pexels.com/video-files/4408526/4408526-uhd_3840_2160_30fps.mp4",
+"id": "4408529",
+"key": "xsnk2",
+"url": "https://videos.pexels.com/video-files/4408529/4408529-uhd_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 6.181,
 "move": "none",
@@ -181,29 +181,16 @@
 "note": "Illustrative footage: related species"
 },
 {
-"id": "4408529",
-"key": "xsnk2",
-"url": "https://videos.pexels.com/video-files/4408529/4408529-uhd_3840_2160_30fps.mp4",
-"start": 0.3,
-"dur": 6.181,
-"move": "pan_l",
-"fps": 30,
-"speed": 1.0,
-"sec": "NUMBER 2: THE LANCEHEAD",
-"t0": 668.808,
-"note": "Illustrative footage: related species"
-},
-{
 "id": "35022920",
 "key": "xsnk19",
 "url": "https://videos.pexels.com/video-files/35022920/14836946_3840_2160_25fps.mp4",
 "start": 0.3,
 "dur": 6.181,
-"move": "rise",
+"move": "pan_l",
 "fps": 25,
 "speed": 1.0,
 "sec": "NUMBER 2: THE LANCEHEAD",
-"t0": 674.989,
+"t0": 668.808,
 "note": "Illustrative footage: related species"
 },
 {
@@ -212,11 +199,11 @@
 "url": "https://videos.pexels.com/video-files/4779387/4779387-uhd_3840_2160_30fps.mp4",
 "start": 21.46,
 "dur": 6.181,
-"move": "none",
+"move": "rise",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 2: THE LANCEHEAD",
-"t0": 681.17
+"t0": 674.989
 },
 {
 "id": "40983411",
@@ -224,17 +211,29 @@
 "url": "https://videos.pexels.com/video-files/40983411/17531630_3840_2160_60fps.mp4",
 "start": 12.33,
 "dur": 6.181,
-"move": "pan_r",
+"move": "none",
 "fps": 60,
 "speed": 0.8,
 "sec": "NUMBER 2: THE LANCEHEAD",
-"t0": 687.351
+"t0": 681.17
 },
 {
 "id": "7700052",
 "key": "riv1",
 "url": "https://videos.pexels.com/video-files/7700052/7700052-uhd_3840_2160_30fps.mp4",
 "start": 7.37,
+"dur": 6.181,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 2: THE LANCEHEAD",
+"t0": 687.351
+},
+{
+"id": "4685052",
+"key": "xamz71",
+"url": "https://videos.pexels.com/video-files/4685052/4685052-uhd_3840_2160_30fps.mp4",
+"start": 7.39,
 "dur": 6.181,
 "move": "none",
 "fps": 30,

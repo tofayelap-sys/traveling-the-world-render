@@ -398,16 +398,16 @@
   },
   "NUMBER 2: THE LANCEHEAD": {
    "keys": [
-    "snk5",
-    "lit1",
     "snk1",
+    "lit1",
     "xsnk3",
     "xsnk4",
     "xsnk2",
     "xsnk19",
     "xamz73",
     "aer9",
-    "riv1"
+    "riv1",
+    "xamz71"
    ],
    "card": [
     "#2  COMMON LANCEHEAD",
@@ -632,7 +632,6 @@
   "jag1",
   "jag2",
   "jag3",
-  "mos1",
-  "snk5"
+  "mos1"
  ]
 }
