@@ -1,0 +1,11 @@
+# slug|Commons audio search
+bells|church bells
+birds|bird song
+footsteps|footsteps gravel
+sizzle|grill sizzle
+chess|chess pieces
+dice|dice roll
+jet|jet flyby
+fountain|fountain water
+cablecar|cable car
+cheer|crowd cheering
