@@ -1,0 +1,66 @@
+P001|COLD OPEN|The jaguar can bite straight through a turtle's shell. The anaconda can swallow a deer whole. The black caiman can drag a full-grown animal under the river and never let go.
+P002|COLD OPEN|And not one of them is the deadliest animal in the Amazon.
+P003|COLD OPEN|That title belongs to something you could crush with one finger.
+P004|COLD OPEN|Tonight, we count down ten of the most dangerous animals in the largest rainforest on Earth. Some are famous. Some are tiny. And one of them is waiting at the bottom of this list for a reason that will change how you see this jungle.
+P005|THE ARENA|The Amazon covers roughly two and a half million square miles, spread across nine countries. It holds about one in every ten known species on the planet. Its river carries more water than the next several largest rivers in the world combined.
+P006|THE ARENA|In a place this crowded, every animal is in an arms race. Fangs, venom, electricity, camouflage, poison. Nothing here is dangerous by accident.
+P007|THE ARENA|But here is what most lists get wrong: the animals with the scariest reputations are often the ones that harm people the least. So we are ranking them a little differently — by how they kill, how often they actually hurt people, and what the science says.
+P008|THE ARENA|Let's begin.
+P009|NUMBER 10: THE PIRANHA|Number ten. The piranha.
+P010|NUMBER 10: THE PIRANHA|Few animals have a reputation this terrifying. In 1914, former U.S. president Theodore Roosevelt wrote that piranhas could reduce a large animal to a skeleton in minutes. That image never left popular culture.
+P011|NUMBER 10: THE PIRANHA|The truth is stranger. The red-bellied piranha has triangular, razor-edged teeth that interlock like a pair of scissors, and its bite is remarkably strong for a fish its size. But most piranhas are cautious scavengers. They school for protection, not to hunt as a pack of killers.
+P012|NUMBER 10: THE PIRANHA|So when do they bite people? Researchers in Brazil have found that bites usually happen when water levels drop in the dry season, fish are crowded into shrinking pools, and parents are guarding their nests. Most injuries are a single nip on a foot or a hand. Painful — but almost never deadly.
+P013|NUMBER 10: THE PIRANHA|The piranha is dangerous. It is just not the monster in the movies.
+P014|NUMBER 9: THE WANDERING SPIDER|Number nine is the creature many people fear more than any fish.
+P015|NUMBER 9: THE WANDERING SPIDER|Wandering spiders of the genus Phoneutria — a name that means "murderess" in Greek — don't spin webs to wait for prey. They roam the forest floor at night, hunting. When threatened, they rise up on their back legs and display their front legs as a warning.
+P016|NUMBER 9: THE WANDERING SPIDER|Several species live in the Amazon region. Their venom is a powerful neurotoxin, and medical researchers have studied it for years.
+P017|NUMBER 9: THE WANDERING SPIDER|But here is the twist: in the large hospital studies from Brazil, the great majority of wandering-spider bites cause pain and swelling — and little more. Severe cases are rare, mostly in small children, and antivenom exists.
+P018|NUMBER 9: THE WANDERING SPIDER|Respect it. Don't pick it up. But the deadliest things in this jungle are still ahead.
+P019|NUMBER 8: POISON DART FROGS|Number eight glows like a jewel on the forest floor.
+P020|NUMBER 8: POISON DART FROGS|Poison dart frogs are small — many are smaller than a paper clip — and their bright colors are a warning to predators: don't eat me. Their skin carries alkaloid toxins that can sicken or kill an animal that tries.
+P021|NUMBER 8: POISON DART FROGS|And the strangest part? They don't make most of that poison themselves. Scientists have shown these frogs build their toxins from what they eat — tiny ants, mites and other insects from the leaf litter. Raise the same frogs in captivity on a different diet, and they lose most of their poison.
+P022|NUMBER 8: POISON DART FROGS|One more surprise. The most toxic frog on Earth, the golden poison frog, is often shown in Amazon videos. But it actually lives in the rainforests of Colombia's Pacific coast — on the other side of the Andes. The Amazon's own dart frogs are less deadly — but still not something you should ever touch.
+P023|NUMBER 7: THE BULLET ANT|Number seven is barely an inch long.
+P024|NUMBER 7: THE BULLET ANT|The bullet ant, Paraponera clavata, earned its name because its sting is said to feel like being shot. Entomologist Justin Schmidt, who rated the pain of insect stings, gave it the top score on his scale and described the pain as waves of burning, throbbing agony that can last for hours.
+P025|NUMBER 7: THE BULLET ANT|And yet, for the Sateré-Mawé people of the Brazilian Amazon, this ant is part of a coming-of-age tradition. Young men wear woven gloves filled with sedated bullet ants, and endure the stings — not once, but many times over months.
+P026|NUMBER 7: THE BULLET ANT|A bullet ant sting is not usually life-threatening. But it shows something important about this forest: even the smallest animals here carry weapons that would stop a grown man in his tracks.
+P027|NUMBER 7: THE BULLET ANT|And our next animal doesn't need to sting at all.
+P028|NUMBER 6: THE ELECTRIC EEL|Number six. The electric eel.
+P029|NUMBER 6: THE ELECTRIC EEL|First, it isn't really an eel. It is a knifefish, closer to catfish and carp. And it breathes air — it has to rise to the surface every few minutes.
+P030|NUMBER 6: THE ELECTRIC EEL|In 2019, scientists led by the Smithsonian revealed there is not one electric eel species, but three. One of them, Electrophorus voltai, produced a discharge measured at 860 volts — the strongest recorded from any animal.
+P031|NUMBER 6: THE ELECTRIC EEL|Then, in 2021, researchers documented something no one expected. In a lake off a river in the Brazilian Amazon, more than a hundred electric eels herded small fish into a tight ball — and then struck together, in groups, stunning their prey with combined shocks. Electric eels, it turns out, can hunt as a team.
+P032|NUMBER 6: THE ELECTRIC EEL|For people, the risk is rarely the shock itself. It's being knocked down — in water.
+P033|NUMBER 5: THE BLACK CAIMAN|Number five is the largest predator in the Amazon.
+P034|NUMBER 5: THE BLACK CAIMAN|The black caiman can grow to around fifteen feet long, making it one of the biggest members of the alligator family on Earth. At night, its dark scales disappear into black water. Only its eyes give it away.
+P035|NUMBER 5: THE BLACK CAIMAN|In the twentieth century, hunting for leather pushed black caimans to the edge in many areas. With protection, populations in several parts of the Amazon have recovered strongly.
+P036|NUMBER 5: THE BLACK CAIMAN|And that recovery has a cost. Black caimans have attacked people — including fatal attacks recorded in Brazil — usually when someone is wading, fishing or bathing at the river's edge after dark. Attacks are rare. But this is an animal that can take a capybara, a deer, even a jaguar-sized meal.
+P037|NUMBER 5: THE BLACK CAIMAN|Before we reach the top four, there is an animal hiding in the Amazon that most people don't believe is there.
+P038|THE SURPRISE GUEST|The bull shark.
+P039|THE SURPRISE GUEST|Bull sharks can tolerate fresh water, and they have been recorded far up the Amazon — as far as Iquitos, in Peru, about two thousand five hundred miles from the Atlantic Ocean. A shark, in the middle of the rainforest.
+P040|THE SURPRISE GUEST|Sightings that far inland are rare. But they are a reminder that in the Amazon, the river itself is part of the ocean's reach.
+P041|NUMBER 4: THE GREEN ANACONDA|Number four. The green anaconda.
+P042|NUMBER 4: THE GREEN ANACONDA|It is the heaviest snake on Earth. Females are far larger than males and can weigh more than two hundred pounds. They are not venomous. They wait — often submerged, only their eyes and nostrils above the water — and then strike, coil and squeeze.
+P043|NUMBER 4: THE GREEN ANACONDA|Studies of constricting snakes show they tighten their coils each time their prey breathes out — and that the squeeze stops blood flow, so the heart fails long before suffocation.
+P044|NUMBER 4: THE GREEN ANACONDA|And in 2024, a team of scientists announced that the green anaconda is actually two species. The northern green anaconda, Eunectes akayima, lives across the northern Amazon basin — and it was filmed in Ecuador's Waorani territory during an expedition with the people who know these forests best.
+P045|NUMBER 4: THE GREEN ANACONDA|Verified cases of anacondas killing adult humans are extremely rare. But for a deer, a caiman or a capybara at the river's edge, there may be no more dangerous moment in the Amazon.
+P046|NUMBER 3: THE JAGUAR|Number three. The jaguar.
+P047|NUMBER 3: THE JAGUAR|The largest cat in the Americas doesn't usually kill like a lion or a tiger. Pound for pound, it has one of the most powerful bites of any big cat — strong enough to bite through the skull of its prey or the shell of a river turtle.
+P048|NUMBER 3: THE JAGUAR|Jaguars are superb swimmers. They hunt along riverbanks and will take on caimans in the water — and win.
+P049|NUMBER 3: THE JAGUAR|So why is the jaguar only number three? Because jaguars almost always avoid people. Attacks on humans are rare, and most involve a cornered, injured or habituated animal. The apex predator of the Amazon is, for people, mostly a ghost — glimpsed for a second, then gone.
+P050|NUMBER 3: THE JAGUAR|Our top two are far less glamorous. And far more dangerous.
+P051|NUMBER 2: THE LANCEHEAD|Number two is a snake that most visitors never see — even when it's a few feet away.
+P052|NUMBER 2: THE LANCEHEAD|The common lancehead, Bothrops atrox — often called the fer-de-lance — is perfectly camouflaged in fallen leaves. It is active at night, and it lives close to people: on trails, in plantations, around villages.
+P053|NUMBER 2: THE LANCEHEAD|Medical studies from the Brazilian Amazon show that this one species causes the large majority of venomous snakebites in the region. Its venom destroys tissue and stops blood from clotting. Without antivenom, a bite can kill or cost a limb — and in remote communities, the nearest hospital can be days away by boat.
+P054|NUMBER 2: THE LANCEHEAD|Its relative, the bushmaster — the longest venomous snake in the Americas — is more feared. But the lancehead is the one that is actually biting people.
+P055|NUMBER 2: THE LANCEHEAD|So what could possibly be more dangerous?
+P056|NUMBER 1: THE MOSQUITO|Number one. Remember the animal you could crush with one finger?
+P057|NUMBER 1: THE MOSQUITO|It's the mosquito.
+P058|NUMBER 1: THE MOSQUITO|In the Amazon, the main malaria-carrying species, Anopheles darlingi, thrives where forests are cleared and water pools in ditches, mines and new roads. In Brazil, almost all malaria cases are reported from the Amazon region.
+P059|NUMBER 1: THE MOSQUITO|The jaguar is a ghost. The anaconda is rare. But the mosquito finds people every single night.
+P060|NUMBER 1: THE MOSQUITO|And it isn't alone. Some vampire bats in the Amazon feed on people as well as livestock and have been linked to rabies outbreaks. Kissing bugs carry the parasite that causes Chagas disease — and in parts of the Brazilian Amazon, outbreaks have been traced to fresh fruit juice contaminated with infected insects.
+P061|THE FINAL TWIST|So here is the real ranking. The animals we fear most — the jaguar, the anaconda, the caiman — are the ones that harm people the least. The animals we ignore — a leaf-colored snake, a tiny insect — are the ones that fill the clinics.
+P062|THE FINAL TWIST|And there's one more twist. Scientists have found that when the forest is cut down, malaria often rises with it. Cleared land creates the sunlit, standing water that Anopheles mosquitoes need. In other words, the more of the Amazon we destroy, the more dangerous it becomes for us.
+P063|ENDING|The Amazon isn't dangerous because it is cruel. It is dangerous because every creature in it has spent millions of years learning to survive.
+P064|ENDING|Fangs and venom. Electricity and poison. Patience and camouflage.
+P065|ENDING|Next time, we'll go deeper — into the world of the Amazon's apex predators, and the one hunt where even a jaguar can lose.
+P066|ENDING|This is PLANET VOYAGE. Stay curious.

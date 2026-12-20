@@ -1,0 +1,626 @@
+{
+ "name": "AMAZON_EP001_MOST_DANGEROUS_ANIMALS",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "jag2",
+    "tur1",
+    "ana1",
+    "cai4",
+    "cai2",
+    "mos1"
+   ],
+   "card": null,
+   "amb": [
+    [
+     "night_insects",
+     0.7
+    ],
+    [
+     "river",
+     0.5
+    ]
+   ],
+   "sfx": [
+    [
+     "thunder",
+     0.2,
+     1.2
+    ],
+    [
+     "splash",
+     13,
+     0.8
+    ],
+    [
+     "mosquito",
+     27,
+     1.0
+    ]
+   ],
+   "music": null
+  },
+  "THE ARENA": {
+   "keys": [
+    "aer2",
+    "aer3",
+    "aer7",
+    "aer15",
+    "riv1",
+    "brd1"
+   ],
+   "card": [
+    "THE AMAZON",
+    "2.5 million sq mi \u00b7 9 countries"
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ],
+    [
+     "river",
+     0.5
+    ]
+   ],
+   "sfx": [],
+   "music": null
+  },
+  "NUMBER 10: THE PIRANHA": {
+   "keys": [
+    "riv4",
+    "pir1",
+    "pir2",
+    "uw1",
+    "str4",
+    "riv5",
+    "mky1",
+    "riv6",
+    "uw2",
+    "aer5"
+   ],
+   "card": [
+    "#10  PIRANHA",
+    "Reputation vs. reality"
+   ],
+   "amb": [
+    [
+     "underwater",
+     0.8
+    ],
+    [
+     "river",
+     0.5
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     1,
+     0.9
+    ],
+    [
+     "impact",
+     0.3,
+     0.9
+    ]
+   ],
+   "music": null
+  },
+  "NUMBER 9: THE WANDERING SPIDER": {
+   "keys": [
+    "nite1",
+    "spi2",
+    "spi1",
+    "spi3",
+    "lit1",
+    "rain2",
+    "jgl3",
+    "lit2",
+    "frg2",
+    "fog1"
+   ],
+   "card": [
+    "#9  WANDERING SPIDER",
+    "Phoneutria: 'murderess'"
+   ],
+   "amb": [
+    [
+     "night_insects",
+     1.0
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.8
+    ]
+   ],
+   "music": null
+  },
+  "NUMBER 8: POISON DART FROGS": {
+   "keys": [
+    "frg1",
+    "frg3",
+    "frg4",
+    "rain3",
+    "ant4",
+    "frg5",
+    "jgl1",
+    "rain6",
+    "aer12",
+    "frg2"
+   ],
+   "card": [
+    "#8  POISON DART FROGS",
+    "Toxins come from their diet"
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ],
+    [
+     "rain",
+     0.3
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.6
+    ]
+   ],
+   "music": null
+  },
+  "NUMBER 7: THE BULLET ANT": {
+   "keys": [
+    "ant2",
+    "ant1",
+    "ant3",
+    "ins1",
+    "jgl4",
+    "rain1",
+    "aer8",
+    "ant4",
+    "jgl2",
+    "aer16"
+   ],
+   "card": [
+    "#7  BULLET ANT",
+    "Top of the sting pain index"
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.8
+    ],
+    [
+     "heartbeat",
+     25,
+     0.9
+    ]
+   ],
+   "music": null
+  },
+  "NUMBER 6: THE ELECTRIC EEL": {
+   "keys": [
+    "str5",
+    "mky2",
+    "riv6",
+    "aer4",
+    "uw2",
+    "mky3",
+    "uw1",
+    "aer19",
+    "str6",
+    "aer20",
+    "aer18"
+   ],
+   "card": [
+    "#6  ELECTRIC EEL",
+    "Up to 860 volts (E. voltai)"
+   ],
+   "amb": [
+    [
+     "river",
+     0.8
+    ],
+    [
+     "underwater",
+     0.5
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.8
+    ],
+    [
+     "zap",
+     20,
+     1.0
+    ],
+    [
+     "zap",
+     21.5,
+     0.8
+    ]
+   ],
+   "music": null
+  },
+  "NUMBER 5: THE BLACK CAIMAN": {
+   "keys": [
+    "cai4",
+    "cai2",
+    "cai1",
+    "uw3",
+    "cai3",
+    "cai5",
+    "cap1",
+    "cai7",
+    "cai6",
+    "riv3"
+   ],
+   "card": [
+    "#5  BLACK CAIMAN",
+    "Up to ~15 ft long"
+   ],
+   "amb": [
+    [
+     "night_insects",
+     0.8
+    ],
+    [
+     "river",
+     0.7
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.9
+    ],
+    [
+     "splash",
+     40,
+     0.9
+    ]
+   ],
+   "music": null
+  },
+  "THE SURPRISE GUEST": {
+   "keys": [
+    "aer7",
+    "boat1",
+    "aer11",
+    "riv2",
+    "aer13"
+   ],
+   "card": [
+    "BULL SHARK?",
+    "Recorded as far as Iquitos, Peru"
+   ],
+   "amb": [
+    [
+     "river",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.1,
+     1.0
+    ]
+   ],
+   "music": null
+  },
+  "NUMBER 4: THE GREEN ANACONDA": {
+   "keys": [
+    "ana1",
+    "ana2",
+    "ana3",
+    "snk8",
+    "str3",
+    "cap2",
+    "tap1",
+    "snk7",
+    "aer4",
+    "aer17",
+    "ana1"
+   ],
+   "card": [
+    "#4  GREEN ANACONDA",
+    "Heaviest snake on Earth"
+   ],
+   "amb": [
+    [
+     "river",
+     0.7
+    ],
+    [
+     "forest_day",
+     0.5
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.9
+    ]
+   ],
+   "music": null
+  },
+  "NUMBER 3: THE JAGUAR": {
+   "keys": [
+    "jag2",
+    "jag3",
+    "jag1",
+    "jag4",
+    "jag5",
+    "riv5",
+    "tur1",
+    "aer3",
+    "mon1",
+    "rain3"
+   ],
+   "card": [
+    "#3  JAGUAR",
+    "Largest cat in the Americas"
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.9
+    ]
+   ],
+   "music": null
+  },
+  "NUMBER 2: THE LANCEHEAD": {
+   "keys": [
+    "snk5",
+    "snk1",
+    "snk4",
+    "snk3",
+    "snk2",
+    "snk6",
+    "lit2",
+    "aer9",
+    "jgl4",
+    "snk1"
+   ],
+   "card": [
+    "#2  COMMON LANCEHEAD",
+    "Bothrops atrox"
+   ],
+   "amb": [
+    [
+     "night_insects",
+     0.8
+    ],
+    [
+     "rain",
+     0.3
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.9
+    ],
+    [
+     "heartbeat",
+     40,
+     0.8
+    ]
+   ],
+   "music": null
+  },
+  "NUMBER 1: THE MOSQUITO": {
+   "keys": [
+    "mos1",
+    "mos2",
+    "mky3",
+    "rain4",
+    "def3",
+    "aer19",
+    "bat1",
+    "bat2",
+    "riv2",
+    "nite1",
+    "rain5"
+   ],
+   "card": [
+    "#1  MOSQUITO",
+    "Anopheles darlingi"
+   ],
+   "amb": [
+    [
+     "night_insects",
+     0.7
+    ]
+   ],
+   "sfx": [
+    [
+     "mosquito",
+     0.2,
+     1.2
+    ],
+    [
+     "impact",
+     9,
+     1.0
+    ]
+   ],
+   "music": null
+  },
+  "THE FINAL TWIST": {
+   "keys": [
+    "aer1",
+    "def1",
+    "def2",
+    "aer14",
+    "storm1",
+    "aer8"
+   ],
+   "card": [
+    "WHAT WE FEAR",
+    "vs. what really harms us"
+   ],
+   "amb": [
+    [
+     "wind_soft",
+     0.8
+    ],
+    [
+     "forest_day",
+     0.5
+    ]
+   ],
+   "sfx": [
+    [
+     "thunder",
+     1,
+     0.6
+    ]
+   ],
+   "music": null
+  },
+  "ENDING": {
+   "keys": [
+    "riv3",
+    "aer2",
+    "wf1",
+    "aer10",
+    "aer11",
+    "str2"
+   ],
+   "card": [
+    "PLANET VOYAGE",
+    "Next: The Amazon's Apex Predators"
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ],
+    [
+     "river",
+     0.5
+    ]
+   ],
+   "sfx": [],
+   "music": null
+  }
+ },
+ "fallback": [
+  "aer13",
+  "aer14",
+  "aer15",
+  "aer16",
+  "aer17",
+  "aer18",
+  "jgl1",
+  "jgl2",
+  "jgl3",
+  "str1",
+  "str2",
+  "str3",
+  "str4",
+  "str5",
+  "str6",
+  "fog1",
+  "rain4",
+  "rain5",
+  "rain6",
+  "riv1",
+  "riv2",
+  "aer1",
+  "aer2",
+  "aer3",
+  "aer4",
+  "aer5",
+  "aer6",
+  "aer7",
+  "aer8",
+  "aer9",
+  "aer10",
+  "aer11",
+  "aer12"
+ ],
+ "stand_in": [
+  "uw2",
+  "ana3",
+  "snk1",
+  "snk3",
+  "snk4",
+  "snk5",
+  "cai1",
+  "cai2",
+  "cai3",
+  "cai4",
+  "pir2",
+  "ant1",
+  "ant2",
+  "ant3",
+  "ant4",
+  "spi2",
+  "spi3",
+  "bat1",
+  "bat2",
+  "tur1",
+  "uw3",
+  "cai5",
+  "cai6",
+  "cai7",
+  "snk6",
+  "snk7",
+  "snk8",
+  "mon1",
+  "ins1"
+ ],
+ "chapters": [
+  [
+   "COLD OPEN",
+   "THE ARENA",
+   "NUMBER 10: THE PIRANHA",
+   "NUMBER 9: THE WANDERING SPIDER",
+   "NUMBER 8: POISON DART FROGS"
+  ],
+  [
+   "NUMBER 7: THE BULLET ANT",
+   "NUMBER 6: THE ELECTRIC EEL",
+   "NUMBER 5: THE BLACK CAIMAN",
+   "THE SURPRISE GUEST",
+   "NUMBER 4: THE GREEN ANACONDA"
+  ],
+  [
+   "NUMBER 3: THE JAGUAR",
+   "NUMBER 2: THE LANCEHEAD",
+   "NUMBER 1: THE MOSQUITO",
+   "THE FINAL TWIST",
+   "ENDING"
+  ]
+ ]
+}
