@@ -1,0 +1,399 @@
+# Armenia-specific (Pexels)
+16209386 casc1
+31290414 casc2
+29207802 yer1
+32204629 yer2
+36684081 yer3
+8747388 mothera1
+7319005 yerstat1
+17029056 yer4
+17373872 yer5
+17373871 yer6
+17029054 yer7
+39267044 garni1
+18499982 hagh1
+39320834 sevv1
+39479739 mon1
+39183857 aralake1
+35883678 lake1
+5895507 ara1
+5895513 ara2
+19906456 ara3
+5895539 ara4
+5895517 ara5
+30028186 snowpk1
+39325110 snowpk2
+26737877 horses1
+26832316 sheepmt1
+26626377 horses2
+28541444 cows1
+38442076 road1
+32190288 ruinv1
+40924768 mon2
+37971926 valley1
+29946221 path1
+32189708 ruinv2
+37594477 cath1
+41371219 church1
+41372799 church2
+7307229 cath2
+7311564 town1
+7437180 town2
+7311562 town3
+10956381 tower1
+7437179 town4
+7310093 city1
+7318596 city2
+7437129 castle1
+7318589 city3
+35963435 town5
+10956288 valwin1
+8747385 green1
+7318605 city4
+33653053 cath3
+7307046 city5
+20192707 city6
+20192718 city7
+20192783 city8
+20192714 church3
+20192713 cath4
+7437184 vill1
+7318600 town6
+7319524 church4
+7310717 cath5
+11687471 barren1
+7437290 town7
+7437186 town8
+31920203 river1
+9334419 bld1
+7437127 town9
+12966462 mtn1
+9334415 town10
+7307231 city9
+9334424 town11
+9334431 bld2
+15211830 city10
+41474171 mtnbw1
+35234535 mtn2
+41246998 castle2
+7437121 town12
+7437646 city11
+8747423 town13
+7311576 city12
+36443794 city13
+30150203 citywin1
+20192839 city14
+20192782 city15
+7319527 city16
+7437132 bld3
+7304859 city17
+7318601 town14
+# Ani + Akdamar (Armenian heritage in Turkey)
+19162283 ani1
+19178753 ani2
+19179224 ani3
+19179128 ani4
+19179370 ani5
+17605487 ani6
+35583811 akd1
+31978790 akd2
+31898317 akd3
+31898231 akd4
+# Pixabay Armenia
+px303780 sevpx1 https://cdn.pixabay.com/video/2025/09/13/303780_large.mp4
+px304443 sevpx2 https://cdn.pixabay.com/video/2025/09/16/304443_large.mp4
+px304448 sevpx3 https://cdn.pixabay.com/video/2025/09/16/304448_large.mp4
+px201086 sevpx4 https://cdn.pixabay.com/video/2024/02/19/201086-914557831_large.mp4
+px201085 sevpx5 https://cdn.pixabay.com/video/2024/02/19/201085-914557823_large.mp4
+px303782 sevpx6 https://cdn.pixabay.com/video/2025/09/13/303782_large.mp4
+px280495 armmt1 https://cdn.pixabay.com/video/2025/05/21/280495_large.mp4
+px268960 armmt2 https://cdn.pixabay.com/video/2025/03/31/268960_large.mp4
+px279069 armmt3 https://cdn.pixabay.com/video/2025/05/14/279069_large.mp4
+px279052 armmt4 https://cdn.pixabay.com/video/2025/05/14/279052_large.mp4
+px268929 armmt5 https://cdn.pixabay.com/video/2025/03/31/268929_large.mp4
+px268965 armmt6 https://cdn.pixabay.com/video/2025/03/31/268965_large.mp4
+px273622 armmt7 https://cdn.pixabay.com/video/2025/04/22/273622_large.mp4
+px268908 armmt8 https://cdn.pixabay.com/video/2025/03/31/268908_large.mp4
+px268935 armmt9 https://cdn.pixabay.com/video/2025/03/31/268935_large.mp4
+px275033 armsky1 https://cdn.pixabay.com/video/2025/04/27/275033_large.mp4
+px280561 armmt10 https://cdn.pixabay.com/video/2025/05/21/280561_large.mp4
+px280492 armcity1 https://cdn.pixabay.com/video/2025/05/21/280492_large.mp4
+px273785 armsky2 https://cdn.pixabay.com/video/2025/04/22/273785_large.mp4
+px268945 armmt11 https://cdn.pixabay.com/video/2025/03/31/268945_large.mp4
+px275731 armmt12 https://cdn.pixabay.com/video/2025/04/29/275731_large.mp4
+px275027 armmt13 https://cdn.pixabay.com/video/2025/04/27/275027_large.mp4
+px268955 armmt14 https://cdn.pixabay.com/video/2025/03/31/268955_large.mp4
+px273621 armmt15 https://cdn.pixabay.com/video/2025/04/22/273621_large.mp4
+px268952 armstorm1 https://cdn.pixabay.com/video/2025/03/31/268952_large.mp4
+px268964 armstorm2 https://cdn.pixabay.com/video/2025/03/31/268964_large.mp4
+px276243 armmt16 https://cdn.pixabay.com/video/2025/05/02/276243_large.mp4
+px268940 armmt17 https://cdn.pixabay.com/video/2025/03/31/268940_large.mp4
+px275733 armmt18 https://cdn.pixabay.com/video/2025/04/29/275733_large.mp4
+px273471 armmt19 https://cdn.pixabay.com/video/2025/04/22/273471_large.mp4
+px276281 armmt20 https://cdn.pixabay.com/video/2025/05/02/276281_large.mp4
+px275968 armmt21 https://cdn.pixabay.com/video/2025/05/01/275968_large.mp4
+px79263 armcity2 https://cdn.pixabay.com/video/2021/06/28/79263-568265412_large.mp4
+px140821 yerst1 https://cdn.pixabay.com/video/2022/11/28/140821-776043775_large.mp4
+px132390 flag1 https://cdn.pixabay.com/video/2022/09/24/132390-753435518_large.mp4
+px51976 flag2 https://cdn.pixabay.com/video/2020/10/10/51976-467145071_large.mp4
+px332437 flag3 https://cdn.pixabay.com/video/2026/02/03/332437_large.mp4
+px304441 flag4 https://cdn.pixabay.com/video/2025/09/16/304441_large.mp4
+px313876 flag5 https://cdn.pixabay.com/video/2025/11/04/313876_large.mp4
+px328687 flag6 https://cdn.pixabay.com/video/2026/01/19/328687_large.mp4
+px384938 birdriv1 https://cdn.pixabay.com/video/2026/10/24/384938_large.mp4
+px31687 sunrise1 https://cdn.pixabay.com/video/2020/01/29/31687-387972362_large.mp4
+px17993 clouds1 https://cdn.pixabay.com/video/2018/08/28/17993-287827334_large.mp4
+px31684 clouds2 https://cdn.pixabay.com/video/2020/01/29/31684-388019819_large.mp4
+px29154 clouds3 https://cdn.pixabay.com/video/2019/11/17/29154-374013431_large.mp4
+px20786 snowwind1 https://cdn.pixabay.com/video/2019/01/18/20786-312426473_large.mp4
+# Pixabay monastery / roads / canyons / forest
+px212860 monpx1 https://cdn.pixabay.com/video/2024/05/21/212860_large.mp4
+px197405 monpx2 https://cdn.pixabay.com/video/2024/01/20/197405-904825134_large.mp4
+px128069 monpx3 https://cdn.pixabay.com/video/2022/08/16/128069-740186655_large.mp4
+px150922 monpx4 https://cdn.pixabay.com/video/2023/02/16/150922-799711642_large.mp4
+px241802 mtroad1 https://cdn.pixabay.com/video/2024/11/17/241802_large.mp4
+px363550 gorge1 https://cdn.pixabay.com/video/2026/07/12/363550_large.mp4
+px57993 mtroad2 https://cdn.pixabay.com/video/2020/12/01/57993-487499986_large.mp4
+px34608 forfog1 https://cdn.pixabay.com/video/2020/03/30/34608-402679728_large.mp4
+px98896 forest1 https://cdn.pixabay.com/video/2021/11/25/98896-650523219_large.mp4
+px106466 forest2 https://cdn.pixabay.com/video/2022/02/02/106466-673008167_large.mp4
+px102600 forest3 https://cdn.pixabay.com/video/2021/12/27/102600-660588514_large.mp4
+px105801 forest4 https://cdn.pixabay.com/video/2022/01/27/105801-672599998_large.mp4
+px85016 forlake1 https://cdn.pixabay.com/video/2021/08/14/85016-588566522_large.mp4
+px118818 foothill1 https://cdn.pixabay.com/video/2022/05/31/118818-715736335_large.mp4
+px118710 foothill2 https://cdn.pixabay.com/video/2022/05/30/118710-715366667_large.mp4
+px92073 wfall1 https://cdn.pixabay.com/video/2021/10/14/92073-633385151_large.mp4
+px86146 wfall2 https://cdn.pixabay.com/video/2021/08/23/86146-591840935_large.mp4
+px117572 mtriver1 https://cdn.pixabay.com/video/2022/05/20/117572-712237077_large.mp4
+px101098 mtroad3 https://cdn.pixabay.com/video/2021/12/15/101098-658819910_large.mp4
+px77942 slopes1 https://cdn.pixabay.com/video/2021/06/16/77942-563956081_large.mp4
+px81503 canyonfl1 https://cdn.pixabay.com/video/2021/07/14/81503-576306067_large.mp4
+# Generic topics (Pexels)
+37149968 winebar1
+5537823 winebar2
+5537822 winebar3
+5537827 winebar4
+5537824 winebar5
+6005092 winepour1
+4254058 winepour2
+7686968 wineglass1
+10508368 wineglass2
+37296000 vine1
+17149133 vine2
+32920452 vine3
+30356320 vine4
+30356315 vine5
+36746969 vine6
+9101576 vine7
+36099831 bread1
+30771189 bread2
+39375412 bread3
+30524768 bread4
+38483157 tonir1
+36099604 bread5
+2943607 bread6
+36100217 bread7
+37888662 bread8
+36099621 bread9
+36099607 bread10
+6600370 chess1
+6058628 chess2
+10586231 chess3
+10388941 chess4
+6058369 chess5
+6599643 chess6
+6058829 chesskid1
+6058820 chesskid2
+6134029 chess7
+7964962 chesskid3
+12537163 chess8
+6134533 chess9
+38552421 apri1
+35011782 apri2
+8447059 apri3
+8447051 apri4
+8798150 apri5
+8446805 apri6
+9389079 apri7
+7033913 pome1
+7034347 pome2
+7033626 pome3
+4155508 bbq1
+32383567 bbq2
+5221128 bbq3
+40137835 bbq4
+39347097 bbq5
+37413883 bbq6
+32239462 bbqveg1
+11384843 book1
+13721415 book2
+5283824 book3
+6980539 book4
+38045820 inscr1
+7566507 inscr2
+3015498 carve1
+34495234 carve2
+4457895 carve3
+28222233 carve4
+10523296 carve5
+6663648 ruin1
+6577555 ruin2
+37617051 ruin3
+37577069 ruin4
+6943602 ruin5
+7046508 ruin6
+30616219 ruin7
+35058292 road2
+35743381 road3
+8747384 road4
+33318434 road5
+28650445 road6
+31059709 road7
+13126809 road8
+37239593 road9
+39831159 road10
+11661703 road11
+5768302 sheep1
+5768301 sheep2
+8238186 sheep3
+20463982 sheep4
+38189325 sheep5
+31046986 sheep6
+13751769 cave1
+37003841 cave2
+38122741 cave3
+30575180 cave4
+29065930 cave5
+15340966 canyon1
+40688743 canyon2
+20753636 canyon3
+11600376 cable1
+40395581 cable2
+39481765 cable3
+28811755 cable4
+14072804 cable5
+34934982 cable6
+27171103 cable7
+36690399 cable8
+40350991 mon3
+28709516 mon4
+10092007 mon5
+36902348 mon6
+16702532 cavechurch1
+8348503 fresco1
+10627048 candle_church
+31799465 candle_altar
+31799466 candle_church2
+32067251 candle_grotto
+40429172 candles_warm
+38045824 candle_dark
+33952115 flame_eternal
+38989545 flame_memorial
+5866158 flame_aerial
+5890502 memorial_flowers
+5890503 memorial_wall
+8865297 flowers_candle_ground
+28405827 tulips
+6184401 red_bouquet
+7949448 protest_aerial
+6258024 protest_street
+4765224 protest_street2
+30935046 quake_aerial
+31073804 quake_rubble_aerial
+29094817 quake_rescue
+15650838 quake_city_drone
+15650772 quake_walk_rubble
+31082976 quake_brick
+4876790 rubble1
+4876782 rubble2
+35431918 fountain_night
+40305039 fountain_night2
+35274532 fountain_night3
+40326840 fountain_night4
+10943541 backgammon_old
+5835634 backgammon
+34317042 backgammon_dice
+6830727 backgammon_people
+6830739 backgammon_couple
+40106505 elders_park_games
+41044356 flea_antiques
+41044295 flea_trinkets
+41044299 flea_market
+39557362 flea_shoppers
+12954782 jets_sky
+32067526 vintage_aircraft
+1585497 jets_airshow
+38755064 suspbridge_ravine
+14288829 suspbridge_rocks
+9960550 ropebridge
+12823910 footbridge_pov
+34571495 suspbridge_autumn
+32717592 hotspring1
+32716063 hotspring2
+31955134 hotspring3
+32384961 geopool
+30372915 frozenfall1
+36086840 frozenfall2
+36053588 frozenfall3
+35625474 winterfall
+3832608 snowfall_falls
+11389439 coffee_pour
+6062966 coffee_cezve
+36064662 coffee_close
+28554787 coffee_coals
+37705857 coffee_prep
+8873280 waterfight_kids
+8873128 waterfight_boy
+8887185 waterfight_hose
+38981697 street_festival
+37228501 zucchini_stuffed
+38132726 manti
+34174959 grill_platter
+36021157 ski_cablecar
+36450731 skilift1
+35518551 skilift2
+36178469 skilift3
+29715106 skilift_forest
+30115054 ski_resort_aerial
+36525767 ski_resort_aerial2
+30670671 la_downtown
+11553331 la_drone
+10082445 la_palms
+35887000 la_sunrise
+33421806 la_dawn
+29188235 dc_capitol
+29188205 dc_whitehouse
+29188230 dc_monument
+32225676 dc_flags
+6276983 atm_woman
+8553604 atm_man
+8551026 atm_woman2
+7089596 mri1
+7088500 mri2
+7089938 mri_patient
+36328529 code_monitors
+39006644 code_typing
+854053 code_screen
+8480229 code_screen2
+34479241 desert_man
+11089573 desert_walk
+29788912 desert_steps
+29161042 carrier_sunset
+29024430 battleship_aerial
+7254961 liquor_bottle
+5617896 brandy_pour
+7255225 snifter_pour
+7255223 brandy_glass
+31123699 brandy_pour2
+30738357 mouflon_winter
+31380714 mouflon_rocks
+31030225 mouflon_young
+19907704 mouflon1
+35922407 leopard_snow
+37154554 leopard_rest
+37156659 leopard_rest2
+32496591 leopard_rest3
+10619131 church_icons
+27906470 church_walk
+16668211 church_light
+7645965 church_ceiling
