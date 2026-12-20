@@ -8,10 +8,12 @@ key2id={};
 for l in open(f'{E}/candidates.txt'):
     a=l.split()
     if len(a)>=2: key2id[a[1]]=a[0]
+HDOK={key2id[k] for k in P.get('hd_ok',[]) if k in key2id}
 probe={}
 for l in open(f'{E}/probe/probe.tsv'):
     a=l.rstrip('\n').split('\t')
     if len(a)>=6 and int(a[1])>=3840 and int(a[2])>=2160 and float(a[4] or 0)>=5.5: probe[a[0]]=dict(w=int(a[1]),fps=int(a[3]),dur=float(a[4]),url=a[5])
+    elif len(a)>=6 and a[0] in HDOK and int(a[1])>=1920 and a[5].startswith('http'): probe[a[0]]=dict(w=int(a[1]),fps=int(a[3]) or 25,dur=float(a[4] or 0) or 9.0,url=a[5],hd=1)
 LEAD,GAP,SECGAP,TAIL=2.5,0.75,1.7,7.0
 beats=[];t=LEAD;prev=None
 for l in open(f'{E}/script.txt'):
@@ -67,16 +69,17 @@ for ci,names in enumerate(chs,1):
     out.append(dict(name=f"{P['name']}_ch{ci}",a0=round(a0,3),a1=round(a1,3),audio=f'audio_ch{ci}.m4a',shots=ss))
     json.dump(out[-1],open(f'{E}/edl_ch{ci}.json','w'),indent=0)
 json.dump(dict(name=P['name'],shots=shots),open(f'{E}/edl_all.json','w'),indent=0)
-mc=[];ac=[]
+mc=[];ac=[];moff={}
 for s in secs:
     c=P['sections'][s['sec']]
-    if c.get('music'): mc.append([s['t0'],s['t1'],os.path.abspath(f"{E}/music/{c['music']}.ogg"),c.get('music_ss',0)])
+    if c.get('music'):
+        m=c['music']; o=moff.get(m,0); mc.append([s['t0'],s['t1'],os.path.abspath(f"{E}/music/{m}.ogg"),o]); moff[m]=o+(s['t1']-s['t0'])
     for name,vol in c.get('amb',[]): ac.append([s['t0'],s['t1'],os.path.abspath(f'{E}/amb/{name}.wav'),0,vol])
     for name,off,vol in c.get('sfx',[]): ac.append([s['t0']+off,s['t0']+off+3,os.path.abspath(f'{E}/amb/{name}.wav'),0,vol])
 # merge consecutive identical music cues
 m2=[]
 for c in mc:
-    if m2 and m2[-1][2]==c[2] and abs(m2[-1][1]-c[0])<0.01: m2[-1][1]=c[1]
+    if m2 and m2[-1][2]==c[2] and abs(m2[-1][1]-c[0])<0.01 and abs(m2[-1][3]+(m2[-1][1]-m2[-1][0])-c[3])<0.01: m2[-1][1]=c[1]
     else: m2.append(c)
 json.dump(m2,open(f'{E}/music_cues.json','w')); json.dump(ac,open(f'{E}/amb_cues.json','w'))
 from collections import Counter

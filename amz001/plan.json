@@ -4,11 +4,11 @@
   "COLD OPEN": {
    "keys": [
     "jag2",
-    "tur1",
-    "ana1",
-    "cai4",
+    "ana2",
     "cai2",
-    "mos1"
+    "pir1",
+    "xmos1",
+    "aer9"
    ],
    "card": null,
    "amb": [
@@ -38,16 +38,16 @@
      1.0
     ]
    ],
-   "music": null
+   "music": "mountainking"
   },
   "THE ARENA": {
    "keys": [
     "aer2",
-    "aer3",
-    "aer7",
-    "aer15",
-    "riv1",
-    "brd1"
+    "aer14",
+    "xamz6",
+    "aer16",
+    "riv2",
+    "xamz25"
    ],
    "card": [
     "THE AMAZON",
@@ -64,19 +64,19 @@
     ]
    ],
    "sfx": [],
-   "music": null
+   "music": "largo"
   },
   "NUMBER 10: THE PIRANHA": {
    "keys": [
-    "riv4",
+    "xamz27",
     "pir1",
     "pir2",
-    "uw1",
-    "str4",
+    "xpir3",
     "riv5",
-    "mky1",
-    "riv6",
-    "uw2",
+    "pir1",
+    "xamz22",
+    "xpir2",
+    "pir2",
     "aer5"
    ],
    "card": [
@@ -105,20 +105,20 @@
      0.9
     ]
    ],
-   "music": null
+   "music": "mountainking"
   },
   "NUMBER 9: THE WANDERING SPIDER": {
    "keys": [
-    "nite1",
     "spi2",
     "spi1",
     "spi3",
+    "xspi4",
+    "xspi3",
     "lit1",
-    "rain2",
     "jgl3",
-    "lit2",
-    "frg2",
-    "fog1"
+    "rain4",
+    "xamz71",
+    "spi1"
    ],
    "card": [
     "#9  WANDERING SPIDER",
@@ -137,20 +137,20 @@
      0.8
     ]
    ],
-   "music": null
+   "music": "ase"
   },
   "NUMBER 8: POISON DART FROGS": {
    "keys": [
     "frg1",
-    "frg3",
     "frg4",
-    "rain3",
-    "ant4",
+    "xfrg3",
+    "frg2",
     "frg5",
-    "jgl1",
-    "rain6",
+    "xfrg4",
+    "xamz73",
+    "xfrg3",
     "aer12",
-    "frg2"
+    "xfrg8"
    ],
    "card": [
     "#8  POISON DART FROGS",
@@ -173,20 +173,20 @@
      0.6
     ]
    ],
-   "music": null
+   "music": "prelude"
   },
   "NUMBER 7: THE BULLET ANT": {
    "keys": [
-    "ant2",
-    "ant1",
-    "ant3",
-    "ins1",
-    "jgl4",
-    "rain1",
-    "aer8",
     "ant4",
-    "jgl2",
-    "aer16"
+    "xant7",
+    "xant12",
+    "xant13",
+    "ins1",
+    "xamz67",
+    "aer8",
+    "xant7",
+    "xamz47",
+    "ant4"
    ],
    "card": [
     "#7  BULLET ANT",
@@ -210,21 +210,21 @@
      0.9
     ]
    ],
-   "music": null
+   "music": "mountainking"
   },
   "NUMBER 6: THE ELECTRIC EEL": {
    "keys": [
-    "str5",
-    "mky2",
-    "riv6",
+    "xamz8",
+    "riv1",
     "aer4",
-    "uw2",
-    "mky3",
-    "uw1",
-    "aer19",
-    "str6",
+    "xamz13",
+    "xpir3",
     "aer20",
-    "aer18"
+    "xamz3",
+    "xamz28",
+    "aer18",
+    "xamz5",
+    "xamz2"
    ],
    "card": [
     "#6  ELECTRIC EEL",
@@ -257,20 +257,20 @@
      0.8
     ]
    ],
-   "music": null
+   "music": "mountainking"
   },
   "NUMBER 5: THE BLACK CAIMAN": {
    "keys": [
-    "cai4",
     "cai2",
-    "cai1",
-    "uw3",
-    "cai3",
-    "cai5",
+    "xcai6",
+    "xcai21",
+    "xcai24",
+    "xcai13",
+    "xcai23",
+    "xcap4",
     "cap1",
-    "cai7",
-    "cai6",
-    "riv3"
+    "xcai18",
+    "xcai11"
    ],
    "card": [
     "#5  BLACK CAIMAN",
@@ -298,15 +298,15 @@
      0.9
     ]
    ],
-   "music": null
+   "music": "ase"
   },
   "THE SURPRISE GUEST": {
    "keys": [
     "aer7",
+    "xamz4",
     "boat1",
-    "aer11",
     "riv2",
-    "aer13"
+    "xamz10"
    ],
    "card": [
     "BULL SHARK?",
@@ -325,21 +325,21 @@
      1.0
     ]
    ],
-   "music": null
+   "music": "ase"
   },
   "NUMBER 4: THE GREEN ANACONDA": {
    "keys": [
-    "ana1",
     "ana2",
-    "ana3",
-    "snk8",
-    "str3",
-    "cap2",
-    "tap1",
-    "snk7",
+    "ana1",
+    "xsnk6",
+    "cai2",
+    "xcap6",
+    "xcap1",
     "aer4",
     "aer17",
-    "ana1"
+    "xamz24",
+    "xamz18",
+    "xamz26"
    ],
    "card": [
     "#4  GREEN ANACONDA",
@@ -362,20 +362,20 @@
      0.9
     ]
    ],
-   "music": null
+   "music": "ase"
   },
   "NUMBER 3: THE JAGUAR": {
    "keys": [
     "jag2",
     "jag3",
-    "jag1",
-    "jag4",
     "jag5",
-    "riv5",
+    "jag1",
     "tur1",
+    "riv5",
     "aer3",
-    "mon1",
-    "rain3"
+    "xamz77",
+    "jag5",
+    "xamz28"
    ],
    "card": [
     "#3  JAGUAR",
@@ -394,20 +394,20 @@
      0.9
     ]
    ],
-   "music": null
+   "music": "largo"
   },
   "NUMBER 2: THE LANCEHEAD": {
    "keys": [
     "snk5",
+    "lit1",
     "snk1",
-    "snk4",
-    "snk3",
-    "snk2",
-    "snk6",
-    "lit2",
+    "xsnk3",
+    "xsnk4",
+    "xsnk2",
+    "xsnk19",
+    "xamz73",
     "aer9",
-    "jgl4",
-    "snk1"
+    "riv1"
    ],
    "card": [
     "#2  COMMON LANCEHEAD",
@@ -435,21 +435,21 @@
      0.8
     ]
    ],
-   "music": null
+   "music": "ase"
   },
   "NUMBER 1: THE MOSQUITO": {
    "keys": [
+    "xmos1",
     "mos1",
-    "mos2",
-    "mky3",
+    "xmos3",
+    "xmos4",
+    "xmos2",
     "rain4",
-    "def3",
-    "aer19",
+    "xdef3",
+    "xbat4",
     "bat1",
-    "bat2",
-    "riv2",
-    "nite1",
-    "rain5"
+    "xbat0",
+    "xmos5"
    ],
    "card": [
     "#1  MOSQUITO",
@@ -473,16 +473,16 @@
      1.0
     ]
    ],
-   "music": null
+   "music": "mountainking"
   },
   "THE FINAL TWIST": {
    "keys": [
     "aer1",
     "def1",
+    "xdef0",
+    "xdef4",
     "def2",
-    "aer14",
-    "storm1",
-    "aer8"
+    "xdef5"
    ],
    "card": [
     "WHAT WE FEAR",
@@ -505,16 +505,16 @@
      0.6
     ]
    ],
-   "music": null
+   "music": "largo"
   },
   "ENDING": {
    "keys": [
-    "riv3",
+    "xamz3",
     "aer2",
-    "wf1",
-    "aer10",
-    "aer11",
-    "str2"
+    "xamz25",
+    "aer16",
+    "xamz6",
+    "xamz5"
    ],
    "card": [
     "PLANET VOYAGE",
@@ -531,74 +531,79 @@
     ]
    ],
    "sfx": [],
-   "music": null
+   "music": "largo"
   }
  },
  "fallback": [
-  "aer13",
-  "aer14",
-  "aer15",
-  "aer16",
-  "aer17",
-  "aer18",
-  "jgl1",
-  "jgl2",
-  "jgl3",
-  "str1",
-  "str2",
-  "str3",
-  "str4",
-  "str5",
-  "str6",
-  "fog1",
-  "rain4",
-  "rain5",
-  "rain6",
-  "riv1",
-  "riv2",
-  "aer1",
   "aer2",
-  "aer3",
-  "aer4",
-  "aer5",
-  "aer6",
-  "aer7",
-  "aer8",
   "aer9",
-  "aer10",
-  "aer11",
-  "aer12"
+  "aer14",
+  "aer16",
+  "aer18",
+  "aer20",
+  "aer5",
+  "aer8",
+  "aer12",
+  "xamz6",
+  "xamz8",
+  "xamz13",
+  "xamz22",
+  "xamz25",
+  "xamz27",
+  "xamz67",
+  "xamz73",
+  "rain4",
+  "riv2"
  ],
  "stand_in": [
-  "uw2",
   "ana3",
-  "snk1",
-  "snk3",
-  "snk4",
-  "snk5",
-  "cai1",
-  "cai2",
-  "cai3",
-  "cai4",
-  "pir2",
   "ant1",
   "ant2",
   "ant3",
   "ant4",
-  "spi2",
-  "spi3",
   "bat1",
   "bat2",
-  "tur1",
-  "uw3",
+  "cai1",
+  "cai2",
+  "cai3",
+  "cai4",
   "cai5",
   "cai6",
   "cai7",
+  "ins1",
+  "mon1",
+  "pir2",
+  "snk1",
+  "snk3",
+  "snk4",
+  "snk5",
   "snk6",
   "snk7",
   "snk8",
-  "mon1",
-  "ins1"
+  "spi2",
+  "spi3",
+  "tur1",
+  "uw2",
+  "uw3",
+  "xant12",
+  "xant13",
+  "xant7",
+  "xbat0",
+  "xbat4",
+  "xcai11",
+  "xcai13",
+  "xcai18",
+  "xcai21",
+  "xcai23",
+  "xcai24",
+  "xcai6",
+  "xsnk19",
+  "xsnk2",
+  "xsnk3",
+  "xsnk4",
+  "xsnk6",
+  "xspi3",
+  "xspi4"
  ],
  "chapters": [
   [
@@ -622,5 +627,12 @@
    "THE FINAL TWIST",
    "ENDING"
   ]
+ ],
+ "hd_ok": [
+  "jag1",
+  "jag2",
+  "jag3",
+  "mos1",
+  "snk5"
  ]
 }

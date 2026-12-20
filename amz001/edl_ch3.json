@@ -1,0 +1,522 @@
+{
+"name": "AMAZON_EP001_MOST_DANGEROUS_ANIMALS_ch3",
+"a0": 582.729,
+"a1": 834.451,
+"audio": "audio_ch3.m4a",
+"shots": [
+{
+"id": "37343834",
+"key": "jag5",
+"url": "https://videos.pexels.com/video-files/37343834/15817645_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.897,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "NUMBER 3: THE JAGUAR",
+"t0": 582.729,
+"text": [
+{
+"t": "#3  JAGUAR",
+"sub": "Largest cat in the Americas",
+"at": 0.5
+}
+]
+},
+{
+"id": "37343834",
+"key": "jag5",
+"url": "https://videos.pexels.com/video-files/37343834/15817645_3840_2160_25fps.mp4",
+"start": 7.7,
+"dur": 6.897,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "NUMBER 3: THE JAGUAR",
+"t0": 589.626
+},
+{
+"id": "37343834",
+"key": "jag5",
+"url": "https://videos.pexels.com/video-files/37343834/15817645_3840_2160_25fps.mp4",
+"start": 15.09,
+"dur": 6.897,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "NUMBER 3: THE JAGUAR",
+"t0": 596.523
+},
+{
+"id": "19210129",
+"key": "jag1",
+"url": "https://videos.pexels.com/video-files/19210129/19210129-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.897,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 3: THE JAGUAR",
+"t0": 603.42
+},
+{
+"id": "29290601",
+"key": "tur1",
+"url": "https://videos.pexels.com/video-files/29290601/12632133_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.897,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 3: THE JAGUAR",
+"t0": 610.317,
+"note": "Illustrative footage: related species"
+},
+{
+"id": "10632751",
+"key": "riv5",
+"url": "https://videos.pexels.com/video-files/10632751/10632751-uhd_3840_2160_30fps.mp4",
+"start": 7.11,
+"dur": 6.897,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 3: THE JAGUAR",
+"t0": 617.214
+},
+{
+"id": "31291128",
+"key": "aer3",
+"url": "https://videos.pexels.com/video-files/31291128/13360655_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.897,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "NUMBER 3: THE JAGUAR",
+"t0": 624.111
+},
+{
+"id": "32628145",
+"key": "xamz77",
+"url": "https://videos.pexels.com/video-files/32628145/13913116_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.895,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "NUMBER 3: THE JAGUAR",
+"t0": 631.008
+},
+{
+"id": "8083244",
+"key": "snk5",
+"url": "https://videos.pexels.com/video-files/8083244/8083244-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.181,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "NUMBER 2: THE LANCEHEAD",
+"t0": 637.903,
+"text": [
+{
+"t": "#2  COMMON LANCEHEAD",
+"sub": "Bothrops atrox",
+"at": 0.5
+}
+],
+"note": "Illustrative footage: related species"
+},
+{
+"id": "37214359",
+"key": "snk1",
+"url": "https://videos.pexels.com/video-files/37214359/15764885_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.181,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 2: THE LANCEHEAD",
+"t0": 644.084,
+"note": "Illustrative footage: related species"
+},
+{
+"id": "37214359",
+"key": "snk1",
+"url": "https://videos.pexels.com/video-files/37214359/15764885_3840_2160_30fps.mp4",
+"start": 6.98,
+"dur": 6.181,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 2: THE LANCEHEAD",
+"t0": 650.265,
+"note": "Illustrative footage: related species"
+},
+{
+"id": "41723962",
+"key": "xsnk3",
+"url": "https://videos.pexels.com/video-files/41723962/17875877_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.181,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 2: THE LANCEHEAD",
+"t0": 656.446,
+"note": "Illustrative footage: related species"
+},
+{
+"id": "4408526",
+"key": "xsnk4",
+"url": "https://videos.pexels.com/video-files/4408526/4408526-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.181,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 2: THE LANCEHEAD",
+"t0": 662.627,
+"note": "Illustrative footage: related species"
+},
+{
+"id": "4408529",
+"key": "xsnk2",
+"url": "https://videos.pexels.com/video-files/4408529/4408529-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.181,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 2: THE LANCEHEAD",
+"t0": 668.808,
+"note": "Illustrative footage: related species"
+},
+{
+"id": "35022920",
+"key": "xsnk19",
+"url": "https://videos.pexels.com/video-files/35022920/14836946_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.181,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "NUMBER 2: THE LANCEHEAD",
+"t0": 674.989,
+"note": "Illustrative footage: related species"
+},
+{
+"id": "4779387",
+"key": "xamz73",
+"url": "https://videos.pexels.com/video-files/4779387/4779387-uhd_3840_2160_30fps.mp4",
+"start": 21.46,
+"dur": 6.181,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 2: THE LANCEHEAD",
+"t0": 681.17
+},
+{
+"id": "40983411",
+"key": "aer9",
+"url": "https://videos.pexels.com/video-files/40983411/17531630_3840_2160_60fps.mp4",
+"start": 12.33,
+"dur": 6.181,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "NUMBER 2: THE LANCEHEAD",
+"t0": 687.351
+},
+{
+"id": "7700052",
+"key": "riv1",
+"url": "https://videos.pexels.com/video-files/7700052/7700052-uhd_3840_2160_30fps.mp4",
+"start": 7.37,
+"dur": 6.181,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 2: THE LANCEHEAD",
+"t0": 693.532
+},
+{
+"id": "15975492",
+"key": "xmos1",
+"url": "https://videos.pexels.com/video-files/15975492/15975492-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.477,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 1: THE MOSQUITO",
+"t0": 699.713,
+"text": [
+{
+"t": "#1  MOSQUITO",
+"sub": "Anopheles darlingi",
+"at": 0.5
+}
+]
+},
+{
+"id": "15598425",
+"key": "mos1",
+"url": "https://videos.pexels.com/video-files/15598425/15598425-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.477,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 1: THE MOSQUITO",
+"t0": 706.19
+},
+{
+"id": "30281924",
+"key": "xmos3",
+"url": "https://videos.pexels.com/video-files/30281924/12981476_4096_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.477,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 1: THE MOSQUITO",
+"t0": 712.667
+},
+{
+"id": "30281923",
+"key": "xmos4",
+"url": "https://videos.pexels.com/video-files/30281923/12981396_4096_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.477,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 1: THE MOSQUITO",
+"t0": 719.144
+},
+{
+"id": "30281937",
+"key": "xmos2",
+"url": "https://videos.pexels.com/video-files/30281937/12981403_4096_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.477,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 1: THE MOSQUITO",
+"t0": 725.621
+},
+{
+"id": "8110359",
+"key": "rain4",
+"url": "https://videos.pexels.com/video-files/8110359/8110359-uhd_3840_2160_30fps.mp4",
+"start": 7.39,
+"dur": 6.477,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 1: THE MOSQUITO",
+"t0": 732.098
+},
+{
+"id": "36458216",
+"key": "xdef3",
+"url": "https://videos.pexels.com/video-files/36458216/15459673_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.477,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 1: THE MOSQUITO",
+"t0": 738.575
+},
+{
+"id": "7010630",
+"key": "xbat4",
+"url": "https://videos.pexels.com/video-files/7010630/7010630-uhd_4096_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.477,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 1: THE MOSQUITO",
+"t0": 745.052,
+"note": "Illustrative footage: related species"
+},
+{
+"id": "7181542",
+"key": "bat1",
+"url": "https://videos.pexels.com/video-files/7181542/7181542-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.473,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 1: THE MOSQUITO",
+"t0": 751.529,
+"note": "Illustrative footage: related species"
+},
+{
+"id": "31574274",
+"key": "aer1",
+"url": "https://videos.pexels.com/video-files/31574274/13456065_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.691,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE FINAL TWIST",
+"t0": 758.002,
+"text": [
+{
+"t": "WHAT WE FEAR",
+"sub": "vs. what really harms us",
+"at": 0.5
+}
+]
+},
+{
+"id": "34082099",
+"key": "def1",
+"url": "https://videos.pexels.com/video-files/34082099/14455727_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.691,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE FINAL TWIST",
+"t0": 764.693
+},
+{
+"id": "35075537",
+"key": "xdef0",
+"url": "https://videos.pexels.com/video-files/35075537/14858336_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.691,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE FINAL TWIST",
+"t0": 771.384
+},
+{
+"id": "35226565",
+"key": "xdef4",
+"url": "https://videos.pexels.com/video-files/35226565/14924211_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.691,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE FINAL TWIST",
+"t0": 778.075
+},
+{
+"id": "34082101",
+"key": "def2",
+"url": "https://videos.pexels.com/video-files/34082101/14455739_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.691,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE FINAL TWIST",
+"t0": 784.766
+},
+{
+"id": "36472040",
+"key": "xdef5",
+"url": "https://videos.pexels.com/video-files/36472040/15465458_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.691,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE FINAL TWIST",
+"t0": 791.457
+},
+{
+"id": "34969428",
+"key": "xamz3",
+"url": "https://videos.pexels.com/video-files/34969428/14813210_3840_2160_30fps.mp4",
+"start": 7.37,
+"dur": 6.05,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 798.148,
+"text": [
+{
+"t": "PLANET VOYAGE",
+"sub": "Next: The Amazon's Apex Predators",
+"at": 0.5
+}
+]
+},
+{
+"id": "35969886",
+"key": "aer2",
+"url": "https://videos.pexels.com/video-files/35969886/15251199_3840_2160_30fps.mp4",
+"start": 13.94,
+"dur": 6.05,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 804.198
+},
+{
+"id": "36487281",
+"key": "xamz25",
+"url": "https://videos.pexels.com/video-files/36487281/15471716_3840_2160_30fps.mp4",
+"start": 7.12,
+"dur": 6.05,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 810.248
+},
+{
+"id": "37009940",
+"key": "aer16",
+"url": "https://videos.pexels.com/video-files/37009940/15679983_3840_2160_30fps.mp4",
+"start": 7.12,
+"dur": 6.05,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 816.298
+},
+{
+"id": "38911394",
+"key": "xamz6",
+"url": "https://videos.pexels.com/video-files/38911394/16547224_3840_2160_30fps.mp4",
+"start": 7.12,
+"dur": 6.05,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 822.348
+},
+{
+"id": "31574278",
+"key": "xamz5",
+"url": "https://videos.pexels.com/video-files/31574278/13455995_3840_2160_60fps.mp4",
+"start": 6.05,
+"dur": 6.053,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "ENDING",
+"t0": 828.398,
+"fade_out": 2.5
+}
+]
+}

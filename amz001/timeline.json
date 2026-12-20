@@ -1,0 +1,478 @@
+{
+ "total": 834.451,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 11.797
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 15.047,
+   "dur": 3.989
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 19.787,
+   "dur": 3.904
+  },
+  {
+   "id": "P004",
+   "sec": "COLD OPEN",
+   "start": 24.441,
+   "dur": 15.808
+  },
+  {
+   "id": "P005",
+   "sec": "THE ARENA",
+   "start": 41.949,
+   "dur": 17.152
+  },
+  {
+   "id": "P006",
+   "sec": "THE ARENA",
+   "start": 59.851,
+   "dur": 11.072
+  },
+  {
+   "id": "P007",
+   "sec": "THE ARENA",
+   "start": 71.673,
+   "dur": 17.195
+  },
+  {
+   "id": "P008",
+   "sec": "THE ARENA",
+   "start": 89.617,
+   "dur": 1.195
+  },
+  {
+   "id": "P009",
+   "sec": "NUMBER 10: THE PIRANHA",
+   "start": 92.512,
+   "dur": 2.027
+  },
+  {
+   "id": "P010",
+   "sec": "NUMBER 10: THE PIRANHA",
+   "start": 95.289,
+   "dur": 17.173
+  },
+  {
+   "id": "P011",
+   "sec": "NUMBER 10: THE PIRANHA",
+   "start": 113.212,
+   "dur": 19.904
+  },
+  {
+   "id": "P012",
+   "sec": "NUMBER 10: THE PIRANHA",
+   "start": 133.866,
+   "dur": 20.8
+  },
+  {
+   "id": "P013",
+   "sec": "NUMBER 10: THE PIRANHA",
+   "start": 155.416,
+   "dur": 4.757
+  },
+  {
+   "id": "P014",
+   "sec": "NUMBER 9: THE WANDERING SPIDER",
+   "start": 161.873,
+   "dur": 4.373
+  },
+  {
+   "id": "P015",
+   "sec": "NUMBER 9: THE WANDERING SPIDER",
+   "start": 166.997,
+   "dur": 18.155
+  },
+  {
+   "id": "P016",
+   "sec": "NUMBER 9: THE WANDERING SPIDER",
+   "start": 185.901,
+   "dur": 9.877
+  },
+  {
+   "id": "P017",
+   "sec": "NUMBER 9: THE WANDERING SPIDER",
+   "start": 196.529,
+   "dur": 16.747
+  },
+  {
+   "id": "P018",
+   "sec": "NUMBER 9: THE WANDERING SPIDER",
+   "start": 214.025,
+   "dur": 5.461
+  },
+  {
+   "id": "P019",
+   "sec": "NUMBER 8: POISON DART FROGS",
+   "start": 221.187,
+   "dur": 3.477
+  },
+  {
+   "id": "P020",
+   "sec": "NUMBER 8: POISON DART FROGS",
+   "start": 225.414,
+   "dur": 15.509
+  },
+  {
+   "id": "P021",
+   "sec": "NUMBER 8: POISON DART FROGS",
+   "start": 241.673,
+   "dur": 20.16
+  },
+  {
+   "id": "P022",
+   "sec": "NUMBER 8: POISON DART FROGS",
+   "start": 262.583,
+   "dur": 22.443
+  },
+  {
+   "id": "P023",
+   "sec": "NUMBER 7: THE BULLET ANT",
+   "start": 286.726,
+   "dur": 2.517
+  },
+  {
+   "id": "P024",
+   "sec": "NUMBER 7: THE BULLET ANT",
+   "start": 289.993,
+   "dur": 21.355
+  },
+  {
+   "id": "P025",
+   "sec": "NUMBER 7: THE BULLET ANT",
+   "start": 312.098,
+   "dur": 17.621
+  },
+  {
+   "id": "P026",
+   "sec": "NUMBER 7: THE BULLET ANT",
+   "start": 330.469,
+   "dur": 13.312
+  },
+  {
+   "id": "P027",
+   "sec": "NUMBER 7: THE BULLET ANT",
+   "start": 344.531,
+   "dur": 3.136
+  },
+  {
+   "id": "P028",
+   "sec": "NUMBER 6: THE ELECTRIC EEL",
+   "start": 349.367,
+   "dur": 2.368
+  },
+  {
+   "id": "P029",
+   "sec": "NUMBER 6: THE ELECTRIC EEL",
+   "start": 352.485,
+   "dur": 10.304
+  },
+  {
+   "id": "P030",
+   "sec": "NUMBER 6: THE ELECTRIC EEL",
+   "start": 363.539,
+   "dur": 19.328
+  },
+  {
+   "id": "P031",
+   "sec": "NUMBER 6: THE ELECTRIC EEL",
+   "start": 383.617,
+   "dur": 23.275
+  },
+  {
+   "id": "P032",
+   "sec": "NUMBER 6: THE ELECTRIC EEL",
+   "start": 407.642,
+   "dur": 5.696
+  },
+  {
+   "id": "P033",
+   "sec": "NUMBER 5: THE BLACK CAIMAN",
+   "start": 415.038,
+   "dur": 3.733
+  },
+  {
+   "id": "P034",
+   "sec": "NUMBER 5: THE BLACK CAIMAN",
+   "start": 419.521,
+   "dur": 14.955
+  },
+  {
+   "id": "P035",
+   "sec": "NUMBER 5: THE BLACK CAIMAN",
+   "start": 435.226,
+   "dur": 12.331
+  },
+  {
+   "id": "P036",
+   "sec": "NUMBER 5: THE BLACK CAIMAN",
+   "start": 448.307,
+   "dur": 21.803
+  },
+  {
+   "id": "P037",
+   "sec": "NUMBER 5: THE BLACK CAIMAN",
+   "start": 470.859,
+   "dur": 6.955
+  },
+  {
+   "id": "P038",
+   "sec": "THE SURPRISE GUEST",
+   "start": 479.514,
+   "dur": 1.365
+  },
+  {
+   "id": "P039",
+   "sec": "THE SURPRISE GUEST",
+   "start": 481.629,
+   "dur": 16.171
+  },
+  {
+   "id": "P040",
+   "sec": "THE SURPRISE GUEST",
+   "start": 498.55,
+   "dur": 8.917
+  },
+  {
+   "id": "P041",
+   "sec": "NUMBER 4: THE GREEN ANACONDA",
+   "start": 509.167,
+   "dur": 2.603
+  },
+  {
+   "id": "P042",
+   "sec": "NUMBER 4: THE GREEN ANACONDA",
+   "start": 512.52,
+   "dur": 17.579
+  },
+  {
+   "id": "P043",
+   "sec": "NUMBER 4: THE GREEN ANACONDA",
+   "start": 530.849,
+   "dur": 11.84
+  },
+  {
+   "id": "P044",
+   "sec": "NUMBER 4: THE GREEN ANACONDA",
+   "start": 543.439,
+   "dur": 23.381
+  },
+  {
+   "id": "P045",
+   "sec": "NUMBER 4: THE GREEN ANACONDA",
+   "start": 567.57,
+   "dur": 14.059
+  },
+  {
+   "id": "P046",
+   "sec": "NUMBER 3: THE JAGUAR",
+   "start": 583.329,
+   "dur": 2.091
+  },
+  {
+   "id": "P047",
+   "sec": "NUMBER 3: THE JAGUAR",
+   "start": 586.169,
+   "dur": 16.256
+  },
+  {
+   "id": "P048",
+   "sec": "NUMBER 3: THE JAGUAR",
+   "start": 603.175,
+   "dur": 7.019
+  },
+  {
+   "id": "P049",
+   "sec": "NUMBER 3: THE JAGUAR",
+   "start": 610.944,
+   "dur": 20.757
+  },
+  {
+   "id": "P050",
+   "sec": "NUMBER 3: THE JAGUAR",
+   "start": 632.451,
+   "dur": 4.352
+  },
+  {
+   "id": "P051",
+   "sec": "NUMBER 2: THE LANCEHEAD",
+   "start": 638.503,
+   "dur": 5.589
+  },
+  {
+   "id": "P052",
+   "sec": "NUMBER 2: THE LANCEHEAD",
+   "start": 644.843,
+   "dur": 15.445
+  },
+  {
+   "id": "P053",
+   "sec": "NUMBER 2: THE LANCEHEAD",
+   "start": 661.038,
+   "dur": 22.997
+  },
+  {
+   "id": "P054",
+   "sec": "NUMBER 2: THE LANCEHEAD",
+   "start": 684.785,
+   "dur": 10.453
+  },
+  {
+   "id": "P055",
+   "sec": "NUMBER 2: THE LANCEHEAD",
+   "start": 695.989,
+   "dur": 2.624
+  },
+  {
+   "id": "P056",
+   "sec": "NUMBER 1: THE MOSQUITO",
+   "start": 700.313,
+   "dur": 4.139
+  },
+  {
+   "id": "P057",
+   "sec": "NUMBER 1: THE MOSQUITO",
+   "start": 705.201,
+   "dur": 1.472
+  },
+  {
+   "id": "P058",
+   "sec": "NUMBER 1: THE MOSQUITO",
+   "start": 707.423,
+   "dur": 18.709
+  },
+  {
+   "id": "P059",
+   "sec": "NUMBER 1: THE MOSQUITO",
+   "start": 726.883,
+   "dur": 6.997
+  },
+  {
+   "id": "P060",
+   "sec": "NUMBER 1: THE MOSQUITO",
+   "start": 734.63,
+   "dur": 22.272
+  },
+  {
+   "id": "P061",
+   "sec": "THE FINAL TWIST",
+   "start": 758.602,
+   "dur": 16.768
+  },
+  {
+   "id": "P062",
+   "sec": "THE FINAL TWIST",
+   "start": 776.12,
+   "dur": 20.928
+  },
+  {
+   "id": "P063",
+   "sec": "ENDING",
+   "start": 798.748,
+   "dur": 9.899
+  },
+  {
+   "id": "P064",
+   "sec": "ENDING",
+   "start": 809.397,
+   "dur": 4.949
+  },
+  {
+   "id": "P065",
+   "sec": "ENDING",
+   "start": 815.096,
+   "dur": 8.875
+  },
+  {
+   "id": "P066",
+   "sec": "ENDING",
+   "start": 824.721,
+   "dur": 2.731
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 41.349
+  },
+  {
+   "sec": "THE ARENA",
+   "t0": 41.349,
+   "t1": 91.912
+  },
+  {
+   "sec": "NUMBER 10: THE PIRANHA",
+   "t0": 91.912,
+   "t1": 161.273
+  },
+  {
+   "sec": "NUMBER 9: THE WANDERING SPIDER",
+   "t0": 161.273,
+   "t1": 220.587
+  },
+  {
+   "sec": "NUMBER 8: POISON DART FROGS",
+   "t0": 220.587,
+   "t1": 286.126
+  },
+  {
+   "sec": "NUMBER 7: THE BULLET ANT",
+   "t0": 286.126,
+   "t1": 348.767
+  },
+  {
+   "sec": "NUMBER 6: THE ELECTRIC EEL",
+   "t0": 348.767,
+   "t1": 414.438
+  },
+  {
+   "sec": "NUMBER 5: THE BLACK CAIMAN",
+   "t0": 414.438,
+   "t1": 478.914
+  },
+  {
+   "sec": "THE SURPRISE GUEST",
+   "t0": 478.914,
+   "t1": 508.567
+  },
+  {
+   "sec": "NUMBER 4: THE GREEN ANACONDA",
+   "t0": 508.567,
+   "t1": 582.729
+  },
+  {
+   "sec": "NUMBER 3: THE JAGUAR",
+   "t0": 582.729,
+   "t1": 637.903
+  },
+  {
+   "sec": "NUMBER 2: THE LANCEHEAD",
+   "t0": 637.903,
+   "t1": 699.713
+  },
+  {
+   "sec": "NUMBER 1: THE MOSQUITO",
+   "t0": 699.713,
+   "t1": 758.002
+  },
+  {
+   "sec": "THE FINAL TWIST",
+   "t0": 758.002,
+   "t1": 798.148
+  },
+  {
+   "sec": "ENDING",
+   "t0": 798.148,
+   "t1": 834.451
+  }
+ ]
+}
