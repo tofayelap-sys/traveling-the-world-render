@@ -1,0 +1,53 @@
+P001|COLD OPEN|You are standing knee-deep in the Amazon River. The water is the color of coffee with milk. You can't see your own feet. And something just moved.
+P002|COLD OPEN|Down here there is a catfish as long as a small car. An eel-shaped fish that can fire eight hundred and sixty volts. And a shark, more than two thousand miles from the ocean.
+P003|COLD OPEN|These are the real river monsters of the Amazon. We'll count down seven of them. Number one is so big that scientists still argue about its size. And the one that hurts people most often is probably not the one you're thinking of.
+P004|THE HIDDEN RIVER|First, why here? The Amazon carries about one fifth of all the river water that reaches the world's oceans.
+P005|THE HIDDEN RIVER|In places, it drops more than four hundred feet deep. Around two and a half thousand kinds of fish are known from its basin. And in the muddy main channel, almost all of them are invisible from above.
+P006|THE HIDDEN RIVER|That is how giants hide. So let's go under the surface, and meet the first one. It has fangs.
+P007|NUMBER 7 THE VAMPIRE FISH|Number seven. The payara, better known as the vampire fish.
+P008|NUMBER 7 THE VAMPIRE FISH|Two long fangs stick up from its lower jaw like daggers. They are so long that its upper jaw has special openings, just so the fish can close its mouth.
+P009|NUMBER 7 THE VAMPIRE FISH|It uses them to stab other fish. One of its larger relatives can take prey up to about half its own body length.
+P010|NUMBER 7 THE VAMPIRE FISH|But a vampire fish has no interest in you. The next animal doesn't either. Until you step on it.
+P011|NUMBER 6 THE RIVER STINGRAY|Number six. The river stingray. Yes, there are stingrays in the Amazon, hundreds of miles from the sea.
+P012|NUMBER 6 THE RIVER STINGRAY|The biggest kinds grow about five feet across. They lie flat on the bottom, in shallow water, exactly where people wade, wash and fish.
+P013|NUMBER 6 THE RIVER STINGRAY|Step on one, and its tail whips up and drives a venomous spine into your foot or ankle. Doctors in Brazil describe severe pain. And in the freshwater cases they studied, the skin around the wound died almost every time.
+P014|NUMBER 6 THE RIVER STINGRAY|The first aid is surprisingly simple. Soak the wound in hot, but not scalding, water to ease the pain. Then get to a doctor.
+P015|NUMBER 6 THE RIVER STINGRAY|And there's an easy way to avoid it. Many people who live here shuffle their feet, so the ray feels them coming and swims away. But the next monster doesn't need to touch you at all.
+P016|NUMBER 5 THE ELECTRIC EEL|Number five. The electric eel. And here's the first surprise. It isn't an eel. It's a knifefish.
+P017|NUMBER 5 THE ELECTRIC EEL|In 2019, scientists announced that the electric eel is really three species. One of them, found in Brazil, produced a shock of eight hundred and sixty volts. That's the strongest of any known animal.
+P018|NUMBER 5 THE ELECTRIC EEL|Can an electric eel kill you? One pulse lasts only about two thousandths of a second. It's enough to cause a painful muscle spasm, and it could knock you off your feet. In deep water, falling is the real danger.
+P019|NUMBER 5 THE ELECTRIC EEL|Then researchers found something nobody expected. In a small lake by the Iriri River, more than a hundred adult eels were living together. At dawn and at dusk, they herded small fish into a tight ball.
+P020|NUMBER 5 THE ELECTRIC EEL|Then groups of up to ten moved in, and fired together. The shocked fish flew out of the water. Electric eels, hunting like a pack.
+P021|NUMBER 5 THE ELECTRIC EEL|But for sheer size, an eel is nothing. The next monster weighs more than most people watching this.
+P022|NUMBER 4 THE ARAPAIMA|Number four. The arapaima, or pirarucu. One of the largest freshwater fish on Earth.
+P023|NUMBER 4 THE ARAPAIMA|It can reach ten feet long and four hundred and forty pounds. Its scales can be four inches long, and they work like armor. Even a piranha struggles to bite through.
+P024|NUMBER 4 THE ARAPAIMA|But this giant has one weakness. It breathes air. Every ten to twenty minutes, it has to come to the surface and gulp. And for centuries, fishermen have waited for exactly that moment.
+P025|NUMBER 4 THE ARAPAIMA|Overfishing almost emptied many lakes of arapaima. The next monster has the opposite problem. Nobody believes it's there.
+P026|NUMBER 3 THE BULL SHARK|Number three. Are there sharks in the Amazon River? Yes. The bull shark.
+P027|NUMBER 3 THE BULL SHARK|Most sharks would die in fresh water. The bull shark's kidneys and gills adjust its salt balance, so it can swim from the ocean straight into a river.
+P028|NUMBER 3 THE BULL SHARK|And it doesn't stop at the river mouth. According to Guinness World Records, bull sharks have been found in the upper Amazon, thirty-seven hundred kilometers from the sea. That's about twenty-three hundred miles. It is the farthest from the ocean of any shark.
+P029|NUMBER 3 THE BULL SHARK|A female is usually around eight feet long. That sounds terrifying. But in our research, we could not find a single documented bull shark attack on a person in the Amazon.
+P030|NUMBER 3 THE BULL SHARK|So if it isn't the sharks, what is actually hurting people in this river?
+P031|WHAT REALLY HURTS PEOPLE|Everybody says piranhas. And everybody has heard about the candiru, the tiny fish that supposedly swims up a stream of urine.
+P032|WHAT REALLY HURTS PEOPLE|In lab tests, the candiru showed no attraction to urine at all. And piranhas are mostly scavengers. Frenzies are extremely rare, and usually caused by hunger or by people provoking them.
+P033|WHAT REALLY HURTS PEOPLE|So researchers in the western Brazilian Amazon simply asked the people who would know. Fifty-one professional fishermen described two hundred and four injuries.
+P034|WHAT REALLY HURTS PEOPLE|Piranhas caused fifteen percent. Stingrays, about ten. Electric eels, one percent. More than half came from a small catfish called the mandi, with sharp spines on its fins.
+P035|WHAT REALLY HURTS PEOPLE|The most common monster in the Amazon fits in your hand. But it has a cousin. And that cousin could fill a boat.
+P036|NUMBER 2 THE PIRAIBA|Number two. The piraíba, the goliath catfish. The biggest catfish in the Amazon.
+P037|NUMBER 2 THE PIRAIBA|It is reported to reach twelve feet long and four hundred and forty pounds. It patrols the deep, dark channels of the main river, and eats fish. Even stingrays.
+P038|NUMBER 2 THE PIRAIBA|For generations, people on the river have told stories about it. That it tips canoes. That it swallows people. Over a century ago, Theodore Roosevelt's expedition heard about two men who killed one with machetes, after it lunged at their canoe.
+P039|NUMBER 2 THE PIRAIBA|Is the piraíba a man-eater? There are claims, but no solid proof. It is a legend, wrapped around a very real giant.
+P040|NUMBER 2 THE PIRAIBA|And yet, next to number one, even the piraíba is just a snack.
+P041|NUMBER 1 THE LOST GIANT|Number one no longer swims in this river. But it did. Its name is Purussaurus.
+P042|NUMBER 1 THE LOST GIANT|About eight million years ago, western Amazonia was a vast world of rivers and wetlands. And its ruler was a giant caiman, known today from fossils found along the Purus and other rivers.
+P043|NUMBER 1 THE LOST GIANT|In 2015, scientists estimated one Purussaurus at forty-one feet long, and more than eight metric tons. Newer research suggests something smaller, closer to twenty-six feet. Even that is longer than a pickup truck.
+P044|NUMBER 1 THE LOST GIANT|The first study put its bite at around seven tons of force. It could have hunted giant turtles and large mammals at the water's edge.
+P045|NUMBER 1 THE LOST GIANT|Then its world changed. The wetlands disappeared, and the giant went with them. The greatest river monster of all wasn't beaten by a stronger animal. It lost its river.
+P046|THE TWIST|And that is the twist in this story. Because it may be happening again.
+P047|THE TWIST|Meet the dourado, a silver and gold giant catfish. It hatches near the Andes, drifts all the way down to the Atlantic, and years later swims back. Seven thousand two hundred miles in one lifetime. The longest known freshwater migration on Earth.
+P048|THE TWIST|But now there are dams in the way. After two huge dams were built on the Madeira River, one study found that dourado catches fell by half.
+P049|THE TWIST|In March 2026, countries meeting in Brazil agreed on a joint plan to protect the Amazon's migrating catfish. For once, people are trying to save the monsters.
+P050|IS IT SAFE TO SWIM|So, is it safe to swim in the Amazon River? Millions of people live along this river, and many swim in it. But they know where.
+P051|IS IT SAFE TO SWIM|Ask local people first. Shuffle your feet in the shallows. Stay out at night, and away from places where fish are cleaned. And respect the current. It's stronger than any animal on this list.
+P052|ENDING|We came looking for monsters. What we found was a river full of survivors, some from families far older than ours, hiding under water we can't see through.
+P053|ENDING|So the real question isn't what the river monsters could do to us. It's what we're doing to them. Which one would you least like to meet? Tell us in the comments. And next, we go face to face with the most feared fish of all. The piranha.
