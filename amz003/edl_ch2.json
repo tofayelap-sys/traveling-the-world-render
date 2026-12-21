@@ -1,18 +1,18 @@
 {
 "name": "AMAZON_EP003_JAGUAR_ch2",
 "a0": 209.792,
-"a1": 416.596,
+"a1": 423.682,
 "audio": "audio_ch2.m4a",
 "shots": [
 {
-"id": "38929921",
-"key": "riv6",
-"url": "https://videos.pexels.com/video-files/38929921/16557685_3840_2160_60fps.mp4",
-"start": 0.3,
+"id": "28495821",
+"key": "fld2",
+"url": "https://videos.pexels.com/video-files/28495821/12399324_3840_2160_30fps.mp4",
+"start": 14.06,
 "dur": 6.217,
 "move": "pan_l",
-"fps": 60,
-"speed": 0.8,
+"fps": 30,
+"speed": 1.0,
 "sec": "THE WATER CAT",
 "t0": 209.792,
 "text": [
@@ -24,14 +24,14 @@
 ]
 },
 {
-"id": "38929921",
-"key": "riv6",
-"url": "https://videos.pexels.com/video-files/38929921/16557685_3840_2160_60fps.mp4",
-"start": 5.77,
+"id": "36657220",
+"key": "str1",
+"url": "https://videos.pexels.com/video-files/36657220/15540424_3840_2160_24fps.mp4",
+"start": 0.3,
 "dur": 6.217,
 "move": "rise",
-"fps": 60,
-"speed": 0.8,
+"fps": 24,
+"speed": 1.0,
 "sec": "THE WATER CAT",
 "t0": 216.009
 },
@@ -39,7 +39,7 @@
 "id": "38929921",
 "key": "riv6",
 "url": "https://videos.pexels.com/video-files/38929921/16557685_3840_2160_60fps.mp4",
-"start": 11.25,
+"start": 0.3,
 "dur": 6.217,
 "move": "none",
 "fps": 60,
@@ -51,7 +51,7 @@
 "id": "34305556",
 "key": "wet4",
 "url": "https://videos.pexels.com/video-files/34305556/14533800_3840_2160_30fps.mp4",
-"start": 14.16,
+"start": 7.17,
 "dur": 6.217,
 "move": "pan_r",
 "fps": 30,
@@ -63,7 +63,7 @@
 "id": "34305556",
 "key": "wet4",
 "url": "https://videos.pexels.com/video-files/34305556/14533800_3840_2160_30fps.mp4",
-"start": 20.88,
+"start": 13.88,
 "dur": 6.217,
 "move": "none",
 "fps": 30,
@@ -75,7 +75,7 @@
 "id": "39884407",
 "key": "riv9",
 "url": "https://videos.pexels.com/video-files/39884407/17009821_3840_2160_60fps.mp4",
-"start": 17.28,
+"start": 5.89,
 "dur": 6.217,
 "move": "pan_l",
 "fps": 60,
@@ -84,10 +84,10 @@
 "t0": 240.877
 },
 {
-"id": "38929921",
-"key": "riv6",
-"url": "https://videos.pexels.com/video-files/38929921/16557685_3840_2160_60fps.mp4",
-"start": 16.72,
+"id": "39884407",
+"key": "riv9",
+"url": "https://videos.pexels.com/video-files/39884407/17009821_3840_2160_60fps.mp4",
+"start": 11.37,
 "dur": 6.217,
 "move": "rise",
 "fps": 60,
@@ -96,14 +96,14 @@
 "t0": 247.094
 },
 {
-"id": "34305556",
-"key": "wet4",
-"url": "https://videos.pexels.com/video-files/34305556/14533800_3840_2160_30fps.mp4",
-"start": 27.59,
+"id": "39884407",
+"key": "riv9",
+"url": "https://videos.pexels.com/video-files/39884407/17009821_3840_2160_60fps.mp4",
+"start": 16.84,
 "dur": 6.216,
 "move": "none",
-"fps": 30,
-"speed": 1.0,
+"fps": 60,
+"speed": 0.8,
 "sec": "THE WATER CAT",
 "t0": 253.311
 },
@@ -125,7 +125,7 @@
 "at": 0.5
 }
 ],
-"note": "Illustrative footage: related species"
+"note": "Capybaras and deer"
 },
 {
 "id": "27219518",
@@ -154,61 +154,61 @@
 "note": "Lowland tapir"
 },
 {
-"id": "5237188",
-"key": "tap3",
-"url": "https://videos.pexels.com/video-files/5237188/5237188-uhd_3840_2160_24fps.mp4",
-"start": 0.3,
+"id": "18048807",
+"key": "der1",
+"url": "https://videos.pexels.com/video-files/18048807/18048807-uhd_3840_2160_25fps.mp4",
+"start": 7.53,
 "dur": 6.732,
 "move": "rise",
-"fps": 24,
+"fps": 25,
 "speed": 1.0,
 "sec": "WHAT JAGUARS EAT",
 "t0": 279.723,
-"note": "Lowland tapir"
+"note": "Capybaras and deer"
 },
 {
-"id": "27038104",
-"key": "mon7",
-"url": "https://videos.pexels.com/video-files/27038104/12053503_3840_2160_24fps.mp4",
+"id": "38273239",
+"key": "tur3",
+"url": "https://videos.pexels.com/video-files/38273239/16250742_1920_1080_60fps.mp4",
 "start": 0.3,
 "dur": 6.732,
 "move": "none",
-"fps": 24,
-"speed": 1.0,
+"fps": 60,
+"speed": 0.8,
 "sec": "WHAT JAGUARS EAT",
 "t0": 286.455,
-"note": "Illustrative footage: related species"
+"note": "Sea turtle"
 },
 {
-"id": "27038106",
-"key": "mon8",
-"url": "https://videos.pexels.com/video-files/27038106/12053520_3840_2160_24fps.mp4",
+"id": "10041551",
+"key": "tur4",
+"url": "https://videos.pexels.com/video-files/10041551/10041551-hd_1920_1080_24fps.mp4",
 "start": 0.3,
 "dur": 6.732,
-"move": "pan_r",
+"move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "WHAT JAGUARS EAT",
 "t0": 293.187,
-"note": "Illustrative footage: related species"
+"note": "Sea turtle hatchling"
 },
 {
-"id": "5340061",
-"key": "arm2",
-"url": "https://videos.pexels.com/video-files/5340061/5340061-uhd_3840_2160_30fps.mp4",
-"start": 0.3,
+"id": "10041551",
+"key": "tur4",
+"url": "https://videos.pexels.com/video-files/10041551/10041551-hd_1920_1080_24fps.mp4",
+"start": 7.53,
 "dur": 6.732,
 "move": "none",
-"fps": 30,
+"fps": 24,
 "speed": 1.0,
 "sec": "WHAT JAGUARS EAT",
 "t0": 299.919,
-"note": "Illustrative footage: related species"
+"note": "Sea turtle hatchling"
 },
 {
-"id": "29139266",
-"key": "pig4",
-"url": "https://videos.pexels.com/video-files/29139266/12587369_3840_2160_25fps.mp4",
+"id": "39157028",
+"key": "che4",
+"url": "https://videos.pexels.com/video-files/39157028/16662840_3840_2160_25fps.mp4",
 "start": 0.3,
 "dur": 6.728,
 "move": "pan_l",
@@ -216,7 +216,7 @@
 "speed": 1.0,
 "sec": "WHAT JAGUARS EAT",
 "t0": 306.651,
-"note": "Illustrative: wild boar (peccary relative)"
+"note": "Cheetah \u2014 for comparison"
 },
 {
 "id": "37156661",
@@ -239,46 +239,49 @@
 "note": "Melanistic big cat (illustrative)"
 },
 {
-"id": "27111483",
-"key": "sun2",
-"url": "https://videos.pexels.com/video-files/27111483/12076906_3840_2160_30fps.mp4",
+"id": "37156662",
+"key": "blk3",
+"url": "https://videos.pexels.com/video-files/37156662/15740813_3840_2160_25fps.mp4",
 "start": 0.3,
 "dur": 6.77,
 "move": "none",
-"fps": 30,
+"fps": 25,
 "speed": 1.0,
 "sec": "BLACK JAGUARS",
-"t0": 320.149
+"t0": 320.149,
+"note": "Black and spotted big cats (illustrative)"
 },
 {
-"id": "27111483",
-"key": "sun2",
-"url": "https://videos.pexels.com/video-files/27111483/12076906_3840_2160_30fps.mp4",
-"start": 7.57,
+"id": "35023044",
+"key": "leo5",
+"url": "https://videos.pexels.com/video-files/35023044/14837042_3840_2160_25fps.mp4",
+"start": 7.06,
 "dur": 6.77,
 "move": "pan_r",
-"fps": 30,
+"fps": 25,
 "speed": 1.0,
 "sec": "BLACK JAGUARS",
-"t0": 326.919
+"t0": 326.919,
+"note": "Leopard \u2014 for comparison"
 },
 {
-"id": "27111483",
-"key": "sun2",
-"url": "https://videos.pexels.com/video-files/27111483/12076906_3840_2160_30fps.mp4",
-"start": 14.84,
+"id": "37154554",
+"key": "leo6",
+"url": "https://videos.pexels.com/video-files/37154554/15739996_3840_2160_25fps.mp4",
+"start": 13.82,
 "dur": 6.77,
 "move": "none",
-"fps": 30,
+"fps": 25,
 "speed": 1.0,
 "sec": "BLACK JAGUARS",
-"t0": 333.689
+"t0": 333.689,
+"note": "Leopard \u2014 for comparison"
 },
 {
-"id": "29833077",
-"key": "sun3",
-"url": "https://videos.pexels.com/video-files/29833077/12812686_3840_2160_30fps.mp4",
-"start": 0.3,
+"id": "35150724",
+"key": "x43",
+"url": "https://videos.pexels.com/video-files/35150724/14891190_3840_2160_30fps.mp4",
+"start": 7.29,
 "dur": 6.77,
 "move": "pan_l",
 "fps": 30,
@@ -287,10 +290,10 @@
 "t0": 340.459
 },
 {
-"id": "29833077",
-"key": "sun3",
-"url": "https://videos.pexels.com/video-files/29833077/12812686_3840_2160_30fps.mp4",
-"start": 7.57,
+"id": "35150724",
+"key": "x43",
+"url": "https://videos.pexels.com/video-files/35150724/14891190_3840_2160_30fps.mp4",
+"start": 14.56,
 "dur": 6.772,
 "move": "rise",
 "fps": 30,
@@ -299,10 +302,10 @@
 "t0": 347.229
 },
 {
-"id": "37732383",
-"key": "lio8",
-"url": "https://videos.pexels.com/video-files/37732383/16004334_3840_2160_30fps.mp4",
-"start": 7.17,
+"id": "35150724",
+"key": "x43",
+"url": "https://videos.pexels.com/video-files/35150724/14891190_3840_2160_30fps.mp4",
+"start": 21.84,
 "dur": 6.849,
 "move": "none",
 "fps": 30,
@@ -315,26 +318,25 @@
 "sub": "Up to ~80\u201390 km\u00b2 per male",
 "at": 0.5
 }
-],
-"note": "Lioness and cub (illustrative)"
+]
 },
 {
-"id": "40430532",
-"key": "riv4",
-"url": "https://videos.pexels.com/video-files/40430532/17275979_3840_2160_60fps.mp4",
-"start": 5.9,
+"id": "30124668",
+"key": "x38",
+"url": "https://videos.pexels.com/video-files/30124668/12920168_3840_2160_30fps.mp4",
+"start": 21.04,
 "dur": 6.849,
 "move": "pan_r",
-"fps": 60,
-"speed": 0.8,
+"fps": 30,
+"speed": 1.0,
 "sec": "A SOLITARY LIFE",
 "t0": 360.85
 },
 {
-"id": "29833077",
-"key": "sun3",
-"url": "https://videos.pexels.com/video-files/29833077/12812686_3840_2160_30fps.mp4",
-"start": 14.84,
+"id": "30124668",
+"key": "x38",
+"url": "https://videos.pexels.com/video-files/30124668/12920168_3840_2160_30fps.mp4",
+"start": 28.39,
 "dur": 6.849,
 "move": "none",
 "fps": 30,
@@ -343,10 +345,10 @@
 "t0": 367.699
 },
 {
-"id": "29833077",
-"key": "sun3",
-"url": "https://videos.pexels.com/video-files/29833077/12812686_3840_2160_30fps.mp4",
-"start": 22.19,
+"id": "30124668",
+"key": "x38",
+"url": "https://videos.pexels.com/video-files/30124668/12920168_3840_2160_30fps.mp4",
+"start": 35.74,
 "dur": 6.849,
 "move": "pan_l",
 "fps": 30,
@@ -355,13 +357,25 @@
 "t0": 374.548
 },
 {
-"id": "11248044",
-"key": "mon2",
-"url": "https://videos.pexels.com/video-files/11248044/11248044-uhd_3840_2160_30fps.mp4",
-"start": 0.3,
-"dur": 7.088,
+"id": "30124668",
+"key": "x38",
+"url": "https://videos.pexels.com/video-files/30124668/12920168_3840_2160_30fps.mp4",
+"start": 43.09,
+"dur": 6.847,
 "move": "rise",
 "fps": 30,
+"speed": 1.0,
+"sec": "A SOLITARY LIFE",
+"t0": 381.397
+},
+{
+"id": "30219110",
+"key": "x41",
+"url": "https://videos.pexels.com/video-files/30219110/12956229_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 7.088,
+"move": "none",
+"fps": 24,
 "speed": 1.0,
 "sec": "DO JAGUARS ATTACK HUMANS",
 "t0": 388.244,
@@ -371,47 +385,55 @@
 "sub": "Very rarely",
 "at": 0.5
 }
-],
-"note": "Illustrative footage: related species"
+]
 },
 {
-"id": "11248044",
-"key": "mon2",
-"url": "https://videos.pexels.com/video-files/11248044/11248044-uhd_3840_2160_30fps.mp4",
-"start": 7.89,
-"dur": 7.088,
-"move": "none",
-"fps": 30,
-"speed": 1.0,
-"sec": "DO JAGUARS ATTACK HUMANS",
-"t0": 395.332,
-"note": "Illustrative footage: related species"
-},
-{
-"id": "11248044",
-"key": "mon2",
-"url": "https://videos.pexels.com/video-files/11248044/11248044-uhd_3840_2160_30fps.mp4",
-"start": 15.48,
+"id": "38929921",
+"key": "riv6",
+"url": "https://videos.pexels.com/video-files/38929921/16557685_3840_2160_60fps.mp4",
+"start": 5.77,
 "dur": 7.088,
 "move": "pan_r",
-"fps": 30,
-"speed": 1.0,
+"fps": 60,
+"speed": 0.8,
 "sec": "DO JAGUARS ATTACK HUMANS",
-"t0": 402.42,
-"note": "Illustrative footage: related species"
+"t0": 395.332
 },
 {
-"id": "11248044",
-"key": "mon2",
-"url": "https://videos.pexels.com/video-files/11248044/11248044-uhd_3840_2160_30fps.mp4",
-"start": 23.06,
+"id": "30219084",
+"key": "x40",
+"url": "https://videos.pexels.com/video-files/30219084/12956313_3840_2160_24fps.mp4",
+"start": 7.29,
 "dur": 7.088,
 "move": "none",
-"fps": 30,
+"fps": 24,
 "speed": 1.0,
 "sec": "DO JAGUARS ATTACK HUMANS",
-"t0": 409.508,
-"note": "Illustrative footage: related species"
+"t0": 402.42
+},
+{
+"id": "34695411",
+"key": "x48",
+"url": "https://videos.pexels.com/video-files/34695411/14705448_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 7.088,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "DO JAGUARS ATTACK HUMANS",
+"t0": 409.508
+},
+{
+"id": "34695411",
+"key": "x48",
+"url": "https://videos.pexels.com/video-files/34695411/14705448_3840_2160_24fps.mp4",
+"start": 7.89,
+"dur": 7.086,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "DO JAGUARS ATTACK HUMANS",
+"t0": 416.596
 }
 ]
 }

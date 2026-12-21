@@ -8,7 +8,7 @@
 "jag1",
 "cai3",
 "fld2",
-"jag1"
+"x38"
 ],
 "card": null,
 "music": "newworld4",
@@ -25,11 +25,11 @@
 "jag1",
 "riv9",
 "lio8",
-"tig4",
 "riv7",
 "wet4",
 "wet2",
-"riv4"
+"riv4",
+"x29"
 ],
 "card": [
 "THE JAGUAR",
@@ -45,9 +45,8 @@
 "leo9",
 "leo10",
 "leo5",
-"blk3",
-"jag1",
 "leo7",
+"jag1",
 "leo6"
 ],
 "card": [
@@ -59,13 +58,16 @@
 },
 "THE BITE": {
 "keys": [
-"lio5",
+"jag1",
 "tig4",
-"jag1",
-"cai7",
 "cai3",
-"jag1",
-"fld2"
+"x40",
+"str7",
+"x38",
+"lio8",
+"cai7",
+"fld2",
+"x43"
 ],
 "card": [
 "THE BITE",
@@ -111,15 +113,11 @@
 "der1",
 "pig3",
 "tap2",
-"tap3",
-"mon7",
-"mon8",
-"arm2",
-"cai7",
-"pig4",
 "der1",
-"che4",
 "pig5",
+"tur3",
+"tur4",
+"che4",
 "cam1"
 ],
 "card": [
@@ -133,9 +131,10 @@
 "keys": [
 "blk1",
 "blk3",
-"nite3",
-"blk1",
-"blk3"
+"leo5",
+"leo7",
+"leo6",
+"x43"
 ],
 "card": [
 "BLACK JAGUARS",
@@ -147,10 +146,11 @@
 "A SOLITARY LIFE": {
 "keys": [
 "riv9",
-"wet2",
+"x43",
 "str1",
 "lio5",
-"lio8",
+"x38",
+"wet2",
 "riv4"
 ],
 "card": [
@@ -162,11 +162,12 @@
 },
 "DO JAGUARS ATTACK HUMANS": {
 "keys": [
+"x41",
 "riv6",
-"riv7",
+"x40",
 "str7",
-"nite3",
-"mon2"
+"riv7",
+"x48"
 ],
 "card": [
 "DO JAGUARS ATTACK HUMANS?",
@@ -199,13 +200,15 @@
 "THE TWIST": {
 "keys": [
 "cam1",
-"mon2",
+"x32",
+"mon7",
+"x29",
+"x33",
 "riv9",
-"riv4",
-"str1",
+"x48",
 "wet4",
 "sun3",
-"riv7"
+"x40"
 ],
 "card": [
 "HOW MANY JAGUARS ARE LEFT?",
@@ -223,6 +226,7 @@
 "ENDING": {
 "keys": [
 "def4",
+"x38",
 "riv4",
 "sun2",
 "sun3",
@@ -244,7 +248,13 @@
 "wet4",
 "fld2",
 "sun2",
-"sun3"
+"sun3",
+"x29",
+"x32",
+"x38",
+"x40",
+"x43",
+"x48"
 ],
 "stand_in": [
 "cai1",
@@ -266,14 +276,6 @@
 "der4",
 "der5",
 "der6",
-"mon1",
-"mon2",
-"mon3",
-"mon4",
-"mon5",
-"mon6",
-"mon7",
-"mon8",
 "tap1",
 "tap2",
 "tap3",
@@ -319,7 +321,11 @@
 "pig4": "Illustrative: wild boar (peccary relative)",
 "pig5": "Illustrative: wild boar (peccary relative)",
 "tap2": "Lowland tapir",
-"tap3": "Lowland tapir"
+"tap3": "Lowland tapir",
+"tur3": "Sea turtle",
+"tur4": "Sea turtle hatchling",
+"mon7": "Woolly monkey, Colombian Amazon",
+"der1": "Capybaras and deer"
 },
 "chapters": [
 [
@@ -342,6 +348,8 @@
 ]
 ],
 "hd_ok": [
-"jag1"
+"jag1",
+"tur3",
+"tur4"
 ]
 }
