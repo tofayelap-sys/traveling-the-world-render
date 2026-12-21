@@ -1,0 +1,315 @@
+{
+ "total": 538.531,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 8.725
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 11.975,
+   "dur": 11.349
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 24.075,
+   "dur": 9.899
+  },
+  {
+   "id": "P004",
+   "sec": "RULE 1 BECOME INVISIBLE",
+   "start": 35.673,
+   "dur": 13.888
+  },
+  {
+   "id": "P005",
+   "sec": "RULE 1 BECOME INVISIBLE",
+   "start": 50.311,
+   "dur": 10.539
+  },
+  {
+   "id": "P006",
+   "sec": "RULE 1 BECOME INVISIBLE",
+   "start": 61.6,
+   "dur": 12.395
+  },
+  {
+   "id": "P007",
+   "sec": "RULE 1 BECOME INVISIBLE",
+   "start": 74.745,
+   "dur": 11.925
+  },
+  {
+   "id": "P008",
+   "sec": "RULE 1 BECOME INVISIBLE",
+   "start": 87.42,
+   "dur": 12.715
+  },
+  {
+   "id": "P009",
+   "sec": "RULE 2 PATIENCE WINS",
+   "start": 101.835,
+   "dur": 9.301
+  },
+  {
+   "id": "P010",
+   "sec": "RULE 2 PATIENCE WINS",
+   "start": 111.886,
+   "dur": 9.835
+  },
+  {
+   "id": "P011",
+   "sec": "RULE 2 PATIENCE WINS",
+   "start": 122.471,
+   "dur": 13.013
+  },
+  {
+   "id": "P012",
+   "sec": "RULE 2 PATIENCE WINS",
+   "start": 136.234,
+   "dur": 12.885
+  },
+  {
+   "id": "P013",
+   "sec": "RULE 3 CARRY A WEAPON",
+   "start": 150.819,
+   "dur": 10.517
+  },
+  {
+   "id": "P014",
+   "sec": "RULE 3 CARRY A WEAPON",
+   "start": 162.087,
+   "dur": 9.365
+  },
+  {
+   "id": "P015",
+   "sec": "RULE 3 CARRY A WEAPON",
+   "start": 172.202,
+   "dur": 13.568
+  },
+  {
+   "id": "P016",
+   "sec": "RULE 3 CARRY A WEAPON",
+   "start": 186.52,
+   "dur": 12.267
+  },
+  {
+   "id": "P017",
+   "sec": "RULE 3 CARRY A WEAPON",
+   "start": 199.537,
+   "dur": 15.531
+  },
+  {
+   "id": "P018",
+   "sec": "RULE 3 CARRY A WEAPON",
+   "start": 215.817,
+   "dur": 9.173
+  },
+  {
+   "id": "P019",
+   "sec": "RULE 4 SET A TRAP",
+   "start": 226.691,
+   "dur": 10.155
+  },
+  {
+   "id": "P020",
+   "sec": "RULE 4 SET A TRAP",
+   "start": 237.595,
+   "dur": 15.509
+  },
+  {
+   "id": "P021",
+   "sec": "RULE 4 SET A TRAP",
+   "start": 253.855,
+   "dur": 10.475
+  },
+  {
+   "id": "P022",
+   "sec": "RULE 4 SET A TRAP",
+   "start": 265.079,
+   "dur": 7.104
+  },
+  {
+   "id": "P023",
+   "sec": "RULE 5 OWN THE NIGHT",
+   "start": 273.883,
+   "dur": 12.011
+  },
+  {
+   "id": "P024",
+   "sec": "RULE 5 OWN THE NIGHT",
+   "start": 286.644,
+   "dur": 7.957
+  },
+  {
+   "id": "P025",
+   "sec": "RULE 5 OWN THE NIGHT",
+   "start": 295.351,
+   "dur": 11.861
+  },
+  {
+   "id": "P026",
+   "sec": "RULE 5 OWN THE NIGHT",
+   "start": 307.963,
+   "dur": 12.373
+  },
+  {
+   "id": "P027",
+   "sec": "RULE 6 HUNT AS A FAMILY",
+   "start": 322.036,
+   "dur": 9.557
+  },
+  {
+   "id": "P028",
+   "sec": "RULE 6 HUNT AS A FAMILY",
+   "start": 332.343,
+   "dur": 14.699
+  },
+  {
+   "id": "P029",
+   "sec": "RULE 6 HUNT AS A FAMILY",
+   "start": 347.792,
+   "dur": 12.032
+  },
+  {
+   "id": "P030",
+   "sec": "RULE 6 HUNT AS A FAMILY",
+   "start": 360.574,
+   "dur": 8.512
+  },
+  {
+   "id": "P031",
+   "sec": "RULE 7 LIE TO YOUR PREY",
+   "start": 370.786,
+   "dur": 14.677
+  },
+  {
+   "id": "P032",
+   "sec": "RULE 7 LIE TO YOUR PREY",
+   "start": 386.213,
+   "dur": 10.091
+  },
+  {
+   "id": "P033",
+   "sec": "RULE 7 LIE TO YOUR PREY",
+   "start": 397.054,
+   "dur": 11.819
+  },
+  {
+   "id": "P034",
+   "sec": "RULE 7 LIE TO YOUR PREY",
+   "start": 409.623,
+   "dur": 11.627
+  },
+  {
+   "id": "P035",
+   "sec": "RULE 7 LIE TO YOUR PREY",
+   "start": 421.999,
+   "dur": 13.547
+  },
+  {
+   "id": "P036",
+   "sec": "THE TWIST",
+   "start": 437.246,
+   "dur": 13.163
+  },
+  {
+   "id": "P037",
+   "sec": "THE TWIST",
+   "start": 451.159,
+   "dur": 9.301
+  },
+  {
+   "id": "P038",
+   "sec": "THE TWIST",
+   "start": 461.21,
+   "dur": 15.637
+  },
+  {
+   "id": "P039",
+   "sec": "THE TWIST",
+   "start": 477.597,
+   "dur": 10.816
+  },
+  {
+   "id": "P040",
+   "sec": "THE TWIST",
+   "start": 489.163,
+   "dur": 13.525
+  },
+  {
+   "id": "P041",
+   "sec": "THE ENDING",
+   "start": 504.389,
+   "dur": 9.685
+  },
+  {
+   "id": "P042",
+   "sec": "THE ENDING",
+   "start": 514.824,
+   "dur": 7.275
+  },
+  {
+   "id": "P043",
+   "sec": "THE ENDING",
+   "start": 522.849,
+   "dur": 8.683
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 35.073
+  },
+  {
+   "sec": "RULE 1 BECOME INVISIBLE",
+   "t0": 35.073,
+   "t1": 101.235
+  },
+  {
+   "sec": "RULE 2 PATIENCE WINS",
+   "t0": 101.235,
+   "t1": 150.219
+  },
+  {
+   "sec": "RULE 3 CARRY A WEAPON",
+   "t0": 150.219,
+   "t1": 226.091
+  },
+  {
+   "sec": "RULE 4 SET A TRAP",
+   "t0": 226.091,
+   "t1": 273.283
+  },
+  {
+   "sec": "RULE 5 OWN THE NIGHT",
+   "t0": 273.283,
+   "t1": 321.436
+  },
+  {
+   "sec": "RULE 6 HUNT AS A FAMILY",
+   "t0": 321.436,
+   "t1": 370.186
+  },
+  {
+   "sec": "RULE 7 LIE TO YOUR PREY",
+   "t0": 370.186,
+   "t1": 436.646
+  },
+  {
+   "sec": "THE TWIST",
+   "t0": 436.646,
+   "t1": 503.789
+  },
+  {
+   "sec": "THE ENDING",
+   "t0": 503.789,
+   "t1": 538.531
+  }
+ ]
+}
