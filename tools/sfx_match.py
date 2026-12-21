@@ -27,8 +27,8 @@ def cls(i):
     return 'forest'
 BED={'underwater':[('underwater',0.9)],'rain':[('rain',0.9),('forest_day',0.3)],'wind':[('wind_soft',0.9)],
      'aerial':[('wind_soft',0.7),('forest_day',0.35)],'aerial_water':[('wind_soft',0.6),('river',0.4)],
-     'water':[('river',0.8),('forest_day',0.4)],'night':[('night_insects',0.9)],'fire':[('fire',0.9),('wind_soft',0.4)],'beach':[('waves',0.9)],'field':[('wind_soft',0.8)],'forest':[('forest_day',0.9)],'indoor':[('city_hum',0.18)],'street':[('city_hum',0.55)],'market':[('crowd_murmur',0.6)],'storm':[('wind_strong',0.6)],'quiet':[('city_hum',0.15)]}
-NEED={'splash':{'water','underwater','aerial_water'},'zap':{'water','underwater','quiet'},'thunder':{'rain','storm'},
+     'water':[('river',0.8),('forest_day',0.4)],'night':[('night_insects',0.9)],'fire':[('fire',0.9),('wind_soft',0.4)],'beach':[('waves',0.9)],'field':[('wind_soft',0.8)],'forest':[('forest_day',0.9)],'indoor':[('city_hum',0.18)],'street':[('city_hum',0.55)],'market':[('crowd_murmur',0.6)],'storm':[('wind_strong',0.6)],'quiet':[('city_hum',0.15)],'calm':[('river',0.5)]}
+NEED={'splash':{'water','underwater','aerial_water','calm'},'zap':{'water','underwater','quiet'},'thunder':{'rain','storm'},
       'mosquito':None}
 cues=[]; runs=[]
 for s in J:

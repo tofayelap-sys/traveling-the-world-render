@@ -1,0 +1,106 @@
+1 hnd3
+2 msc2
+3 eel3
+4 pls10
+5 wet1
+6 38774229
+7 eel4
+8 eel10
+9 eel2
+10 rva29
+11 mud13
+12 drk7
+13 bub6
+14 eel8
+15 40455193
+16 bat2
+17 eel5
+18 cns2
+19 osc3
+20 brn2
+21 out3
+22 osc1
+23 blb2 25
+24 rad4
+25 bub7
+26 tet12
+27 lab5
+28 cat2
+29 sta5
+30 msc1
+31 pls11
+32 18488250
+33 sch11
+34 tet13
+35 eel11
+36 cat11
+37 mud2
+38 px199307
+39 cat12
+40 eel6
+41 pls3
+42 30161535
+43 aqu6
+44 pls12
+45 ltn15
+46 bub2
+47 tet11
+48 mud9
+49 mud1
+50 hst5
+51 17778172 6
+52 hrs5
+53 hrs9 16.8
+54 hrs11
+55 hrs3
+56 hst11
+57 mul8
+58 13192267
+59 jmp5
+60 pls1
+61 pls8 20
+62 hnd7
+63 hnd4
+64 fnc1
+65 29930700
+66 mud12
+67 wet3
+68 yth2 0.1
+69 34770435
+70 drk8
+71 brn3
+72 mud8
+73 fst9
+74 fst5
+75 hsp3
+76 eel13
+77 hst1
+78 lab6
+79 rva25
+80 tet18
+81 36017391
+82 osc7
+83 ltn14 0.1
+84 lak1
+85 35884275 3.4
+86 rva26
+87 cat10
+88 lak7
+89 sch8
+90 sch5
+91 cat10
+92 jmp6
+93 6392574
+94 lak5
+95 28728824
+96 pwr10
+97 ltn8 31
+98 hrs14
+99 cns3
+100 hst6
+101 bat6 0.1
+102 phn3
+103 drk3
+104 hnd6
+105 10528883 12
+106 29861319

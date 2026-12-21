@@ -1,0 +1,484 @@
+{
+ "name": "AMAZON_EP013_ELECTRIC_EELS",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "hnd3",
+    "msc2",
+    "eel3",
+    "pls10",
+    "wet1",
+    "38774229",
+    "eel4"
+   ],
+   "card": null,
+   "music": "dvorak9_iv",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     1.5,
+     0.35
+    ],
+    [
+     "impact",
+     19.8,
+     0.3
+    ],
+    [
+     "zap",
+     20.4,
+     0.4
+    ]
+   ]
+  },
+  "WHAT IS AN ELECTRIC EEL": {
+   "keys": [
+    "eel10",
+    "eel2",
+    "rva29",
+    "mud13",
+    "drk7",
+    "bub6",
+    "eel8",
+    "40455193"
+   ],
+   "card": [
+    "WHAT IS AN ELECTRIC EEL?",
+    ""
+   ],
+   "music": "scheherazade_kalender",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "HOW DO ELECTRIC EELS MAKE ELECTRICITY": {
+   "keys": [
+    "bat2",
+    "eel5",
+    "cns2",
+    "osc3",
+    "brn2",
+    "out3",
+    "osc1",
+    "blb2_23",
+    "rad4",
+    "bub7"
+   ],
+   "card": [
+    "HOW DO THEY MAKE ELECTRICITY?",
+    ""
+   ],
+   "music": "scheherazade_kalender",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "HOW DO ELECTRIC EELS HUNT": {
+   "keys": [
+    "tet12",
+    "lab5",
+    "cat2",
+    "sta5",
+    "msc1",
+    "pls11",
+    "18488250",
+    "sch11",
+    "tet13"
+   ],
+   "card": [
+    "HOW DO ELECTRIC EELS HUNT?",
+    ""
+   ],
+   "music": "dvorak9_iv",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "zap",
+     32.0,
+     0.4
+    ]
+   ]
+  },
+  "THE REMOTE CONTROL": {
+   "keys": [
+    "eel11",
+    "cat11",
+    "mud2",
+    "px199307",
+    "cat12",
+    "eel6",
+    "pls3",
+    "30161535"
+   ],
+   "card": [
+    "THE REMOTE CONTROL",
+    ""
+   ],
+   "music": "dvorak9_iv",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "zap",
+     41.6,
+     0.35
+    ]
+   ]
+  },
+  "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES": {
+   "keys": [
+    "aqu6",
+    "pls12",
+    "ltn15",
+    "bub2",
+    "tet11",
+    "mud9",
+    "mud1"
+   ],
+   "card": [
+    "WHY DON'T THEY SHOCK THEMSELVES?",
+    ""
+   ],
+   "music": "scheherazade_prince",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "THE BATTLE OF THE HORSES": {
+   "keys": [
+    "hst5",
+    "17778172_51",
+    "hrs5",
+    "hrs9_53",
+    "hrs11",
+    "hrs3",
+    "hst11",
+    "mul8"
+   ],
+   "card": [
+    "THE BATTLE OF THE HORSES",
+    "Venezuela, 1800"
+   ],
+   "music": "dvorak9_iv",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.25
+    ]
+   ]
+  },
+  "THE LEAPING SHOCK": {
+   "keys": [
+    "13192267",
+    "jmp5",
+    "pls1",
+    "pls8_61",
+    "hnd7",
+    "hnd4",
+    "fnc1",
+    "29930700",
+    "mud12"
+   ],
+   "card": [
+    "THE LEAPING SHOCK",
+    ""
+   ],
+   "music": "scheherazade_kalender",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     9.0,
+     0.5
+    ],
+    [
+     "zap",
+     21.0,
+     0.4
+    ]
+   ]
+  },
+  "CAN AN ELECTRIC EEL KILL A HUMAN": {
+   "keys": [
+    "wet3",
+    "yth2_68",
+    "34770435",
+    "drk8",
+    "brn3",
+    "mud8",
+    "fst9",
+    "fst5",
+    "hsp3",
+    "eel13"
+   ],
+   "card": [
+    "CAN AN ELECTRIC EEL KILL A HUMAN?",
+    ""
+   ],
+   "music": "eroica",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "860 VOLTS": {
+   "keys": [
+    "hst1",
+    "lab6",
+    "rva25",
+    "tet18",
+    "36017391",
+    "osc7",
+    "ltn14_83",
+    "lak1"
+   ],
+   "card": [
+    "860 VOLTS",
+    ""
+   ],
+   "music": "scheherazade_prince",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "thunder",
+     39.6,
+     0.6
+    ]
+   ]
+  },
+  "THE PACK": {
+   "keys": [
+    "35884275_85",
+    "rva26",
+    "cat10",
+    "lak7",
+    "sch8",
+    "sch5",
+    "cat10",
+    "jmp6",
+    "6392574",
+    "lak5",
+    "28728824",
+    "pwr10",
+    "ltn8_97"
+   ],
+   "card": [
+    "THE PACK",
+    "Iriri River, Brazil"
+   ],
+   "music": "dvorak9_iv",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     46.0,
+     0.6
+    ],
+    [
+     "thunder",
+     79.0,
+     0.6
+    ]
+   ]
+  },
+  "ENDING": {
+   "keys": [
+    "hrs14",
+    "cns3",
+    "hst6",
+    "bat6_101",
+    "phn3",
+    "drk3",
+    "hnd6",
+    "10528883_105",
+    "29861319"
+   ],
+   "card": null,
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  }
+ },
+ "fallback": [
+  "hnd3"
+ ],
+ "chapters": [
+  [
+   "COLD OPEN",
+   "WHAT IS AN ELECTRIC EEL",
+   "HOW DO ELECTRIC EELS MAKE ELECTRICITY"
+  ],
+  [
+   "HOW DO ELECTRIC EELS HUNT",
+   "THE REMOTE CONTROL",
+   "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES"
+  ],
+  [
+   "THE BATTLE OF THE HORSES",
+   "THE LEAPING SHOCK",
+   "CAN AN ELECTRIC EEL KILL A HUMAN"
+  ],
+  [
+   "860 VOLTS",
+   "THE PACK",
+   "ENDING"
+  ]
+ ],
+ "stand_in": [],
+ "pad": 0.1,
+ "starts": {
+  "blb2_23": 25.0,
+  "17778172_51": 6.0,
+  "hrs9_53": 16.8,
+  "pls8_61": 20.0,
+  "yth2_68": 0.1,
+  "ltn14_83": 0.1,
+  "35884275_85": 3.4,
+  "ltn8_97": 31.0,
+  "bat6_101": 0.1,
+  "10528883_105": 12.0
+ },
+ "hd_ok": [
+  "18488250",
+  "34770435",
+  "35884275_85",
+  "36017391",
+  "eel10",
+  "eel11",
+  "eel13",
+  "eel5",
+  "eel6",
+  "eel8",
+  "hnd6",
+  "hrs11",
+  "hrs3",
+  "hrs5",
+  "hrs9_53",
+  "hsp3",
+  "jmp5",
+  "lab5",
+  "lab6",
+  "lak1",
+  "lak7",
+  "ltn15",
+  "ltn8_97",
+  "msc1",
+  "mud2",
+  "osc7",
+  "out3",
+  "pls1",
+  "pls11",
+  "pls12",
+  "pls3",
+  "pls8_61",
+  "rva25",
+  "rva26",
+  "sch5",
+  "sch8",
+  "wet3"
+ ],
+ "notes": {
+  "msc2": "Illustrative",
+  "eel3": "Illustrative: moray eel, not an electric eel",
+  "eel4": "Illustrative: moray eel, not an electric eel",
+  "eel10": "A true eel: moray eel",
+  "eel2": "True eels: garden eels",
+  "eel8": "Illustrative: moray eel, not an electric eel",
+  "eel5": "Illustrative: moray eel, not an electric eel",
+  "tet12": "Illustrative: other aquarium fish",
+  "lab5": "Illustrative",
+  "cat2": "Illustrative: other fish",
+  "18488250": "Illustrative: pike",
+  "sch11": "Illustrative: trout",
+  "tet13": "Illustrative: other aquarium fish",
+  "eel11": "Illustrative: moray eel, not an electric eel",
+  "cat11": "Illustrative: other freshwater fish",
+  "px199307": "Illustrative: other freshwater fish",
+  "cat12": "Illustrative: sturgeon",
+  "eel6": "Illustrative: moray eel, not an electric eel",
+  "tet11": "Illustrative: other aquarium fish",
+  "17778172_51": "Illustrative: another river",
+  "hrs5": "Illustrative",
+  "hrs9_53": "Illustrative",
+  "hrs11": "Illustrative",
+  "hrs3": "Illustrative",
+  "jmp5": "Illustrative: leaping river fish",
+  "yth2_68": "Illustrative: not the people in the case",
+  "34770435": "Illustrative: another stream",
+  "brn3": "Illustrative",
+  "fst9": "Illustrative: another flooded street",
+  "fst5": "Illustrative: another flooded street",
+  "hsp3": "Illustrative",
+  "eel13": "Illustrative: moray eel, not an electric eel",
+  "lab6": "Illustrative",
+  "rva25": "Amazon basin, Peru",
+  "tet18": "Illustrative: other aquarium fish",
+  "36017391": "Illustrative",
+  "lak1": "Illustrative: another lake",
+  "35884275_85": "Illustrative: another lake",
+  "cat10": "Illustrative: striped eel catfish",
+  "lak7": "Illustrative: another lake",
+  "sch8": "Illustrative: schooling sardines",
+  "sch5": "Illustrative: schooling sardines",
+  "6392574": "Illustrative: koi",
+  "lak5": "Illustrative: another lake",
+  "hrs14": "Illustrative"
+ }
+}
