@@ -1,19 +1,359 @@
-{"name":"AMAZON_EP003_JAGUAR",
-"sections":{
-"COLD OPEN":{"keys":["lio10","tig8","cai1","tur3","cai4","jag1"],"card":null,"music":"bite","sfx":[["impact",0.3,0.8]]},
-"MEET THE JAGUAR":{"keys":["cj1","riv1","lio3","tig5","riv8","wet4","wet2","jgl6","cj2"],"card":["THE JAGUAR","Panthera onca \u00b7 largest cat in the Americas"],"music":"hebrides","sfx":[]},
-"JAGUAR OR LEOPARD":{"keys":["leo1","leo4","leo2","leo6","leo9","leo5","leo10","cj3","leo3"],"card":["JAGUAR OR LEOPARD?","Rosettes, size, continents"],"music":"hebrides","sfx":[]},
-"THE BITE":{"keys":["tig6","tig7","tig3","lio4","cai9","cai1","tur3","cai7","cj4"],"card":["THE BITE","Strongest bite for its size"],"music":"bite","sfx":[["impact",0.3,0.8]]},
-"THE WATER CAT":{"keys":["str5","fld2","fld5","wet6","riv5","cai2","cai3","cai8","wet7","fld7","cj5"],"card":["CAN JAGUARS SWIM?","The most aquatic big cat"],"music":"moldau","sfx":[["splash",9,0.7]]},
-"WHAT JAGUARS EAT":{"keys":["der3","pig3","cap1","tap1","mon7","arm1","cai5","cap2","cap4","tur1","tur2","tur4","che3","jgl5"],"card":["WHAT DO JAGUARS EAT?","85+ prey species"],"music":"moldau","sfx":[]},
-"BLACK JAGUARS":{"keys":["blk2","blk1","blk3","blk2","blk1"],"card":["BLACK JAGUARS","Melanism, not a separate species"],"music":"unfinished","sfx":[]},
-"A SOLITARY LIFE":{"keys":["jgl6","wet3","str3","lio7","lio5","str7","jgl2"],"card":["A SOLITARY LIFE","Up to ~80\u201390 km\u00b2 per male"],"music":"unfinished","sfx":[]},
-"DO JAGUARS ATTACK HUMANS":{"keys":["riv6","riv7","jgl1","nite1","nite2","str4","riv10"],"card":["DO JAGUARS ATTACK HUMANS?","Very rarely"],"music":"unfinished","sfx":[]},
-"THE THREATS":{"keys":["def1","def5","def6","def7","def8","cow1","cow3","cow4","fir1","fir2","fir7","fir4","fir5","fir8","def2"],"card":["THE THREATS","Near Threatened \u00b7 numbers falling"],"music":"newworld4","sfx":[]},
-"THE TWIST":{"keys":["cam1","jgl7","mon5","riv9","riv3","riv11","wet5","riv2","blk2"],"card":["HOW MANY JAGUARS ARE LEFT?","2025 camera-trap study"],"music":"morning","sfx":[["impact",0.3,0.7]]},
-"ENDING":{"keys":["def4","riv12","sun1","sun2","sun4","jag1"],"card":null,"music":"morning","sfx":[]}},
-"fallback":["jgl1","jgl2","jgl5","jgl6","riv1","riv3","riv8","riv9","riv11","str1","str2","str6","str8","wet1","fld3","fld4","fld6"],
-"stand_in":["cai1","cai2","cai3","cai4","cai5","cai7","cai8","cai9","pig1","pig2","pig3","pig4","pig5","der1","der2","der3","der4","der5","der6","mon1","mon2","mon3","mon4","mon5","mon6","mon7","mon8","tap1","tap2","tap3","tap4","tap5","arm1","arm2","arm3","tur1","tur2","tur3","tur4"],
-"notes":{"leo1":"Leopard (Africa) \u2014 for comparison","leo2":"Leopard \u2014 for comparison","leo3":"Leopard (Africa) \u2014 for comparison","leo4":"Leopard (Africa) \u2014 for comparison","leo5":"Leopard \u2014 for comparison","leo6":"Leopard \u2014 for comparison","leo7":"Leopard \u2014 for comparison","leo9":"Leopard \u2014 for comparison","leo10":"Leopard \u2014 for comparison","blk1":"Melanistic big cat (illustrative)","blk2":"Melanistic big cat (illustrative)","blk3":"Black and spotted big cats (illustrative)","tig3":"Tiger \u2014 for comparison","tig5":"Tiger \u2014 for comparison","tig6":"Tiger \u2014 for comparison","tig7":"Tiger \u2014 for comparison","tig8":"Tiger \u2014 for comparison","lio3":"Lion \u2014 for comparison","lio4":"Lion \u2014 for comparison","lio5":"Lion \u2014 for comparison","lio7":"Lion \u2014 for comparison","lio10":"Lion \u2014 for comparison","che3":"Cheetah \u2014 for comparison","jag1":"Jaguar"},
-"chapters":[["COLD OPEN","MEET THE JAGUAR","JAGUAR OR LEOPARD","THE BITE"],["THE WATER CAT","WHAT JAGUARS EAT","BLACK JAGUARS","A SOLITARY LIFE","DO JAGUARS ATTACK HUMANS"],["THE THREATS","THE TWIST","ENDING"]],
-"hd_ok":["jag1"]}
+{
+"name": "AMAZON_EP003_JAGUAR",
+"sections": {
+"COLD OPEN": {
+"keys": [
+"lio10",
+"tig8",
+"cai1",
+"tur3",
+"cai4",
+"jag1"
+],
+"card": null,
+"music": "newworld4",
+"sfx": [
+[
+"impact",
+0.3,
+0.8
+]
+]
+},
+"MEET THE JAGUAR": {
+"keys": [
+"cj1",
+"riv1",
+"lio3",
+"tig5",
+"riv8",
+"wet4",
+"wet2",
+"jgl6",
+"cj2"
+],
+"card": [
+"THE JAGUAR",
+"Panthera onca \u00b7 largest cat in the Americas"
+],
+"music": "hebrides",
+"sfx": []
+},
+"JAGUAR OR LEOPARD": {
+"keys": [
+"leo1",
+"leo4",
+"leo2",
+"leo6",
+"leo9",
+"leo5",
+"leo10",
+"cj3",
+"leo3"
+],
+"card": [
+"JAGUAR OR LEOPARD?",
+"Rosettes, size, continents"
+],
+"music": "hebrides",
+"sfx": []
+},
+"THE BITE": {
+"keys": [
+"tig6",
+"tig7",
+"tig3",
+"lio4",
+"cai9",
+"cai1",
+"tur3",
+"cai7",
+"cj4"
+],
+"card": [
+"THE BITE",
+"Strongest bite for its size"
+],
+"music": "newworld4",
+"sfx": [
+[
+"impact",
+0.3,
+0.8
+]
+]
+},
+"THE WATER CAT": {
+"keys": [
+"str5",
+"fld2",
+"fld5",
+"wet6",
+"riv5",
+"cai2",
+"cai3",
+"cai8",
+"wet7",
+"fld7",
+"cj5"
+],
+"card": [
+"CAN JAGUARS SWIM?",
+"The most aquatic big cat"
+],
+"music": "moldau",
+"sfx": [
+[
+"splash",
+9,
+0.7
+]
+]
+},
+"WHAT JAGUARS EAT": {
+"keys": [
+"der3",
+"pig3",
+"cap1",
+"tap1",
+"mon7",
+"arm1",
+"cai5",
+"cap2",
+"cap4",
+"tur1",
+"tur2",
+"tur4",
+"che3",
+"jgl5"
+],
+"card": [
+"WHAT DO JAGUARS EAT?",
+"85+ prey species"
+],
+"music": "moldau",
+"sfx": []
+},
+"BLACK JAGUARS": {
+"keys": [
+"blk2",
+"blk1",
+"blk3",
+"blk2",
+"blk1"
+],
+"card": [
+"BLACK JAGUARS",
+"Melanism, not a separate species"
+],
+"music": "hebrides",
+"sfx": []
+},
+"A SOLITARY LIFE": {
+"keys": [
+"jgl6",
+"wet3",
+"str3",
+"lio7",
+"lio5",
+"str7",
+"jgl2"
+],
+"card": [
+"A SOLITARY LIFE",
+"Up to ~80\u201390 km\u00b2 per male"
+],
+"music": "hebrides",
+"sfx": []
+},
+"DO JAGUARS ATTACK HUMANS": {
+"keys": [
+"riv6",
+"riv7",
+"jgl1",
+"nite1",
+"nite2",
+"str4",
+"riv10"
+],
+"card": [
+"DO JAGUARS ATTACK HUMANS?",
+"Very rarely"
+],
+"music": "hebrides",
+"sfx": []
+},
+"THE THREATS": {
+"keys": [
+"def1",
+"def5",
+"def6",
+"def7",
+"def8",
+"cow1",
+"cow3",
+"cow4",
+"fir1",
+"fir2",
+"fir7",
+"fir4",
+"fir5",
+"fir8",
+"def2"
+],
+"card": [
+"THE THREATS",
+"Near Threatened \u00b7 numbers falling"
+],
+"music": "newworld4",
+"sfx": []
+},
+"THE TWIST": {
+"keys": [
+"cam1",
+"jgl7",
+"mon5",
+"riv9",
+"riv3",
+"riv11",
+"wet5",
+"riv2",
+"blk2"
+],
+"card": [
+"HOW MANY JAGUARS ARE LEFT?",
+"2025 camera-trap study"
+],
+"music": "morning",
+"sfx": [
+[
+"impact",
+0.3,
+0.7
+]
+]
+},
+"ENDING": {
+"keys": [
+"def4",
+"riv12",
+"sun1",
+"sun2",
+"sun4",
+"jag1"
+],
+"card": null,
+"music": "morning",
+"sfx": []
+}
+},
+"fallback": [
+"jgl1",
+"jgl2",
+"jgl5",
+"jgl6",
+"riv1",
+"riv3",
+"riv8",
+"riv9",
+"riv11",
+"str1",
+"str2",
+"str6",
+"str8",
+"wet1",
+"fld3",
+"fld4",
+"fld6"
+],
+"stand_in": [
+"cai1",
+"cai2",
+"cai3",
+"cai4",
+"cai5",
+"cai7",
+"cai8",
+"cai9",
+"pig1",
+"pig2",
+"pig3",
+"pig4",
+"pig5",
+"der1",
+"der2",
+"der3",
+"der4",
+"der5",
+"der6",
+"mon1",
+"mon2",
+"mon3",
+"mon4",
+"mon5",
+"mon6",
+"mon7",
+"mon8",
+"tap1",
+"tap2",
+"tap3",
+"tap4",
+"tap5",
+"arm1",
+"arm2",
+"arm3",
+"tur1",
+"tur2",
+"tur3",
+"tur4"
+],
+"notes": {
+"leo1": "Leopard (Africa) \u2014 for comparison",
+"leo2": "Leopard \u2014 for comparison",
+"leo3": "Leopard (Africa) \u2014 for comparison",
+"leo4": "Leopard (Africa) \u2014 for comparison",
+"leo5": "Leopard \u2014 for comparison",
+"leo6": "Leopard \u2014 for comparison",
+"leo7": "Leopard \u2014 for comparison",
+"leo9": "Leopard \u2014 for comparison",
+"leo10": "Leopard \u2014 for comparison",
+"blk1": "Melanistic big cat (illustrative)",
+"blk2": "Melanistic big cat (illustrative)",
+"blk3": "Black and spotted big cats (illustrative)",
+"tig3": "Tiger \u2014 for comparison",
+"tig5": "Tiger \u2014 for comparison",
+"tig6": "Tiger \u2014 for comparison",
+"tig7": "Tiger \u2014 for comparison",
+"tig8": "Tiger \u2014 for comparison",
+"lio3": "Lion \u2014 for comparison",
+"lio4": "Lion \u2014 for comparison",
+"lio5": "Lion \u2014 for comparison",
+"lio7": "Lion \u2014 for comparison",
+"lio10": "Lion \u2014 for comparison",
+"che3": "Cheetah \u2014 for comparison",
+"jag1": "Jaguar"
+},
+"chapters": [
+[
+"COLD OPEN",
+"MEET THE JAGUAR",
+"JAGUAR OR LEOPARD",
+"THE BITE"
+],
+[
+"THE WATER CAT",
+"WHAT JAGUARS EAT",
+"BLACK JAGUARS",
+"A SOLITARY LIFE",
+"DO JAGUARS ATTACK HUMANS"
+],
+[
+"THE THREATS",
+"THE TWIST",
+"ENDING"
+]
+],
+"hd_ok": [
+"jag1"
+]
+}
