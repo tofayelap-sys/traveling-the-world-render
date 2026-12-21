@@ -1,0 +1,397 @@
+{
+ "total": 595.725,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 5.824
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 9.074,
+   "dur": 3.797
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 13.621,
+   "dur": 10.133
+  },
+  {
+   "id": "P004",
+   "sec": "COLD OPEN",
+   "start": 24.505,
+   "dur": 11.989
+  },
+  {
+   "id": "P005",
+   "sec": "MEET THE JAGUAR",
+   "start": 38.194,
+   "dur": 8.277
+  },
+  {
+   "id": "P006",
+   "sec": "MEET THE JAGUAR",
+   "start": 47.221,
+   "dur": 9.28
+  },
+  {
+   "id": "P007",
+   "sec": "MEET THE JAGUAR",
+   "start": 57.251,
+   "dur": 14.827
+  },
+  {
+   "id": "P008",
+   "sec": "MEET THE JAGUAR",
+   "start": 72.828,
+   "dur": 14.613
+  },
+  {
+   "id": "P009",
+   "sec": "JAGUAR OR LEOPARD",
+   "start": 89.141,
+   "dur": 8.277
+  },
+  {
+   "id": "P010",
+   "sec": "JAGUAR OR LEOPARD",
+   "start": 98.169,
+   "dur": 9.451
+  },
+  {
+   "id": "P011",
+   "sec": "JAGUAR OR LEOPARD",
+   "start": 108.369,
+   "dur": 14.805
+  },
+  {
+   "id": "P012",
+   "sec": "JAGUAR OR LEOPARD",
+   "start": 123.925,
+   "dur": 14.144
+  },
+  {
+   "id": "P013",
+   "sec": "JAGUAR OR LEOPARD",
+   "start": 138.819,
+   "dur": 4.971
+  },
+  {
+   "id": "P014",
+   "sec": "THE BITE",
+   "start": 145.489,
+   "dur": 4.715
+  },
+  {
+   "id": "P015",
+   "sec": "THE BITE",
+   "start": 150.954,
+   "dur": 18.88
+  },
+  {
+   "id": "P016",
+   "sec": "THE BITE",
+   "start": 170.584,
+   "dur": 13.717
+  },
+  {
+   "id": "P017",
+   "sec": "THE BITE",
+   "start": 185.051,
+   "dur": 10.304
+  },
+  {
+   "id": "P018",
+   "sec": "THE BITE",
+   "start": 196.105,
+   "dur": 12.587
+  },
+  {
+   "id": "P019",
+   "sec": "THE WATER CAT",
+   "start": 210.392,
+   "dur": 4.757
+  },
+  {
+   "id": "P020",
+   "sec": "THE WATER CAT",
+   "start": 215.899,
+   "dur": 8.491
+  },
+  {
+   "id": "P021",
+   "sec": "THE WATER CAT",
+   "start": 225.14,
+   "dur": 11.541
+  },
+  {
+   "id": "P022",
+   "sec": "THE WATER CAT",
+   "start": 237.431,
+   "dur": 13.931
+  },
+  {
+   "id": "P023",
+   "sec": "THE WATER CAT",
+   "start": 252.112,
+   "dur": 6.315
+  },
+  {
+   "id": "P024",
+   "sec": "WHAT JAGUARS EAT",
+   "start": 260.127,
+   "dur": 4.075
+  },
+  {
+   "id": "P025",
+   "sec": "WHAT JAGUARS EAT",
+   "start": 264.951,
+   "dur": 12.587
+  },
+  {
+   "id": "P026",
+   "sec": "WHAT JAGUARS EAT",
+   "start": 278.288,
+   "dur": 12.267
+  },
+  {
+   "id": "P027",
+   "sec": "WHAT JAGUARS EAT",
+   "start": 291.305,
+   "dur": 9.664
+  },
+  {
+   "id": "P028",
+   "sec": "WHAT JAGUARS EAT",
+   "start": 301.719,
+   "dur": 10.56
+  },
+  {
+   "id": "P029",
+   "sec": "BLACK JAGUARS",
+   "start": 313.979,
+   "dur": 3.285
+  },
+  {
+   "id": "P030",
+   "sec": "BLACK JAGUARS",
+   "start": 318.014,
+   "dur": 11.264
+  },
+  {
+   "id": "P031",
+   "sec": "BLACK JAGUARS",
+   "start": 330.028,
+   "dur": 14.272
+  },
+  {
+   "id": "P032",
+   "sec": "BLACK JAGUARS",
+   "start": 345.05,
+   "dur": 7.851
+  },
+  {
+   "id": "P033",
+   "sec": "A SOLITARY LIFE",
+   "start": 354.601,
+   "dur": 1.664
+  },
+  {
+   "id": "P034",
+   "sec": "A SOLITARY LIFE",
+   "start": 357.015,
+   "dur": 9.856
+  },
+  {
+   "id": "P035",
+   "sec": "A SOLITARY LIFE",
+   "start": 367.621,
+   "dur": 8.469
+  },
+  {
+   "id": "P036",
+   "sec": "A SOLITARY LIFE",
+   "start": 376.84,
+   "dur": 10.304
+  },
+  {
+   "id": "P037",
+   "sec": "DO JAGUARS ATTACK HUMANS",
+   "start": 388.844,
+   "dur": 5.803
+  },
+  {
+   "id": "P038",
+   "sec": "DO JAGUARS ATTACK HUMANS",
+   "start": 395.397,
+   "dur": 11.648
+  },
+  {
+   "id": "P039",
+   "sec": "DO JAGUARS ATTACK HUMANS",
+   "start": 407.795,
+   "dur": 7.104
+  },
+  {
+   "id": "P040",
+   "sec": "DO JAGUARS ATTACK HUMANS",
+   "start": 415.649,
+   "dur": 6.933
+  },
+  {
+   "id": "P041",
+   "sec": "THE THREATS",
+   "start": 424.282,
+   "dur": 12.651
+  },
+  {
+   "id": "P042",
+   "sec": "THE THREATS",
+   "start": 437.683,
+   "dur": 6.357
+  },
+  {
+   "id": "P043",
+   "sec": "THE THREATS",
+   "start": 444.79,
+   "dur": 13.952
+  },
+  {
+   "id": "P044",
+   "sec": "THE THREATS",
+   "start": 459.492,
+   "dur": 8.0
+  },
+  {
+   "id": "P045",
+   "sec": "THE THREATS",
+   "start": 468.242,
+   "dur": 12.224
+  },
+  {
+   "id": "P046",
+   "sec": "THE THREATS",
+   "start": 481.216,
+   "dur": 6.421
+  },
+  {
+   "id": "P047",
+   "sec": "THE TWIST",
+   "start": 489.337,
+   "dur": 2.901
+  },
+  {
+   "id": "P048",
+   "sec": "THE TWIST",
+   "start": 492.989,
+   "dur": 19.605
+  },
+  {
+   "id": "P049",
+   "sec": "THE TWIST",
+   "start": 513.344,
+   "dur": 16.811
+  },
+  {
+   "id": "P050",
+   "sec": "THE TWIST",
+   "start": 530.905,
+   "dur": 10.048
+  },
+  {
+   "id": "P051",
+   "sec": "THE TWIST",
+   "start": 541.703,
+   "dur": 11.563
+  },
+  {
+   "id": "P052",
+   "sec": "ENDING",
+   "start": 554.965,
+   "dur": 8.192
+  },
+  {
+   "id": "P053",
+   "sec": "ENDING",
+   "start": 563.907,
+   "dur": 11.499
+  },
+  {
+   "id": "P054",
+   "sec": "ENDING",
+   "start": 576.156,
+   "dur": 6.229
+  },
+  {
+   "id": "P055",
+   "sec": "ENDING",
+   "start": 583.135,
+   "dur": 5.589
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 37.594
+  },
+  {
+   "sec": "MEET THE JAGUAR",
+   "t0": 37.594,
+   "t1": 88.541
+  },
+  {
+   "sec": "JAGUAR OR LEOPARD",
+   "t0": 88.541,
+   "t1": 144.889
+  },
+  {
+   "sec": "THE BITE",
+   "t0": 144.889,
+   "t1": 209.792
+  },
+  {
+   "sec": "THE WATER CAT",
+   "t0": 209.792,
+   "t1": 259.527
+  },
+  {
+   "sec": "WHAT JAGUARS EAT",
+   "t0": 259.527,
+   "t1": 313.379
+  },
+  {
+   "sec": "BLACK JAGUARS",
+   "t0": 313.379,
+   "t1": 354.001
+  },
+  {
+   "sec": "A SOLITARY LIFE",
+   "t0": 354.001,
+   "t1": 388.244
+  },
+  {
+   "sec": "DO JAGUARS ATTACK HUMANS",
+   "t0": 388.244,
+   "t1": 423.682
+  },
+  {
+   "sec": "THE THREATS",
+   "t0": 423.682,
+   "t1": 488.737
+  },
+  {
+   "sec": "THE TWIST",
+   "t0": 488.737,
+   "t1": 554.365
+  },
+  {
+   "sec": "ENDING",
+   "t0": 554.365,
+   "t1": 595.725
+  }
+ ]
+}

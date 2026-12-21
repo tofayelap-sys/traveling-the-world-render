@@ -7,16 +7,16 @@ grep -v '^#' $E/candidates.txt | awk '$1 ~ /^(px)?[0-9]+$/ {print $1, ($3 ~ /^ht
 while read id url; do
   grep -q "^$id	" $T && continue
   if [ "$url" != "-" ]; then
-    loc="$url"; read W H F <<< $(ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of csv=p=0:s=' ' "$loc" 2>/dev/null | awk '{split($3,a,"/"); f=(a[2]>0)?int(a[1]/a[2]+0.5):0; print $1, $2, f}')
+    loc="$url"; read W H F <<< $(timeout 60 ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of csv=p=0:s=' ' "$loc" 2>/dev/null | awk '{split($3,a,"/"); f=(a[2]>0)?int(a[1]/a[2]+0.5):0; print $1, $2, f}')
     W=${W:-0}; H=${H:-0}; F=${F:-0}
   else
-  loc=$(curl -sS -I -L -A "$UA" "https://www.pexels.com/download/video/$id/" | tr -d '\r' | awk 'tolower($1)=="location:"{l=$2} END{print l}')
+  loc=$(curl -sS -m 40 -I -L -A "$UA" "https://www.pexels.com/download/video/$id/" | tr -d '\r' | awk 'tolower($1)=="location:"{l=$2} END{print l}')
   if [[ "$loc" =~ _([0-9]+)_([0-9]+)_([0-9]+)fps ]]; then W=${BASH_REMATCH[1]}; H=${BASH_REMATCH[2]}; F=${BASH_REMATCH[3]}; else W=0;H=0;F=0; fi
   fi
   d=0
   if [ "$W" -ge 1920 ] && [ "$H" -ge 1080 ] && [ "$W" -gt "$H" ]; then
-    d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$loc")
-    for p in 0.1 0.5 0.9; do t=$(python3 -c "print(round(float('$d')*$p,2))"); ffmpeg -v error -ss $t -i "$loc" -frames:v 1 -vf scale=384:-2 -y /tmp/f_$p.jpg; done
+    d=$(timeout 60 ffprobe -v error -show_entries format=duration -of csv=p=0 "$loc")
+    for p in 0.1 0.5 0.9; do t=$(python3 -c "print(round(float('$d')*$p,2))"); timeout 90 ffmpeg -v error -ss $t -i "$loc" -frames:v 1 -vf scale=384:-2 -y /tmp/f_$p.jpg; done
     convert /tmp/f_0.1.jpg /tmp/f_0.5.jpg /tmp/f_0.9.jpg +append -gravity NorthWest -fill yellow -undercolor black -pointsize 22 -annotate +4+4 "$id  ${d%.*}s ${F}fps" $E/probe/f/$id.jpg
   fi
   printf "%s\t%s\t%s\t%s\t%s\t%s\n" $id $W $H $F $d "$loc" >> $T

@@ -13,14 +13,17 @@ def cls(i):
     s=slug.get(i,'')
     if has(s,'underwater','aquarium','fish','shoal','eel'): return 'underwater'
     if has(s,'rain','raindrop','rainfall','storm','drench','rains'): return 'rain'
-    if has(s,'deforestation','deforested','plantation','clearing'): return 'wind'
+    if has(s,'fire','wildfire','smoke','burnt','burned','charred','scorched'): return 'fire'
+    if has(s,'beach','shore','sand'): return 'beach'
+    if has(s,'cattle','cows','cowboys','pasture','farm','savanna','savannah','grassland','plains'): return 'field'
+    if has(s,'deforestation','deforested','plantation','clearing','clearcut','stumps','chainsaw','logs'): return 'wind'
     if has(s,'aerial','drone','canopy-viewed','from-above'): return 'aerial_water' if has(s,'river','water','flooded','waterfall','canoe','rio') else 'aerial'
     if has(s,'river','stream','water','boat','canoe','rio','waterfall','pond','serpent-gliding','capybaras-by-river','crocodile-camouflaged','strider'): return 'water'
     if has(s,'shadows','night','bat'): return 'night'
     return 'forest'
 BED={'underwater':[('underwater',0.9)],'rain':[('rain',0.9),('forest_day',0.3)],'wind':[('wind_soft',0.9)],
      'aerial':[('wind_soft',0.7),('forest_day',0.35)],'aerial_water':[('wind_soft',0.6),('river',0.4)],
-     'water':[('river',0.8),('forest_day',0.4)],'night':[('night_insects',0.9)],'forest':[('forest_day',0.9)]}
+     'water':[('river',0.8),('forest_day',0.4)],'night':[('night_insects',0.9)],'fire':[('fire',0.9),('wind_soft',0.4)],'beach':[('waves',0.9)],'field':[('wind_soft',0.8)],'forest':[('forest_day',0.9)]}
 NEED={'splash':{'water','underwater','aerial_water'},'zap':{'water','underwater'},'thunder':{'rain'},
       'mosquito':None}
 cues=[]; runs=[]
