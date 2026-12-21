@@ -108,7 +108,7 @@
     "ele3",
     "eel7",
     "ltn3",
-    "eel1",
+    "uwr5",
     "amz7",
     "pir15",
     "ele3",
@@ -168,7 +168,7 @@
    "sfx": [
     [
      "splash",
-     20.2,
+     19.2,
      0.6
     ]
    ]
@@ -201,7 +201,7 @@
    "keys": [
     "ara12",
     "mud13",
-    "ara10",
+    "ara9",
     "pir3",
     "fis4",
     "fis2",
@@ -577,5 +577,9 @@
   "dam8": "Illustrative: other dams",
   "dam9": "Illustrative: other dams",
   "dam10": "Illustrative: other dams"
+ },
+ "min_start": {
+  "drk6": 1.4,
+  "ara12": 14.0
  }
 }

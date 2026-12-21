@@ -15,7 +15,7 @@ P014 fet3 ray7
 P015 fis7 ray14
 P016 ara6
 P017 eel1 ele3 eel7
-P018 ltn3 ele1 eel1 uwr5
+P018 ltn3 uwr5
 P019 amz7 pir15
 P020 ele3 jmp1
 P021 cat1
@@ -29,7 +29,7 @@ P028 rva22 amz9 sha17 rva12
 P029 sha8 sha3 sha4
 P030 swm13 swm14
 P031 ara12 mud13
-P032 ara10 pir3 ara9
+P032 ara9 pir3 cat8
 P033 fis4 fis2 fis8
 P034 ray5 cat8
 P035 fis10

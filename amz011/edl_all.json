@@ -414,17 +414,16 @@
 "t0": 194.825
 },
 {
-"id": "7036652",
-"key": "eel1",
-"url": "https://videos.pexels.com/video-files/7036652/7036652-uhd_4096_2160_30fps.mp4",
-"start": 7.48,
+"id": "4317423",
+"key": "uwr5",
+"url": "https://videos.pexels.com/video-files/4317423/4317423-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
 "dur": 6.682,
 "move": "pan_r",
-"fps": 30,
+"fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 201.507,
-"note": "Illustrative: moray eel, not an electric eel"
+"t0": 201.507
 },
 {
 "id": "19869864",
@@ -538,7 +537,7 @@
 "id": "34666821",
 "key": "drk6",
 "url": "https://videos.pexels.com/video-files/34666821/14694098_1920_1080_60fps.mp4",
-"start": 0.3,
+"start": 1.4,
 "dur": 6.404,
 "move": "none",
 "fps": 60,
@@ -694,7 +693,7 @@
 "id": "34945023",
 "key": "ara12",
 "url": "https://videos.pexels.com/video-files/34945023/14802604_3840_2160_25fps.mp4",
-"start": 0.3,
+"start": 14.0,
 "dur": 6.835,
 "move": "none",
 "fps": 25,
@@ -716,17 +715,17 @@
 "t0": 347.709
 },
 {
-"id": "34945021",
-"key": "ara10",
-"url": "https://videos.pexels.com/video-files/34945021/14802644_3840_2160_25fps.mp4",
-"start": 7.02,
+"id": "34945020",
+"key": "ara9",
+"url": "https://videos.pexels.com/video-files/34945020/14802649_3840_2160_25fps.mp4",
+"start": 0.3,
 "dur": 6.835,
 "move": "rise",
 "fps": 25,
 "speed": 1.0,
 "sec": "WHAT REALLY HURTS PEOPLE",
 "t0": 354.544,
-"note": "Pacu: a relative of the piranha"
+"note": "Illustrative: other fish"
 },
 {
 "id": "35756706",
@@ -1255,7 +1254,7 @@
 "id": "34945023",
 "key": "ara12",
 "url": "https://videos.pexels.com/video-files/34945023/14802604_3840_2160_25fps.mp4",
-"start": 7.63,
+"start": 21.34,
 "dur": 6.94,
 "move": "none",
 "fps": 25,

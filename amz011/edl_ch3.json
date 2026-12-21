@@ -116,7 +116,7 @@
 "id": "34945023",
 "key": "ara12",
 "url": "https://videos.pexels.com/video-files/34945023/14802604_3840_2160_25fps.mp4",
-"start": 0.3,
+"start": 14.0,
 "dur": 6.835,
 "move": "none",
 "fps": 25,
@@ -138,17 +138,17 @@
 "t0": 347.709
 },
 {
-"id": "34945021",
-"key": "ara10",
-"url": "https://videos.pexels.com/video-files/34945021/14802644_3840_2160_25fps.mp4",
-"start": 7.02,
+"id": "34945020",
+"key": "ara9",
+"url": "https://videos.pexels.com/video-files/34945020/14802649_3840_2160_25fps.mp4",
+"start": 0.3,
 "dur": 6.835,
 "move": "rise",
 "fps": 25,
 "speed": 1.0,
 "sec": "WHAT REALLY HURTS PEOPLE",
 "t0": 354.544,
-"note": "Pacu: a relative of the piranha"
+"note": "Illustrative: other fish"
 },
 {
 "id": "35756706",
