@@ -1,0 +1,449 @@
+{
+ "total": 643.088,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 10.475
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 13.725,
+   "dur": 10.091
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 24.565,
+   "dur": 15.637
+  },
+  {
+   "id": "P004",
+   "sec": "A FAMILY OF JEWELS",
+   "start": 41.903,
+   "dur": 13.589
+  },
+  {
+   "id": "P005",
+   "sec": "A FAMILY OF JEWELS",
+   "start": 56.242,
+   "dur": 6.997
+  },
+  {
+   "id": "P006",
+   "sec": "A FAMILY OF JEWELS",
+   "start": 63.989,
+   "dur": 22.379
+  },
+  {
+   "id": "P007",
+   "sec": "A FAMILY OF JEWELS",
+   "start": 87.118,
+   "dur": 6.144
+  },
+  {
+   "id": "P008",
+   "sec": "WHY SO COLORFUL",
+   "start": 94.962,
+   "dur": 5.931
+  },
+  {
+   "id": "P009",
+   "sec": "WHY SO COLORFUL",
+   "start": 101.643,
+   "dur": 13.099
+  },
+  {
+   "id": "P010",
+   "sec": "WHY SO COLORFUL",
+   "start": 115.491,
+   "dur": 10.368
+  },
+  {
+   "id": "P011",
+   "sec": "WHY SO COLORFUL",
+   "start": 126.609,
+   "dur": 7.552
+  },
+  {
+   "id": "P012",
+   "sec": "THE MOST POISONOUS FROG",
+   "start": 135.861,
+   "dur": 9.152
+  },
+  {
+   "id": "P013",
+   "sec": "THE MOST POISONOUS FROG",
+   "start": 145.763,
+   "dur": 14.613
+  },
+  {
+   "id": "P014",
+   "sec": "THE MOST POISONOUS FROG",
+   "start": 161.127,
+   "dur": 11.861
+  },
+  {
+   "id": "P015",
+   "sec": "THE MOST POISONOUS FROG",
+   "start": 173.738,
+   "dur": 9.493
+  },
+  {
+   "id": "P016",
+   "sec": "THE MOST POISONOUS FROG",
+   "start": 183.981,
+   "dur": 13.76
+  },
+  {
+   "id": "P017",
+   "sec": "THE MOST POISONOUS FROG",
+   "start": 198.491,
+   "dur": 5.12
+  },
+  {
+   "id": "P018",
+   "sec": "WHERE THE POISON COMES FROM",
+   "start": 205.311,
+   "dur": 5.184
+  },
+  {
+   "id": "P019",
+   "sec": "WHERE THE POISON COMES FROM",
+   "start": 211.245,
+   "dur": 12.907
+  },
+  {
+   "id": "P020",
+   "sec": "WHERE THE POISON COMES FROM",
+   "start": 224.902,
+   "dur": 7.061
+  },
+  {
+   "id": "P021",
+   "sec": "WHERE THE POISON COMES FROM",
+   "start": 232.713,
+   "dur": 7.787
+  },
+  {
+   "id": "P022",
+   "sec": "WHERE THE POISON COMES FROM",
+   "start": 241.25,
+   "dur": 12.203
+  },
+  {
+   "id": "P023",
+   "sec": "WHERE THE POISON COMES FROM",
+   "start": 254.203,
+   "dur": 9.877
+  },
+  {
+   "id": "P024",
+   "sec": "THE DART HUNTERS",
+   "start": 265.78,
+   "dur": 2.517
+  },
+  {
+   "id": "P025",
+   "sec": "THE DART HUNTERS",
+   "start": 269.047,
+   "dur": 8.405
+  },
+  {
+   "id": "P026",
+   "sec": "THE DART HUNTERS",
+   "start": 278.203,
+   "dur": 12.907
+  },
+  {
+   "id": "P027",
+   "sec": "THE DART HUNTERS",
+   "start": 291.859,
+   "dur": 14.848
+  },
+  {
+   "id": "P028",
+   "sec": "THE DART HUNTERS",
+   "start": 307.457,
+   "dur": 4.587
+  },
+  {
+   "id": "P029",
+   "sec": "CAN YOU TOUCH ONE",
+   "start": 313.744,
+   "dur": 3.157
+  },
+  {
+   "id": "P030",
+   "sec": "CAN YOU TOUCH ONE",
+   "start": 317.651,
+   "dur": 12.885
+  },
+  {
+   "id": "P031",
+   "sec": "CAN YOU TOUCH ONE",
+   "start": 331.287,
+   "dur": 14.016
+  },
+  {
+   "id": "P032",
+   "sec": "CAN YOU TOUCH ONE",
+   "start": 346.053,
+   "dur": 7.68
+  },
+  {
+   "id": "P033",
+   "sec": "DEVOTED PARENTS",
+   "start": 355.433,
+   "dur": 6.08
+  },
+  {
+   "id": "P034",
+   "sec": "DEVOTED PARENTS",
+   "start": 362.263,
+   "dur": 9.557
+  },
+  {
+   "id": "P035",
+   "sec": "DEVOTED PARENTS",
+   "start": 372.57,
+   "dur": 10.24
+  },
+  {
+   "id": "P036",
+   "sec": "DEVOTED PARENTS",
+   "start": 383.56,
+   "dur": 12.885
+  },
+  {
+   "id": "P037",
+   "sec": "DEVOTED PARENTS",
+   "start": 397.195,
+   "dur": 6.485
+  },
+  {
+   "id": "P038",
+   "sec": "DEVOTED PARENTS",
+   "start": 404.431,
+   "dur": 12.928
+  },
+  {
+   "id": "P039",
+   "sec": "DEVOTED PARENTS",
+   "start": 418.109,
+   "dur": 3.904
+  },
+  {
+   "id": "P040",
+   "sec": "THE MIMIC",
+   "start": 423.713,
+   "dur": 6.229
+  },
+  {
+   "id": "P041",
+   "sec": "THE MIMIC",
+   "start": 430.692,
+   "dur": 10.944
+  },
+  {
+   "id": "P042",
+   "sec": "THE MIMIC",
+   "start": 442.386,
+   "dur": 8.469
+  },
+  {
+   "id": "P043",
+   "sec": "THE MIMIC",
+   "start": 451.605,
+   "dur": 7.147
+  },
+  {
+   "id": "P044",
+   "sec": "THE MIMIC",
+   "start": 459.502,
+   "dur": 12.843
+  },
+  {
+   "id": "P045",
+   "sec": "THE MIMIC",
+   "start": 473.095,
+   "dur": 3.456
+  },
+  {
+   "id": "P046",
+   "sec": "WHAT EATS POISON DART FROGS",
+   "start": 478.251,
+   "dur": 2.816
+  },
+  {
+   "id": "P047",
+   "sec": "WHAT EATS POISON DART FROGS",
+   "start": 481.817,
+   "dur": 14.293
+  },
+  {
+   "id": "P048",
+   "sec": "WHAT EATS POISON DART FROGS",
+   "start": 496.86,
+   "dur": 11.691
+  },
+  {
+   "id": "P049",
+   "sec": "WHAT EATS POISON DART FROGS",
+   "start": 509.301,
+   "dur": 6.549
+  },
+  {
+   "id": "P050",
+   "sec": "FROM POISON TO MEDICINE",
+   "start": 517.55,
+   "dur": 11.797
+  },
+  {
+   "id": "P051",
+   "sec": "FROM POISON TO MEDICINE",
+   "start": 530.097,
+   "dur": 5.589
+  },
+  {
+   "id": "P052",
+   "sec": "FROM POISON TO MEDICINE",
+   "start": 536.437,
+   "dur": 10.453
+  },
+  {
+   "id": "P053",
+   "sec": "FROM POISON TO MEDICINE",
+   "start": 547.64,
+   "dur": 5.867
+  },
+  {
+   "id": "P054",
+   "sec": "ARE THEY ENDANGERED",
+   "start": 555.207,
+   "dur": 5.184
+  },
+  {
+   "id": "P055",
+   "sec": "ARE THEY ENDANGERED",
+   "start": 561.141,
+   "dur": 12.224
+  },
+  {
+   "id": "P056",
+   "sec": "ARE THEY ENDANGERED",
+   "start": 574.115,
+   "dur": 8.853
+  },
+  {
+   "id": "P057",
+   "sec": "THE TWIST",
+   "start": 584.668,
+   "dur": 3.861
+  },
+  {
+   "id": "P058",
+   "sec": "THE TWIST",
+   "start": 589.279,
+   "dur": 11.349
+  },
+  {
+   "id": "P059",
+   "sec": "THE TWIST",
+   "start": 601.379,
+   "dur": 4.864
+  },
+  {
+   "id": "P060",
+   "sec": "ENDING",
+   "start": 607.943,
+   "dur": 8.491
+  },
+  {
+   "id": "P061",
+   "sec": "ENDING",
+   "start": 617.183,
+   "dur": 6.293
+  },
+  {
+   "id": "P062",
+   "sec": "ENDING",
+   "start": 624.227,
+   "dur": 11.861
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 41.303
+  },
+  {
+   "sec": "A FAMILY OF JEWELS",
+   "t0": 41.303,
+   "t1": 94.362
+  },
+  {
+   "sec": "WHY SO COLORFUL",
+   "t0": 94.362,
+   "t1": 135.261
+  },
+  {
+   "sec": "THE MOST POISONOUS FROG",
+   "t0": 135.261,
+   "t1": 204.711
+  },
+  {
+   "sec": "WHERE THE POISON COMES FROM",
+   "t0": 204.711,
+   "t1": 265.18
+  },
+  {
+   "sec": "THE DART HUNTERS",
+   "t0": 265.18,
+   "t1": 313.144
+  },
+  {
+   "sec": "CAN YOU TOUCH ONE",
+   "t0": 313.144,
+   "t1": 354.833
+  },
+  {
+   "sec": "DEVOTED PARENTS",
+   "t0": 354.833,
+   "t1": 423.113
+  },
+  {
+   "sec": "THE MIMIC",
+   "t0": 423.113,
+   "t1": 477.651
+  },
+  {
+   "sec": "WHAT EATS POISON DART FROGS",
+   "t0": 477.651,
+   "t1": 516.95
+  },
+  {
+   "sec": "FROM POISON TO MEDICINE",
+   "t0": 516.95,
+   "t1": 554.607
+  },
+  {
+   "sec": "ARE THEY ENDANGERED",
+   "t0": 554.607,
+   "t1": 584.068
+  },
+  {
+   "sec": "THE TWIST",
+   "t0": 584.068,
+   "t1": 607.343
+  },
+  {
+   "sec": "ENDING",
+   "t0": 607.343,
+   "t1": 643.088
+  }
+ ]
+}

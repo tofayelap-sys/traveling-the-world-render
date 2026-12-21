@@ -1,0 +1,360 @@
+{
+"name": "AMAZON_EP008_POISON_DART_FROGS_ch2",
+"a0": 135.261,
+"a1": 313.144,
+"audio": "audio_ch2.m4a",
+"shots": [
+{
+"id": "px108103",
+"key": "pdf2",
+"url": "https://cdn.pixabay.com/video/2022/02/18/108103-680697409_large.mp4",
+"start": 7.68,
+"dur": 6.314,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE MOST POISONOUS FROG",
+"t0": 135.261,
+"text": [
+{
+"t": "THE MOST POISONOUS FROG",
+"sub": "Golden poison frog \u00b7 Phyllobates terribilis",
+"at": 0.5
+}
+],
+"note": "Poison dart frog (captive or wild, species not confirmed by source)"
+},
+{
+"id": "13532394",
+"key": "lab2",
+"url": "https://videos.pexels.com/video-files/13532394/13532394-hd_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.314,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE MOST POISONOUS FROG",
+"t0": 141.575
+},
+{
+"id": "10186780",
+"key": "lab3",
+"url": "https://videos.pexels.com/video-files/10186780/10186780-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.314,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE MOST POISONOUS FROG",
+"t0": 147.889
+},
+{
+"id": "8863360",
+"key": "lab5",
+"url": "https://videos.pexels.com/video-files/8863360/8863360-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.314,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE MOST POISONOUS FROG",
+"t0": 154.203
+},
+{
+"id": "8852649",
+"key": "lab11",
+"url": "https://videos.pexels.com/video-files/8852649/8852649-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.314,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE MOST POISONOUS FROG",
+"t0": 160.517
+},
+{
+"id": "9244195",
+"key": "lab12",
+"url": "https://videos.pexels.com/video-files/9244195/9244195-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.314,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE MOST POISONOUS FROG",
+"t0": 166.831
+},
+{
+"id": "32163816",
+"key": "for16",
+"url": "https://videos.pexels.com/video-files/32163816/13715009_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.314,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE MOST POISONOUS FROG",
+"t0": 173.145
+},
+{
+"id": "4483730",
+"key": "for17",
+"url": "https://videos.pexels.com/video-files/4483730/4483730-uhd_2562_1440_30fps.mp4",
+"start": 0.3,
+"dur": 6.314,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE MOST POISONOUS FROG",
+"t0": 179.459
+},
+{
+"id": "19304190",
+"key": "col1",
+"url": "https://videos.pexels.com/video-files/19304190/19304190-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.314,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE MOST POISONOUS FROG",
+"t0": 185.773
+},
+{
+"id": "16230751",
+"key": "col2",
+"url": "https://videos.pexels.com/video-files/16230751/16230751-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.314,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE MOST POISONOUS FROG",
+"t0": 192.087
+},
+{
+"id": "px107078",
+"key": "pdf3",
+"url": "https://cdn.pixabay.com/video/2022/02/07/107078-674703763_large.mp4",
+"start": 0.3,
+"dur": 6.31,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE MOST POISONOUS FROG",
+"t0": 198.401,
+"note": "Illustrative: a rainforest tree frog, not a poison dart frog"
+},
+{
+"id": "9083215",
+"key": "frg3",
+"url": "https://videos.pexels.com/video-files/9083215/9083215-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.719,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "WHERE THE POISON COMES FROM",
+"t0": 204.711,
+"text": [
+{
+"t": "WHERE DOES THE POISON COME FROM?",
+"sub": "Ants \u00b7 mites \u00b7 termites",
+"at": 0.5
+}
+],
+"note": "Illustrative: another frog species"
+},
+{
+"id": "7325963",
+"key": "ant1",
+"url": "https://videos.pexels.com/video-files/7325963/7325963-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.719,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "WHERE THE POISON COMES FROM",
+"t0": 211.43
+},
+{
+"id": "31103670",
+"key": "ant2",
+"url": "https://videos.pexels.com/video-files/31103670/13290293_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.719,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHERE THE POISON COMES FROM",
+"t0": 218.149
+},
+{
+"id": "12999335",
+"key": "ant3",
+"url": "https://videos.pexels.com/video-files/12999335/12999335-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.719,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "WHERE THE POISON COMES FROM",
+"t0": 224.868
+},
+{
+"id": "31531117",
+"key": "btl2",
+"url": "https://videos.pexels.com/video-files/31531117/13439586_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.719,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHERE THE POISON COMES FROM",
+"t0": 231.587
+},
+{
+"id": "12866100",
+"key": "lab13",
+"url": "https://videos.pexels.com/video-files/12866100/12866100-hd_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.719,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "WHERE THE POISON COMES FROM",
+"t0": 238.306
+},
+{
+"id": "9244192",
+"key": "lab14",
+"url": "https://videos.pexels.com/video-files/9244192/9244192-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.719,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHERE THE POISON COMES FROM",
+"t0": 245.025
+},
+{
+"id": "9353501",
+"key": "rn1",
+"url": "https://videos.pexels.com/video-files/9353501/9353501-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.719,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHERE THE POISON COMES FROM",
+"t0": 251.744
+},
+{
+"id": "11643791",
+"key": "rn2",
+"url": "https://videos.pexels.com/video-files/11643791/11643791-hd_1920_1080_50fps.mp4",
+"start": 0.3,
+"dur": 6.717,
+"move": "none",
+"fps": 50,
+"speed": 0.8,
+"sec": "WHERE THE POISON COMES FROM",
+"t0": 258.463
+},
+{
+"id": "px106568",
+"key": "pdf10",
+"url": "https://cdn.pixabay.com/video/2022/02/03/106568-673570279_large.mp4",
+"start": 7.43,
+"dur": 6.852,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE DART HUNTERS",
+"t0": 265.18,
+"text": [
+{
+"t": "WHY \"DART\" FROGS?",
+"sub": "Ember\u00e1 blowgun hunters, Colombia",
+"at": 0.5
+}
+],
+"note": "Illustrative: a rainforest tree frog, not a poison dart frog"
+},
+{
+"id": "13831215",
+"key": "col5",
+"url": "https://videos.pexels.com/video-files/13831215/13831215-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.852,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE DART HUNTERS",
+"t0": 272.032
+},
+{
+"id": "17046753",
+"key": "hun2",
+"url": "https://videos.pexels.com/video-files/17046753/17046753-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.852,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE DART HUNTERS",
+"t0": 278.884,
+"note": "Illustrative: not Ember\u00e1 hunters"
+},
+{
+"id": "39264677",
+"key": "for6",
+"url": "https://videos.pexels.com/video-files/39264677/16706787_3840_2160_60fps.mp4",
+"start": 6.11,
+"dur": 6.852,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE DART HUNTERS",
+"t0": 285.736
+},
+{
+"id": "31198236",
+"key": "frg24",
+"url": "https://videos.pexels.com/video-files/31198236/13326683_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.852,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE DART HUNTERS",
+"t0": 292.588,
+"note": "Illustrative: another frog species"
+},
+{
+"id": "9960102",
+"key": "frg12",
+"url": "https://videos.pexels.com/video-files/9960102/9960102-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.852,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE DART HUNTERS",
+"t0": 299.44,
+"note": "Illustrative: another frog species"
+},
+{
+"id": "15598348",
+"key": "rn4",
+"url": "https://videos.pexels.com/video-files/15598348/15598348-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.852,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE DART HUNTERS",
+"t0": 306.292
+}
+]
+}

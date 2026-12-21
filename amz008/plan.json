@@ -1,0 +1,524 @@
+{
+ "name": "AMAZON_EP008_POISON_DART_FROGS",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "pdf2",
+    "pdf4",
+    "pdf5",
+    "ret1",
+    "pdf8",
+    "ret2"
+   ],
+   "card": null,
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.4,
+     0.35
+    ]
+   ]
+  },
+  "A FAMILY OF JEWELS": {
+   "keys": [
+    "aer1",
+    "aer2",
+    "pdf6",
+    "for4",
+    "for6",
+    "for7",
+    "for13",
+    "pdf10"
+   ],
+   "card": [
+    "A FAMILY OF JEWELS",
+    "About 200 species \u00b7 Dendrobatidae"
+   ],
+   "music": "mend_italian",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "WHY SO COLORFUL": {
+   "keys": [
+    "pdf9",
+    "frg2",
+    "frg17",
+    "frg9",
+    "frg20",
+    "pdf7"
+   ],
+   "card": [
+    "WHY SO COLORFUL?",
+    "Aposematic coloration"
+   ],
+   "music": "mend_italian",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "THE MOST POISONOUS FROG": {
+   "keys": [
+    "pdf2",
+    "lab2",
+    "lab3",
+    "lab5",
+    "lab11",
+    "lab12",
+    "for16",
+    "for17",
+    "col1",
+    "col2",
+    "pdf3"
+   ],
+   "card": [
+    "THE MOST POISONOUS FROG",
+    "Golden poison frog \u00b7 Phyllobates terribilis"
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     30,
+     0.45
+    ]
+   ]
+  },
+  "WHERE THE POISON COMES FROM": {
+   "keys": [
+    "frg3",
+    "ant1",
+    "ant2",
+    "ant3",
+    "btl2",
+    "lab13",
+    "lab14",
+    "rn1",
+    "rn2"
+   ],
+   "card": [
+    "WHERE DOES THE POISON COME FROM?",
+    "Ants \u00b7 mites \u00b7 termites"
+   ],
+   "music": "borodin_dances",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "THE DART HUNTERS": {
+   "keys": [
+    "pdf10",
+    "col5",
+    "hun2",
+    "for6",
+    "frg24",
+    "frg12",
+    "rn4"
+   ],
+   "card": [
+    "WHY \"DART\" FROGS?",
+    "Ember\u00e1 blowgun hunters, Colombia"
+   ],
+   "music": "borodin_dances",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "CAN YOU TOUCH ONE": {
+   "keys": [
+    "pdf5",
+    "pdf12",
+    "frg13",
+    "lab15",
+    "lab13",
+    "frg16"
+   ],
+   "card": [
+    "CAN YOU TOUCH ONE?",
+    ""
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "DEVOTED PARENTS": {
+   "keys": [
+    "tad1",
+    "tad2",
+    "tad3",
+    "pdf9",
+    "pdf8",
+    "brm2",
+    "tad4",
+    "tad1",
+    "tad2",
+    "pdf11",
+    "pdf14"
+   ],
+   "card": [
+    "DEVOTED PARENTS",
+    "Tadpoles carried on the back"
+   ],
+   "music": "tchaik5",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "THE MIMIC": {
+   "keys": [
+    "col6",
+    "frg1",
+    "frg7",
+    "frg26",
+    "frg29",
+    "pdf11",
+    "frg7",
+    "pdf14"
+   ],
+   "card": [
+    "THE MIMIC",
+    "Ranitomeya imitator \u00b7 eastern Peru"
+   ],
+   "music": "tchaik5",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "WHAT EATS POISON DART FROGS": {
+   "keys": [
+    "for7",
+    "rn5",
+    "rn7",
+    "btl3",
+    "btl4",
+    "lab12"
+   ],
+   "card": [
+    "WHAT EATS THEM?",
+    "Erythrolamprus epinephalus"
+   ],
+   "music": "borodin_dances",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "FROM POISON TO MEDICINE": {
+   "keys": [
+    "lab2",
+    "lab14",
+    "lab13",
+    "rn12",
+    "rn14",
+    "rn15"
+   ],
+   "card": [
+    "FROM POISON TO MEDICINE",
+    "Epibatidine"
+   ],
+   "music": "nocturne",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "ARE THEY ENDANGERED": {
+   "keys": [
+    "pdf1",
+    "frg14",
+    "pdf13",
+    "def2",
+    "aer1"
+   ],
+   "card": [
+    "ARE THEY ENDANGERED?",
+    ""
+   ],
+   "music": "nocturne",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "THE TWIST": {
+   "keys": [
+    "frg2",
+    "ant5",
+    "ant7",
+    "def2"
+   ],
+   "card": [
+    "THE TWIST",
+    ""
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.3
+    ]
+   ]
+  },
+  "ENDING": {
+   "keys": [
+    "aer2",
+    "rn14",
+    "col5",
+    "col1",
+    "col6"
+   ],
+   "card": null,
+   "music": "tchaik5",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  }
+ },
+ "fallback": [
+  "for4",
+  "for6",
+  "for7",
+  "for13",
+  "for16",
+  "for17",
+  "rn1",
+  "rn2",
+  "rn4",
+  "rn5"
+ ],
+ "chapters": [
+  [
+   "COLD OPEN",
+   "A FAMILY OF JEWELS",
+   "WHY SO COLORFUL"
+  ],
+  [
+   "THE MOST POISONOUS FROG",
+   "WHERE THE POISON COMES FROM",
+   "THE DART HUNTERS"
+  ],
+  [
+   "CAN YOU TOUCH ONE",
+   "DEVOTED PARENTS",
+   "THE MIMIC"
+  ],
+  [
+   "WHAT EATS POISON DART FROGS",
+   "FROM POISON TO MEDICINE",
+   "ARE THEY ENDANGERED",
+   "THE TWIST",
+   "ENDING"
+  ]
+ ],
+ "stand_in": [
+  "pdf5",
+  "ret1",
+  "pdf8",
+  "ret2",
+  "pdf6",
+  "pdf10",
+  "pdf9",
+  "pdf7",
+  "pdf3",
+  "frg2",
+  "frg17",
+  "frg9",
+  "frg20",
+  "frg24",
+  "frg12",
+  "frg4",
+  "pdf12",
+  "frg3",
+  "frg13",
+  "frg16",
+  "pdf11",
+  "pdf14",
+  "frg1",
+  "frg7",
+  "frg8",
+  "frg14",
+  "frg26",
+  "frg29",
+  "pdf13",
+  "frg27",
+  "hun1",
+  "hun2"
+ ],
+ "hd_ok": [
+  "frg1",
+  "frg7",
+  "frg8",
+  "frg13",
+  "frg14",
+  "frg16",
+  "frg26",
+  "frg29",
+  "tad2",
+  "tad4",
+  "ant2",
+  "ant6",
+  "ant7",
+  "ant8",
+  "ant9",
+  "ant10",
+  "ant14",
+  "ant15",
+  "ant16",
+  "ant17",
+  "ant18",
+  "ant19",
+  "ant21",
+  "ant23",
+  "ant24",
+  "ant25",
+  "ter3",
+  "btl4",
+  "btl5",
+  "btl7",
+  "btl8",
+  "mil1",
+  "mil2",
+  "mil3",
+  "mil4",
+  "for4",
+  "for7",
+  "for13",
+  "for16",
+  "for17",
+  "rn1",
+  "rn2",
+  "rn4",
+  "rn5",
+  "rn7",
+  "rn12",
+  "rn15",
+  "aer1",
+  "aer2",
+  "col2",
+  "col3",
+  "col4",
+  "brm2",
+  "hun2",
+  "lab2",
+  "lab3",
+  "lab5",
+  "lab11",
+  "lab12",
+  "lab13",
+  "lab14",
+  "def2",
+  "pdf1",
+  "pdf2",
+  "pdf3",
+  "pdf4",
+  "pdf5",
+  "ret1",
+  "ret2",
+  "pdf6",
+  "pdf7",
+  "pdf8",
+  "pdf9",
+  "pdf10",
+  "pdf13",
+  "pdf14"
+ ],
+ "notes": {
+  "pdf5": "Illustrative: a rainforest tree frog, not a poison dart frog",
+  "ret1": "Illustrative: a rainforest tree frog, not a poison dart frog",
+  "pdf8": "Illustrative: a rainforest tree frog, not a poison dart frog",
+  "ret2": "Illustrative: a rainforest tree frog, not a poison dart frog",
+  "pdf6": "Illustrative: a rainforest tree frog, not a poison dart frog",
+  "pdf10": "Illustrative: a rainforest tree frog, not a poison dart frog",
+  "pdf9": "Illustrative: a rainforest tree frog, not a poison dart frog",
+  "pdf7": "Illustrative: a rainforest tree frog, not a poison dart frog",
+  "pdf3": "Illustrative: a rainforest tree frog, not a poison dart frog",
+  "frg2": "Illustrative: another frog species",
+  "frg17": "Illustrative: another frog species",
+  "frg9": "Illustrative: another frog species",
+  "frg20": "Illustrative: another frog species",
+  "frg24": "Illustrative: another frog species",
+  "frg12": "Illustrative: another frog species",
+  "frg4": "Illustrative: another frog species",
+  "pdf12": "Illustrative: another frog species",
+  "frg3": "Illustrative: another frog species",
+  "frg13": "Illustrative: another frog species",
+  "frg16": "Illustrative: another frog species",
+  "pdf11": "Illustrative: another frog species",
+  "pdf14": "Illustrative: another frog species",
+  "frg1": "Illustrative: another frog species",
+  "frg7": "Illustrative: another frog species",
+  "frg8": "Illustrative: another frog species",
+  "frg14": "Illustrative: another frog species",
+  "frg26": "Illustrative: another frog species",
+  "frg29": "Illustrative: another frog species",
+  "pdf13": "Illustrative: another frog species",
+  "frg27": "Illustrative: another frog species",
+  "pdf2": "Poison dart frog (captive or wild, species not confirmed by source)",
+  "pdf4": "Poison dart frog (captive or wild, species not confirmed by source)",
+  "pdf1": "Poison dart frog (captive or wild, species not confirmed by source)",
+  "hun1": "Illustrative: not Ember\u00e1 hunters",
+  "hun2": "Illustrative: not Ember\u00e1 hunters"
+ }
+}
