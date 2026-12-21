@@ -1,0 +1,6 @@
+funebre|Chopin Sonata No. 2 Marche funebre
+eroica|Beethoven Symphony No. 3 Marcia funebre
+tchaik5|Tchaikovsky Symphony No. 5 Andante cantabile
+brahms1|Brahms Symphony No. 1 Un poco sostenuto
+clair|Debussy Clair de lune
+dvorak9a|Dvorak Symphony No. 9 Adagio Allegro molto

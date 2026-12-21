@@ -1,0 +1,51 @@
+P001|COLD OPEN|Somewhere on the dark floor of the Amazon rainforest, a snake as long as a car is lying perfectly still. It has been waiting here for days.
+P002|COLD OPEN|It has no rattle. It makes no warning. Local people have a name for it that translates, roughly, as silent fate.
+P003|COLD OPEN|This is the bushmaster, the longest viper in the Americas. And in the next few minutes you'll find out how big it really gets, how its venom works, how dangerous it is to people, and why the most frightening thing about it is the part almost nobody talks about.
+P004|THE SILENT FATE|Its scientific name is Lachesis muta. Lachesis was one of the three Fates of Greek mythology, the one who decided how long every human life would last.
+P005|THE SILENT FATE|Muta comes from the Latin word for mute. The great naturalist Carl Linnaeus gave it that name because, unlike a rattlesnake, it has no rattle.
+P006|THE SILENT FATE|But silent is not the whole story. When a bushmaster is alarmed, it vibrates the tip of its tail hard. In dry leaves, that tail can make a loud rustling sound. It's the only warning you might ever get.
+P007|THE SILENT FATE|Across South America it carries many names. Surucucu in Brazil. Shushupe in Peru. And on the island of Trinidad, mapepire zanana.
+P008|HOW BIG IS A BUSHMASTER|So how big does it really get? Most adults are around two to two and a half meters long, that's six and a half to eight feet. Three meters, ten feet, is not unusual.
+P009|HOW BIG IS A BUSHMASTER|The longest specimen ever recorded measured just under three point six five meters, about twelve feet. Guinness World Records lists it as the longest venomous snake native to the Western Hemisphere.
+P010|HOW BIG IS A BUSHMASTER|Only a few venomous snakes on Earth grow longer, like the king cobra of Asia. An adult bushmaster usually weighs between three and five kilograms, heavy and muscular for a viper.
+P011|HOW BIG IS A BUSHMASTER|Its body is covered in rough, keeled scales in tan and reddish brown, broken by dark diamond shapes. On a carpet of dead leaves, that pattern simply disappears.
+P012|WHERE BUSHMASTERS LIVE|Where does it live? The South American bushmaster lives in the equatorial forests east of the Andes, across the Amazon basin and beyond, from Colombia and Venezuela to Peru, Bolivia, Brazil and the Guianas, and on the island of Trinidad.
+P013|WHERE BUSHMASTERS LIVE|It is a creature of warm, wet lowland forest, usually below about one thousand meters, where temperatures stay above twenty four degrees Celsius.
+P014|WHERE BUSHMASTERS LIVE|And here is a strange detail. In the daytime it often hides inside burrows dug by other animals, like agoutis and armadillos. Researchers in Trinidad noted that it has never been seen basking in the sun.
+P015|WHERE BUSHMASTERS LIVE|So if it hides all day, when does it hunt? The answer is the darkest part of the forest's clock.
+P016|THE ULTIMATE AMBUSH|At dusk the bushmaster leaves its hiding place, and the hunt begins. But it does not chase anything. It finds a trail used by small mammals, coils up beside it, and waits.
+P017|THE ULTIMATE AMBUSH|Researchers have found that hunting bushmasters often wait at the base of palm trees. The Los Angeles Zoo notes that one may wait along a mammal trail sometimes for weeks.
+P018|THE ULTIMATE AMBUSH|How does it hunt in total darkness? Like all pit vipers, it has heat sensing pits between its eyes and nostrils. They can detect a warm body nearby, even on a moonless night.
+P019|THE ULTIMATE AMBUSH|Its main prey is rodents: rice rats, spiny rats, and sometimes larger animals like opossums and agoutis. Birds, frogs and lizards are occasional extras.
+P020|THE ULTIMATE AMBUSH|When something warm finally walks into range, the strike is over in a fraction of a second. And then comes the weapon this snake is famous for.
+P021|THE VENOM|Is the bushmaster venomous? Extremely. And it has plenty to spare. Studies have measured venom yields of roughly two hundred to more than four hundred milligrams from a single snake, one of the largest volumes of any snake on Earth.
+P022|THE VENOM|The Animal Diversity Web notes it produces around eight times more venom than an American copperhead.
+P023|THE VENOM|The venom attacks the body on several fronts. It breaks down tissue, stops blood from clotting, and causes bleeding. Around a bite, people can suffer severe pain, swelling, blisters and dead tissue.
+P024|THE VENOM|But the bushmaster has a signature effect that sets it apart. Its venom can trigger the vagus nerve, which helps control the heart and gut.
+P025|THE VENOM|Victims may suffer a dangerously slow heartbeat, a crash in blood pressure, dizziness, vomiting and diarrhea. In severe cases, internal bleeding and kidney failure follow.
+P026|THE VENOM|Which raises the question everyone asks. Can a bushmaster kill a human?
+P027|HOW DANGEROUS IS IT TO PEOPLE|The answer is yes. Without treatment, a bite can be fatal. Medical reports from Brazil describe children who died within ninety minutes of a bite, one of them in about fifteen minutes.
+P028|HOW DANGEROUS IS IT TO PEOPLE|Its camouflage is so good that a person walking through the forest at night may not see it until they are almost on top of it.
+P029|HOW DANGEROUS IS IT TO PEOPLE|But here is something surprising. A large study in Amazonas State, Brazil, looked at more than nine thousand snakebites between two thousand seven and two thousand twelve.
+P030|HOW DANGEROUS IS IT TO PEOPLE|Doctors judged that about one in four identified bites were probably caused by a bushmaster. Almost three quarters came from lanceheads, the Bothrops snakes like the fer-de-lance.
+P031|HOW DANGEROUS IS IT TO PEOPLE|And with antivenom given to ninety six percent of bushmaster patients, the death rate was about zero point six percent, almost the same as for lanceheads.
+P032|HOW DANGEROUS IS IT TO PEOPLE|In other words, the bushmaster is deadly, but modern hospitals and antivenom save most victims who reach them in time. The real danger is distance, in a rainforest where help can be days away.
+P033|HOW DANGEROUS IS IT TO PEOPLE|So, if you ever see one, the advice is simple: stay still, back away slowly, and never try to touch or kill it.
+P034|BUSHMASTER VS FER-DE-LANCE|That brings up another popular question. Which is more dangerous, the bushmaster or the fer-de-lance?
+P035|BUSHMASTER VS FER-DE-LANCE|The fer-de-lance and its relatives bite far more people, because they are common and often live near farms and villages. The bushmaster is bigger, carries more venom, and prefers deep, undisturbed forest.
+P036|BUSHMASTER VS FER-DE-LANCE|One is the everyday danger. The other is the giant hiding deeper in the forest. But that is not where its story gets truly unusual. That happens underground.
+P037|A MOTHER UNDERGROUND|Almost every pit viper in the Americas gives birth to live young. The bushmaster does not. It is the only egg laying pit viper in the New World.
+P038|A MOTHER UNDERGROUND|The female lays a clutch of roughly five to nineteen eggs, often inside an old agouti burrow. Then she does something rare among snakes.
+P039|A MOTHER UNDERGROUND|She coils around her eggs and stays with them. She does not eat during incubation. Sources say she leaves only briefly, if at all, for a drink of water.
+P040|A MOTHER UNDERGROUND|For around two months, sometimes close to eighty days, she guards them in the dark. When the eggs hatch, her job is done, and she leaves.
+P041|BORN DANGEROUS|The hatchlings are already thirty to fifty centimeters long. And they arrive fully armed, with working fangs and venom from day one.
+P042|BORN DANGEROUS|Young bushmasters also have a secret weapon: a bright orange or yellow tail tip. Scientists believe it works as a lure, drawing small animals close enough to strike.
+P043|BORN DANGEROUS|They lose that bright color as they grow, and reach adult coloring in one to two years. By around four years old, they are ready to breed.
+P044|BORN DANGEROUS|In the wild, adults have few predators besides humans. Which leads to the final twist in this story.
+P045|THE TWIST|For a snake with such a fearsome reputation, the bushmaster is surprisingly fragile. It rarely lives long in captivity, and it depends on large areas of warm, undisturbed forest.
+P046|THE TWIST|And here's the strangest part. In laboratory tests on mice, its venom does not rank among the most potent of all vipers. Yet bites to humans can be devastating. Part of the answer may be the sheer amount of venom a big bushmaster can deliver, and its unusual effects on the heart and circulation.
+P047|THE TWIST|Today the IUCN lists the bushmaster as Least Concern. But as forests are cleared and fragmented, the deep, quiet worlds it needs are shrinking.
+P048|ENDING|The bushmaster is not a monster hunting people. It is an ambush predator that spends most of its life hidden, waiting in silence for a rat to walk by.
+P049|ENDING|A mother that guards her eggs for months in the dark. A newborn that hunts with a glowing tail. A giant viper that warns you only with the rustle of dead leaves.
+P050|ENDING|Silent fate. Maybe the name is right. Because in the Amazon, the most dangerous animals are often the ones you never see.
+P051|ENDING|If you want to meet the other killers of the rainforest, from the jaguar to the giant anaconda, the next episode is waiting for you. Subscribe, and keep exploring the Amazon with us.
