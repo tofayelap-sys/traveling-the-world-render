@@ -1,0 +1,401 @@
+{
+"name": "AMAZON_EP005_BLACK_CAIMAN_ch2",
+"a0": 176.978,
+"a1": 361.904,
+"audio": "audio_ch2.m4a",
+"shots": [
+{
+"id": "12656868",
+"key": "tor3",
+"url": "https://videos.pexels.com/video-files/12656868/12656868-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.71,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE NIGHT HUNTER",
+"t0": 176.978,
+"text": [
+{
+"t": "THE NIGHT HUNTER",
+"sub": "Eyes built for the dark",
+"at": 0.5
+}
+]
+},
+{
+"id": "5742215",
+"key": "cro51",
+"url": "https://videos.pexels.com/video-files/5742215/5742215-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.71,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE NIGHT HUNTER",
+"t0": 183.688,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "2894897",
+"key": "tor4",
+"url": "https://videos.pexels.com/video-files/2894897/2894897-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.71,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE NIGHT HUNTER",
+"t0": 190.398
+},
+{
+"id": "18197395",
+"key": "cro12",
+"url": "https://videos.pexels.com/video-files/18197395/18197395-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.71,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE NIGHT HUNTER",
+"t0": 197.108,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "30026544",
+"key": "cro22",
+"url": "https://videos.pexels.com/video-files/30026544/12882200_1920_1080_25fps.mp4",
+"start": 7.61,
+"dur": 6.71,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE NIGHT HUNTER",
+"t0": 203.818,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "27588718",
+"key": "cro38",
+"url": "https://videos.pexels.com/video-files/27588718/12176797_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.709,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE NIGHT HUNTER",
+"t0": 210.528,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "10397420",
+"key": "snl2",
+"url": "https://videos.pexels.com/video-files/10397420/10397420-hd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.206,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHAT IT EATS",
+"t0": 217.237,
+"text": [
+{
+"t": "WHAT DOES IT EAT?",
+"sub": "Snails to capybaras",
+"at": 0.5
+}
+]
+},
+{
+"id": "40473464",
+"key": "fish1",
+"url": "https://videos.pexels.com/video-files/40473464/17294837_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.206,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHAT IT EATS",
+"t0": 223.443
+},
+{
+"id": "40034695",
+"key": "fish4",
+"url": "https://videos.pexels.com/video-files/40034695/17085588_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.206,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "WHAT IT EATS",
+"t0": 229.649
+},
+{
+"id": "10344350",
+"key": "cap1",
+"url": "https://videos.pexels.com/video-files/10344350/10344350-hd_1920_1080_24fps.mp4",
+"start": 6.87,
+"dur": 6.206,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "WHAT IT EATS",
+"t0": 235.855,
+"note": "Capybara"
+},
+{
+"id": "3853971",
+"key": "tur2",
+"url": "https://videos.pexels.com/video-files/3853971/3853971-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.206,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHAT IT EATS",
+"t0": 242.061
+},
+{
+"id": "40114016",
+"key": "dee2",
+"url": "https://videos.pexels.com/video-files/40114016/17123462_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.206,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHAT IT EATS",
+"t0": 248.267
+},
+{
+"id": "17095869",
+"key": "cro24",
+"url": "https://videos.pexels.com/video-files/17095869/17095869-hd_1920_1080_30fps.mp4",
+"start": 7.61,
+"dur": 6.209,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHAT IT EATS",
+"t0": 254.473,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "38751532",
+"key": "str9",
+"url": "https://videos.pexels.com/video-files/38751532/16464214_3840_2160_25fps.mp4",
+"start": 7.58,
+"dur": 6.52,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "JAGUAR AND ANACONDA",
+"t0": 260.682,
+"text": [
+{
+"t": "JAGUAR, ANACONDA, CAIMAN",
+"sub": "Who wins?",
+"at": 0.5
+}
+]
+},
+{
+"id": "4185628",
+"key": "cro44",
+"url": "https://videos.pexels.com/video-files/4185628/4185628-hd_1920_1080_29fps.mp4",
+"start": 7.58,
+"dur": 6.52,
+"move": "none",
+"fps": 29,
+"speed": 1.0,
+"sec": "JAGUAR AND ANACONDA",
+"t0": 267.202,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "10041586",
+"key": "cro41",
+"url": "https://videos.pexels.com/video-files/10041586/10041586-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.52,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "JAGUAR AND ANACONDA",
+"t0": 273.722,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "16515988",
+"key": "cro52",
+"url": "https://videos.pexels.com/video-files/16515988/16515988-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.52,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "JAGUAR AND ANACONDA",
+"t0": 280.242,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "7722932",
+"key": "cro19",
+"url": "https://videos.pexels.com/video-files/7722932/7722932-hd_1920_1080_25fps.mp4",
+"start": 6.87,
+"dur": 6.52,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "JAGUAR AND ANACONDA",
+"t0": 286.762,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "16515988",
+"key": "cro52",
+"url": "https://videos.pexels.com/video-files/16515988/16515988-hd_1920_1080_30fps.mp4",
+"start": 7.32,
+"dur": 6.52,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "JAGUAR AND ANACONDA",
+"t0": 293.282,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "30219147",
+"key": "boat3",
+"url": "https://videos.pexels.com/video-files/30219147/12956353_3840_2160_24fps.mp4",
+"start": 7.4,
+"dur": 6.519,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "JAGUAR AND ANACONDA",
+"t0": 299.802
+},
+{
+"id": "26861315",
+"key": "cro7",
+"url": "https://videos.pexels.com/video-files/26861315/12023241_2880_2160_24fps.mp4",
+"start": 7.58,
+"dur": 6.176,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "A MOTHER'S WATCH",
+"t0": 306.321,
+"text": [
+{
+"t": "A MOTHER'S WATCH",
+"sub": "Nest mound \u00b7 up to 65 eggs",
+"at": 0.5
+}
+],
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "9503664",
+"key": "fld4",
+"url": "https://videos.pexels.com/video-files/9503664/9503664-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.176,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "A MOTHER'S WATCH",
+"t0": 312.497
+},
+{
+"id": "27064128",
+"key": "cro15",
+"url": "https://videos.pexels.com/video-files/27064128/12061643_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.176,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "A MOTHER'S WATCH",
+"t0": 318.673,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "16515988",
+"key": "cro52",
+"url": "https://videos.pexels.com/video-files/16515988/16515988-hd_1920_1080_30fps.mp4",
+"start": 14.34,
+"dur": 6.176,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "A MOTHER'S WATCH",
+"t0": 324.849,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "39017994",
+"key": "vul4",
+"url": "https://videos.pexels.com/video-files/39017994/16603416_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.176,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "A MOTHER'S WATCH",
+"t0": 331.025,
+"note": "Black vulture"
+},
+{
+"id": "18062980",
+"key": "coa3",
+"url": "https://videos.pexels.com/video-files/18062980/18062980-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.176,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "A MOTHER'S WATCH",
+"t0": 337.201
+},
+{
+"id": "39017934",
+"key": "vul1",
+"url": "https://videos.pexels.com/video-files/39017934/16603360_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.176,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "A MOTHER'S WATCH",
+"t0": 343.377,
+"note": "Black vulture"
+},
+{
+"id": "16515988",
+"key": "cro52",
+"url": "https://videos.pexels.com/video-files/16515988/16515988-hd_1920_1080_30fps.mp4",
+"start": 21.02,
+"dur": 6.176,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "A MOTHER'S WATCH",
+"t0": 349.553,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "38751532",
+"key": "str9",
+"url": "https://videos.pexels.com/video-files/38751532/16464214_3840_2160_25fps.mp4",
+"start": 14.61,
+"dur": 6.175,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "A MOTHER'S WATCH",
+"t0": 355.729
+}
+]
+}

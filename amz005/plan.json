@@ -1,0 +1,337 @@
+{
+ "name": "AMAZON_EP005_BLACK_CAIMAN",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "cro31",
+    "cro25",
+    "cap1",
+    "cro19",
+    "cro9",
+    "cro40",
+    "boat7"
+   ],
+   "card": null,
+   "music": "mahler1",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.8
+    ]
+   ]
+  },
+  "MEET THE BLACK CAIMAN": {
+   "keys": [
+    "cro6",
+    "cro7",
+    "cro44",
+    "cro33",
+    "str9",
+    "cro17"
+   ],
+   "card": [
+    "THE BLACK CAIMAN",
+    "Melanosuchus niger \u00b7 largest predator in the Amazon"
+   ],
+   "music": "mahler1",
+   "sfx": []
+  },
+  "HOW BIG": {
+   "keys": [
+    "cro22",
+    "cro24",
+    "cro16",
+    "cro47",
+    "cro30",
+    "cro26",
+    "cro18"
+   ],
+   "card": [
+    "HOW BIG DO THEY GET?",
+    "Adults 7\u20139.5 ft \u00b7 old males 13\u201316 ft"
+   ],
+   "music": "brahms4",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.7
+    ]
+   ]
+  },
+  "WHERE IT LIVES": {
+   "keys": [
+    "riv11",
+    "sun7",
+    "boat3",
+    "fld2",
+    "str7",
+    "cro25",
+    "wet5"
+   ],
+   "card": [
+    "WHERE DOES IT LIVE?",
+    "Slow rivers, lakes, flooded forest"
+   ],
+   "music": "brahms4",
+   "sfx": []
+  },
+  "THE NIGHT HUNTER": {
+   "keys": [
+    "tor3",
+    "cro51",
+    "tor4",
+    "cro12",
+    "cro22",
+    "cro38"
+   ],
+   "card": [
+    "THE NIGHT HUNTER",
+    "Eyes built for the dark"
+   ],
+   "music": "mahler1",
+   "sfx": []
+  },
+  "WHAT IT EATS": {
+   "keys": [
+    "snl2",
+    "fish1",
+    "fish4",
+    "cap1",
+    "tur2",
+    "dee2",
+    "cro24"
+   ],
+   "card": [
+    "WHAT DOES IT EAT?",
+    "Snails to capybaras"
+   ],
+   "music": "brahms4",
+   "sfx": []
+  },
+  "JAGUAR AND ANACONDA": {
+   "keys": [
+    "str9",
+    "cro44",
+    "cro41",
+    "cro52",
+    "cro19",
+    "cro52",
+    "boat3"
+   ],
+   "card": [
+    "JAGUAR, ANACONDA, CAIMAN",
+    "Who wins?"
+   ],
+   "music": "brahms4",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.7
+    ]
+   ]
+  },
+  "A MOTHER'S WATCH": {
+   "keys": [
+    "cro7",
+    "fld4",
+    "cro15",
+    "cro52",
+    "vul4",
+    "coa3",
+    "vul1",
+    "cro52",
+    "str9"
+   ],
+   "card": [
+    "A MOTHER'S WATCH",
+    "Nest mound \u00b7 up to 65 eggs"
+   ],
+   "music": "scheher",
+   "sfx": []
+  },
+  "HUNTED TO THE EDGE": {
+   "keys": [
+    "lea1",
+    "lea3",
+    "cro42",
+    "lea4",
+    "lea6",
+    "boat10"
+   ],
+   "card": [
+    "HUNTED TO THE EDGE",
+    "Skin trade, 1940s\u20131970s"
+   ],
+   "music": "scheher",
+   "sfx": []
+  },
+  "THE COMEBACK": {
+   "keys": [
+    "sun7",
+    "boat3",
+    "cro44",
+    "riv11",
+    "cro30",
+    "str7",
+    "cro33"
+   ],
+   "card": [
+    "THE COMEBACK",
+    "IUCN: Lower Risk / Least Concern"
+   ],
+   "music": "dvorak8",
+   "sfx": []
+  },
+  "ATTACKS ON HUMANS": {
+   "keys": [
+    "net3",
+    "boat6",
+    "cro52",
+    "cro9",
+    "mud3",
+    "net5"
+   ],
+   "card": [
+    "DOES IT ATTACK HUMANS?",
+    "Rare \u2014 but real"
+   ],
+   "music": "mahler1",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.7
+    ]
+   ]
+  },
+  "THE TWIST": {
+   "keys": [
+    "net10",
+    "net9",
+    "boat7",
+    "net11",
+    "cro18",
+    "fish5",
+    "net3"
+   ],
+   "card": [
+    "THE TWIST",
+    "Caimans and fishers' catches"
+   ],
+   "music": "scheher",
+   "sfx": []
+  },
+  "ENDING": {
+   "keys": [
+    "boat3",
+    "cro38",
+    "cro51",
+    "brd3",
+    "boat10",
+    "str9"
+   ],
+   "card": null,
+   "music": "dvorak8",
+   "sfx": []
+  }
+ },
+ "fallback": [
+  "riv11",
+  "boat3",
+  "str7",
+  "str9",
+  "sun7",
+  "wet5",
+  "mud3",
+  "brd3"
+ ],
+ "hd_ok": [
+  "cro31",
+  "cro25",
+  "cro19",
+  "cro6",
+  "cro7",
+  "cro44",
+  "cro33",
+  "cro22",
+  "cro24",
+  "cro47",
+  "cro26",
+  "cro40",
+  "cro30",
+  "cro9",
+  "cro41",
+  "cro12",
+  "cro18",
+  "cro51",
+  "cro52",
+  "cro42",
+  "cap1",
+  "fish4",
+  "net9",
+  "net5",
+  "net11",
+  "dee2",
+  "dee3",
+  "coa2",
+  "tap1",
+  "tur1",
+  "fld2",
+  "fld4",
+  "fld6"
+ ],
+ "stand_in": [],
+ "notes": {
+  "cro12": "Illustrative: related crocodilian",
+  "cro6": "Illustrative: related crocodilian",
+  "cro9": "Illustrative: related crocodilian",
+  "cro52": "Illustrative: related crocodilian",
+  "cro40": "Illustrative: related crocodilian",
+  "cro18": "Illustrative: related crocodilian",
+  "cro51": "Illustrative: related crocodilian",
+  "cro38": "Illustrative: related crocodilian",
+  "cro26": "Illustrative: related crocodilian",
+  "cro30": "Illustrative: related crocodilian",
+  "cro44": "Illustrative: related crocodilian",
+  "cro19": "Illustrative: related crocodilian",
+  "cro16": "Illustrative: related crocodilian",
+  "cro7": "Illustrative: related crocodilian",
+  "cro24": "Illustrative: related crocodilian",
+  "cro47": "Illustrative: related crocodilian",
+  "cro42": "Illustrative: related crocodilian",
+  "cro31": "Illustrative: related crocodilian",
+  "cro41": "Illustrative: related crocodilian",
+  "cro25": "Illustrative: related crocodilian",
+  "cro22": "Illustrative: related crocodilian",
+  "cro17": "Illustrative: related crocodilian",
+  "cro33": "Illustrative: related crocodilian",
+  "cap1": "Capybara",
+  "cro15": "Illustrative: related crocodilian",
+  "vul4": "Black vulture",
+  "vul1": "Black vulture"
+ },
+ "chapters": [
+  [
+   "COLD OPEN",
+   "MEET THE BLACK CAIMAN",
+   "HOW BIG",
+   "WHERE IT LIVES"
+  ],
+  [
+   "THE NIGHT HUNTER",
+   "WHAT IT EATS",
+   "JAGUAR AND ANACONDA",
+   "A MOTHER'S WATCH"
+  ],
+  [
+   "HUNTED TO THE EDGE",
+   "THE COMEBACK",
+   "ATTACKS ON HUMANS",
+   "THE TWIST",
+   "ENDING"
+  ]
+ ]
+}

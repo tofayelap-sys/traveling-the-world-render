@@ -1,0 +1,426 @@
+{
+ "total": 570.107,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 5.739
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 8.989,
+   "dur": 8.149
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 17.888,
+   "dur": 12.139
+  },
+  {
+   "id": "P004",
+   "sec": "COLD OPEN",
+   "start": 30.777,
+   "dur": 10.581
+  },
+  {
+   "id": "P005",
+   "sec": "MEET THE BLACK CAIMAN",
+   "start": 43.058,
+   "dur": 9.856
+  },
+  {
+   "id": "P006",
+   "sec": "MEET THE BLACK CAIMAN",
+   "start": 53.664,
+   "dur": 9.771
+  },
+  {
+   "id": "P007",
+   "sec": "MEET THE BLACK CAIMAN",
+   "start": 64.185,
+   "dur": 10.069
+  },
+  {
+   "id": "P008",
+   "sec": "MEET THE BLACK CAIMAN",
+   "start": 75.004,
+   "dur": 7.061
+  },
+  {
+   "id": "P009",
+   "sec": "HOW BIG",
+   "start": 83.765,
+   "dur": 6.443
+  },
+  {
+   "id": "P010",
+   "sec": "HOW BIG",
+   "start": 90.958,
+   "dur": 6.08
+  },
+  {
+   "id": "P011",
+   "sec": "HOW BIG",
+   "start": 97.788,
+   "dur": 13.163
+  },
+  {
+   "id": "P012",
+   "sec": "HOW BIG",
+   "start": 111.701,
+   "dur": 5.056
+  },
+  {
+   "id": "P013",
+   "sec": "HOW BIG",
+   "start": 117.507,
+   "dur": 12.203
+  },
+  {
+   "id": "P014",
+   "sec": "WHERE IT LIVES",
+   "start": 131.409,
+   "dur": 10.987
+  },
+  {
+   "id": "P015",
+   "sec": "WHERE IT LIVES",
+   "start": 143.146,
+   "dur": 8.363
+  },
+  {
+   "id": "P016",
+   "sec": "WHERE IT LIVES",
+   "start": 152.259,
+   "dur": 12.8
+  },
+  {
+   "id": "P017",
+   "sec": "WHERE IT LIVES",
+   "start": 165.809,
+   "dur": 10.069
+  },
+  {
+   "id": "P018",
+   "sec": "THE NIGHT HUNTER",
+   "start": 177.578,
+   "dur": 4.8
+  },
+  {
+   "id": "P019",
+   "sec": "THE NIGHT HUNTER",
+   "start": 183.128,
+   "dur": 15.936
+  },
+  {
+   "id": "P020",
+   "sec": "THE NIGHT HUNTER",
+   "start": 199.814,
+   "dur": 6.869
+  },
+  {
+   "id": "P021",
+   "sec": "THE NIGHT HUNTER",
+   "start": 207.433,
+   "dur": 8.704
+  },
+  {
+   "id": "P022",
+   "sec": "WHAT IT EATS",
+   "start": 217.837,
+   "dur": 4.565
+  },
+  {
+   "id": "P023",
+   "sec": "WHAT IT EATS",
+   "start": 223.153,
+   "dur": 4.907
+  },
+  {
+   "id": "P024",
+   "sec": "WHAT IT EATS",
+   "start": 228.809,
+   "dur": 5.973
+  },
+  {
+   "id": "P025",
+   "sec": "WHAT IT EATS",
+   "start": 235.533,
+   "dur": 8.0
+  },
+  {
+   "id": "P026",
+   "sec": "WHAT IT EATS",
+   "start": 244.283,
+   "dur": 5.547
+  },
+  {
+   "id": "P027",
+   "sec": "WHAT IT EATS",
+   "start": 250.579,
+   "dur": 9.003
+  },
+  {
+   "id": "P028",
+   "sec": "JAGUAR AND ANACONDA",
+   "start": 261.282,
+   "dur": 5.973
+  },
+  {
+   "id": "P029",
+   "sec": "JAGUAR AND ANACONDA",
+   "start": 268.005,
+   "dur": 8.256
+  },
+  {
+   "id": "P030",
+   "sec": "JAGUAR AND ANACONDA",
+   "start": 277.011,
+   "dur": 9.877
+  },
+  {
+   "id": "P031",
+   "sec": "JAGUAR AND ANACONDA",
+   "start": 287.639,
+   "dur": 6.059
+  },
+  {
+   "id": "P032",
+   "sec": "JAGUAR AND ANACONDA",
+   "start": 294.447,
+   "dur": 10.773
+  },
+  {
+   "id": "P033",
+   "sec": "A MOTHER'S WATCH",
+   "start": 306.921,
+   "dur": 3.221
+  },
+  {
+   "id": "P034",
+   "sec": "A MOTHER'S WATCH",
+   "start": 310.892,
+   "dur": 7.381
+  },
+  {
+   "id": "P035",
+   "sec": "A MOTHER'S WATCH",
+   "start": 319.023,
+   "dur": 9.024
+  },
+  {
+   "id": "P036",
+   "sec": "A MOTHER'S WATCH",
+   "start": 328.797,
+   "dur": 5.227
+  },
+  {
+   "id": "P037",
+   "sec": "A MOTHER'S WATCH",
+   "start": 334.774,
+   "dur": 15.616
+  },
+  {
+   "id": "P038",
+   "sec": "A MOTHER'S WATCH",
+   "start": 351.14,
+   "dur": 9.664
+  },
+  {
+   "id": "P039",
+   "sec": "HUNTED TO THE EDGE",
+   "start": 362.504,
+   "dur": 5.76
+  },
+  {
+   "id": "P040",
+   "sec": "HUNTED TO THE EDGE",
+   "start": 369.014,
+   "dur": 6.827
+  },
+  {
+   "id": "P041",
+   "sec": "HUNTED TO THE EDGE",
+   "start": 376.591,
+   "dur": 8.128
+  },
+  {
+   "id": "P042",
+   "sec": "HUNTED TO THE EDGE",
+   "start": 385.469,
+   "dur": 14.741
+  },
+  {
+   "id": "P043",
+   "sec": "THE COMEBACK",
+   "start": 401.91,
+   "dur": 2.283
+  },
+  {
+   "id": "P044",
+   "sec": "THE COMEBACK",
+   "start": 404.943,
+   "dur": 8.128
+  },
+  {
+   "id": "P045",
+   "sec": "THE COMEBACK",
+   "start": 413.821,
+   "dur": 10.176
+  },
+  {
+   "id": "P046",
+   "sec": "THE COMEBACK",
+   "start": 424.747,
+   "dur": 8.384
+  },
+  {
+   "id": "P047",
+   "sec": "THE COMEBACK",
+   "start": 433.881,
+   "dur": 9.856
+  },
+  {
+   "id": "P048",
+   "sec": "ATTACKS ON HUMANS",
+   "start": 445.437,
+   "dur": 4.651
+  },
+  {
+   "id": "P049",
+   "sec": "ATTACKS ON HUMANS",
+   "start": 450.837,
+   "dur": 9.941
+  },
+  {
+   "id": "P050",
+   "sec": "ATTACKS ON HUMANS",
+   "start": 461.529,
+   "dur": 9.707
+  },
+  {
+   "id": "P051",
+   "sec": "ATTACKS ON HUMANS",
+   "start": 471.985,
+   "dur": 13.056
+  },
+  {
+   "id": "P052",
+   "sec": "THE TWIST",
+   "start": 486.741,
+   "dur": 7.083
+  },
+  {
+   "id": "P053",
+   "sec": "THE TWIST",
+   "start": 494.574,
+   "dur": 11.669
+  },
+  {
+   "id": "P054",
+   "sec": "THE TWIST",
+   "start": 506.993,
+   "dur": 14.891
+  },
+  {
+   "id": "P055",
+   "sec": "THE TWIST",
+   "start": 522.634,
+   "dur": 7.595
+  },
+  {
+   "id": "P056",
+   "sec": "ENDING",
+   "start": 531.929,
+   "dur": 6.784
+  },
+  {
+   "id": "P057",
+   "sec": "ENDING",
+   "start": 539.463,
+   "dur": 6.336
+  },
+  {
+   "id": "P058",
+   "sec": "ENDING",
+   "start": 546.549,
+   "dur": 9.067
+  },
+  {
+   "id": "P059",
+   "sec": "ENDING",
+   "start": 556.365,
+   "dur": 6.741
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 42.458
+  },
+  {
+   "sec": "MEET THE BLACK CAIMAN",
+   "t0": 42.458,
+   "t1": 83.165
+  },
+  {
+   "sec": "HOW BIG",
+   "t0": 83.165,
+   "t1": 130.809
+  },
+  {
+   "sec": "WHERE IT LIVES",
+   "t0": 130.809,
+   "t1": 176.978
+  },
+  {
+   "sec": "THE NIGHT HUNTER",
+   "t0": 176.978,
+   "t1": 217.237
+  },
+  {
+   "sec": "WHAT IT EATS",
+   "t0": 217.237,
+   "t1": 260.682
+  },
+  {
+   "sec": "JAGUAR AND ANACONDA",
+   "t0": 260.682,
+   "t1": 306.321
+  },
+  {
+   "sec": "A MOTHER'S WATCH",
+   "t0": 306.321,
+   "t1": 361.904
+  },
+  {
+   "sec": "HUNTED TO THE EDGE",
+   "t0": 361.904,
+   "t1": 401.31
+  },
+  {
+   "sec": "THE COMEBACK",
+   "t0": 401.31,
+   "t1": 444.837
+  },
+  {
+   "sec": "ATTACKS ON HUMANS",
+   "t0": 444.837,
+   "t1": 486.141
+  },
+  {
+   "sec": "THE TWIST",
+   "t0": 486.141,
+   "t1": 531.329
+  },
+  {
+   "sec": "ENDING",
+   "t0": 531.329,
+   "t1": 570.107
+  }
+ ]
+}
