@@ -3,11 +3,11 @@
 "sections": {
 "COLD OPEN": {
 "keys": [
-"lio10",
-"tig8",
-"cai1",
-"tur3",
-"cai4",
+"tig4",
+"lio5",
+"jag1",
+"cai3",
+"fld2",
 "jag1"
 ],
 "card": null,
@@ -22,15 +22,14 @@
 },
 "MEET THE JAGUAR": {
 "keys": [
-"cj1",
-"riv1",
-"lio3",
-"tig5",
-"riv8",
+"jag1",
+"riv9",
+"lio8",
+"tig4",
+"riv7",
 "wet4",
 "wet2",
-"jgl6",
-"cj2"
+"riv4"
 ],
 "card": [
 "THE JAGUAR",
@@ -41,15 +40,15 @@
 },
 "JAGUAR OR LEOPARD": {
 "keys": [
-"leo1",
-"leo4",
-"leo2",
+"leo7",
 "leo6",
 "leo9",
-"leo5",
 "leo10",
-"cj3",
-"leo3"
+"leo5",
+"blk3",
+"jag1",
+"leo7",
+"leo6"
 ],
 "card": [
 "JAGUAR OR LEOPARD?",
@@ -60,15 +59,13 @@
 },
 "THE BITE": {
 "keys": [
-"tig6",
-"tig7",
-"tig3",
-"lio4",
-"cai9",
-"cai1",
-"tur3",
+"lio5",
+"tig4",
+"jag1",
 "cai7",
-"cj4"
+"cai3",
+"jag1",
+"fld2"
 ],
 "card": [
 "THE BITE",
@@ -85,17 +82,16 @@
 },
 "THE WATER CAT": {
 "keys": [
-"str5",
 "fld2",
-"fld5",
-"wet6",
-"riv5",
-"cai2",
+"str1",
+"riv6",
+"riv7",
+"wet4",
 "cai3",
-"cai8",
-"wet7",
-"fld7",
-"cj5"
+"cai7",
+"str7",
+"riv9",
+"wet2"
 ],
 "card": [
 "CAN JAGUARS SWIM?",
@@ -112,20 +108,19 @@
 },
 "WHAT JAGUARS EAT": {
 "keys": [
-"der3",
+"der1",
 "pig3",
-"cap1",
-"tap1",
+"tap2",
+"tap3",
 "mon7",
-"arm1",
-"cai5",
-"cap2",
-"cap4",
-"tur1",
-"tur2",
-"tur4",
-"che3",
-"jgl5"
+"mon8",
+"arm2",
+"cai7",
+"pig4",
+"der1",
+"che4",
+"pig5",
+"cam1"
 ],
 "card": [
 "WHAT DO JAGUARS EAT?",
@@ -136,11 +131,11 @@
 },
 "BLACK JAGUARS": {
 "keys": [
-"blk2",
 "blk1",
 "blk3",
-"blk2",
-"blk1"
+"nite3",
+"blk1",
+"blk3"
 ],
 "card": [
 "BLACK JAGUARS",
@@ -151,13 +146,12 @@
 },
 "A SOLITARY LIFE": {
 "keys": [
-"jgl6",
-"wet3",
-"str3",
-"lio7",
+"riv9",
+"wet2",
+"str1",
 "lio5",
-"str7",
-"jgl2"
+"lio8",
+"riv4"
 ],
 "card": [
 "A SOLITARY LIFE",
@@ -170,11 +164,9 @@
 "keys": [
 "riv6",
 "riv7",
-"jgl1",
-"nite1",
-"nite2",
-"str4",
-"riv10"
+"str7",
+"nite3",
+"mon2"
 ],
 "card": [
 "DO JAGUARS ATTACK HUMANS?",
@@ -185,21 +177,17 @@
 },
 "THE THREATS": {
 "keys": [
-"def1",
-"def5",
-"def6",
+"def2",
+"def4",
 "def7",
-"def8",
-"cow1",
-"cow3",
-"cow4",
+"cow2",
 "fir1",
 "fir2",
+"fir3",
 "fir7",
-"fir4",
-"fir5",
 "fir8",
-"def2"
+"def2",
+"def4"
 ],
 "card": [
 "THE THREATS",
@@ -211,14 +199,13 @@
 "THE TWIST": {
 "keys": [
 "cam1",
-"jgl7",
-"mon5",
+"mon2",
 "riv9",
-"riv3",
-"riv11",
-"wet5",
-"riv2",
-"blk2"
+"riv4",
+"str1",
+"wet4",
+"sun3",
+"riv7"
 ],
 "card": [
 "HOW MANY JAGUARS ARE LEFT?",
@@ -236,10 +223,9 @@
 "ENDING": {
 "keys": [
 "def4",
-"riv12",
-"sun1",
+"riv4",
 "sun2",
-"sun4",
+"sun3",
 "jag1"
 ],
 "card": null,
@@ -248,23 +234,17 @@
 }
 },
 "fallback": [
-"jgl1",
-"jgl2",
-"jgl5",
-"jgl6",
-"riv1",
-"riv3",
-"riv8",
+"riv4",
+"riv6",
+"riv7",
 "riv9",
-"riv11",
 "str1",
-"str2",
-"str6",
-"str8",
-"wet1",
-"fld3",
-"fld4",
-"fld6"
+"str7",
+"wet2",
+"wet4",
+"fld2",
+"sun2",
+"sun3"
 ],
 "stand_in": [
 "cai1",
@@ -331,7 +311,15 @@
 "lio7": "Lion \u2014 for comparison",
 "lio10": "Lion \u2014 for comparison",
 "che3": "Cheetah \u2014 for comparison",
-"jag1": "Jaguar"
+"jag1": "Jaguar",
+"lio8": "Lioness and cub (illustrative)",
+"tig4": "Tiger \u2014 for comparison",
+"che4": "Cheetah \u2014 for comparison",
+"pig3": "Illustrative: wild boar (peccary relative)",
+"pig4": "Illustrative: wild boar (peccary relative)",
+"pig5": "Illustrative: wild boar (peccary relative)",
+"tap2": "Lowland tapir",
+"tap3": "Lowland tapir"
 },
 "chapters": [
 [
