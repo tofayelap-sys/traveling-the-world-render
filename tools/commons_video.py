@@ -13,6 +13,7 @@ def api(**p):
         except urllib.error.HTTPError as e:
             ra=int(e.headers.get('Retry-After','30')); print('HTTP',e.code,ra); time.sleep(ra+5)
     return {}
+MINW=int(open(f'{E}/commons_minw').read()) if os.path.exists(f'{E}/commons_minw') else 3840
 seen=set(); out=open(f'{E}/probe/commons.tsv','w'); n=0
 for q in open(f'{E}/commons_queries.txt'):
     q=q.strip()
@@ -26,7 +27,7 @@ for q in open(f'{E}/commons_queries.txt'):
         art=re.sub('<[^>]+>','',md.get('Artist',{}).get('value','')).strip().replace('\t',' ')[:80]
         okl=bool(re.search(r'cc0|public domain|cc by(-sa)? ?[234]',lic,re.I)) and not re.search(r'nc|nd',lic,re.I)
         print(q,'|',t,w,h,lic)
-        if w<3840 or h<2160 or w<h or not okl: continue
+        if w<MINW or h<MINW*9//16 or w<h or not okl: continue
         n+=1; url=ii['url']; dur=ii.get('duration',0)
         fr=[]
         for i,p in enumerate((0.1,0.5,0.9)):
