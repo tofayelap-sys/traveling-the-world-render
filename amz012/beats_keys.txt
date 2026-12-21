@@ -1,0 +1,54 @@
+P001 cow6 spl5
+P002 real2 bok7
+P003 pl30 bch1
+P004 teeth3 real1
+P005 pir24 rva5
+P006 xaer1 xwet fld1
+P007 real1 pir12
+P008 teeth3
+P009 pac1 sci3 bok5 sci1
+P010 pir7 ctm1 ctm3
+P011 teeth2
+P012 xaer4 rod4 real1
+P013 teeth6 cow2
+P014 bok3 xaer9
+P015 net6 cow4
+P016 cow4
+P017 typ2 typ4 bok6
+P018 cin2 pir25
+P019 xfre2 fru3
+P020 fsh2 fru4 fru1
+P021 xtet2 cic9
+P022 pl32 q3 spl4
+P023 swm5
+P024 cic7 sch3
+P025 mud1 xaer7 pir29
+P026 nws4 nws6 typ1
+P027 swm11 swm15
+P028 bch8 pl30
+P029 bch10 fet4 med1
+P030 bch3
+P031 xaer3 swm14 med1
+P032 swm14
+P033 wed1 xpnd wad2
+P034 dam3 wed4 dam9
+P035 wed2 net5
+P036 sch4 sch5
+P037 fld2 brd6
+P038 cic2 pir17
+P039 q2 dol3 q1 brd5
+P040 cic9 pir28 pir9
+P041 pac1
+P042 cic2 drm2
+P043 drm3 med1 pl32
+P044 fee9 rod2
+P045 pl2 q4
+P046 xdry pl12 wed1
+P047 swm15 swm5
+P048 pl21
+P049 xfsh1 pl15
+P050 gri5 fsh2 xsoup pan1
+P051 gri1 fsh3
+P052 cow1 net5
+P053 real1 brd1
+P054 xaer6 xaer5 sun3

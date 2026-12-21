@@ -29,13 +29,13 @@ for b in beats:
 for i,s in enumerate(secs): s['t0']=0 if i==0 else round(s['t0']-0.6,3); 
 for i,s in enumerate(secs): s['t1']=secs[i+1]['t0'] if i+1<len(secs) else total
 json.dump(dict(total=total,beats=beats,sections=secs),open(f'{E}/timeline.json','w'),indent=1)
-used={}  # id -> next free source second
+used={key2id[k]:v for k,v in P.get('starts',{}).items() if k in key2id}  # id -> next free source second
 def take(k,d,sp):
     i=key2id.get(k)
     if not i or i not in probe: return None
     s=used.get(i,0.3); need=d*sp
     if s+need>probe[i]['dur']-0.2: return None
-    used[i]=s+need+0.5; return i,s
+    used[i]=s+need+P.get("pad",0.5); return i,s
 shots=[]; standin=set(P.get('stand_in',[])); miss=[]
 for s in secs:
     sp_=P['sections'][s['sec']]; keys=sp_['keys']; span=s['t1']-s['t0']

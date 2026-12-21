@@ -1,0 +1,342 @@
+{
+"name": "AMAZON_EP012_PIRANHAS_ch2",
+"a0": 157.284,
+"a1": 320.543,
+"audio": "audio_ch2.m4a",
+"shots": [
+{
+"id": "30117908",
+"key": "bok3",
+"url": "https://videos.pexels.com/video-files/30117908/12916669_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.486,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE PRESIDENT AND THE COW",
+"t0": 157.284,
+"text": [
+{
+"t": "THE PRESIDENT AND THE COW",
+"sub": "Brazil, 1913",
+"at": 0.5
+}
+]
+},
+{
+"id": "px234023",
+"key": "xaer9",
+"url": "https://cdn.pixabay.com/video/2024/09/30/234023_large.mp4",
+"start": 0.3,
+"dur": 6.486,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE PRESIDENT AND THE COW",
+"t0": 163.77
+},
+{
+"id": "37796552",
+"key": "net6",
+"url": "https://videos.pexels.com/video-files/37796552/16032358_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.486,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE PRESIDENT AND THE COW",
+"t0": 170.256,
+"note": "Illustrative"
+},
+{
+"id": "11707592",
+"key": "cow4",
+"url": "https://videos.pexels.com/video-files/11707592/11707592-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.486,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE PRESIDENT AND THE COW",
+"t0": 176.742,
+"note": "Illustrative: cattle in another river"
+},
+{
+"id": "33068304",
+"key": "typ2",
+"url": "https://videos.pexels.com/video-files/33068304/14094862_1920_1080_20fps.mp4",
+"start": 0.3,
+"dur": 6.486,
+"move": "none",
+"fps": 20,
+"speed": 1.0,
+"sec": "THE PRESIDENT AND THE COW",
+"t0": 183.228
+},
+{
+"id": "34143147",
+"key": "typ4",
+"url": "https://videos.pexels.com/video-files/34143147/14476468_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.486,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE PRESIDENT AND THE COW",
+"t0": 189.714
+},
+{
+"id": "40999847",
+"key": "bok6",
+"url": "https://videos.pexels.com/video-files/40999847/17538879_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.486,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE PRESIDENT AND THE COW",
+"t0": 196.2
+},
+{
+"id": "856593",
+"key": "cin2",
+"url": "https://videos.pexels.com/video-files/856593/856593-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.487,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE PRESIDENT AND THE COW",
+"t0": 202.686
+},
+{
+"id": "px199308",
+"key": "xfre2",
+"url": "https://cdn.pixabay.com/video/2024/02/05/199308-909903223_large.mp4",
+"start": 0.3,
+"dur": 6.254,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "WHAT DO PIRANHAS EAT",
+"t0": 209.173,
+"text": [
+{
+"t": "WHAT DO PIRANHAS EAT?",
+"sub": "",
+"at": 0.5
+}
+],
+"note": "Illustrative: other freshwater fish"
+},
+{
+"id": "29037662",
+"key": "fru3",
+"url": "https://videos.pexels.com/video-files/29037662/12553189_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.254,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHAT DO PIRANHAS EAT",
+"t0": 215.427,
+"note": "Illustrative: other fruit"
+},
+{
+"id": "10354558",
+"key": "fsh2",
+"url": "https://videos.pexels.com/video-files/10354558/10354558-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.254,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHAT DO PIRANHAS EAT",
+"t0": 221.681,
+"note": "Illustrative: other fish"
+},
+{
+"id": "13576658",
+"key": "fru4",
+"url": "https://videos.pexels.com/video-files/13576658/13576658-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.254,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHAT DO PIRANHAS EAT",
+"t0": 227.935,
+"note": "Illustrative: other fruit"
+},
+{
+"id": "px27784",
+"key": "xtet2",
+"url": "https://cdn.pixabay.com/video/2019/10/11/27784-365891099_large.mp4",
+"start": 0.3,
+"dur": 6.254,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHAT DO PIRANHAS EAT",
+"t0": 234.189,
+"note": "Illustrative: other fish"
+},
+{
+"id": "6290542",
+"key": "pl32",
+"url": "https://videos.pexels.com/video-files/6290542/6290542-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.254,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHAT DO PIRANHAS EAT",
+"t0": 240.443,
+"note": "Illustrative"
+},
+{
+"id": "30143731",
+"key": "q3",
+"url": "https://videos.pexels.com/video-files/30143731/12926219_2560_1440_25fps.mp4",
+"start": 0.3,
+"dur": 6.254,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHAT DO PIRANHAS EAT",
+"t0": 246.697,
+"note": "Illustrative: other fish"
+},
+{
+"id": "20597837",
+"key": "spl4",
+"url": "https://videos.pexels.com/video-files/20597837/20597837-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.252,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "WHAT DO PIRANHAS EAT",
+"t0": 252.951
+},
+{
+"id": "31553322",
+"key": "swm5",
+"url": "https://videos.pexels.com/video-files/31553322/13447049_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.816,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "CAN PIRANHAS EAT A HUMAN",
+"t0": 259.203,
+"text": [
+{
+"t": "CAN PIRANHAS EAT A HUMAN?",
+"sub": "",
+"at": 0.5
+}
+],
+"note": "Illustrative: other swimmers"
+},
+{
+"id": "16012766",
+"key": "cic7",
+"url": "https://videos.pexels.com/video-files/16012766/16012766-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.816,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "CAN PIRANHAS EAT A HUMAN",
+"t0": 266.019,
+"note": "Illustrative: other fish"
+},
+{
+"id": "34263847",
+"key": "sch3",
+"url": "https://videos.pexels.com/video-files/34263847/14517387_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.816,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "CAN PIRANHAS EAT A HUMAN",
+"t0": 272.835,
+"note": "Illustrative: schooling sardines"
+},
+{
+"id": "2519447",
+"key": "mud1",
+"url": "https://videos.pexels.com/video-files/2519447/2519447-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.816,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "CAN PIRANHAS EAT A HUMAN",
+"t0": 279.651
+},
+{
+"id": "px216060",
+"key": "xaer7",
+"url": "https://cdn.pixabay.com/video/2024/06/10/216060_large.mp4",
+"start": 0.3,
+"dur": 6.816,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "CAN PIRANHAS EAT A HUMAN",
+"t0": 286.467
+},
+{
+"id": "7263305",
+"key": "nws4",
+"url": "https://videos.pexels.com/video-files/7263305/7263305-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.816,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "CAN PIRANHAS EAT A HUMAN",
+"t0": 293.283
+},
+{
+"id": "5530406",
+"key": "nws6",
+"url": "https://videos.pexels.com/video-files/5530406/5530406-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.816,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "CAN PIRANHAS EAT A HUMAN",
+"t0": 300.099
+},
+{
+"id": "34187599",
+"key": "typ1",
+"url": "https://videos.pexels.com/video-files/34187599/14491456_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.816,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "CAN PIRANHAS EAT A HUMAN",
+"t0": 306.915
+},
+{
+"id": "32074033",
+"key": "swm11",
+"url": "https://videos.pexels.com/video-files/32074033/13672479_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.812,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "CAN PIRANHAS EAT A HUMAN",
+"t0": 313.731,
+"note": "Illustrative: other swimmers"
+}
+]
+}

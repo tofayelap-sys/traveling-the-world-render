@@ -1,0 +1,620 @@
+{
+ "name": "AMAZON_EP012_PIRANHAS",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "cow6",
+    "real2",
+    "bok7",
+    "pl30",
+    "teeth3",
+    "real1"
+   ],
+   "card": null,
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     1.5,
+     0.35
+    ],
+    [
+     "impact",
+     10.6,
+     0.3
+    ]
+   ]
+  },
+  "WHAT IS A PIRANHA": {
+   "keys": [
+    "pir24",
+    "rva5",
+    "xaer1",
+    "xwet",
+    "real1",
+    "pir12",
+    "teeth3"
+   ],
+   "card": [
+    "WHAT IS A PIRANHA?",
+    ""
+   ],
+   "music": "borodin_steppes",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "THE TEETH": {
+   "keys": [
+    "pac1",
+    "sci3",
+    "bok5",
+    "pir7",
+    "ctm1",
+    "ctm3",
+    "teeth2",
+    "xaer4",
+    "rod4",
+    "teeth6",
+    "cow2"
+   ],
+   "card": [
+    "THE TEETH",
+    "320 newtons"
+   ],
+   "music": "brahms1",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "THE PRESIDENT AND THE COW": {
+   "keys": [
+    "bok3",
+    "xaer9",
+    "net6",
+    "cow4",
+    "typ2",
+    "typ4",
+    "bok6",
+    "cin2"
+   ],
+   "card": [
+    "THE PRESIDENT AND THE COW",
+    "Brazil, 1913"
+   ],
+   "music": "hebrides",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.25
+    ]
+   ]
+  },
+  "WHAT DO PIRANHAS EAT": {
+   "keys": [
+    "xfre2",
+    "fru3",
+    "fsh2",
+    "fru4",
+    "xtet2",
+    "pl32",
+    "q3",
+    "spl4"
+   ],
+   "card": [
+    "WHAT DO PIRANHAS EAT?",
+    ""
+   ],
+   "music": "borodin_steppes",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "CAN PIRANHAS EAT A HUMAN": {
+   "keys": [
+    "swm5",
+    "cic7",
+    "sch3",
+    "mud1",
+    "xaer7",
+    "nws4",
+    "nws6",
+    "typ1",
+    "swm11"
+   ],
+   "card": [
+    "CAN PIRANHAS EAT A HUMAN?",
+    ""
+   ],
+   "music": "nocturne",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "WHY PIRANHAS BITE": {
+   "keys": [
+    "bch8",
+    "pl30",
+    "bch10",
+    "fet4",
+    "bch3",
+    "xaer3",
+    "swm14",
+    "med1",
+    "wed1",
+    "xpnd",
+    "dam3",
+    "wed4",
+    "wed2",
+    "net5"
+   ],
+   "card": [
+    "WHY PIRANHAS BITE",
+    "Rosario, Christmas Day 2013"
+   ],
+   "music": "brahms1",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.3
+    ]
+   ]
+  },
+  "WHAT PIRANHAS FEAR": {
+   "keys": [
+    "sch4",
+    "sch5",
+    "fld2",
+    "brd6",
+    "cic2",
+    "q2",
+    "dol3",
+    "cic9",
+    "pir28"
+   ],
+   "card": [
+    "WHAT PIRANHAS FEAR",
+    ""
+   ],
+   "music": "hebrides",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "PIRANHAS BARK": {
+   "keys": [
+    "pac1",
+    "cic2",
+    "drm2",
+    "drm3",
+    "med1",
+    "pl32",
+    "fee9"
+   ],
+   "card": [
+    "PIRANHAS BARK",
+    ""
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "CAN YOU SWIM WITH PIRANHAS": {
+   "keys": [
+    "pl2",
+    "xdry",
+    "pl12",
+    "wed1",
+    "swm15",
+    "swm5",
+    "pl21"
+   ],
+   "card": [
+    "CAN YOU SWIM WITH PIRANHAS?",
+    ""
+   ],
+   "music": "borodin_steppes",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     30.0,
+     0.6
+    ]
+   ]
+  },
+  "THE TWIST": {
+   "keys": [
+    "xfsh1",
+    "gri5",
+    "xsoup",
+    "gri1",
+    "fsh3"
+   ],
+   "card": [
+    "THE TWIST",
+    ""
+   ],
+   "music": "hebrides",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "ENDING": {
+   "keys": [
+    "cow1",
+    "net5",
+    "real1",
+    "brd1",
+    "xaer6",
+    "xaer5",
+    "sun3"
+   ],
+   "card": null,
+   "music": "borodin_steppes",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  }
+ },
+ "fallback": [
+  "rva5",
+  "xaer1",
+  "xaer2",
+  "xaer3",
+  "xaer4",
+  "xaer5",
+  "xaer6",
+  "xaer7",
+  "xaer9"
+ ],
+ "chapters": [
+  [
+   "COLD OPEN",
+   "WHAT IS A PIRANHA",
+   "THE TEETH"
+  ],
+  [
+   "THE PRESIDENT AND THE COW",
+   "WHAT DO PIRANHAS EAT",
+   "CAN PIRANHAS EAT A HUMAN"
+  ],
+  [
+   "WHY PIRANHAS BITE",
+   "WHAT PIRANHAS FEAR"
+  ],
+  [
+   "PIRANHAS BARK",
+   "CAN YOU SWIM WITH PIRANHAS",
+   "THE TWIST",
+   "ENDING"
+  ]
+ ],
+ "stand_in": [],
+ "pad": 0.1,
+ "starts": {
+  "real1": 20.85,
+  "teeth3": 6.5,
+  "pl6": 9.0
+ },
+ "hd_ok": [
+  "pir15",
+  "pir24",
+  "pir25",
+  "cic1",
+  "cic2",
+  "sch3",
+  "sch4",
+  "sch5",
+  "sch6",
+  "sch7",
+  "sch9",
+  "fee3",
+  "fee4",
+  "fee6",
+  "fee8",
+  "teeth4",
+  "rva5",
+  "gri1",
+  "gri2",
+  "dam1",
+  "wad2",
+  "cow2",
+  "cow5",
+  "swm11",
+  "swm13",
+  "fet8",
+  "bch1",
+  "bch3",
+  "bch7",
+  "bch8",
+  "bch10",
+  "brd8",
+  "brd10",
+  "dol3",
+  "dol5",
+  "bok3",
+  "typ1",
+  "typ2",
+  "fld1",
+  "fld2",
+  "fld3",
+  "fru1",
+  "fru2",
+  "xput",
+  "xfsh2",
+  "xsoup",
+  "pl7",
+  "pl9",
+  "pl10",
+  "pl18",
+  "pl22",
+  "pl26",
+  "pl30",
+  "pl31",
+  "cin1",
+  "nws1",
+  "wed1",
+  "wed2",
+  "wed3",
+  "pan1",
+  "pan2",
+  "pan3",
+  "drm3",
+  "rod2",
+  "rod3",
+  "rod4",
+  "q1",
+  "q3",
+  "q4"
+ ],
+ "notes": {
+  "pir1": "Illustrative: other fish",
+  "pir2": "Illustrative: other fish",
+  "pir3": "Illustrative: other fish",
+  "pir4": "Illustrative: other fish",
+  "pir5": "Illustrative: other fish",
+  "pir6": "Illustrative: other fish",
+  "pir7": "Illustrative: other fish",
+  "pir8": "Illustrative: other fish",
+  "pir9": "Illustrative: other fish",
+  "pir10": "Illustrative: other fish",
+  "pir11": "Illustrative: other fish",
+  "pir12": "Illustrative: aquarium fish, not a confirmed pacu",
+  "pir13": "Illustrative: other fish",
+  "pir14": "Illustrative: other fish",
+  "pir15": "Illustrative: other fish",
+  "pir16": "Illustrative: other fish",
+  "pir17": "Illustrative: other fish",
+  "pir18": "Illustrative: other fish",
+  "pir19": "Illustrative: other fish",
+  "pir20": "Illustrative: other fish",
+  "pir21": "Illustrative: other fish",
+  "pir22": "Illustrative: other fish",
+  "pir23": "Illustrative: other fish",
+  "pir24": "Illustrative: other fish",
+  "pir25": "Illustrative: other fish",
+  "pir26": "Illustrative: other fish",
+  "pir27": "Illustrative: other fish",
+  "pir28": "Red-tailed catfish",
+  "pir29": "Illustrative: other fish",
+  "cic1": "Illustrative: other fish",
+  "cic2": "Illustrative: other fish",
+  "cic3": "Illustrative: other fish",
+  "cic4": "Illustrative: other fish",
+  "cic5": "Illustrative: other fish",
+  "cic6": "Illustrative: other fish",
+  "cic7": "Illustrative: other fish",
+  "cic8": "Illustrative: other fish",
+  "cic9": "Illustrative: other fish",
+  "sch1": "Illustrative: schooling sardines",
+  "sch2": "Illustrative: schooling sardines",
+  "sch3": "Illustrative: schooling sardines",
+  "sch4": "Illustrative: schooling sardines",
+  "sch5": "Illustrative: schooling sardines",
+  "sch6": "Illustrative: schooling sardines",
+  "sch7": "Illustrative: schooling sardines",
+  "sch8": "Illustrative: schooling sardines",
+  "sch9": "Illustrative: schooling sardines",
+  "fee1": "Illustrative: other fish",
+  "fee2": "Illustrative: other fish",
+  "fee3": "Illustrative: other fish",
+  "fee4": "Illustrative: other fish",
+  "fee5": "Illustrative: other fish",
+  "fee6": "Illustrative: other fish",
+  "fee7": "Illustrative: other fish",
+  "fee8": "Illustrative: other fish",
+  "fee9": "Illustrative: other fish",
+  "teeth2": "Illustrative: dental model",
+  "teeth3": "Preserved fish specimen",
+  "teeth6": "Illustrative: shark teeth",
+  "fsh1": "Illustrative: other fish",
+  "fsh2": "Illustrative: other fish",
+  "fsh3": "Illustrative: other fish",
+  "fsh4": "Illustrative: other fish",
+  "net1": "Illustrative",
+  "net2": "Illustrative",
+  "net3": "Illustrative",
+  "net4": "Illustrative",
+  "net5": "Illustrative",
+  "net6": "Illustrative",
+  "net7": "Illustrative",
+  "gri1": "Illustrative: other fish",
+  "gri2": "Illustrative: other fish",
+  "gri3": "Illustrative: other fish",
+  "gri4": "Illustrative: other fish",
+  "gri5": "Illustrative: other fish",
+  "gri6": "Illustrative: other fish",
+  "gri7": "Illustrative: other fish",
+  "gri8": "Illustrative: other fish",
+  "dam1": "Illustrative: another dam",
+  "dam2": "Illustrative: another dam",
+  "dam3": "Illustrative: another dam",
+  "dam4": "Illustrative: another dam",
+  "dam5": "Illustrative: another dam",
+  "med1": "Illustrative",
+  "cow1": "Illustrative: cattle in another river",
+  "cow2": "Illustrative: cattle in another river",
+  "cow3": "Illustrative: cattle in another river",
+  "cow4": "Illustrative: cattle in another river",
+  "cow5": "Illustrative: cattle in another river",
+  "cow6": "Illustrative: cattle in another river",
+  "cow7": "Illustrative: cattle in another river",
+  "cow8": "Illustrative: cattle in another river",
+  "cow9": "Illustrative: cattle in another river",
+  "cow10": "Illustrative: cattle in another river",
+  "swm1": "Illustrative: other swimmers",
+  "swm2": "Illustrative: other swimmers",
+  "swm3": "Illustrative: other swimmers",
+  "swm4": "Illustrative: other swimmers",
+  "swm5": "Illustrative: other swimmers",
+  "swm6": "Illustrative: other swimmers",
+  "swm7": "Illustrative: other swimmers",
+  "swm8": "Illustrative: other swimmers",
+  "swm9": "Illustrative: other swimmers",
+  "swm10": "Illustrative: other swimmers",
+  "swm11": "Illustrative: other swimmers",
+  "swm12": "Illustrative: other swimmers",
+  "swm13": "Illustrative: other swimmers",
+  "swm14": "Illustrative: other swimmers",
+  "swm15": "Illustrative: other swimmers",
+  "fet1": "Illustrative",
+  "fet2": "Illustrative",
+  "fet3": "Illustrative",
+  "fet4": "Illustrative",
+  "fet5": "Illustrative",
+  "fet6": "Illustrative",
+  "fet7": "Illustrative",
+  "fet8": "Illustrative",
+  "fet9": "Illustrative",
+  "bch1": "Illustrative: another beach",
+  "bch2": "Illustrative: another beach",
+  "bch3": "Illustrative: another beach",
+  "bch4": "Illustrative: another beach",
+  "bch5": "Illustrative: another beach",
+  "bch6": "Illustrative: another beach",
+  "bch7": "Illustrative: another beach",
+  "bch8": "Illustrative: another beach",
+  "bch9": "Illustrative: another beach",
+  "bch10": "Illustrative: another beach",
+  "brd1": "Cormorant",
+  "brd2": "Cormorant",
+  "brd3": "Cormorant",
+  "brd4": "Cormorant",
+  "brd5": "Cormorant",
+  "brd6": "Cormorant",
+  "brd7": "Cormorant",
+  "brd8": "Cormorant",
+  "brd9": "Cormorant",
+  "brd10": "Cormorant",
+  "brd11": "Cormorant",
+  "dol1": "Illustrative: marine dolphins",
+  "dol2": "Illustrative: marine dolphins",
+  "dol3": "Illustrative: marine dolphins",
+  "dol4": "Illustrative: marine dolphins",
+  "dol5": "Illustrative: marine dolphins",
+  "dam6": "Illustrative: another dam",
+  "dam7": "Illustrative: another dam",
+  "dam8": "Illustrative: another dam",
+  "dam9": "Illustrative: another dam",
+  "fld1": "Illustrative: flooded forest elsewhere",
+  "fld2": "Illustrative: flooded forest elsewhere",
+  "fld3": "Illustrative: flooded forest elsewhere",
+  "fru1": "Illustrative: other fruit",
+  "fru2": "Illustrative: other fruit",
+  "fru3": "Illustrative: other fruit",
+  "fru4": "Illustrative: other fruit",
+  "xtet1": "Illustrative: other fish",
+  "xtet2": "Illustrative: other fish",
+  "xfre1": "Illustrative: other freshwater fish",
+  "xfre2": "Illustrative: other freshwater fish",
+  "xpnd": "Illustrative: other fish",
+  "xfsh1": "Illustrative: fishing elsewhere",
+  "xfsh2": "Illustrative: fishing elsewhere",
+  "xfsh3": "Illustrative: fishing elsewhere",
+  "xdry": "Illustrative: another river",
+  "xsoup": "Illustrative: fish soup",
+  "pl1": "Illustrative: flooded forest elsewhere",
+  "pl12": "Illustrative: fish market",
+  "pl15": "Illustrative: fishing elsewhere",
+  "pl21": "Illustrative: another river",
+  "pl30": "Illustrative: another river beach",
+  "pl32": "Illustrative",
+  "wed1": "Illustrative: water plants elsewhere",
+  "wed2": "Illustrative: water plants elsewhere",
+  "wed3": "Illustrative: water plants elsewhere",
+  "wed4": "Illustrative: water plants elsewhere",
+  "wed5": "Illustrative: water plants elsewhere",
+  "wed6": "Illustrative: water plants elsewhere",
+  "pan1": "Illustrative: another wetland",
+  "pan2": "Illustrative: another wetland",
+  "pan3": "Illustrative: another wetland",
+  "pac1": "Preserved fish specimen",
+  "ctm1": "Illustrative: medical scanner",
+  "ctm2": "Illustrative: medical scanner",
+  "ctm3": "Illustrative: medical scanner",
+  "ctm4": "Illustrative: medical scanner",
+  "q1": "Illustrative: crocodile, not a caiman",
+  "q2": "Illustrative: other freshwater fish",
+  "q3": "Illustrative: other fish",
+  "q4": "Illustrative: another tropical river"
+ }
+}
