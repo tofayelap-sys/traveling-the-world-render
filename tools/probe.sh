@@ -8,7 +8,7 @@ while read id url; do
   grep -q "^$id	" $T && continue
   if [ "$url" != "-" ]; then
     loc="$url"
-    if [[ "$url" == *pixabay.com* ]]; then curl -sS -m 120 -L -A "$UA" -e "https://pixabay.com/" -o /tmp/px_$id.mp4 -w "PXHTTP %{http_code} %{size_download}\n" "$url"; [ -s /tmp/px_$id.mp4 ] && loc=/tmp/px_$id.mp4; fi
+    if [[ "$url" == *pixabay.com* ]]; then curl -sS -m 120 -L -A "$UA" -e "https://pixabay.com/" -o /tmp/px_$id.mp4 -w "PXHTTP %{http_code} %{size_download}\n" "$url"; [ -s /tmp/px_$id.mp4 ] && loc=/tmp/px_$id.mp4; file /tmp/px_$id.mp4; head -c 200 /tmp/px_$id.mp4 | od -c | head -3; ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate -of csv "$loc" < /dev/null; fi
     read W H F <<< $(timeout 60 ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of csv=p=0:s=' ' "$loc" 2>/dev/null | awk '{split($3,a,"/"); f=(a[2]>0)?int(a[1]/a[2]+0.5):0; print $1, $2, f}')
     W=${W:-0}; H=${H:-0}; F=${F:-0}
   else
