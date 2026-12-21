@@ -3,13 +3,12 @@
  "sections": {
   "COLD OPEN": {
    "keys": [
-    "leo2",
-    "cro10",
-    "snk4",
-    "ott8",
-    "aer9",
-    "egl12",
-    "cro19"
+    "leo9",
+    "snk5",
+    "cro42",
+    "aer13",
+    "egl16",
+    "aer14"
    ],
    "card": null,
    "music": "valkyrie",
@@ -21,7 +20,7 @@
     ],
     [
      "splash",
-     6,
+     13,
      0.7
     ]
    ],
@@ -34,16 +33,15 @@
   },
   "THE QUESTION": {
    "keys": [
-    "aer1",
-    "leo1",
-    "can4",
-    "egl10",
-    "aer6",
-    "can5",
-    "egl9",
-    "cro26",
-    "aer4",
-    "aer12"
+    "aer15",
+    "pum3",
+    "leo8",
+    "aer19",
+    "egl1",
+    "cro12",
+    "cro13",
+    "aer9",
+    "aer5"
    ],
    "card": [
     "WHO RULES THE AMAZON?",
@@ -66,20 +64,17 @@
   },
   "THE SKY: HARPY EAGLE": {
    "keys": [
-    "can3",
-    "aer13",
-    "egl15",
+    "can5",
     "egl1",
-    "egl5",
+    "egl16",
+    "egl6",
     "egl8",
-    "slo6",
-    "mon4",
-    "slo3",
-    "egl11",
-    "egl17",
+    "mon3",
+    "egl5",
+    "egl18",
     "def4",
-    "def3",
-    "aer11"
+    "aer14",
+    "slo3"
    ],
    "card": [
     "THE SKY",
@@ -103,23 +98,18 @@
   "THE WATER'S EDGE: GREEN ANACONDA": {
    "keys": [
     "fld2",
-    "snk1",
-    "snk3",
-    "snk8",
-    "snk12",
-    "der1",
-    "cap2",
-    "mac2",
-    "cro27",
-    "snk10",
     "snk5",
-    "snk11",
-    "cap1",
-    "snk13",
+    "snk2",
+    "der3",
+    "cro38",
+    "snk5",
+    "snk16",
     "leo6",
-    "snk9",
-    "riv5",
-    "leo9"
+    "snk2",
+    "riv1",
+    "pum4",
+    "leo7",
+    "fsh1"
    ],
    "card": [
     "THE WATER'S EDGE",
@@ -147,23 +137,19 @@
   },
   "THE RIVER: BLACK CAIMAN": {
    "keys": [
-    "aer19",
+    "aer10",
+    "cro44",
+    "cro37",
+    "cap1",
+    "cro26",
+    "cro42",
+    "cro13",
+    "cro12",
     "riv2",
-    "cro14",
-    "cro21",
-    "cro31",
-    "cap4",
-    "der4",
-    "cro15",
-    "cro30",
-    "cro23",
-    "cro16",
-    "cro22",
-    "cro28",
-    "cro33",
-    "leo3",
-    "cro32",
-    "ott5"
+    "cro39",
+    "cro11",
+    "fld5",
+    "cro19"
    ],
    "card": [
     "THE RIVER",
@@ -192,19 +178,17 @@
   "THE PACK: GIANT OTTER": {
    "keys": [
     "ott2",
-    "ott4",
-    "ott7",
-    "fsh2",
-    "fsh4",
-    "ott1",
+    "cro31",
+    "ott8",
+    "fsh3",
     "ott3",
     "cro25",
-    "snk2",
-    "leo7",
-    "ott6",
     "leo8",
-    "riv7",
-    "ott9"
+    "ott6",
+    "leo9",
+    "riv3",
+    "riv4",
+    "fsh1"
    ],
    "card": [
     "THE PACK",
@@ -232,20 +216,22 @@
   },
   "THE FOREST FLOOR: JAGUAR": {
    "keys": [
-    "jag1",
-    "leo4",
-    "tur1",
+    "pum4",
+    "leo9",
+    "leo8",
+    "pum3",
     "tur2",
-    "leo5",
-    "riv8",
-    "cro11",
-    "cro24",
+    "leo3",
+    "riv2",
     "cro12",
-    "cap3",
-    "pec1",
-    "jag1",
-    "can6",
-    "aer14"
+    "cro11",
+    "cro30",
+    "fld3",
+    "leo3",
+    "leo3",
+    "pum2",
+    "aer16",
+    "aer5"
    ],
    "card": [
     "THE FOREST FLOOR",
@@ -273,17 +259,17 @@
   },
   "HEAD TO HEAD": {
    "keys": [
-    "aer15",
-    "cro13",
-    "leo4",
-    "snk14",
-    "leo1",
-    "ott4",
-    "leo6",
-    "egl7",
+    "aer13",
+    "cro26",
+    "cro39",
+    "snk2",
+    "leo3",
+    "ott3",
+    "pum2",
     "egl16",
-    "leo9",
-    "aer16"
+    "aer15",
+    "pum2",
+    "aer9"
    ],
    "card": [
     "HEAD TO HEAD",
@@ -306,19 +292,15 @@
   },
   "THE REAL RULER": {
    "keys": [
-    "def5",
-    "def6",
-    "def1",
+    "fir4",
+    "def4",
     "fir2",
+    "egl1",
     "fir5",
-    "def7",
-    "egl13",
-    "ott9",
-    "fir1",
-    "cro34",
-    "cro20",
-    "ott6",
-    "aer17"
+    "cro44",
+    "riv1",
+    "aer16",
+    "aer19"
    ],
    "card": [
     "THE 6TH HUNTER",
@@ -341,15 +323,13 @@
   },
   "ENDING": {
    "keys": [
-    "aer18",
-    "egl14",
-    "cro35",
-    "snk7",
-    "ott3",
-    "leo2",
-    "aer20",
-    "riv6",
-    "aer21"
+    "aer5",
+    "egl8",
+    "pum2",
+    "leo3",
+    "aer10",
+    "riv1",
+    "aer14"
    ],
    "card": null,
    "music": "vltava",
@@ -363,20 +343,21 @@
   }
  },
  "fallback": [
-  "aer2",
+  "aer13",
+  "aer14",
+  "aer15",
+  "aer16",
+  "aer19",
   "aer5",
-  "aer7",
-  "aer8",
+  "aer9",
   "aer10",
-  "aer22",
-  "aer23",
-  "can1",
+  "can2",
   "can8",
   "riv1",
+  "riv2",
   "riv3",
-  "riv4",
   "fld3",
-  "fld4"
+  "fsh3"
  ],
  "stand_in": [
   "cro1",
@@ -472,9 +453,46 @@
   "snk11",
   "snk12",
   "snk13",
-  "snk14"
+  "snk14",
+  "cro36",
+  "cro37",
+  "cro38",
+  "cro39",
+  "cro40",
+  "cro41",
+  "cro42",
+  "cro43",
+  "cro44",
+  "cro45",
+  "ott10",
+  "pum1",
+  "pum2",
+  "leo10",
+  "pum3",
+  "pum4",
+  "pum5",
+  "egl18",
+  "egl19",
+  "egl20",
+  "egl21",
+  "snk15",
+  "snk16",
+  "snk17"
  ],
- "hd_ok": [],
+ "hd_ok": [
+  "ott2",
+  "ott3",
+  "ott8",
+  "leo3",
+  "cro11",
+  "cro19",
+  "cro25",
+  "cro30",
+  "cro31",
+  "snk2",
+  "cap1",
+  "tur2"
+ ],
  "chapters": [
   [
    "COLD OPEN",
