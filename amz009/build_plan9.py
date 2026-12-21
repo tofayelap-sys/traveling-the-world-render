@@ -5,7 +5,8 @@ def rows(p):
     if not os.path.exists(p): return []
     return [l.rstrip('\n').split('\t') for l in open(p) if l.strip()]
 pr={}
-for p in [f'{E}/probe/probe_main.tsv','amz009b/probe/probe.tsv','amz009r/probe/probe.tsv']:
+import glob
+for p in sorted(glob.glob('amz00[1-8]*/probe/probe*.tsv'))+[f'{E}/probe/probe_main.tsv','amz009b/probe/probe.tsv','amz009r/probe/probe.tsv','amz009c/probe/probe.tsv']:
     for a in rows(p):
         if len(a)>=6 and not a[0].isdigit():
             m=re.search(r'/video-files/(\d+)/',a[5]); 
@@ -14,13 +15,13 @@ for p in [f'{E}/probe/probe_main.tsv','amz009b/probe/probe.tsv','amz009r/probe/p
             if a[0] not in pr or int(a[1])>int(pr[a[0]][1]): pr[a[0]]=a
 open(f'{E}/probe/probe.tsv','w').write(''.join('\t'.join(a)+'\n' for a in pr.values()))
 cand={}
-for p in [f'{E}/candidates_main.txt','amz009b/candidates.txt']:
+for p in [f'{E}/candidates_main.txt','amz009b/candidates.txt','amz009c/candidates.txt']:
     for l in open(p):
         a=l.split()
-        if len(a)==2 and a[1] not in cand: cand[a[1]]=a[0]
+        if len(a)==2 and a[1] not in cand and a[0] not in cand.values(): cand[a[1]]=a[0]
 open(f'{E}/candidates.txt','w').write(''.join(f'{i} {k}\n' for k,i in cand.items()))
 REJECT=set(open(f'{E}/reject.txt').read().split()) if os.path.exists(f'{E}/reject.txt') else set()
-HD_CATS=('mos','fly','cat','ant','lct','bee','ins','aca','hut','min')
+HD_CATS=('mos','fly','cat','ant','lct','bee','ins','aca','hut','min','hos','lab','mic','swp','riv','rf','air','ngt','brd','hmk')
 USED=set(open(f'{E}/used_edl_ids.txt').read().split())
 def ok(k):
     i=cand.get(k); a=pr.get(i)
@@ -71,10 +72,12 @@ for s in secs:
         def use(k):
             a=pr[cand[k]]; sp=0.8 if int(a[3])>=50 else 1.0; budget[k]=budget.get(k,0.3)+base*sp+0.5
         # prefer clips not yet used at all, then partially used
-        fresh=[k for k in lst if k not in budget]; old=[k for k in lst if k in budget]
+        usedid={cand[x] for x in budget}
+        fresh=[k for k in lst if cand[k] not in usedid]; old=[k for k in lst if cand[k] in usedid]
         order=fresh+old
         if ks and order and order[0]==ks[-1]: order=order[1:]+order[:1]
-        k=next((x for x in order+P_FALL if fits(x)),None)
+        PF=[x for x in P_FALL if cand[x] not in usedid]
+        k=next((x for x in fresh+PF if fits(x)),None) or next((x for x in order+P_FALL if fits(x)),None)
         if k is None: raise SystemExit(f'no clip left for {b["id"]}')
         use(k); ks.append(k); report.append((s['sec'],j,round(a0,1),b['id'],k))
     keys_by_sec[s['sec']]=ks

@@ -4,7 +4,7 @@ P003 rf ins air
 P004 ant
 P005 ant lct
 P006 ant
-P007 ant brd
+P007 ant
 P008 ant fly
 P009 fly
 P010 mos fly
@@ -20,7 +20,7 @@ P019 bee
 P020 bee air
 P021 bee
 P022 bee
-P023 mos fly ngt rf
+P023 mos fly ngt rf swp
 P024 mic lab fly
 P025 hos lab
 P026 mic ant
@@ -33,8 +33,8 @@ P032 ant rf
 P033 hut ins ngt
 P034 ins mic
 P035 hos lab
-P036 aca riv
-P037 aca mos
+P036 aca hos lab mic
+P037 aca mos ins
 P038 mos
 P039 swp riv air mos
 P040 hos lab mos
@@ -42,6 +42,6 @@ P041 air min riv
 P042 mos rf hos
 P043 ins ant mos
 P044 ant cat fly mos
-P045 hmk hut hos
-P046 rf brd ins bee mth
-P047 air rf riv
+P045 hut lab hos mic
+P046 rf mky ins bee mth
+P047 rf swp brk
