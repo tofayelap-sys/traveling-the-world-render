@@ -1,0 +1,55 @@
+P001|COLD OPEN|Its back claws are as long as a grizzly bear's.
+P002|COLD OPEN|It hunts monkeys and sloths in the treetops, more than a hundred feet above the forest floor.
+P003|COLD OPEN|And it can lift prey almost as heavy as itself, straight out of the canopy.
+P004|COLD OPEN|This is the harpy eagle, the most powerful eagle in the Amazon. And by the end of this film, you'll see why a single missing tree can decide whether its chick lives or starves.
+P005|MEET THE HARPY|The harpy eagle lives in the lowland rainforests of Central and South America, from southern Mexico to northern Argentina. Today, more than nine tenths of its range lies in the Amazon.
+P006|MEET THE HARPY|A large female can weigh up to twenty pounds, about nine kilograms. Males are much smaller. A female can be nearly twice the weight of her mate.
+P007|MEET THE HARPY|It stands around three feet tall, and its wings can stretch to six and a half feet.
+P008|MEET THE HARPY|It's named after the harpies of Greek myth, half-woman, half-bird monsters. But its real weapon isn't legend. It's in its feet.
+P009|THE TALONS|The rear talon of a harpy eagle can reach about four to five inches long. That's the size of a grizzly bear's claw, on a bird.
+P010|THE TALONS|Its grip is often described as several hundred pounds of pressure, though that number has never been carefully measured.
+P011|THE TALONS|What we do know is what that grip can carry. Audubon reports harpies flying off with prey of up to seventeen pounds.
+P012|THE TALONS|So how does a bird this heavy hunt in a forest this dense? It doesn't soar. It ambushes.
+P013|HOW IT HUNTS|Most big eagles ride warm air high above open land. The harpy is built the other way around.
+P014|HOW IT HUNTS|It has short, broad wings and a long tail that works like a rudder. That lets it twist between trunks and vines, below the canopy, where long wings would snag.
+P015|HOW IT HUNTS|Much of its hunting is patience. It sits on a perch, still and silent, sometimes for many hours, watching and listening.
+P016|HOW IT HUNTS|Then it drops, and in a serious chase, the San Diego Zoo says it can reach about fifty miles per hour.
+P017|HOW IT HUNTS|But one of its sharpest tools isn't its talons at all. It's the strange shape of its face, and we'll come back to that.
+P018|WHAT HARPY EAGLES EAT|So what does a harpy eagle actually eat? Mostly animals that live in the trees.
+P019|WHAT HARPY EAGLES EAT|Sloths and monkeys are at the top of the menu. In a camera study of sixteen nests in Brazil's Mato Grosso, two-toed sloths, brown capuchins and woolly monkeys made up half of everything the parents brought home.
+P020|WHAT HARPY EAGLES EAT|In other studies, sloths alone made up two thirds or more of the diet.
+P021|WHAT HARPY EAGLES EAT|They also take howler monkeys, porcupines, coatis, opossums, iguanas, snakes, parrots and even young deer. Scientists have recorded more than a hundred prey species across the harpy's range.
+P022|WHAT HARPY EAGLES EAT|An adult needs roughly eight hundred grams of food a day, close to two pounds. And it can feed on a single kill for several days.
+P023|WHAT HARPY EAGLES EAT|Feeding that appetite is hard enough for one bird. Now imagine feeding a chick, on top of a giant tree.
+P024|THE NEST|Harpy eagles build their nests in the tallest trees in the forest, emergent giants like the kapok, also called the silk-cotton tree, and the Brazil nut tree.
+P025|THE NEST|The nest can sit a hundred and thirty feet up, at the very first branches of the trunk.
+P026|THE NEST|It's a platform of hundreds of sticks, often around five or six feet across. Audubon compares it to the size of a double bed.
+P027|THE NEST|And what happens inside it is one of the slowest family stories of any bird of prey.
+P028|ONE CHICK EVERY TWO YEARS|The female usually lays one or two eggs. When the first chick hatches, after about eight weeks, the second egg is abandoned. It's only a backup.
+P029|ONE CHICK EVERY TWO YEARS|The chick leaves the nest at around five to six months. But it stays close, depending on its parents for a year or more.
+P030|ONE CHICK EVERY TWO YEARS|Because of that, a pair raises just one chick every two to three years.
+P031|ONE CHICK EVERY TWO YEARS|A harpy eagle doesn't reach adulthood until it's about four or five years old, and in the wild it can live for decades.
+P032|ONE CHICK EVERY TWO YEARS|That slow rhythm is beautiful. It's also the harpy eagle's greatest weakness, and you'll see why very soon.
+P033|THE FACE THAT LISTENS|First, that face. Look closely at a harpy eagle and it looks almost like an owl.
+P034|THE FACE THAT LISTENS|It has a facial disc, a ring of feathers that, like an owl's, is thought to help channel sound toward its ears. Very few daytime raptors have one.
+P035|THE FACE THAT LISTENS|In a forest where prey hides behind leaves, hearing can matter as much as seeing.
+P036|THE FACE THAT LISTENS|And when the bird is alarmed, a crest of feathers rises on its head, like a crown.
+P037|DOES IT ATTACK HUMANS|So with claws like that, does the harpy eagle attack people? There are no documented cases. The Peregrine Fund says harpies are not dangerous to humans.
+P038|DOES IT ATTACK HUMANS|The danger runs the other way. Humans are by far the biggest threat to the harpy eagle.
+P039|THE THREATS|The harpy eagle is listed as Vulnerable, and its population is falling. Its range has shrunk by more than forty percent since the nineteenth century.
+P040|THE THREATS|The first threat is deforestation. Forests are cleared for cattle pasture and farms, and the giant nest trees go with them.
+P041|THE THREATS|The second is shooting. In one region of the Brazilian Amazon studied by researcher Everton Miranda, most harpies killed by people were shot simply out of curiosity, and about a fifth in revenge for lost livestock.
+P042|THE THREATS|Losing even a few adults hurts a species that raises one chick every two or three years. But the most surprising danger was hiding in plain sight.
+P043|THE TWIST|In 2021, scientists published a study of harpy eagle nests along Brazil's arc of deforestation, where forest gives way to farmland.
+P044|THE TWIST|They expected the eagles might switch to new prey in cleared land. They didn't. The parents kept hunting forest animals, sloths and monkeys, even as the forest around them disappeared.
+P045|THE TWIST|In fully forested areas, parents delivered about point seven kilograms of food a day. Where half the forest was gone, it fell to about a tenth of a kilogram.
+P046|THE TWIST|Three chicks starved to death in nests surrounded by more than half cleared forest. And no active nests were found where forest loss passed seventy percent.
+P047|THE TWIST|The nest tree can still be standing. The chick can still be in it. But if the forest around it is gone, there is simply not enough food to bring home.
+P048|THE TWIST|The researchers estimate about a third of the study region can no longer support breeding pairs.
+P049|THE HOPE|There is hope. In Brazil, the Harpy Eagle Project monitors dozens of nests, and some landowners now earn money from birdwatchers who come to see a nest, as long as they protect the forest around it.
+P050|THE HOPE|In Panama, where the harpy eagle is the national bird, the Peregrine Fund bred and released almost fifty eagles into the wild.
+P051|THE HOPE|A living harpy eagle, it turns out, can be worth more to the people around it than a dead one.
+P052|ENDING|The harpy eagle is a hunter of the treetops, with grizzly-sized claws and the face of an owl.
+P053|ENDING|But it depends on something bigger than itself. Not one tree, but the whole forest.
+P054|ENDING|Protect the forest, and the harpy eagle will keep ruling the canopy of the Amazon.
+P055|ENDING|Which Amazon predator should we explore next? Tell us in the comments, and subscribe for the rest of this series.
