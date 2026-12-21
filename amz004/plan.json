@@ -1,0 +1,398 @@
+{
+ "name": "AMAZON_EP004_GIANT_ANACONDA",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "snk8",
+    "wat4",
+    "wat6",
+    "snk5",
+    "rf14",
+    "snk23"
+   ],
+   "card": null,
+   "music": "beethoven5",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.8
+    ]
+   ]
+  },
+  "HOW BIG IS IT REALLY": {
+   "keys": [
+    "snk22",
+    "can1",
+    "riv17",
+    "snk36",
+    "snk33",
+    "snk41",
+    "snk18",
+    "snk17",
+    "snk30",
+    "snk31",
+    "snk8",
+    "snk16"
+   ],
+   "card": [
+    "HOW BIG?",
+    "The heaviest snake on Earth"
+   ],
+   "music": "brahms3",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.4,
+     0.7
+    ]
+   ]
+  },
+  "WHERE ANACONDAS LIVE": {
+   "keys": [
+    "riv17",
+    "lla3",
+    "swa2",
+    "lla6",
+    "lla1",
+    "snk3",
+    "wat15",
+    "snk15",
+    "wat4"
+   ],
+   "card": [
+    "WHERE THEY LIVE",
+    "Amazon \u00b7 Orinoco \u00b7 Llanos \u00b7 Trinidad"
+   ],
+   "music": "moonlight",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "THE AMBUSH": {
+   "keys": [
+    "dee2",
+    "brd11",
+    "brd4",
+    "cai2",
+    "wat6",
+    "wat14",
+    "snk37",
+    "snk8",
+    "snk30",
+    "snk4",
+    "snk35",
+    "snk28",
+    "snk17",
+    "cai3",
+    "snk23"
+   ],
+   "card": [
+    "THE AMBUSH",
+    "A constrictor, not venomous"
+   ],
+   "music": "beethoven5",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.7
+    ]
+   ]
+  },
+  "DOES IT EAT HUMANS": {
+   "keys": [
+    "snk23",
+    "riv16",
+    "can2",
+    "snk22",
+    "snk17",
+    "riv48",
+    "rf15",
+    "mgr1",
+    "swa2"
+   ],
+   "card": [
+    "DO ANACONDAS EAT HUMANS?",
+    "What the evidence says"
+   ],
+   "music": "tchaik6",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  "THE SECOND ANACONDA": {
+   "keys": [
+    "rf14",
+    "riv17",
+    "can1",
+    "can2",
+    "riv16",
+    "lla3",
+    "snk3",
+    "wat6",
+    "snk36",
+    "lab6",
+    "lab3",
+    "lab5",
+    "lab7",
+    "mgr1",
+    "snk15",
+    "snk33",
+    "riv48"
+   ],
+   "card": [
+    "THE SECOND ANACONDA",
+    "Eunectes akayima \u00b7 named 2024"
+   ],
+   "music": "brahms3",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.4,
+     0.7
+    ]
+   ]
+  },
+  "THE BREEDING BALL": {
+   "keys": [
+    "snk41",
+    "lla1",
+    "snk30",
+    "snk8",
+    "snk18",
+    "snk31",
+    "snk22"
+   ],
+   "card": [
+    "THE BREEDING BALL",
+    "Up to 12\u201313 males"
+   ],
+   "music": "tchaik6",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "BORN READY": {
+   "keys": [
+    "snk35",
+    "snk16",
+    "snk6",
+    "snk7",
+    "snk5",
+    "brd8",
+    "cai28",
+    "brd2",
+    "aq3",
+    "aq2",
+    "aq4",
+    "snk23",
+    "snk36"
+   ],
+   "card": [
+    "BORN READY",
+    "20\u201340 live young"
+   ],
+   "music": "swan",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "ENDING": {
+   "keys": [
+    "riv17",
+    "snk33",
+    "snk18",
+    "snk15",
+    "snk3",
+    "swa2",
+    "rf14",
+    "riv17",
+    "wat4"
+   ],
+   "card": null,
+   "music": "morning",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  }
+ },
+ "fallback": [
+  "rf14",
+  "rf15",
+  "riv17",
+  "lla3",
+  "lla6",
+  "wat4",
+  "wat6",
+  "swa2",
+  "mgr1",
+  "riv48",
+  "wat14",
+  "wat15",
+  "lla1",
+  "brd1",
+  "riv16"
+ ],
+ "chapters": [
+  [
+   "COLD OPEN",
+   "HOW BIG IS IT REALLY",
+   "WHERE ANACONDAS LIVE"
+  ],
+  [
+   "THE AMBUSH",
+   "DOES IT EAT HUMANS"
+  ],
+  [
+   "THE SECOND ANACONDA",
+   "THE BREEDING BALL"
+  ],
+  [
+   "BORN READY",
+   "ENDING"
+  ]
+ ],
+ "stand_in": [
+  "cai1",
+  "cai11",
+  "cai12",
+  "cai13",
+  "cai14",
+  "cai15",
+  "cai16",
+  "cai17",
+  "cai18",
+  "cai19",
+  "cai2",
+  "cai20",
+  "cai21",
+  "cai22",
+  "cai23",
+  "cai24",
+  "cai25",
+  "cai26",
+  "cai27",
+  "cai28",
+  "cai29",
+  "cai3",
+  "cai30",
+  "cai31",
+  "cai4",
+  "cai6",
+  "cai9",
+  "snk1",
+  "snk10",
+  "snk11",
+  "snk12",
+  "snk13",
+  "snk14",
+  "snk15",
+  "snk16",
+  "snk17",
+  "snk18",
+  "snk19",
+  "snk20",
+  "snk21",
+  "snk22",
+  "snk23",
+  "snk24",
+  "snk25",
+  "snk26",
+  "snk27",
+  "snk28",
+  "snk29",
+  "snk3",
+  "snk30",
+  "snk31",
+  "snk32",
+  "snk33",
+  "snk34",
+  "snk35",
+  "snk36",
+  "snk37",
+  "snk38",
+  "snk39",
+  "snk4",
+  "snk40",
+  "snk41",
+  "snk5",
+  "snk6",
+  "snk7",
+  "snk8",
+  "snk9"
+ ],
+ "hd_ok": [
+  "snk14",
+  "snk15",
+  "snk16",
+  "snk17",
+  "snk18",
+  "snk22",
+  "snk23",
+  "snk30",
+  "snk31",
+  "snk33",
+  "snk35",
+  "snk36",
+  "snk37",
+  "snk41"
+ ],
+ "notes": {
+  "cai2": "Illustrative footage: crocodilian, a caiman relative",
+  "cai3": "Illustrative footage: crocodilian, a caiman relative",
+  "cai18": "Illustrative footage: crocodilian, a caiman relative",
+  "cai19": "Illustrative footage: crocodilian, a caiman relative",
+  "cai28": "Illustrative footage: crocodilian, a caiman relative"
+ }
+}
