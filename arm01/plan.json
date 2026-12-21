@@ -1,0 +1,2455 @@
+{
+ "name": "ARMENIA_OLDEST_CHRISTIAN_COUNTRY_4K",
+ "sections": {
+  "P1 COLD OPEN": {
+   "keys": [
+    "mtn1",
+    "gorge1",
+    "cave1",
+    "canyon2",
+    "cave1",
+    "mtn2"
+   ],
+   "card": null,
+   "music": "scheherazade_kalender",
+   "amb": [
+    [
+     "wind_strong",
+     0.5
+    ],
+    [
+     "cave_room",
+     0.5
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.9
+    ],
+    [
+     "heartbeat",
+     14,
+     0.6
+    ]
+   ]
+  },
+  "P1 WINERY": {
+   "keys": [
+    "vine3",
+    "winebar4",
+    "vine1",
+    "vine7",
+    "cave1",
+    "vine3"
+   ],
+   "card": [
+    "THE OLDEST WINERY ON EARTH",
+    "Areni-1 cave \u00b7 about 6,100 years old"
+   ],
+   "music": "scheherazade_kalender",
+   "amb": [
+    [
+     "cave_room",
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.7
+    ]
+   ]
+  },
+  "P1 PROMISE": {
+   "keys": [
+    "armmt1",
+    "akd3",
+    "mtnbw1",
+    "cable1",
+    "sevpx1",
+    "la_dawn",
+    "armmt2",
+    "ara2"
+   ],
+   "card": [
+    "ARMENIA",
+    "The country older than Rome"
+   ],
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.4,
+     0.8
+    ]
+   ]
+  },
+  "P1 HAYASTAN": {
+   "keys": [
+    "armmt3",
+    "ani2",
+    "mtn2",
+    "valwin1",
+    "armsky1"
+   ],
+   "card": [
+    "HAYASTAN",
+    "What Armenians call their country"
+   ],
+   "music": "scheherazade_prince",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P1 WHERE IS ARMENIA": {
+   "keys": [
+    "armmt4",
+    "river1",
+    "valley1",
+    "armmt5",
+    "road6",
+    "armmt6",
+    "green1",
+    "mtn1"
+   ],
+   "card": [
+    "WHERE IS ARMENIA?",
+    "Caucasus \u00b7 about the size of Maryland"
+   ],
+   "music": "borodin_steppes",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P1 ARARAT": {
+   "keys": [
+    "ara2",
+    "mtnbw1",
+    "ara1",
+    "ara3",
+    "horses1",
+    "ara2",
+    "mtnbw1"
+   ],
+   "card": [
+    "MOUNT ARARAT",
+    "16,854 ft \u00b7 now inside Turkey"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P1 EREBUNI": {
+   "keys": [
+    "ruin4",
+    "ruin7",
+    "inscr2",
+    "ruin1",
+    "carve5",
+    "ruin5"
+   ],
+   "card": [
+    "EREBUNI \u00b7 782 B.C.",
+    "Older than Rome by 29 years"
+   ],
+   "music": "scheherazade_prince",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     8,
+     0.6
+    ]
+   ]
+  },
+  "P1 PINK CITY": {
+   "keys": [
+    "yer5",
+    "yer6",
+    "yerst1",
+    "armcity1",
+    "armcity2",
+    "casc1",
+    "yer1",
+    "yer2",
+    "yer3",
+    "fountain_night"
+   ],
+   "card": [
+    "YEREVAN",
+    "Built of pink volcanic stone"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "city_hum",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P1 CASCADE": {
+   "keys": [
+    "casc1",
+    "casc2",
+    "yer6",
+    "yer5",
+    "armcity1",
+    "fountain_night2"
+   ],
+   "card": [
+    "THE CASCADE",
+    "A staircase for giants"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "city_hum",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P1 CROSSROADS": {
+   "keys": [
+    "ani1",
+    "valwin1",
+    "ani4",
+    "ani5",
+    "ruin4",
+    "mtnbw1"
+   ],
+   "card": null,
+   "music": "borodin_dances",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.6
+    ]
+   ]
+  },
+  "P1 END": {
+   "keys": [
+    "cave1",
+    "ara2",
+    "armmt7"
+   ],
+   "card": [
+    "NEXT: PART 2",
+    "The First Christian Nation"
+   ],
+   "music": "scheherazade_kalender",
+   "amb": [
+    [
+     "cave_room",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P2 COLD OPEN": {
+   "keys": [
+    "ara2",
+    "mtnbw1",
+    "cave1",
+    "cave1",
+    "candle_dark"
+   ],
+   "card": null,
+   "music": "scheherazade_kalender",
+   "amb": [
+    [
+     "wind_soft",
+     0.5
+    ],
+    [
+     "cave_room",
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     6,
+     0.6
+    ]
+   ]
+  },
+  "P2 KHOR VIRAP": {
+   "keys": [
+    "ara2",
+    "mtnbw1",
+    "ara1"
+   ],
+   "card": [
+    "KHOR VIRAP",
+    "\"The deep pit\""
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P2 THE LEGEND": {
+   "keys": [
+    "cave1",
+    "candle_dark",
+    "bread3",
+    "candle_grotto",
+    "ruin4",
+    "candle_church"
+   ],
+   "card": null,
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "cave_room",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P2 THE DATE": {
+   "keys": [
+    "candle_church",
+    "candle_altar",
+    "inscr2",
+    "book4",
+    "candle_church2"
+   ],
+   "card": [
+    "301 A.D.",
+    "The first Christian state"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "crowd_murmur",
+     0.2
+    ]
+   ],
+   "sfx": []
+  },
+  "P2 ETCHMIADZIN": {
+   "keys": [
+    "candle_altar",
+    "candle_church",
+    "carve5",
+    "candle_church2",
+    "book3"
+   ],
+   "card": [
+    "ETCHMIADZIN",
+    "Mother Cathedral of the Armenian Church"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "crowd_murmur",
+     0.2
+    ]
+   ],
+   "sfx": [
+    [
+     "bells",
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  "P2 CHRISTMAS IN JANUARY": {
+   "keys": [
+    "candle_church2",
+    "candle_altar",
+    "candle_dark",
+    "candle_grotto",
+    "candle_church"
+   ],
+   "card": [
+    "CHRISTMAS ON JANUARY 6",
+    "An ancient calendar"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P2 ZVARTNOTS": {
+   "keys": [
+    "ruin4",
+    "ruin7",
+    "ruin1",
+    "ruin5",
+    "ara2"
+   ],
+   "card": [
+    "ZVARTNOTS",
+    "Ruins of a 7th-century cathedral"
+   ],
+   "music": "scheherazade_prince",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P2 GARNI": {
+   "keys": [
+    "ruin1",
+    "ruin5",
+    "gorge1",
+    "canyon2",
+    "armmt8",
+    "armmt9"
+   ],
+   "card": [
+    "GARNI",
+    "A pagan temple in a Christian land"
+   ],
+   "music": "scheherazade_prince",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.6
+    ]
+   ]
+  },
+  "P2 SYMPHONY OF STONES": {
+   "keys": [
+    "canyon2",
+    "gorge1",
+    "armmt9",
+    "canyonfl1"
+   ],
+   "card": [
+    "SYMPHONY OF STONES",
+    "Basalt columns of the Azat gorge"
+   ],
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "river",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P2 GEGHARD": {
+   "keys": [
+    "cave1",
+    "cavechurch1",
+    "carve5",
+    "candle_grotto",
+    "monpx1",
+    "hagh1"
+   ],
+   "card": [
+    "GEGHARD",
+    "Monastery carved into the rock"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "cave_room",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P2 ALPHABET": {
+   "keys": [
+    "inscr2",
+    "book4",
+    "book3",
+    "carve3",
+    "inscr2"
+   ],
+   "card": [
+    "405 A.D.",
+    "Mesrop Mashtots creates the alphabet"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P2 MATENADARAN": {
+   "keys": [
+    "book4",
+    "book3",
+    "inscr2",
+    "candle_dark",
+    "book4"
+   ],
+   "card": [
+    "MATENADARAN",
+    "Thousands of ancient manuscripts"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P2 SAGHMOSAVANK": {
+   "keys": [
+    "gorge1",
+    "monpx2",
+    "canyon2",
+    "monpx3",
+    "armmt10",
+    "mtnbw1"
+   ],
+   "card": [
+    "SAGHMOSAVANK",
+    "\"Monastery of Psalms\" \u00b7 13th century"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "wind_strong",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P2 END": {
+   "keys": [
+    "candle_church",
+    "book4",
+    "cable1",
+    "cable7"
+   ],
+   "card": [
+    "NEXT: PART 3",
+    "Wings of Tatev & the Wild South"
+   ],
+   "music": "scheherazade_kalender",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P3 COLD OPEN": {
+   "keys": [
+    "cable1",
+    "gorge1",
+    "cable7",
+    "canyon2",
+    "ski_cablecar",
+    "cable1"
+   ],
+   "card": null,
+   "music": "scheherazade_festival",
+   "amb": [
+    [
+     "wind_strong",
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.8
+    ]
+   ]
+  },
+  "P3 THE ROAD SOUTH": {
+   "keys": [
+    "road8",
+    "road6",
+    "road11",
+    "mtroad1",
+    "mtroad2",
+    "sheep2",
+    "sheep1",
+    "mtroad3",
+    "mtn2"
+   ],
+   "card": [
+    "THE ROAD SOUTH",
+    "Syunik province"
+   ],
+   "music": "borodin_steppes",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P3 TATEV MONASTERY": {
+   "keys": [
+    "monpx4",
+    "gorge1",
+    "monpx1",
+    "canyon2",
+    "armmt11"
+   ],
+   "card": [
+    "TATEV",
+    "A monastery on the edge of a cliff"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "wind_strong",
+     0.5
+    ]
+   ],
+   "sfx": [
+    [
+     "bells",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  "P3 GAVAZAN": {
+   "keys": [
+    "monpx4",
+    "ruin4",
+    "carve5",
+    "armmt12"
+   ],
+   "card": [
+    "THE GAVAZAN",
+    "The wobbling pillar"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P3 DEVIL'S BRIDGE": {
+   "keys": [
+    "canyon2",
+    "hotspring3",
+    "gorge1",
+    "river1",
+    "canyonfl1"
+   ],
+   "card": [
+    "DEVIL'S BRIDGE",
+    "Satani Kamurj"
+   ],
+   "music": "scheherazade_kalender",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "P3 KHNDZORESK": {
+   "keys": [
+    "cave1",
+    "footbridge_pov",
+    "ropebridge",
+    "gorge1",
+    "cave1"
+   ],
+   "card": [
+    "KHNDZORESK",
+    "The old cave town"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P3 JERMUK": {
+   "keys": [
+    "hotspring3",
+    "wfall1",
+    "wfall2",
+    "forest1",
+    "hotspring3"
+   ],
+   "card": [
+    "JERMUK",
+    "Mineral water & hot springs"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "waterfall",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P3 NORAVANK": {
+   "keys": [
+    "canyon2",
+    "gorge1",
+    "monpx2",
+    "armmt13",
+    "ruin4"
+   ],
+   "card": [
+    "NORAVANK",
+    "Red cliffs, golden stone"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P3 KHACHKARS": {
+   "keys": [
+    "carve5",
+    "carve3",
+    "ruin4",
+    "inscr2",
+    "carve5"
+   ],
+   "card": [
+    "KHACHKARS",
+    "Cross-stones \u00b7 UNESCO heritage"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P3 ARENI": {
+   "keys": [
+    "vine3",
+    "vine7",
+    "winebar4",
+    "vine1",
+    "cave1",
+    "bbq5"
+   ],
+   "card": [
+    "ARENI",
+    "Wine country"
+   ],
+   "music": "scheherazade_festival",
+   "amb": [
+    [
+     "crowd_murmur",
+     0.2
+    ]
+   ],
+   "sfx": []
+  },
+  "P3 SHAKI WATERFALL": {
+   "keys": [
+    "wfall1",
+    "wfall2",
+    "snowfall_falls",
+    "mtriver1"
+   ],
+   "card": [
+    "SHAKI WATERFALL",
+    "About 18 m (60 ft) high"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "waterfall",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "P3 ZORATS KARER": {
+   "keys": [
+    "ruin7",
+    "ruin4",
+    "mtn2",
+    "armsky2",
+    "armstorm1"
+   ],
+   "card": [
+    "ZORATS KARER",
+    "Armenia's \"Stonehenge\"?"
+   ],
+   "music": "scheherazade_kalender",
+   "amb": [
+    [
+     "wind_strong",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P3 END": {
+   "keys": [
+    "sevpx2",
+    "sevpx3",
+    "akd3"
+   ],
+   "card": [
+    "NEXT: PART 4",
+    "Lake Sevan & the Green North"
+   ],
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "waves",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P4 COLD OPEN": {
+   "keys": [
+    "sevpx1",
+    "akd3",
+    "sevpx4",
+    "sevpx2",
+    "sevpx5"
+   ],
+   "card": null,
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "waves",
+     0.6
+    ],
+    [
+     "wind_soft",
+     0.4
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.7
+    ]
+   ]
+  },
+  "P4 SEVAN": {
+   "keys": [
+    "sevpx3",
+    "akd3",
+    "sevpx6",
+    "sevpx1"
+   ],
+   "card": [
+    "LAKE SEVAN",
+    "About 1,900 m above sea level"
+   ],
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "waves",
+     0.7
+    ]
+   ],
+   "sfx": []
+  },
+  "P4 SEVANAVANK": {
+   "keys": [
+    "akd3",
+    "sevpx2",
+    "sevpx4"
+   ],
+   "card": [
+    "SEVANAVANK",
+    "Founded 874 A.D."
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "waves",
+     0.5
+    ]
+   ],
+   "sfx": [
+    [
+     "bells",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  "P4 RESCUE": {
+   "keys": [
+    "sevpx5",
+    "sevpx6",
+    "river1",
+    "mtriver1"
+   ],
+   "card": null,
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "waves",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P4 ISHKHAN": {
+   "keys": [
+    "sevpx3",
+    "river1",
+    "sevpx1",
+    "bbq6"
+   ],
+   "card": [
+    "ISHKHAN",
+    "The \"prince\" trout"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "waves",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P4 TSAGHKADZOR": {
+   "keys": [
+    "ski_cablecar",
+    "ski_resort_aerial2",
+    "cable7",
+    "armmt14",
+    "forest2"
+   ],
+   "card": [
+    "TSAGHKADZOR",
+    "Armenia's ski resort"
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P4 DILIJAN": {
+   "keys": [
+    "forest1",
+    "forest2",
+    "forest3",
+    "forfog1",
+    "green1",
+    "forest4"
+   ],
+   "card": [
+    "DILIJAN",
+    "\"Little Switzerland\""
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "P4 LAKE PARZ": {
+   "keys": [
+    "forlake1",
+    "forest3",
+    "forest4",
+    "forfog1"
+   ],
+   "card": [
+    "LAKE PARZ",
+    "\"Clear lake\""
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "P4 SHARAMBEYAN": {
+   "keys": [
+    "carve3",
+    "carve5",
+    "forest2",
+    "ruin4"
+   ],
+   "card": null,
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "forest_day",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P4 HAGHARTSIN": {
+   "keys": [
+    "hagh1",
+    "forfog1",
+    "hagh1",
+    "forest1"
+   ],
+   "card": [
+    "HAGHARTSIN",
+    "Monastery in the forest"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "forest_day",
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "bells",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  "P4 GOSHAVANK": {
+   "keys": [
+    "monpx3",
+    "forest4",
+    "inscr2",
+    "book4"
+   ],
+   "card": [
+    "GOSHAVANK",
+    "Mkhitar Gosh's law code"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "forest_day",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P4 MOLOKANS": {
+   "keys": [
+    "foothill1",
+    "foothill2",
+    "sheep4",
+    "forest3",
+    "slopes1"
+   ],
+   "card": [
+    "THE MOLOKANS",
+    "Russian villages in Armenia"
+   ],
+   "music": "borodin_steppes",
+   "amb": [
+    [
+     "forest_day",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P4 DEBED CANYON": {
+   "keys": [
+    "gorge1",
+    "canyon2",
+    "river1",
+    "mtriver1",
+    "green1"
+   ],
+   "card": [
+    "DEBED CANYON",
+    "Lori province"
+   ],
+   "music": "borodin_steppes",
+   "amb": [
+    [
+     "river",
+     0.7
+    ]
+   ],
+   "sfx": []
+  },
+  "P4 MIG": {
+   "keys": [
+    "vintage_aircraft",
+    "jets_sky",
+    "vintage_aircraft",
+    "green1"
+   ],
+   "card": [
+    "THE MiG",
+    "Designed by Artem Mikoyan"
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "jet",
+     2,
+     0.6
+    ]
+   ]
+  },
+  "P4 ODZUN": {
+   "keys": [
+    "green1",
+    "monpx1",
+    "gorge1",
+    "armmt15"
+   ],
+   "card": [
+    "ODZUN",
+    "A church above the canyon"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P4 AKHTALA": {
+   "keys": [
+    "monpx2",
+    "candle_church",
+    "carve5",
+    "armmt16"
+   ],
+   "card": [
+    "AKHTALA",
+    "Fortress and frescoes"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P4 END": {
+   "keys": [
+    "flame_eternal",
+    "flowers_candle_ground",
+    "candle_dark"
+   ],
+   "card": [
+    "NEXT: PART 5",
+    "1915 and 1988"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P5 COLD OPEN": {
+   "keys": [
+    "protest_aerial",
+    "flame_eternal",
+    "flowers_candle_ground",
+    "tulips",
+    "flame_eternal"
+   ],
+   "card": null,
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "wind_soft",
+     0.5
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.3,
+     0.5
+    ]
+   ]
+  },
+  "P5 HOMELAND": {
+   "keys": [
+    "ani1",
+    "valwin1",
+    "ani2",
+    "ani4",
+    "ani5",
+    "ara2"
+   ],
+   "card": [
+    "THE LOST HOMELAND",
+    "Van, Ani, Kars"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P5 1915": {
+   "keys": [
+    "desert_walk",
+    "desert_steps",
+    "desert_man",
+    "candle_dark",
+    "ani5"
+   ],
+   "card": [
+    "1915",
+    "The Armenian Genocide"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_strong",
+     0.5
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.3,
+     0.6
+    ]
+   ]
+  },
+  "P5 MUSA DAGH": {
+   "keys": [
+    "green1",
+    "mtn2",
+    "waves",
+    "carrier_sunset"
+   ],
+   "card": [
+    "MUSA DAGH",
+    "Forty days on the mountain"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "waves",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P5 LEMKIN": {
+   "keys": [
+    "book4",
+    "book3",
+    "inscr2"
+   ],
+   "card": [
+    "RAPHAEL LEMKIN",
+    "Coined the word \"genocide\" (1944)"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P5 RECOGNITION": {
+   "keys": [
+    "dc_capitol",
+    "dc_monument",
+    "dc_flags"
+   ],
+   "card": [
+    "RECOGNITION",
+    "U.S. Congress 2019 \u00b7 President 2021"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "city_hum",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P5 AMERICA": {
+   "keys": [
+    "dc_flags",
+    "dc_monument",
+    "bread5",
+    "dc_capitol"
+   ],
+   "card": [
+    "NEAR EAST RELIEF",
+    "\"Remember the starving Armenians\""
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "city_hum",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P5 GORKY": {
+   "keys": [
+    "book4",
+    "inscr2",
+    "candle_dark"
+   ],
+   "card": [
+    "ARSHILE GORKY",
+    "Survivor turned American painter"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P5 SARDARAPAT": {
+   "keys": [
+    "armmt17",
+    "ara2",
+    "mtnbw1",
+    "armmt18"
+   ],
+   "card": [
+    "SARDARAPAT \u00b7 1918",
+    "The battle that saved Armenia"
+   ],
+   "music": "borodin_dances",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.8
+    ]
+   ]
+  },
+  "P5 SOVIET ARMENIA": {
+   "keys": [
+    "yer5",
+    "yer6",
+    "armcity1",
+    "casc1",
+    "yer1"
+   ],
+   "card": [
+    "SOVIET ARMENIA",
+    "1920\u20131991"
+   ],
+   "music": "borodin_steppes",
+   "amb": [
+    [
+     "city_hum",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P5 NEVER FORGET": {
+   "keys": [
+    "protest_aerial",
+    "flame_eternal",
+    "flowers_candle_ground",
+    "tulips",
+    "flame_eternal"
+   ],
+   "card": [
+    "APRIL 24, 1965",
+    "A crowd demands to remember"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "crowd_murmur",
+     0.4
+    ]
+   ],
+   "sfx": []
+  },
+  "P5 1988": {
+   "keys": [
+    "quake_city_drone",
+    "quake_walk_rubble",
+    "rubble1",
+    "rubble2"
+   ],
+   "card": [
+    "DECEMBER 7, 1988",
+    "Spitak earthquake \u00b7 magnitude 6.8"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_strong",
+     0.5
+    ]
+   ],
+   "sfx": [
+    [
+     "thunder",
+     0.3,
+     0.9
+    ],
+    [
+     "impact",
+     0.5,
+     1.0
+    ]
+   ]
+  },
+  "P5 THE WORLD RESPONDS": {
+   "keys": [
+    "quake_rescue",
+    "quake_walk_rubble",
+    "quake_city_drone",
+    "rubble1"
+   ],
+   "card": null,
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "crowd_murmur",
+     0.3
+    ]
+   ],
+   "sfx": []
+  },
+  "P5 GYUMRI": {
+   "keys": [
+    "armcity2",
+    "armcity1",
+    "ruin4",
+    "armmt19"
+   ],
+   "card": [
+    "GYUMRI",
+    "Armenia's second city"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "city_hum",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P5 END": {
+   "keys": [
+    "protest_aerial",
+    "yer5",
+    "yer6"
+   ],
+   "card": [
+    "NEXT: PART 6",
+    "Revolution, war and peace"
+   ],
+   "music": "borodin_dances",
+   "amb": [
+    [
+     "city_hum",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P6 COLD OPEN": {
+   "keys": [
+    "protest_aerial",
+    "yer5",
+    "yer6",
+    "protest_aerial"
+   ],
+   "card": null,
+   "music": "borodin_dances",
+   "amb": [
+    [
+     "crowd_murmur",
+     0.7
+    ]
+   ],
+   "sfx": [
+    [
+     "cheer",
+     3,
+     0.6
+    ]
+   ]
+  },
+  "P6 INDEPENDENCE": {
+   "keys": [
+    "flag1",
+    "flag2",
+    "flag3",
+    "candle_dark",
+    "armcity1"
+   ],
+   "card": [
+    "1991",
+    "Independence"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P6 KARABAKH": {
+   "keys": [
+    "mtn1",
+    "armmt20",
+    "green1",
+    "mtn2"
+   ],
+   "card": [
+    "NAGORNO-KARABAKH",
+    "Artsakh"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P6 2020 AND 2023": {
+   "keys": [
+    "candle_dark",
+    "mtnbw1",
+    "road11",
+    "armstorm2"
+   ],
+   "card": [
+    "2020 & 2023",
+    "War and exodus"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_strong",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P6 PEACE": {
+   "keys": [
+    "dc_capitol",
+    "dc_flags",
+    "flag4",
+    "flag5"
+   ],
+   "card": [
+    "PEACE?",
+    "The 2025 deal and the TRIPP route"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "city_hum",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P6 SAFE": {
+   "keys": [
+    "yer5",
+    "yer6",
+    "fountain_night",
+    "armcity1"
+   ],
+   "card": [
+    "IS ARMENIA SAFE?",
+    "Check the State Dept. advisory"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "city_hum",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P6 VISITING": {
+   "keys": [
+    "fountain_night2",
+    "yer5",
+    "casc1"
+   ],
+   "card": [
+    "VISITING",
+    "U.S. citizens: no visa, up to 180 days"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "city_hum",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P6 VERNISSAGE": {
+   "keys": [
+    "flea_shoppers",
+    "backgammon",
+    "elders_park_games",
+    "backgammon_couple",
+    "backgammon_people"
+   ],
+   "card": [
+    "VERNISSAGE",
+    "Yerevan's open-air market"
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "crowd_murmur",
+     0.6
+    ]
+   ],
+   "sfx": [
+    [
+     "dice",
+     2,
+     0.5
+    ]
+   ]
+  },
+  "P6 WILD ARMENIA": {
+   "keys": [
+    "mouflon_young",
+    "mouflon_winter",
+    "leopard_rest",
+    "sheep4",
+    "mtn2"
+   ],
+   "card": [
+    "WILD ARMENIA",
+    "Mouflon and the Persian leopard"
+   ],
+   "music": "borodin_steppes",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P6 ARAGATS": {
+   "keys": [
+    "armmt21",
+    "snowfall_falls",
+    "mtnbw1",
+    "ara2",
+    "armmt1"
+   ],
+   "card": [
+    "MOUNT ARAGATS",
+    "4,090 m (13,420 ft)"
+   ],
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "wind_strong",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P6 YEREVAN NIGHTS": {
+   "keys": [
+    "fountain_night",
+    "fountain_night2",
+    "fountain_night3",
+    "fountain_night4",
+    "yer6"
+   ],
+   "card": [
+    "YEREVAN BY NIGHT",
+    "A city that stays up late"
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "crowd_murmur",
+     0.5
+    ]
+   ],
+   "sfx": [
+    [
+     "fountain",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  "P6 WINE REVIVAL": {
+   "keys": [
+    "vine3",
+    "vine7",
+    "winebar4",
+    "vine1"
+   ],
+   "card": [
+    "THE WINE REVIVAL",
+    "A 6,100-year-old tradition, reborn"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P6 TECH": {
+   "keys": [
+    "code_typing",
+    "code_screen2",
+    "code_typing"
+   ],
+   "card": [
+    "ARMENIA'S TECH BOOM",
+    "TUMO \u00b7 Picsart"
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P6 NEW ARRIVALS": {
+   "keys": [
+    "yer5",
+    "armcity1",
+    "fountain_night"
+   ],
+   "card": null,
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "city_hum",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P6 FUTURE": {
+   "keys": [
+    "mtn1",
+    "ara2",
+    "armmt2",
+    "akd3"
+   ],
+   "card": null,
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P6 END": {
+   "keys": [
+    "bread9",
+    "bbq5",
+    "chess5"
+   ],
+   "card": [
+    "NEXT: PART 7",
+    "Chess, food and the Armenians of America"
+   ],
+   "music": "scheherazade_festival",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P7 COLD OPEN": {
+   "keys": [
+    "mtn1",
+    "chesskid3",
+    "chesskid1",
+    "chess5",
+    "chesskid2"
+   ],
+   "card": null,
+   "music": "mozart_turca",
+   "amb": [],
+   "sfx": [
+    [
+     "chess",
+     2,
+     0.6
+    ]
+   ]
+  },
+  "P7 CHESS STARS": {
+   "keys": [
+    "chess6",
+    "chess3",
+    "chess5",
+    "chesskid3"
+   ],
+   "card": [
+    "CHESS SUPERPOWER",
+    "Olympiad gold 2006 \u00b7 2008 \u00b7 2012"
+   ],
+   "music": "mozart_turca",
+   "amb": [],
+   "sfx": [
+    [
+     "chess",
+     1,
+     0.5
+    ]
+   ]
+  },
+  "P7 LAVASH": {
+   "keys": [
+    "bread5",
+    "bread9",
+    "bread7",
+    "bread10",
+    "bread3"
+   ],
+   "card": [
+    "LAVASH",
+    "UNESCO heritage \u00b7 2014"
+   ],
+   "music": "borodin_dances",
+   "amb": [
+    [
+     "fire",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P7 KHOROVATS": {
+   "keys": [
+    "bbq5",
+    "bbq6",
+    "bbq1",
+    "bbq3"
+   ],
+   "card": [
+    "KHOROVATS",
+    "Armenian barbecue"
+   ],
+   "music": "borodin_dances",
+   "amb": [
+    [
+     "fire",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "sizzle",
+     1,
+     0.7
+    ]
+   ]
+  },
+  "P7 APRICOT": {
+   "keys": [
+    "apri1",
+    "apri2",
+    "apri5",
+    "apri1"
+   ],
+   "card": [
+    "THE APRICOT",
+    "Prunus armeniaca"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "forest_day",
+     0.4
+    ]
+   ],
+   "sfx": []
+  },
+  "P7 POMEGRANATE": {
+   "keys": [
+    "pome1",
+    "pome1",
+    "vine7",
+    "carve5"
+   ],
+   "card": [
+    "THE POMEGRANATE",
+    "Symbol of life"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P7 DUDUK": {
+   "keys": [
+    "mtn2",
+    "armmt3",
+    "sheep2",
+    "ara2",
+    "mtnbw1"
+   ],
+   "card": [
+    "THE DUDUK",
+    "UNESCO heritage \u00b7 2005"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P7 COFFEE AND GATA": {
+   "keys": [
+    "coffee_prep",
+    "coffee_cezve",
+    "bread7"
+   ],
+   "card": [
+    "COFFEE & GATA",
+    "Armenian hospitality"
+   ],
+   "music": "mozart_turca",
+   "amb": [
+    [
+     "crowd_murmur",
+     0.3
+    ]
+   ],
+   "sfx": []
+  },
+  "P7 VARDAVAR": {
+   "keys": [
+    "waterfight_kids",
+    "waterfight_boy",
+    "waterfight_hose"
+   ],
+   "card": [
+    "VARDAVAR",
+    "The summer water festival"
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "crowd_murmur",
+     0.4
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     1,
+     0.8
+    ]
+   ]
+  },
+  "P7 BRANDY": {
+   "keys": [
+    "winebar4",
+    "wineglass2",
+    "vine1"
+   ],
+   "card": [
+    "ARMENIAN BRANDY",
+    "The Churchill legend"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P7 DIASPORA": {
+   "keys": [
+    "la_dawn",
+    "la_palms",
+    "la_downtown",
+    "dc_flags"
+   ],
+   "card": [
+    "THE DIASPORA",
+    "Millions abroad \u00b7 Glendale, California"
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "city_hum",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P7 FAMOUS": {
+   "keys": [
+    "la_palms",
+    "la_dawn",
+    "la_downtown"
+   ],
+   "card": [
+    "FAMOUS ARMENIAN-AMERICANS",
+    "Kardashian \u00b7 Cher \u00b7 System of a Down"
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "city_hum",
+     0.5
+    ]
+   ],
+   "sfx": []
+  },
+  "P7 INVENTIONS": {
+   "keys": [
+    "code_screen2",
+    "code_typing",
+    "la_downtown"
+   ],
+   "card": [
+    "ARMENIAN INVENTORS",
+    "The ATM ancestor \u00b7 MRI"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P7 RETURN TO ARARAT": {
+   "keys": [
+    "ara2",
+    "mtnbw1",
+    "ara1",
+    "akd3",
+    "mtn1"
+   ],
+   "card": null,
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P7 FINALE": {
+   "keys": [
+    "mtn1",
+    "ara2",
+    "valwin1",
+    "armmt1",
+    "mtnbw1"
+   ],
+   "card": null,
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  },
+  "P7 END": {
+   "keys": [
+    "ara2",
+    "mtnbw1",
+    "mtn1"
+   ],
+   "card": [
+    "THANKS FOR WATCHING",
+    "Subscribe \u00b7 Which country should we visit next?"
+   ],
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "wind_soft",
+     0.6
+    ]
+   ],
+   "sfx": []
+  }
+ },
+ "fallback": [
+  "mtn1",
+  "valley1",
+  "river1",
+  "mtn2",
+  "road8",
+  "road6",
+  "road11",
+  "green1",
+  "armmt1",
+  "armmt2",
+  "armmt3",
+  "armmt4",
+  "armmt5",
+  "armmt6",
+  "armmt7",
+  "armmt8",
+  "armmt9",
+  "armmt10",
+  "armmt11",
+  "armmt12",
+  "armmt13",
+  "armmt14",
+  "armmt15",
+  "armmt16",
+  "armmt17",
+  "armmt18",
+  "armmt19",
+  "armmt20",
+  "armmt21",
+  "monpx1",
+  "monpx2",
+  "monpx3",
+  "monpx4",
+  "mtroad1",
+  "mtroad2",
+  "mtroad3",
+  "gorge1",
+  "foothill1",
+  "foothill2",
+  "slopes1",
+  "armsky1",
+  "armsky2"
+ ],
+ "stand_in": [],
+ "hd_ok": [
+  "ara3",
+  "protest_aerial",
+  "quake_city_drone",
+  "quake_walk_rubble",
+  "rubble1",
+  "rubble2",
+  "hotspring3",
+  "snowfall_falls",
+  "canyon2",
+  "tulips",
+  "desert_walk",
+  "mouflon_winter",
+  "cable1",
+  "valwin1",
+  "footbridge_pov",
+  "ropebridge",
+  "flowers_candle_ground",
+  "backgammon_people",
+  "backgammon_couple",
+  "apri1",
+  "coffee_cezve",
+  "chess5",
+  "chesskid1",
+  "chesskid2",
+  "waterfight_kids",
+  "waterfight_boy",
+  "waterfight_hose",
+  "code_typing",
+  "fountain_night2",
+  "sheep1",
+  "sheep2",
+  "candle_grotto",
+  "inscr2",
+  "bbq6",
+  "la_downtown",
+  "armmt1",
+  "armmt2",
+  "armmt3",
+  "armmt4",
+  "armmt5",
+  "armmt6",
+  "armmt7",
+  "armmt8",
+  "armmt9",
+  "armmt10",
+  "armmt11",
+  "armmt12",
+  "armmt13",
+  "armmt14",
+  "armmt15",
+  "armmt16",
+  "armmt17",
+  "armmt18",
+  "armmt19",
+  "armmt20",
+  "armmt21",
+  "monpx1",
+  "monpx2",
+  "monpx3",
+  "monpx4",
+  "mtroad1",
+  "mtroad2",
+  "mtroad3",
+  "gorge1",
+  "foothill1",
+  "foothill2",
+  "slopes1",
+  "armsky1",
+  "armsky2"
+ ],
+ "chapters": [
+  [
+   "P1 COLD OPEN",
+   "P1 WINERY",
+   "P1 PROMISE",
+   "P1 HAYASTAN",
+   "P1 WHERE IS ARMENIA",
+   "P1 ARARAT",
+   "P1 EREBUNI",
+   "P1 PINK CITY",
+   "P1 CASCADE",
+   "P1 CROSSROADS",
+   "P1 END"
+  ],
+  [
+   "P2 COLD OPEN",
+   "P2 KHOR VIRAP",
+   "P2 THE LEGEND",
+   "P2 THE DATE",
+   "P2 ETCHMIADZIN",
+   "P2 CHRISTMAS IN JANUARY",
+   "P2 ZVARTNOTS",
+   "P2 GARNI",
+   "P2 SYMPHONY OF STONES",
+   "P2 GEGHARD",
+   "P2 ALPHABET",
+   "P2 MATENADARAN",
+   "P2 SAGHMOSAVANK",
+   "P2 END"
+  ],
+  [
+   "P3 COLD OPEN",
+   "P3 THE ROAD SOUTH",
+   "P3 TATEV MONASTERY",
+   "P3 GAVAZAN",
+   "P3 DEVIL'S BRIDGE",
+   "P3 KHNDZORESK",
+   "P3 JERMUK",
+   "P3 NORAVANK",
+   "P3 KHACHKARS",
+   "P3 ARENI",
+   "P3 SHAKI WATERFALL",
+   "P3 ZORATS KARER",
+   "P3 END"
+  ],
+  [
+   "P4 COLD OPEN",
+   "P4 SEVAN",
+   "P4 SEVANAVANK",
+   "P4 RESCUE",
+   "P4 ISHKHAN",
+   "P4 TSAGHKADZOR",
+   "P4 DILIJAN",
+   "P4 LAKE PARZ",
+   "P4 SHARAMBEYAN",
+   "P4 HAGHARTSIN",
+   "P4 GOSHAVANK",
+   "P4 MOLOKANS",
+   "P4 DEBED CANYON",
+   "P4 MIG",
+   "P4 ODZUN",
+   "P4 AKHTALA",
+   "P4 END"
+  ],
+  [
+   "P5 COLD OPEN",
+   "P5 HOMELAND",
+   "P5 1915",
+   "P5 MUSA DAGH",
+   "P5 LEMKIN",
+   "P5 RECOGNITION",
+   "P5 AMERICA",
+   "P5 GORKY",
+   "P5 SARDARAPAT",
+   "P5 SOVIET ARMENIA",
+   "P5 NEVER FORGET",
+   "P5 1988",
+   "P5 THE WORLD RESPONDS",
+   "P5 GYUMRI",
+   "P5 END"
+  ],
+  [
+   "P6 COLD OPEN",
+   "P6 INDEPENDENCE",
+   "P6 KARABAKH",
+   "P6 2020 AND 2023",
+   "P6 PEACE",
+   "P6 SAFE",
+   "P6 VISITING",
+   "P6 VERNISSAGE",
+   "P6 WILD ARMENIA",
+   "P6 ARAGATS",
+   "P6 YEREVAN NIGHTS",
+   "P6 WINE REVIVAL",
+   "P6 TECH",
+   "P6 NEW ARRIVALS",
+   "P6 FUTURE",
+   "P6 END"
+  ],
+  [
+   "P7 COLD OPEN",
+   "P7 CHESS STARS",
+   "P7 LAVASH",
+   "P7 KHOROVATS",
+   "P7 APRICOT",
+   "P7 POMEGRANATE",
+   "P7 DUDUK",
+   "P7 COFFEE AND GATA",
+   "P7 VARDAVAR",
+   "P7 BRANDY",
+   "P7 DIASPORA",
+   "P7 FAMOUS",
+   "P7 INVENTIONS",
+   "P7 RETURN TO ARARAT",
+   "P7 FINALE",
+   "P7 END"
+  ]
+ ]
+}

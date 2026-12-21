@@ -7,7 +7,7 @@ grep -v '^#' $E/candidates.txt | awk '$1 ~ /^(px)?[0-9]+$/ {print $1, ($3 ~ /^ht
 while read id url; do
   grep -q "^$id	" $T && continue
   if [ "$url" != "-" ]; then
-    loc="$url"; read W H F <<< $(ffprobe -v error -user_agent "$UA" -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of csv=p=0:s=' ' "$loc" 2>/tmp/fperr </dev/null | awk '{split($3,a,"/"); f=(a[2]>0)?int(a[1]/a[2]+0.5):0; print $1, $2, f}')
+    loc="$url"; read W H F <<< $(ffprobe -v error -user_agent "$UA" -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of csv=p=0:s=x "$loc" 2>/tmp/fperr </dev/null | awk -Fx '{split($3,a,"/"); f=(a[2]>0)?int(a[1]/a[2]+0.5):0; print $1, $2, f}')
     W=${W:-0}; H=${H:-0}; F=${F:-0}; [ "$W" = 0 ] && { echo "FAIL $id"; head -c 300 /tmp/fperr; curl -sS -o /dev/null -w "curl %{http_code}\n" -A "$UA" -r 0-1000 "$url" </dev/null; }
   else
   loc=$(curl -sS -I -L -A "$UA" "https://www.pexels.com/download/video/$id/" </dev/null | tr -d '\r' | awk 'tolower($1)=="location:"{l=$2} END{print l}')
