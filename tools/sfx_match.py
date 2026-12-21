@@ -9,7 +9,9 @@ E=sys.argv[1]; A=os.path.abspath(f'{E}/amb')
 J=json.load(open(f'{E}/edl_all.json'))['shots']; P=json.load(open(f'{E}/plan.json'))
 slug={l.split('\t')[0]:l.rstrip('\n').split('\t')[1] for l in open(f'{E}/slugs.tsv') if '\t' in l}
 def has(s,*w): return any(re.search(r'(^|-)'+x+r's?(-|$)',s) for x in w)
+OV=dict(l.rstrip('\n').split('\t')[:2] for l in open(f'{E}/bed_overrides.tsv') if '\t' in l) if os.path.exists(f'{E}/bed_overrides.tsv') else {}  # pexelsid<TAB>class, checked by eye
 def cls(i):
+    if i in OV: return OV[i]
     s=slug.get(i,'')
     if has(s,'ambulance','paramedic','paramedics','emt'): return 'street'
     if has(s,'hospital','patient','doctor','nurse','syringe','syringes','vaccine','iv','intravenous','clinic','monitor','laboratory','medicine','vials','injection','jar','eggs','egg'): return 'indoor'
@@ -25,8 +27,8 @@ def cls(i):
     return 'forest'
 BED={'underwater':[('underwater',0.9)],'rain':[('rain',0.9),('forest_day',0.3)],'wind':[('wind_soft',0.9)],
      'aerial':[('wind_soft',0.7),('forest_day',0.35)],'aerial_water':[('wind_soft',0.6),('river',0.4)],
-     'water':[('river',0.8),('forest_day',0.4)],'night':[('night_insects',0.9)],'fire':[('fire',0.9),('wind_soft',0.4)],'beach':[('waves',0.9)],'field':[('wind_soft',0.8)],'forest':[('forest_day',0.9)],'indoor':[('city_hum',0.18)],'street':[('city_hum',0.55)]}
-NEED={'splash':{'water','underwater','aerial_water'},'zap':{'water','underwater'},'thunder':{'rain'},
+     'water':[('river',0.8),('forest_day',0.4)],'night':[('night_insects',0.9)],'fire':[('fire',0.9),('wind_soft',0.4)],'beach':[('waves',0.9)],'field':[('wind_soft',0.8)],'forest':[('forest_day',0.9)],'indoor':[('city_hum',0.18)],'street':[('city_hum',0.55)],'market':[('crowd_murmur',0.6)],'storm':[('wind_strong',0.6)],'quiet':[('city_hum',0.15)]}
+NEED={'splash':{'water','underwater','aerial_water'},'zap':{'water','underwater','quiet'},'thunder':{'rain','storm'},
       'mosquito':None}
 cues=[]; runs=[]
 for s in J:
