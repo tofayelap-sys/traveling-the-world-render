@@ -54,9 +54,10 @@ def dur(f):
 def fetch(u):
     f='cache/'+hashlib.md5(u.encode()).hexdigest()+'.mp4'
     for a in range(6):
-        if os.path.exists(f) and dur(f)>1 and subprocess.run(['ffmpeg','-v','error','-xerror','-i',f,'-map','0:v:0','-f','null','-','-t','0.5'],capture_output=True).returncode==0 and subprocess.run(['ffmpeg','-v','error','-sseof','-1','-i',f,'-map','0:v:0','-f','null','-'],capture_output=True).returncode==0: return u,f
-        if os.path.exists(f): os.remove(f)
-        subprocess.run(['curl','-sSfL','--retry','5','--retry-all-errors','-A','Mozilla/5.0 (X11; Linux x86_64)','-o',f,u]); time.sleep(3*a)
+        if os.path.exists(f+'.ok') and dur(f)>1: return u,f
+        r=subprocess.run(['curl','-sSfL','--retry','5','--retry-all-errors','-A','Mozilla/5.0 (X11; Linux x86_64)','-o',f,u])
+        if r.returncode==0 and dur(f)>1: open(f+'.ok','w').close(); return u,f
+        print('fetch retry',a,r.returncode,u,flush=True); time.sleep(5+5*a)
     print('FETCH FAILED',u,flush=True); return u,u
 rem=sorted({x['url'] for x in J['shots'] if x['url'].startswith('http')})
 with cf.ThreadPoolExecutor(6) as ex: got=dict(ex.map(fetch,rem))
