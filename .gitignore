@@ -6,3 +6,6 @@ amz*/amb/
 arm01/tts/
 arm01/audio_mix.wav
 arm01/amb/
+amz010/tts/
+amz010/amb/
+*.wav
