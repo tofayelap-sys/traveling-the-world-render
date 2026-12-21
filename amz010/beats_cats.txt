@@ -10,11 +10,11 @@ P009 her pher
 P010 her pher
 P011 xkf kf
 P012 kf xkf her pher ngt
-P013 spi pspi
-P014 spi pspi ngt pngt
-P015 spi pspi
-P016 xcen cen pcen
-P017 xcen cen pcen
+P013 spi pspi web
+P014 spi pspi ngt pngt web
+P015 spi pspi web
+P016 cen pcen liz pliz
+P017 bbat xbat bat liz frg pstk
 P018 spi cen pcen prey
 P019 web
 P020 web spi
@@ -37,7 +37,7 @@ P036 bdam bisl
 P037 bisl bdam bair
 P038 brod bmon pmky mky pprey
 P039 bsed bair prf
-P040 wcat bair xfrg ott
+P040 xfrg frg xowl web spi
 P041 her xowl web bair
-P042 bair prf riv priv
-P043 riv priv her bair
+P042 bair prf bisl xowl
+P043 riv priv her pher kf prf

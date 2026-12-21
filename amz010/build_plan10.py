@@ -6,7 +6,7 @@ def rows(p):
     return [l.rstrip('\n').split('\t') for l in open(p) if l.strip()]
 pr={}
 import glob
-for p in sorted(glob.glob('amz00[1-9]*/probe/probe*.tsv'))+['amz010/probe/probe_main.tsv','amz010r/probe/probe.tsv','amz010b/probe/probe.tsv']:
+for p in sorted(glob.glob('amz00[1-9]*/probe/probe*.tsv'))+['amz010/probe/probe_main.tsv','amz010r/probe/probe.tsv','amz010b/probe/probe.tsv','amz010x/probe/probe.tsv']:
     for a in rows(p):
         if len(a)>=6 and not a[0].isdigit() and not a[0].startswith('px'):
             m=re.search(r'/video-files/(\d+)/',a[5]); 
@@ -102,6 +102,7 @@ LBL={'frg':'Illustrative: other frog species, not the horned frog','pfrg':'Illus
  'prey':'Illustrative footage','pprey':'Illustrative footage','prap':'Illustrative footage','pfsh':'Illustrative footage'}
 stand=[k for k in cand if cat(k) in LBL]
 notes={k:LBL[cat(k)] for k in stand}
+notes['xott4']='Giant otters (filmed in a zoo)'; notes['xfrg1']='Illustrative: a related horned frog species (captive)'
 ch=[SECS[:3],SECS[3:5],SECS[5:8],SECS[8:]]
 P=dict(name='AMAZON_EP010_HOW_PREDATORS_SURVIVE',sections={s:dict(keys=keys_by_sec[s],card=CARD.get(s),music=MUS[s],amb=[['forest_day',0.9]],sfx=SFX.get(s,[])) for s in SECS},
        fallback=P_FALL[:10],chapters=ch,stand_in=stand,hd_ok=HD_OK,notes=notes)
