@@ -3,6 +3,15 @@
 import sys,os,json,urllib.request,urllib.parse,time,re,subprocess
 E=sys.argv[1]; os.makedirs(f'{E}/probe/c',exist_ok=True)
 UA={'User-Agent':'TravelingTheWorldRender/1.0 (documentary production; github.com/tofayelap-sys)'}
+# dense frame sheets: EPDIR/frames.txt lines "name step_seconds url" -> EPDIR/probe/c/<name>.jpg
+if os.path.exists(f'{E}/frames.txt'):
+    for l in open(f'{E}/frames.txt'):
+        a=l.split()
+        if len(a)<3: continue
+        n,st,u=a[:3]; f='/tmp/'+n
+        r=subprocess.run(['curl','-sSfL','--retry','5','--retry-delay','20','-A',UA['User-Agent'],'-o',f,u]); print(n,r.returncode)
+        subprocess.run(['ffprobe','-v','error','-show_entries','stream=codec_name,width,height,r_frame_rate:format=duration','-of','csv=p=0',f])
+        subprocess.run(['ffmpeg','-v','error','-i',f,'-vf',f"fps=1/{st},scale=384:-2,drawtext=text='%{{pts}}':fontcolor=yellow:box=1:boxcolor=black:fontsize=22,tile=5x12",'-q:v','4','-y',f'{E}/probe/c/{n}_%d.jpg'])
 def api(**p):
     p.update(format='json')
     for i in range(12):

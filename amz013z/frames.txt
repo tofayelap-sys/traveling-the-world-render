@@ -1,0 +1,7 @@
+C001 1 https://upload.wikimedia.org/wikipedia/commons/0/09/Electric-eels-use-high-voltage-to-track-fast-moving-prey-ncomms9638-s10.ogv
+C002 3 https://upload.wikimedia.org/wikipedia/commons/2/29/Electric-eels-use-high-voltage-to-track-fast-moving-prey-ncomms9638-s2.ogv
+C003 3 https://upload.wikimedia.org/wikipedia/commons/3/33/Electric-eels-use-high-voltage-to-track-fast-moving-prey-ncomms9638-s6.ogv
+C004 2 https://upload.wikimedia.org/wikipedia/commons/4/4b/Electric-eels-use-high-voltage-to-track-fast-moving-prey-ncomms9638-s7.ogv
+C005 2 https://upload.wikimedia.org/wikipedia/commons/e/e9/Electric-eels-use-high-voltage-to-track-fast-moving-prey-ncomms9638-s8.ogv
+C006 2 https://upload.wikimedia.org/wikipedia/commons/7/75/Fish-Geometry-and-Electric-Organ-Discharge-Determine-Functional-Organization-of-the-Electrosensory-pone.0027470.s001.ogv
+C007 2 https://upload.wikimedia.org/wikipedia/commons/2/22/Zitteraal_funktioniert_wie_eine_Batterie.webm
