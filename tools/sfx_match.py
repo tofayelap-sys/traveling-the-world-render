@@ -11,6 +11,7 @@ slug={l.split('\t')[0]:l.rstrip('\n').split('\t')[1] for l in open(f'{E}/slugs.t
 def has(s,*w): return any(re.search(r'(^|-)'+x+r's?(-|$)',s) for x in w)
 def cls(i):
     s=slug.get(i,'')
+    if has(s,'eagle','hawk','owl','falcon','kite') and not has(s,'beach','sea','ocean','river'): return 'forest'  # perched/flying raptor: never water beds
     if has(s,'underwater','aquarium','fish','shoal','eel'): return 'underwater'
     if has(s,'rain','raindrop','rainfall','storm','drench','rains'): return 'rain'
     if has(s,'fire','wildfire','smoke','burnt','burned','charred','scorched'): return 'fire'

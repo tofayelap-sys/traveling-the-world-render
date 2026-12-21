@@ -1,0 +1,402 @@
+{
+ "total": 534.744,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 3.115
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 6.365,
+   "dur": 6.101
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 13.216,
+   "dur": 4.971
+  },
+  {
+   "id": "P004",
+   "sec": "COLD OPEN",
+   "start": 18.937,
+   "dur": 12.288
+  },
+  {
+   "id": "P005",
+   "sec": "MEET THE HARPY",
+   "start": 32.925,
+   "dur": 14.08
+  },
+  {
+   "id": "P006",
+   "sec": "MEET THE HARPY",
+   "start": 47.755,
+   "dur": 10.325
+  },
+  {
+   "id": "P007",
+   "sec": "MEET THE HARPY",
+   "start": 58.83,
+   "dur": 5.333
+  },
+  {
+   "id": "P008",
+   "sec": "MEET THE HARPY",
+   "start": 64.913,
+   "dur": 9.195
+  },
+  {
+   "id": "P009",
+   "sec": "THE TALONS",
+   "start": 75.808,
+   "dur": 9.301
+  },
+  {
+   "id": "P010",
+   "sec": "THE TALONS",
+   "start": 85.859,
+   "dur": 7.445
+  },
+  {
+   "id": "P011",
+   "sec": "THE TALONS",
+   "start": 94.055,
+   "dur": 8.128
+  },
+  {
+   "id": "P012",
+   "sec": "THE TALONS",
+   "start": 102.933,
+   "dur": 6.208
+  },
+  {
+   "id": "P013",
+   "sec": "HOW IT HUNTS",
+   "start": 110.841,
+   "dur": 6.827
+  },
+  {
+   "id": "P014",
+   "sec": "HOW IT HUNTS",
+   "start": 118.417,
+   "dur": 11.563
+  },
+  {
+   "id": "P015",
+   "sec": "HOW IT HUNTS",
+   "start": 130.73,
+   "dur": 8.384
+  },
+  {
+   "id": "P016",
+   "sec": "HOW IT HUNTS",
+   "start": 139.864,
+   "dur": 7.253
+  },
+  {
+   "id": "P017",
+   "sec": "HOW IT HUNTS",
+   "start": 147.867,
+   "dur": 7.872
+  },
+  {
+   "id": "P018",
+   "sec": "WHAT HARPY EAGLES EAT",
+   "start": 157.439,
+   "dur": 5.675
+  },
+  {
+   "id": "P019",
+   "sec": "WHAT HARPY EAGLES EAT",
+   "start": 163.864,
+   "dur": 16.192
+  },
+  {
+   "id": "P020",
+   "sec": "WHAT HARPY EAGLES EAT",
+   "start": 180.806,
+   "dur": 4.821
+  },
+  {
+   "id": "P021",
+   "sec": "WHAT HARPY EAGLES EAT",
+   "start": 186.377,
+   "dur": 15.104
+  },
+  {
+   "id": "P022",
+   "sec": "WHAT HARPY EAGLES EAT",
+   "start": 202.231,
+   "dur": 9.173
+  },
+  {
+   "id": "P023",
+   "sec": "WHAT HARPY EAGLES EAT",
+   "start": 212.155,
+   "dur": 7.744
+  },
+  {
+   "id": "P024",
+   "sec": "THE NEST",
+   "start": 221.599,
+   "dur": 11.947
+  },
+  {
+   "id": "P025",
+   "sec": "THE NEST",
+   "start": 234.295,
+   "dur": 5.568
+  },
+  {
+   "id": "P026",
+   "sec": "THE NEST",
+   "start": 240.613,
+   "dur": 9.088
+  },
+  {
+   "id": "P027",
+   "sec": "THE NEST",
+   "start": 250.451,
+   "dur": 5.739
+  },
+  {
+   "id": "P028",
+   "sec": "ONE CHICK EVERY TWO YEARS",
+   "start": 257.89,
+   "dur": 10.176
+  },
+  {
+   "id": "P029",
+   "sec": "ONE CHICK EVERY TWO YEARS",
+   "start": 268.816,
+   "dur": 7.829
+  },
+  {
+   "id": "P030",
+   "sec": "ONE CHICK EVERY TWO YEARS",
+   "start": 277.395,
+   "dur": 4.715
+  },
+  {
+   "id": "P031",
+   "sec": "ONE CHICK EVERY TWO YEARS",
+   "start": 282.86,
+   "dur": 8.256
+  },
+  {
+   "id": "P032",
+   "sec": "ONE CHICK EVERY TWO YEARS",
+   "start": 291.866,
+   "dur": 7.296
+  },
+  {
+   "id": "P033",
+   "sec": "THE FACE THAT LISTENS",
+   "start": 300.862,
+   "dur": 5.696
+  },
+  {
+   "id": "P034",
+   "sec": "THE FACE THAT LISTENS",
+   "start": 307.308,
+   "dur": 10.539
+  },
+  {
+   "id": "P035",
+   "sec": "THE FACE THAT LISTENS",
+   "start": 318.597,
+   "dur": 5.525
+  },
+  {
+   "id": "P036",
+   "sec": "THE FACE THAT LISTENS",
+   "start": 324.872,
+   "dur": 5.845
+  },
+  {
+   "id": "P037",
+   "sec": "DOES IT ATTACK HUMANS",
+   "start": 332.417,
+   "dur": 10.816
+  },
+  {
+   "id": "P038",
+   "sec": "DOES IT ATTACK HUMANS",
+   "start": 343.983,
+   "dur": 5.909
+  },
+  {
+   "id": "P039",
+   "sec": "THE THREATS",
+   "start": 351.593,
+   "dur": 10.283
+  },
+  {
+   "id": "P040",
+   "sec": "THE THREATS",
+   "start": 362.625,
+   "dur": 8.683
+  },
+  {
+   "id": "P041",
+   "sec": "THE THREATS",
+   "start": 372.058,
+   "dur": 16.192
+  },
+  {
+   "id": "P042",
+   "sec": "THE THREATS",
+   "start": 389.0,
+   "dur": 10.624
+  },
+  {
+   "id": "P043",
+   "sec": "THE TWIST",
+   "start": 401.324,
+   "dur": 11.093
+  },
+  {
+   "id": "P044",
+   "sec": "THE TWIST",
+   "start": 413.167,
+   "dur": 13.013
+  },
+  {
+   "id": "P045",
+   "sec": "THE TWIST",
+   "start": 426.931,
+   "dur": 11.371
+  },
+  {
+   "id": "P046",
+   "sec": "THE TWIST",
+   "start": 439.051,
+   "dur": 10.688
+  },
+  {
+   "id": "P047",
+   "sec": "THE TWIST",
+   "start": 450.489,
+   "dur": 9.557
+  },
+  {
+   "id": "P048",
+   "sec": "THE TWIST",
+   "start": 460.797,
+   "dur": 6.165
+  },
+  {
+   "id": "P049",
+   "sec": "THE HOPE",
+   "start": 468.662,
+   "dur": 13.952
+  },
+  {
+   "id": "P050",
+   "sec": "THE HOPE",
+   "start": 483.364,
+   "dur": 9.301
+  },
+  {
+   "id": "P051",
+   "sec": "THE HOPE",
+   "start": 493.415,
+   "dur": 5.803
+  },
+  {
+   "id": "P052",
+   "sec": "ENDING",
+   "start": 500.918,
+   "dur": 6.4
+  },
+  {
+   "id": "P053",
+   "sec": "ENDING",
+   "start": 508.068,
+   "dur": 5.269
+  },
+  {
+   "id": "P054",
+   "sec": "ENDING",
+   "start": 514.087,
+   "dur": 5.568
+  },
+  {
+   "id": "P055",
+   "sec": "ENDING",
+   "start": 520.405,
+   "dur": 7.339
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 32.325
+  },
+  {
+   "sec": "MEET THE HARPY",
+   "t0": 32.325,
+   "t1": 75.208
+  },
+  {
+   "sec": "THE TALONS",
+   "t0": 75.208,
+   "t1": 110.241
+  },
+  {
+   "sec": "HOW IT HUNTS",
+   "t0": 110.241,
+   "t1": 156.839
+  },
+  {
+   "sec": "WHAT HARPY EAGLES EAT",
+   "t0": 156.839,
+   "t1": 220.999
+  },
+  {
+   "sec": "THE NEST",
+   "t0": 220.999,
+   "t1": 257.29
+  },
+  {
+   "sec": "ONE CHICK EVERY TWO YEARS",
+   "t0": 257.29,
+   "t1": 300.262
+  },
+  {
+   "sec": "THE FACE THAT LISTENS",
+   "t0": 300.262,
+   "t1": 331.817
+  },
+  {
+   "sec": "DOES IT ATTACK HUMANS",
+   "t0": 331.817,
+   "t1": 350.993
+  },
+  {
+   "sec": "THE THREATS",
+   "t0": 350.993,
+   "t1": 400.724
+  },
+  {
+   "sec": "THE TWIST",
+   "t0": 400.724,
+   "t1": 468.062
+  },
+  {
+   "sec": "THE HOPE",
+   "t0": 468.062,
+   "t1": 500.318
+  },
+  {
+   "sec": "ENDING",
+   "t0": 500.318,
+   "t1": 534.744
+  }
+ ]
+}

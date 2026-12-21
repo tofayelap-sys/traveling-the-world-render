@@ -1,0 +1,318 @@
+{
+ "name": "AMAZON_EP006_HARPY_EAGLE",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "egb6",
+    "mon9",
+    "rap11",
+    "eag15",
+    "def3"
+   ],
+   "card": null,
+   "music": "scheherazade_sea",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.8
+    ]
+   ]
+  },
+  "MEET THE HARPY": {
+   "keys": [
+    "aer2",
+    "can10",
+    "eag25",
+    "eag9",
+    "eag28",
+    "rap14",
+    "eag27",
+    "eag15"
+   ],
+   "card": [
+    "THE HARPY EAGLE",
+    "Harpia harpyja \u00b7 Central & South America"
+   ],
+   "music": "scheherazade_sea",
+   "sfx": []
+  },
+  "THE TALONS": {
+   "keys": [
+    "eag29",
+    "egb7",
+    "eag12",
+    "rap11",
+    "eag31",
+    "eag29"
+   ],
+   "card": [
+    "THE TALONS",
+    "As long as a grizzly bear's claws"
+   ],
+   "music": "scheherazade_kalender",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.7
+    ]
+   ]
+  },
+  "HOW IT HUNTS": {
+   "keys": [
+    "aer9",
+    "eag34",
+    "eag32",
+    "eag32",
+    "rap10",
+    "eag18",
+    "egb6"
+   ],
+   "card": [
+    "HOW IT HUNTS",
+    "Ambush below the canopy"
+   ],
+   "music": "scheherazade_kalender",
+   "sfx": []
+  },
+  "WHAT HARPY EAGLES EAT": {
+   "keys": [
+    "slo7",
+    "slo4",
+    "mon5",
+    "mon7",
+    "mon11",
+    "por4",
+    "igu6",
+    "igu1",
+    "slo6",
+    "egb7",
+    "tre1"
+   ],
+   "card": [
+    "WHAT DO HARPY EAGLES EAT?",
+    "Sloths and monkeys first"
+   ],
+   "music": "borodin_steppes",
+   "sfx": []
+  },
+  "THE NEST": {
+   "keys": [
+    "tre1",
+    "can5",
+    "can2",
+    "tou1",
+    "aer2",
+    "tou1"
+   ],
+   "card": [
+    "THE NEST",
+    "~130 ft up a forest giant"
+   ],
+   "music": "swanlake",
+   "sfx": []
+  },
+  "ONE CHICK EVERY TWO YEARS": {
+   "keys": [
+    "chk5",
+    "eag15",
+    "eag29",
+    "eag28",
+    "rap14",
+    "eag9",
+    "eag25"
+   ],
+   "card": [
+    "ONE CHICK EVERY 2\u20133 YEARS",
+    "The slowest family on the canopy"
+   ],
+   "music": "swanlake",
+   "sfx": []
+  },
+  "THE FACE THAT LISTENS": {
+   "keys": [
+    "owl2",
+    "owl3",
+    "owl8",
+    "egb6",
+    "owl7",
+    "rap3"
+   ],
+   "card": [
+    "THE FACE OF AN OWL",
+    "A facial disc for hearing"
+   ],
+   "music": "scheherazade_prince",
+   "sfx": []
+  },
+  "DOES IT ATTACK HUMANS": {
+   "keys": [
+    "bin3",
+    "eag18",
+    "eag31",
+    "bin6"
+   ],
+   "card": [
+    "DO HARPY EAGLES ATTACK HUMANS?",
+    "No documented cases"
+   ],
+   "music": "scheherazade_prince",
+   "sfx": []
+  },
+  "THE THREATS": {
+   "keys": [
+    "def3",
+    "cow1",
+    "cow3",
+    "eag31",
+    "eag12",
+    "def1",
+    "def6",
+    "def3"
+   ],
+   "card": [
+    "THE THREATS",
+    "Vulnerable \u00b7 range down 40%+"
+   ],
+   "music": "scheherazade_kalender",
+   "sfx": []
+  },
+  "THE TWIST": {
+   "keys": [
+    "def6",
+    "def3",
+    "mon5",
+    "cow8",
+    "chk5",
+    "def1",
+    "chk5",
+    "def1",
+    "can10"
+   ],
+   "card": [
+    "THE TWIST",
+    "When the forest goes, the chicks starve"
+   ],
+   "music": "scheherazade_sea",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.7
+    ]
+   ]
+  },
+  "THE HOPE": {
+   "keys": [
+    "bin3",
+    "bin6",
+    "tou1",
+    "aer1",
+    "par3",
+    "aer2"
+   ],
+   "card": [
+    "THE HOPE",
+    "Worth more alive"
+   ],
+   "music": "beethoven6",
+   "sfx": []
+  },
+  "ENDING": {
+   "keys": [
+    "egb6",
+    "eag9",
+    "can10",
+    "jun6",
+    "eag15",
+    "rap14"
+   ],
+   "card": null,
+   "music": "swanlake",
+   "sfx": []
+  }
+ },
+ "fallback": [
+  "can10",
+  "aer2",
+  "jun6",
+  "tou1",
+  "eag15",
+  "eag9",
+  "rap14",
+  "mon5",
+  "aer9"
+ ],
+ "stand_in": [],
+ "notes": {
+  "egb6": "Illustrative: related eagle",
+  "eag32": "Illustrative: hawk in forest",
+  "rap11": "Illustrative: falcon with prey",
+  "eag15": "Illustrative: bald eagle (not a harpy eagle)",
+  "eag25": "Illustrative: related eagle",
+  "eag9": "Illustrative: bald eagle (not a harpy eagle)",
+  "eag28": "Illustrative: bald eagle (not a harpy eagle)",
+  "rap14": "Illustrative: related bird of prey",
+  "eag27": "Illustrative: bald eagle (not a harpy eagle)",
+  "eag29": "Illustrative: bald eagle (not a harpy eagle)",
+  "egb7": "Illustrative: bird of prey feeding",
+  "eag12": "Illustrative: bald eagle (not a harpy eagle)",
+  "eag31": "Illustrative: bald eagle (not a harpy eagle)",
+  "eag34": "Illustrative: hawk",
+  "rap10": "Illustrative: hawk hunting",
+  "eag18": "Illustrative: bald eagle in flight",
+  "rap3": "Illustrative: crested serpent eagle",
+  "chk5": "Illustrative: songbird chicks",
+  "owl2": "Illustrative: owl, for comparison",
+  "owl3": "Illustrative: owl, for comparison",
+  "owl8": "Illustrative: owl, for comparison",
+  "owl7": "Illustrative: crested owl, for comparison",
+  "egb5": "Illustrative: golden eagle",
+  "mon14": "Illustrative: monkeys (Old World)",
+  "mon12": "Illustrative: monkey",
+  "tre1": "Rainforest giant (illustrative)",
+  "trk3": "Illustrative: tall tree",
+  "tou1": "Toucans in a rainforest tree",
+  "por4": "Opossum",
+  "por3": "Porcupine",
+  "cow1": "Cattle pasture",
+  "def6": "Illustrative: tree plantation edge"
+ },
+ "chapters": [
+  [
+   "COLD OPEN",
+   "MEET THE HARPY",
+   "THE TALONS",
+   "HOW IT HUNTS"
+  ],
+  [
+   "WHAT HARPY EAGLES EAT",
+   "THE NEST",
+   "ONE CHICK EVERY TWO YEARS",
+   "THE FACE THAT LISTENS"
+  ],
+  [
+   "DOES IT ATTACK HUMANS",
+   "THE THREATS",
+   "THE TWIST",
+   "THE HOPE",
+   "ENDING"
+  ]
+ ],
+ "hd_ok": [
+  "slo4",
+  "slo6",
+  "can2",
+  "can5",
+  "rap3",
+  "egb5",
+  "aer1",
+  "mon2",
+  "por3",
+  "por4",
+  "chk5",
+  "owl7",
+  "def1"
+ ]
+}
