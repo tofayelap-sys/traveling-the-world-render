@@ -1,0 +1,496 @@
+{
+ "name": "AMAZON_EP002_APEX_PREDATORS",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "leo2",
+    "cro10",
+    "snk4",
+    "ott8",
+    "aer9",
+    "egl12",
+    "cro19"
+   ],
+   "card": null,
+   "music": "valkyrie",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.9
+    ],
+    [
+     "splash",
+     6,
+     0.7
+    ]
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ]
+   ]
+  },
+  "THE QUESTION": {
+   "keys": [
+    "aer1",
+    "leo1",
+    "can4",
+    "egl10",
+    "aer6",
+    "can5",
+    "egl9",
+    "cro26",
+    "aer4",
+    "aer12"
+   ],
+   "card": [
+    "WHO RULES THE AMAZON?",
+    "5 contenders \u00b7 3 worlds"
+   ],
+   "music": "allegretto",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.8
+    ]
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ]
+   ]
+  },
+  "THE SKY: HARPY EAGLE": {
+   "keys": [
+    "can3",
+    "aer13",
+    "egl15",
+    "egl1",
+    "egl5",
+    "egl8",
+    "slo6",
+    "mon4",
+    "slo3",
+    "egl11",
+    "egl17",
+    "def4",
+    "def3",
+    "aer11"
+   ],
+   "card": [
+    "THE SKY",
+    "Harpy eagle \u00b7 talons 3\u20134 in"
+   ],
+   "music": "vltava",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.8
+    ]
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ]
+   ]
+  },
+  "THE WATER'S EDGE: GREEN ANACONDA": {
+   "keys": [
+    "fld2",
+    "snk1",
+    "snk3",
+    "snk8",
+    "snk12",
+    "der1",
+    "cap2",
+    "mac2",
+    "cro27",
+    "snk10",
+    "snk5",
+    "snk11",
+    "cap1",
+    "snk13",
+    "leo6",
+    "snk9",
+    "riv5",
+    "leo9"
+   ],
+   "card": [
+    "THE WATER'S EDGE",
+    "Green anaconda \u00b7 up to ~550 lb"
+   ],
+   "music": "allegretto",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.8
+    ],
+    [
+     "splash",
+     20,
+     0.6
+    ]
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ]
+   ]
+  },
+  "THE RIVER: BLACK CAIMAN": {
+   "keys": [
+    "aer19",
+    "riv2",
+    "cro14",
+    "cro21",
+    "cro31",
+    "cap4",
+    "der4",
+    "cro15",
+    "cro30",
+    "cro23",
+    "cro16",
+    "cro22",
+    "cro28",
+    "cro33",
+    "leo3",
+    "cro32",
+    "ott5"
+   ],
+   "card": [
+    "THE RIVER",
+    "Black caiman \u00b7 males 13\u201316+ ft"
+   ],
+   "music": "vltava",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.8
+    ],
+    [
+     "splash",
+     12,
+     0.7
+    ]
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ]
+   ]
+  },
+  "THE PACK: GIANT OTTER": {
+   "keys": [
+    "ott2",
+    "ott4",
+    "ott7",
+    "fsh2",
+    "fsh4",
+    "ott1",
+    "ott3",
+    "cro25",
+    "snk2",
+    "leo7",
+    "ott6",
+    "leo8",
+    "riv7",
+    "ott9"
+   ],
+   "card": [
+    "THE PACK",
+    "Giant otter \u00b7 families of 6\u20138"
+   ],
+   "music": "fuoco",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.8
+    ],
+    [
+     "splash",
+     8,
+     0.6
+    ]
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ]
+   ]
+  },
+  "THE FOREST FLOOR: JAGUAR": {
+   "keys": [
+    "jag1",
+    "leo4",
+    "tur1",
+    "tur2",
+    "leo5",
+    "riv8",
+    "cro11",
+    "cro24",
+    "cro12",
+    "cap3",
+    "pec1",
+    "jag1",
+    "can6",
+    "aer14"
+   ],
+   "card": [
+    "THE FOREST FLOOR",
+    "Jaguar \u00b7 strongest bite for its size"
+   ],
+   "music": "valkyrie",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.9
+    ],
+    [
+     "heartbeat",
+     40,
+     0.6
+    ]
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ]
+   ]
+  },
+  "HEAD TO HEAD": {
+   "keys": [
+    "aer15",
+    "cro13",
+    "leo4",
+    "snk14",
+    "leo1",
+    "ott4",
+    "leo6",
+    "egl7",
+    "egl16",
+    "leo9",
+    "aer16"
+   ],
+   "card": [
+    "HEAD TO HEAD",
+    "What the evidence shows"
+   ],
+   "music": "fuoco",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.9
+    ]
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ]
+   ]
+  },
+  "THE REAL RULER": {
+   "keys": [
+    "def5",
+    "def6",
+    "def1",
+    "fir2",
+    "fir5",
+    "def7",
+    "egl13",
+    "ott9",
+    "fir1",
+    "cro34",
+    "cro20",
+    "ott6",
+    "aer17"
+   ],
+   "card": [
+    "THE 6TH HUNTER",
+    "Jaguars: under half their old range"
+   ],
+   "music": "allegretto",
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.9
+    ]
+   ],
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ]
+   ]
+  },
+  "ENDING": {
+   "keys": [
+    "aer18",
+    "egl14",
+    "cro35",
+    "snk7",
+    "ott3",
+    "leo2",
+    "aer20",
+    "riv6",
+    "aer21"
+   ],
+   "card": null,
+   "music": "vltava",
+   "sfx": [],
+   "amb": [
+    [
+     "forest_day",
+     0.8
+    ]
+   ]
+  }
+ },
+ "fallback": [
+  "aer2",
+  "aer5",
+  "aer7",
+  "aer8",
+  "aer10",
+  "aer22",
+  "aer23",
+  "can1",
+  "can8",
+  "riv1",
+  "riv3",
+  "riv4",
+  "fld3",
+  "fld4"
+ ],
+ "stand_in": [
+  "cro1",
+  "cro2",
+  "cro3",
+  "cro4",
+  "cro5",
+  "cro6",
+  "der1",
+  "ott1",
+  "egl1",
+  "cro7",
+  "cro8",
+  "egl2",
+  "egl3",
+  "cro9",
+  "egl4",
+  "cro10",
+  "egl5",
+  "der2",
+  "egl6",
+  "egl7",
+  "cro11",
+  "cro12",
+  "cro13",
+  "ott2",
+  "ott3",
+  "snk1",
+  "cro14",
+  "cro15",
+  "cro16",
+  "cro17",
+  "egl8",
+  "cro18",
+  "snk2",
+  "leo1",
+  "cro19",
+  "leo2",
+  "cro20",
+  "jag1",
+  "jag2",
+  "jag3",
+  "cro21",
+  "cro22",
+  "leo3",
+  "cro23",
+  "tur1",
+  "der3",
+  "snk3",
+  "tur2",
+  "leo4",
+  "cro24",
+  "der4",
+  "egl9",
+  "egl10",
+  "ott4",
+  "leo5",
+  "egl11",
+  "ott5",
+  "cro25",
+  "cro26",
+  "egl12",
+  "egl13",
+  "cro27",
+  "snk4",
+  "egl14",
+  "cro28",
+  "leo6",
+  "leo7",
+  "leo8",
+  "leo9",
+  "cro29",
+  "egl15",
+  "cro30",
+  "cro31",
+  "ott6",
+  "cro32",
+  "egl16",
+  "cro33",
+  "ott7",
+  "ott8",
+  "egl17",
+  "der5",
+  "snk5",
+  "snk6",
+  "cro34",
+  "cro35",
+  "ott9",
+  "snk7",
+  "snk8",
+  "snk9",
+  "snk10",
+  "snk11",
+  "snk12",
+  "snk13",
+  "snk14"
+ ],
+ "hd_ok": [],
+ "chapters": [
+  [
+   "COLD OPEN",
+   "THE QUESTION",
+   "THE SKY: HARPY EAGLE",
+   "THE WATER'S EDGE: GREEN ANACONDA"
+  ],
+  [
+   "THE RIVER: BLACK CAIMAN",
+   "THE PACK: GIANT OTTER",
+   "THE FOREST FLOOR: JAGUAR"
+  ],
+  [
+   "HEAD TO HEAD",
+   "THE REAL RULER",
+   "ENDING"
+  ]
+ ]
+}
