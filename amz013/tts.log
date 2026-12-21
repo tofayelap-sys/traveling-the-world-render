@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/user/traveling-the-world-render/tools/tts_ep.py", line 15, in <module>
+    assert f[1]==f[1].lower(), f'capitals in pron.tsv: {f}'
+           ^^^^^^^^^^^^^^^^^^
+AssertionError: capitals in pron.tsv: ['In 2014', 'In twenty fourteen']
