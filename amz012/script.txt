@@ -15,16 +15,16 @@ P014|THE PRESIDENT AND THE COW|In 1913, Theodore Roosevelt had lost an election,
 P015|THE PRESIDENT AND THE COW|As the story is usually told, local people blocked off a stretch of river with nets. For days, they filled it with piranhas. And they gave them nothing to eat.
 P016|THE PRESIDENT AND THE COW|Then the famous guest arrived. And in went the cow.
 P017|THE PRESIDENT AND THE COW|The details change from one telling to the next. But what Roosevelt wrote does not. In his book, he called piranhas the most ferocious fish in the world. He wrote that blood in the water excites them to madness.
-P018|THE PRESIDENT AND THE COW|Millions of people believed him. Hollywood did the rest. But if you take away the nets, and the hunger, what do piranhas really eat?
+P018|THE PRESIDENT AND THE COW|The world believed him. Hollywood did the rest. But if you take away the nets, and the hunger, what do piranhas really eat?
 P019|WHAT DO PIRANHAS EAT|Mostly, other fish. Often, just a bite of a fin, or a few scales. They also eat insects, shrimp, dead animals. And fruit and seeds.
 P020|WHAT DO PIRANHAS EAT|When scientists opened the stomachs of more than two hundred and fifty black piranhas, about three quarters of the food was fish. But around ten percent was fruit and seeds.
-P021|WHAT DO PIRANHAS EAT|And one relative, found in Brazil's fast rivers, eats nothing but river weeds. A piranha's cousin, and a vegetarian.
+P021|WHAT DO PIRANHAS EAT|And one relative, described from Brazil in 2013, eats nothing but river weeds. A piranha's cousin, and a vegetarian.
 P022|WHAT DO PIRANHAS EAT|So can they smell blood? Their sense of smell is excellent. But the idea that one drop calls in a killer swarm is listed among the great piranha myths. What really brings them in is something you do without thinking. We'll come to that.
 P023|CAN PIRANHAS EAT A HUMAN|First, the question everyone asks. Can piranhas eat a human?
 P024|CAN PIRANHAS EAT A HUMAN|An expert at the National Aquarium in Baltimore was once asked to do the math. His answer? Three hundred to five hundred piranhas, and about five minutes. In theory.
 P025|CAN PIRANHAS EAT A HUMAN|In the real world, it is very hard to find a single proven case. Bodies have been found in rivers with piranha bites. But as far as investigators can tell, those people were almost always dead already. The piranhas came later, to scavenge.
 P026|CAN PIRANHAS EAT A HUMAN|A few deaths are still argued about. In 2025, researchers in Brazil went through ten years of news reports. They counted seven hundred and eleven people hurt by piranhas. How many of them were found dead? One.
-P027|CAN PIRANHAS EAT A HUMAN|Seven hundred and ten people went home. But look at that number again. Seven hundred and eleven. Something is biting people. So why?
+P027|CAN PIRANHAS EAT A HUMAN|One, out of seven hundred and eleven. But look at that number again. Something is biting people. So why?
 P028|WHY PIRANHAS BITE|Rosario, Argentina. Christmas Day, 2013. It's about a hundred degrees, and thousands of people are cooling off in the Paraná River.
 P029|WHY PIRANHAS BITE|Suddenly, swimmers start running out of the water, with blood on their hands and feet. About seventy people are hurt. Seven of them are children, who lose parts of their fingers or toes.
 P030|WHY PIRANHAS BITE|And then the strangest part. Within half an hour, many people went back in. It was that hot.
@@ -44,10 +44,10 @@ P043|PIRANHAS BARK|The first two come from muscles that shake the fish's swim bl
 P044|PIRANHAS BARK|Which tells you exactly when a piranha is most dangerous. Not when you swim past it. When you're holding it.
 P045|CAN YOU SWIM WITH PIRANHAS|So, can you swim with piranhas? People across the Amazon share the water with them. But there are times to stay out.
 P046|CAN YOU SWIM WITH PIRANHAS|Stay out in the dry season, when the water is low, and hungry fish are trapped together. Stay away from places where people clean fish. Don't go in with an open wound. And keep clear of thick plants in the breeding season.
-P047|CAN YOU SWIM WITH PIRANHAS|And here is that thing you do without thinking. Splashing. To a piranha, splashing can sound like an animal in trouble. It's one reason children are bitten more often than adults.
+P047|CAN YOU SWIM WITH PIRANHAS|And here is that thing you do without thinking. Splashing. Splashing attracts piranhas. It's one reason children are bitten more often than adults.
 P048|CAN YOU SWIM WITH PIRANHAS|Move calmly, ask the people who live there, and the odds are very much on your side.
 P049|THE TWIST|But the odds are not on the piranha's side. Because in this story, there is one animal that really does eat the other.
-P050|THE TWIST|All over the Amazon, people catch piranhas for dinner. They grill them. They sell them at the market. In Brazil, piranha soup is a classic.
+P050|THE TWIST|All over the Amazon, people catch piranhas for dinner. They grill them. They sell them at the market. And in Brazil's great wetland, the Pantanal, piranha soup is a classic.
 P051|THE TWIST|Every year, countless piranhas are eaten by people. And in ten years of news from Brazil, we found one person who may have been killed by piranhas.
 P052|ENDING|So Roosevelt really did see something terrible in that river. But it wasn't the nature of the piranha. It was what any animal does, when you trap it, and starve it.
 P053|ENDING|The most feared fish in the Amazon turns out to be small, noisy, and nervous. It bites to protect its young. And it swims in a crowd, because it is afraid of the dark shapes above.
