@@ -1,4 +1,12 @@
 {
+ "reserve": {
+  "P1 COLD OPEN": "drm8",
+  "P2 COLD OPEN": "drm2",
+  "P3 COLD OPEN": "drm13",
+  "P4 COLD OPEN": "drm19",
+  "P7 COLD OPEN": "drm12"
+ },
+ "reuse": true,
  "name": "ARMENIA_OLDEST_CHRISTIAN_COUNTRY_4K",
  "sections": {
   "P1 COLD OPEN": {
@@ -65,8 +73,8 @@
   },
   "P1 PROMISE": {
    "keys": [
-    "armmt1",
-    "akd3",
+    "casc1",
+    "yer3",
     "mtnbw1",
     "cable1",
     "sevpx1",
@@ -99,7 +107,10 @@
     "ani2",
     "mtn2",
     "valwin1",
-    "armsky1"
+    "armsky1",
+    "cld1",
+    "cld2",
+    "cld3"
    ],
    "card": [
     "HAYASTAN",
@@ -123,7 +134,15 @@
     "road6",
     "armmt6",
     "green1",
-    "mtn1"
+    "mtn1",
+    "drm1",
+    "drm2",
+    "drm3",
+    "drm4",
+    "drm5",
+    "drm6",
+    "drm7",
+    "drm8"
    ],
    "card": [
     "WHERE IS ARMENIA?",
@@ -168,7 +187,10 @@
     "inscr2",
     "ruin1",
     "carve5",
-    "ruin5"
+    "ruin5",
+    "fort1",
+    "fort2",
+    "fort3"
    ],
    "card": [
     "EREBUNI \u00b7 782 B.C.",
@@ -187,18 +209,16 @@
      8,
      0.6
     ]
-   ]
+   ],
+   "illus": true,
+   "exact": []
   },
   "P1 PINK CITY": {
    "keys": [
+    "yer3",
     "yer5",
     "yer6",
-    "yerst1",
-    "armcity1",
-    "armcity2",
     "casc1",
-    "yer1",
-    "yer2",
     "yer3",
     "fountain_night"
    ],
@@ -213,16 +233,22 @@
      0.5
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": [
+    "yer3",
+    "yer5",
+    "yer6",
+    "casc1",
+    "fountain_night"
+   ]
   },
   "P1 CASCADE": {
    "keys": [
     "casc1",
-    "casc2",
-    "yer6",
-    "yer5",
-    "armcity1",
-    "fountain_night2"
+    "yer3",
+    "casc1",
+    "yer6"
    ],
    "card": [
     "THE CASCADE",
@@ -235,16 +261,28 @@
      0.5
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": [
+    "casc1",
+    "yer3",
+    "yer6"
+   ]
   },
   "P1 CROSSROADS": {
    "keys": [
     "ani1",
     "valwin1",
+    "ani3",
     "ani4",
     "ani5",
-    "ruin4",
-    "mtnbw1"
+    "mtnbw1",
+    "fort1",
+    "fort2",
+    "fort3",
+    "drc1",
+    "drc2",
+    "drc3"
    ],
    "card": null,
    "music": "borodin_dances",
@@ -283,6 +321,7 @@
   },
   "P2 COLD OPEN": {
    "keys": [
+    "road11",
     "ara2",
     "mtnbw1",
     "cave1",
@@ -349,6 +388,7 @@
   },
   "P2 THE DATE": {
    "keys": [
+    "cath3",
     "candle_church",
     "candle_altar",
     "inscr2",
@@ -393,7 +433,9 @@
      0.5,
      0.6
     ]
-   ]
+   ],
+   "illus": true,
+   "exact": []
   },
   "P2 CHRISTMAS IN JANUARY": {
    "keys": [
@@ -435,7 +477,9 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P2 GARNI": {
    "keys": [
@@ -444,7 +488,11 @@
     "gorge1",
     "canyon2",
     "armmt8",
-    "armmt9"
+    "armmt9",
+    "drc1",
+    "drc2",
+    "drc3",
+    "drc4"
    ],
    "card": [
     "GARNI",
@@ -463,14 +511,29 @@
      0.3,
      0.6
     ]
-   ]
+   ],
+   "illus": true,
+   "exact": []
   },
   "P2 SYMPHONY OF STONES": {
    "keys": [
     "canyon2",
     "gorge1",
     "armmt9",
-    "canyonfl1"
+    "canyonfl1",
+    "drc1",
+    "drc2",
+    "drc3",
+    "drc4",
+    "drc5",
+    "drc6",
+    "drc7",
+    "drc8",
+    "drc9",
+    "drc10",
+    "drc11",
+    "drc12",
+    "drc13"
    ],
    "card": [
     "SYMPHONY OF STONES",
@@ -483,15 +546,17 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P2 GEGHARD": {
    "keys": [
     "cave1",
-    "cavechurch1",
     "carve5",
     "candle_grotto",
-    "monpx1",
+    "ani4",
+    "candle_church2",
     "hagh1"
    ],
    "card": [
@@ -505,7 +570,9 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P2 ALPHABET": {
    "keys": [
@@ -513,7 +580,12 @@
     "book4",
     "book3",
     "carve3",
-    "inscr2"
+    "inscr2",
+    "ms1",
+    "ms2",
+    "ms3",
+    "ms4",
+    "ms5"
    ],
    "card": [
     "405 A.D.",
@@ -534,7 +606,12 @@
     "book3",
     "inscr2",
     "candle_dark",
-    "book4"
+    "book4",
+    "ms1",
+    "ms2",
+    "ms3",
+    "ms4",
+    "ms5"
    ],
    "card": [
     "MATENADARAN",
@@ -551,12 +628,18 @@
   },
   "P2 SAGHMOSAVANK": {
    "keys": [
+    "valwin1",
     "gorge1",
-    "monpx2",
+    "ani2",
     "canyon2",
-    "monpx3",
-    "armmt10",
-    "mtnbw1"
+    "mtnbw1",
+    "ani5",
+    "drc1",
+    "drc2",
+    "drc3",
+    "drc4",
+    "drc5",
+    "drc6"
    ],
    "card": [
     "SAGHMOSAVANK",
@@ -569,14 +652,15 @@
      0.5
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P2 END": {
    "keys": [
     "candle_church",
     "book4",
-    "cable1",
-    "cable7"
+    "cable1"
    ],
    "card": [
     "NEXT: PART 3",
@@ -593,12 +677,16 @@
   },
   "P3 COLD OPEN": {
    "keys": [
-    "cable1",
     "gorge1",
+    "cable1",
     "cable7",
     "canyon2",
     "ski_cablecar",
-    "cable1"
+    "cable1",
+    "drc1",
+    "drc2",
+    "drc3",
+    "drc4"
    ],
    "card": null,
    "music": "scheherazade_festival",
@@ -626,7 +714,19 @@
     "sheep2",
     "sheep1",
     "mtroad3",
-    "mtn2"
+    "mtn2",
+    "drv1",
+    "drv2",
+    "drv3",
+    "drv4",
+    "drv5",
+    "drv6",
+    "drm9",
+    "drm10",
+    "drm11",
+    "drm12",
+    "drm13",
+    "drm14"
    ],
    "card": [
     "THE ROAD SOUTH",
@@ -639,15 +739,26 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P3 TATEV MONASTERY": {
    "keys": [
-    "monpx4",
     "gorge1",
-    "monpx1",
+    "ani2",
+    "valwin1",
     "canyon2",
-    "armmt11"
+    "ani4",
+    "drc5",
+    "drc6",
+    "drc7",
+    "drc8",
+    "drc9",
+    "drc10",
+    "drc11",
+    "drc12",
+    "drc13"
    ],
    "card": [
     "TATEV",
@@ -666,14 +777,16 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "illus": true,
+   "exact": []
   },
   "P3 GAVAZAN": {
    "keys": [
-    "monpx4",
-    "ruin4",
+    "ani5",
     "carve5",
-    "armmt12"
+    "ruin4",
+    "carve3"
    ],
    "card": [
     "THE GAVAZAN",
@@ -686,7 +799,9 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P3 DEVIL'S BRIDGE": {
    "keys": [
@@ -694,7 +809,13 @@
     "hotspring3",
     "gorge1",
     "river1",
-    "canyonfl1"
+    "canyonfl1",
+    "drc8",
+    "drc9",
+    "drc10",
+    "drc11",
+    "drc12",
+    "drc13"
    ],
    "card": [
     "DEVIL'S BRIDGE",
@@ -707,7 +828,9 @@
      0.8
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P3 KHNDZORESK": {
    "keys": [
@@ -715,7 +838,13 @@
     "footbridge_pov",
     "ropebridge",
     "gorge1",
-    "cave1"
+    "cave1",
+    "drv1",
+    "drv2",
+    "drv3",
+    "drv4",
+    "drv5",
+    "drv6"
    ],
    "card": [
     "KHNDZORESK",
@@ -728,7 +857,9 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P3 JERMUK": {
    "keys": [
@@ -736,7 +867,14 @@
     "wfall1",
     "wfall2",
     "forest1",
-    "hotspring3"
+    "hotspring3",
+    "dra1",
+    "dra2",
+    "dra3",
+    "dra4",
+    "dra5",
+    "dra6",
+    "dra7"
    ],
    "card": [
     "JERMUK",
@@ -749,15 +887,30 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P3 NORAVANK": {
    "keys": [
     "canyon2",
+    "ani1",
     "gorge1",
-    "monpx2",
-    "armmt13",
-    "ruin4"
+    "ani5",
+    "ruin4",
+    "drc1",
+    "drc2",
+    "drc3",
+    "drc4",
+    "drc5",
+    "drc6",
+    "drc7",
+    "drc8",
+    "drc9",
+    "drc10",
+    "drc11",
+    "drc12",
+    "drc13"
    ],
    "card": [
     "NORAVANK",
@@ -770,7 +923,9 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P3 KHACHKARS": {
    "keys": [
@@ -833,7 +988,9 @@
      0.9
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P3 ZORATS KARER": {
    "keys": [
@@ -841,7 +998,17 @@
     "ruin4",
     "mtn2",
     "armsky2",
-    "armstorm1"
+    "armstorm1",
+    "cld1",
+    "cld2",
+    "cld3",
+    "cld4",
+    "cld5",
+    "cld6",
+    "cld7",
+    "cld8",
+    "cld9",
+    "cld10"
    ],
    "card": [
     "ZORATS KARER",
@@ -854,13 +1021,14 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P3 END": {
    "keys": [
-    "sevpx2",
-    "sevpx3",
-    "akd3"
+    "forlake1",
+    "sunrise1"
    ],
    "card": [
     "NEXT: PART 4",
@@ -877,11 +1045,15 @@
   },
   "P4 COLD OPEN": {
    "keys": [
-    "sevpx1",
-    "akd3",
-    "sevpx4",
-    "sevpx2",
-    "sevpx5"
+    "drm19",
+    "cld8",
+    "drm5",
+    "clouds2",
+    "sunrise1",
+    "cld1",
+    "cld2",
+    "cld3",
+    "cld4"
    ],
    "card": null,
    "music": "scheherazade_sea",
@@ -901,14 +1073,23 @@
      0.3,
      0.7
     ]
-   ]
+   ],
+   "illus": true,
+   "exact": []
   },
   "P4 SEVAN": {
    "keys": [
-    "sevpx3",
-    "akd3",
-    "sevpx6",
-    "sevpx1"
+    "cld8",
+    "drm19",
+    "clouds3",
+    "slopes1",
+    "drm6",
+    "cld5",
+    "cld6",
+    "cld7",
+    "cld8",
+    "cld9",
+    "cld10"
    ],
    "card": [
     "LAKE SEVAN",
@@ -921,13 +1102,16 @@
      0.7
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P4 SEVANAVANK": {
    "keys": [
-    "akd3",
-    "sevpx2",
-    "sevpx4"
+    "cath3",
+    "candle_church",
+    "cld8",
+    "ani3"
    ],
    "card": [
     "SEVANAVANK",
@@ -946,14 +1130,16 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "illus": true,
+   "exact": []
   },
   "P4 RESCUE": {
    "keys": [
-    "sevpx5",
-    "sevpx6",
     "river1",
-    "mtriver1"
+    "mtriver1",
+    "birdriv1",
+    "drm19"
    ],
    "card": null,
    "music": "grieg_morning",
@@ -963,14 +1149,16 @@
      0.5
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P4 ISHKHAN": {
    "keys": [
-    "sevpx3",
-    "river1",
-    "sevpx1",
-    "bbq6"
+    "mtriver1",
+    "birdriv1",
+    "bbq6",
+    "drm10"
    ],
    "card": [
     "ISHKHAN",
@@ -983,7 +1171,9 @@
      0.5
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P4 TSAGHKADZOR": {
    "keys": [
@@ -1004,7 +1194,9 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P4 DILIJAN": {
    "keys": [
@@ -1013,7 +1205,14 @@
     "forest3",
     "forfog1",
     "green1",
-    "forest4"
+    "forest4",
+    "dra1",
+    "dra2",
+    "dra3",
+    "dra4",
+    "dra5",
+    "dra6",
+    "dra7"
    ],
    "card": [
     "DILIJAN",
@@ -1026,14 +1225,23 @@
      0.8
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P4 LAKE PARZ": {
    "keys": [
     "forlake1",
     "forest3",
     "forest4",
-    "forfog1"
+    "forfog1",
+    "dra1",
+    "dra2",
+    "dra3",
+    "dra4",
+    "dra5",
+    "dra6",
+    "dra7"
    ],
    "card": [
     "LAKE PARZ",
@@ -1046,14 +1254,23 @@
      0.8
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P4 SHARAMBEYAN": {
    "keys": [
     "carve3",
     "carve5",
     "forest2",
-    "ruin4"
+    "ruin4",
+    "dra1",
+    "dra2",
+    "dra3",
+    "dra4",
+    "dra5",
+    "dra6",
+    "dra7"
    ],
    "card": null,
    "music": "grieg_aase",
@@ -1070,7 +1287,14 @@
     "hagh1",
     "forfog1",
     "hagh1",
-    "forest1"
+    "forest1",
+    "dra1",
+    "dra2",
+    "dra3",
+    "dra4",
+    "dra5",
+    "dra6",
+    "dra7"
    ],
    "card": [
     "HAGHARTSIN",
@@ -1089,14 +1313,23 @@
      0.5,
      0.5
     ]
+   ],
+   "illus": true,
+   "exact": [
+    "hagh1"
    ]
   },
   "P4 GOSHAVANK": {
    "keys": [
-    "monpx3",
+    "hagh1",
     "forest4",
     "inscr2",
-    "book4"
+    "book4",
+    "ms1",
+    "ms2",
+    "ms3",
+    "ms4",
+    "ms5"
    ],
    "card": [
     "GOSHAVANK",
@@ -1109,7 +1342,9 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P4 MOLOKANS": {
    "keys": [
@@ -1117,7 +1352,13 @@
     "foothill2",
     "sheep4",
     "forest3",
-    "slopes1"
+    "slopes1",
+    "drv1",
+    "drv2",
+    "drv3",
+    "drv4",
+    "drv5",
+    "drv6"
    ],
    "card": [
     "THE MOLOKANS",
@@ -1138,7 +1379,20 @@
     "canyon2",
     "river1",
     "mtriver1",
-    "green1"
+    "green1",
+    "drc1",
+    "drc2",
+    "drc3",
+    "drc4",
+    "drc5",
+    "drc6",
+    "drc7",
+    "drc8",
+    "drc9",
+    "drc10",
+    "drc11",
+    "drc12",
+    "drc13"
    ],
    "card": [
     "DEBED CANYON",
@@ -1151,7 +1405,9 @@
      0.7
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P4 MIG": {
    "keys": [
@@ -1177,14 +1433,29 @@
      2,
      0.6
     ]
-   ]
+   ],
+   "illus": true,
+   "exact": []
   },
   "P4 ODZUN": {
    "keys": [
     "green1",
-    "monpx1",
+    "ani5",
     "gorge1",
-    "armmt15"
+    "river1",
+    "drc1",
+    "drc2",
+    "drc3",
+    "drc4",
+    "drc5",
+    "drc6",
+    "drc7",
+    "drc8",
+    "drc9",
+    "drc10",
+    "drc11",
+    "drc12",
+    "drc13"
    ],
    "card": [
     "ODZUN",
@@ -1197,14 +1468,19 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P4 AKHTALA": {
    "keys": [
-    "monpx2",
+    "ani4",
     "candle_church",
     "carve5",
-    "armmt16"
+    "ani2",
+    "fort1",
+    "fort2",
+    "fort3"
    ],
    "card": [
     "AKHTALA",
@@ -1217,7 +1493,9 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P4 END": {
    "keys": [
@@ -1264,12 +1542,21 @@
   },
   "P5 HOMELAND": {
    "keys": [
+    "akd4",
+    "akd1",
     "ani1",
+    "akd3",
     "valwin1",
+    "ani3",
     "ani2",
-    "ani4",
-    "ani5",
-    "ara2"
+    "ara2",
+    "drm15",
+    "drm16",
+    "drm17",
+    "drm18",
+    "drm19",
+    "drm20",
+    "drm21"
    ],
    "card": [
     "THE LOST HOMELAND",
@@ -1282,7 +1569,17 @@
      0.6
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": [
+    "akd1",
+    "akd3",
+    "akd4",
+    "ani1",
+    "ani2",
+    "ani3",
+    "valwin1"
+   ]
   },
   "P5 1915": {
    "keys": [
@@ -1316,7 +1613,14 @@
     "green1",
     "mtn2",
     "waves",
-    "carrier_sunset"
+    "carrier_sunset",
+    "drm15",
+    "drm16",
+    "drm17",
+    "drm18",
+    "drm19",
+    "drm20",
+    "drm21"
    ],
    "card": [
     "MUSA DAGH",
@@ -1335,7 +1639,12 @@
    "keys": [
     "book4",
     "book3",
-    "inscr2"
+    "inscr2",
+    "ms1",
+    "ms2",
+    "ms3",
+    "ms4",
+    "ms5"
    ],
    "card": [
     "RAPHAEL LEMKIN",
@@ -1393,7 +1702,12 @@
    "keys": [
     "book4",
     "inscr2",
-    "candle_dark"
+    "candle_dark",
+    "ms1",
+    "ms2",
+    "ms3",
+    "ms4",
+    "ms5"
    ],
    "card": [
     "ARSHILE GORKY",
@@ -1413,7 +1727,17 @@
     "armmt17",
     "ara2",
     "mtnbw1",
-    "armmt18"
+    "armmt18",
+    "cld1",
+    "cld2",
+    "cld3",
+    "cld4",
+    "cld5",
+    "cld6",
+    "cld7",
+    "cld8",
+    "cld9",
+    "cld10"
    ],
    "card": [
     "SARDARAPAT \u00b7 1918",
@@ -1432,15 +1756,16 @@
      0.3,
      0.8
     ]
-   ]
+   ],
+   "illus": true,
+   "exact": []
   },
   "P5 SOVIET ARMENIA": {
    "keys": [
+    "yer3",
     "yer5",
-    "yer6",
-    "armcity1",
     "casc1",
-    "yer1"
+    "yer6"
    ],
    "card": [
     "SOVIET ARMENIA",
@@ -1505,7 +1830,9 @@
      0.5,
      1.0
     ]
-   ]
+   ],
+   "illus": true,
+   "exact": []
   },
   "P5 THE WORLD RESPONDS": {
    "keys": [
@@ -1526,10 +1853,10 @@
   },
   "P5 GYUMRI": {
    "keys": [
-    "armcity2",
-    "armcity1",
+    "drv2",
     "ruin4",
-    "armmt19"
+    "drv1",
+    "quake_walk_rubble"
    ],
    "card": [
     "GYUMRI",
@@ -1542,7 +1869,9 @@
      0.5
     ]
    ],
-   "sfx": []
+   "sfx": [],
+   "illus": true,
+   "exact": []
   },
   "P5 END": {
    "keys": [
@@ -1588,11 +1917,11 @@
   },
   "P6 INDEPENDENCE": {
    "keys": [
-    "flag1",
     "flag2",
+    "flag1",
+    "cath3",
     "flag3",
-    "candle_dark",
-    "armcity1"
+    "yer3"
    ],
    "card": [
     "1991",
@@ -1612,7 +1941,34 @@
     "mtn1",
     "armmt20",
     "green1",
-    "mtn2"
+    "mtn2",
+    "drm1",
+    "drm2",
+    "drm3",
+    "drm4",
+    "drm5",
+    "drm6",
+    "drm7",
+    "drm8",
+    "drm9",
+    "drm10",
+    "drm11",
+    "drm12",
+    "drm13",
+    "drm14",
+    "drm15",
+    "drm16",
+    "drm17",
+    "drm18",
+    "drm19",
+    "drm20",
+    "drm21",
+    "drv1",
+    "drv2",
+    "drv3",
+    "drv4",
+    "drv5",
+    "drv6"
    ],
    "card": [
     "NAGORNO-KARABAKH",
@@ -1632,7 +1988,17 @@
     "candle_dark",
     "mtnbw1",
     "road11",
-    "armstorm2"
+    "armstorm2",
+    "cld1",
+    "cld2",
+    "cld3",
+    "cld4",
+    "cld5",
+    "cld6",
+    "cld7",
+    "cld8",
+    "cld9",
+    "cld10"
    ],
    "card": [
     "2020 & 2023",
@@ -1669,10 +2035,10 @@
   },
   "P6 SAFE": {
    "keys": [
-    "yer5",
+    "yer3",
     "yer6",
     "fountain_night",
-    "armcity1"
+    "casc1"
    ],
    "card": [
     "IS ARMENIA SAFE?",
@@ -1760,7 +2126,25 @@
     "snowfall_falls",
     "mtnbw1",
     "ara2",
-    "armmt1"
+    "armmt1",
+    "drm1",
+    "drm2",
+    "drm3",
+    "drm4",
+    "drm5",
+    "drm6",
+    "drm7",
+    "drm8",
+    "cld1",
+    "cld2",
+    "cld3",
+    "cld4",
+    "cld5",
+    "cld6",
+    "cld7",
+    "cld8",
+    "cld9",
+    "cld10"
    ],
    "card": [
     "MOUNT ARAGATS",
@@ -1843,8 +2227,8 @@
   },
   "P6 NEW ARRIVALS": {
    "keys": [
-    "yer5",
-    "armcity1",
+    "yer3",
+    "casc1",
     "fountain_night"
    ],
    "card": null,
@@ -1861,8 +2245,29 @@
    "keys": [
     "mtn1",
     "ara2",
-    "armmt2",
-    "akd3"
+    "casc1",
+    "yer3",
+    "drm1",
+    "drm2",
+    "drm3",
+    "drm4",
+    "drm5",
+    "drm6",
+    "drm7",
+    "drm8",
+    "drm9",
+    "drm10",
+    "drm11",
+    "drm12",
+    "drm13",
+    "drm14",
+    "drm15",
+    "drm16",
+    "drm17",
+    "drm18",
+    "drm19",
+    "drm20",
+    "drm21"
    ],
    "card": null,
    "music": "scheherazade_sea",
@@ -1895,7 +2300,7 @@
   },
   "P7 COLD OPEN": {
    "keys": [
-    "mtn1",
+    "valley1",
     "chesskid3",
     "chesskid1",
     "chess5",
@@ -2005,7 +2410,12 @@
     "pome1",
     "pome1",
     "vine7",
-    "carve5"
+    "carve5",
+    "ms1",
+    "ms2",
+    "ms3",
+    "ms4",
+    "ms5"
    ],
    "card": [
     "THE POMEGRANATE",
@@ -2026,7 +2436,29 @@
     "armmt3",
     "sheep2",
     "ara2",
-    "mtnbw1"
+    "mtnbw1",
+    "drm1",
+    "drm2",
+    "drm3",
+    "drm4",
+    "drm5",
+    "drm6",
+    "drm7",
+    "drm8",
+    "drm9",
+    "drm10",
+    "drm11",
+    "drm12",
+    "drm13",
+    "drm14",
+    "drm15",
+    "drm16",
+    "drm17",
+    "drm18",
+    "drm19",
+    "drm20",
+    "drm21",
+    "drh1"
    ],
    "card": [
     "THE DUDUK",
@@ -2167,8 +2599,18 @@
     "ara2",
     "mtnbw1",
     "ara1",
-    "akd3",
-    "mtn1"
+    "akd4",
+    "mtn1",
+    "cld1",
+    "cld2",
+    "cld3",
+    "cld4",
+    "cld5",
+    "cld6",
+    "cld7",
+    "cld8",
+    "cld9",
+    "cld10"
    ],
    "card": null,
    "music": "grieg_aase",
@@ -2186,7 +2628,28 @@
     "ara2",
     "valwin1",
     "armmt1",
-    "mtnbw1"
+    "mtnbw1",
+    "drm1",
+    "drm2",
+    "drm3",
+    "drm4",
+    "drm5",
+    "drm6",
+    "drm7",
+    "drm8",
+    "drm9",
+    "drm10",
+    "drm11",
+    "drm12",
+    "drm13",
+    "drm14",
+    "drm15",
+    "drm16",
+    "drm17",
+    "drm18",
+    "drm19",
+    "drm20",
+    "drm21"
    ],
    "card": null,
    "music": "scheherazade_sea",
@@ -2219,6 +2682,50 @@
   }
  },
  "fallback": [
+  "drm1",
+  "drm2",
+  "drm3",
+  "drm4",
+  "drm5",
+  "drm6",
+  "drm7",
+  "drm8",
+  "drm9",
+  "drm10",
+  "drm11",
+  "drm12",
+  "drm13",
+  "drm14",
+  "drm15",
+  "drm16",
+  "drm17",
+  "drm18",
+  "drm19",
+  "drm20",
+  "drm21",
+  "cld1",
+  "cld2",
+  "cld3",
+  "cld4",
+  "cld5",
+  "cld6",
+  "cld7",
+  "cld8",
+  "cld9",
+  "cld10",
+  "drc1",
+  "drc2",
+  "drc3",
+  "drc4",
+  "drc5",
+  "drc6",
+  "drc7",
+  "drc8",
+  "drc9",
+  "drc10",
+  "drc11",
+  "drc12",
+  "drc13",
   "mtn1",
   "valley1",
   "river1",
@@ -2227,6 +2734,16 @@
   "road6",
   "road11",
   "green1",
+  "gorge1",
+  "mtroad1",
+  "mtroad2",
+  "slopes1",
+  "forlake1",
+  "forfog1",
+  "valwin1",
+  "ani1",
+  "clouds2",
+  "sunrise1",
   "armmt1",
   "armmt2",
   "armmt3",
@@ -2248,10 +2765,6 @@
   "armmt19",
   "armmt20",
   "armmt21",
-  "monpx1",
-  "monpx2",
-  "monpx3",
-  "monpx4",
   "mtroad1",
   "mtroad2",
   "mtroad3",
@@ -2299,6 +2812,10 @@
   "inscr2",
   "bbq6",
   "la_downtown",
+  "gorge1",
+  "mtroad1",
+  "mtroad2",
+  "slopes1",
   "armmt1",
   "armmt2",
   "armmt3",
@@ -2320,10 +2837,6 @@
   "armmt19",
   "armmt20",
   "armmt21",
-  "monpx1",
-  "monpx2",
-  "monpx3",
-  "monpx4",
   "mtroad1",
   "mtroad2",
   "mtroad3",

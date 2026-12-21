@@ -1,0 +1,1993 @@
+{
+ "total": 3881.002,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "P1 COLD OPEN",
+   "start": 2.5,
+   "dur": 11.029
+  },
+  {
+   "id": "P002",
+   "sec": "P1 COLD OPEN",
+   "start": 14.279,
+   "dur": 9.579
+  },
+  {
+   "id": "P003",
+   "sec": "P1 COLD OPEN",
+   "start": 24.608,
+   "dur": 10.645
+  },
+  {
+   "id": "P004",
+   "sec": "P1 COLD OPEN",
+   "start": 36.003,
+   "dur": 3.115
+  },
+  {
+   "id": "P005",
+   "sec": "P1 WINERY",
+   "start": 40.818,
+   "dur": 12.821
+  },
+  {
+   "id": "P006",
+   "sec": "P1 WINERY",
+   "start": 54.389,
+   "dur": 8.0
+  },
+  {
+   "id": "P007",
+   "sec": "P1 PROMISE",
+   "start": 64.089,
+   "dur": 23.851
+  },
+  {
+   "id": "P008",
+   "sec": "P1 PROMISE",
+   "start": 88.69,
+   "dur": 20.203
+  },
+  {
+   "id": "P009",
+   "sec": "P1 PROMISE",
+   "start": 109.643,
+   "dur": 12.096
+  },
+  {
+   "id": "P010",
+   "sec": "P1 HAYASTAN",
+   "start": 123.439,
+   "dur": 10.091
+  },
+  {
+   "id": "P011",
+   "sec": "P1 HAYASTAN",
+   "start": 134.279,
+   "dur": 17.088
+  },
+  {
+   "id": "P012",
+   "sec": "P1 HAYASTAN",
+   "start": 152.117,
+   "dur": 12.501
+  },
+  {
+   "id": "P013",
+   "sec": "P1 WHERE IS ARMENIA",
+   "start": 166.319,
+   "dur": 6.955
+  },
+  {
+   "id": "P014",
+   "sec": "P1 WHERE IS ARMENIA",
+   "start": 174.023,
+   "dur": 17.643
+  },
+  {
+   "id": "P015",
+   "sec": "P1 WHERE IS ARMENIA",
+   "start": 192.416,
+   "dur": 19.413
+  },
+  {
+   "id": "P016",
+   "sec": "P1 WHERE IS ARMENIA",
+   "start": 212.579,
+   "dur": 10.432
+  },
+  {
+   "id": "P017",
+   "sec": "P1 WHERE IS ARMENIA",
+   "start": 223.761,
+   "dur": 7.915
+  },
+  {
+   "id": "P018",
+   "sec": "P1 ARARAT",
+   "start": 233.376,
+   "dur": 15.061
+  },
+  {
+   "id": "P019",
+   "sec": "P1 ARARAT",
+   "start": 249.187,
+   "dur": 23.019
+  },
+  {
+   "id": "P020",
+   "sec": "P1 ARARAT",
+   "start": 272.956,
+   "dur": 12.8
+  },
+  {
+   "id": "P021",
+   "sec": "P1 ARARAT",
+   "start": 286.506,
+   "dur": 7.68
+  },
+  {
+   "id": "P022",
+   "sec": "P1 ARARAT",
+   "start": 294.936,
+   "dur": 5.973
+  },
+  {
+   "id": "P023",
+   "sec": "P1 EREBUNI",
+   "start": 302.609,
+   "dur": 14.592
+  },
+  {
+   "id": "P024",
+   "sec": "P1 EREBUNI",
+   "start": 317.951,
+   "dur": 19.2
+  },
+  {
+   "id": "P025",
+   "sec": "P1 EREBUNI",
+   "start": 337.901,
+   "dur": 4.16
+  },
+  {
+   "id": "P026",
+   "sec": "P1 EREBUNI",
+   "start": 342.811,
+   "dur": 8.704
+  },
+  {
+   "id": "P027",
+   "sec": "P1 EREBUNI",
+   "start": 352.265,
+   "dur": 21.248
+  },
+  {
+   "id": "P028",
+   "sec": "P1 PINK CITY",
+   "start": 375.213,
+   "dur": 6.336
+  },
+  {
+   "id": "P029",
+   "sec": "P1 PINK CITY",
+   "start": 382.299,
+   "dur": 15.061
+  },
+  {
+   "id": "P030",
+   "sec": "P1 PINK CITY",
+   "start": 398.111,
+   "dur": 9.365
+  },
+  {
+   "id": "P031",
+   "sec": "P1 CASCADE",
+   "start": 409.176,
+   "dur": 18.133
+  },
+  {
+   "id": "P032",
+   "sec": "P1 CASCADE",
+   "start": 428.059,
+   "dur": 19.499
+  },
+  {
+   "id": "P033",
+   "sec": "P1 CROSSROADS",
+   "start": 449.258,
+   "dur": 12.779
+  },
+  {
+   "id": "P034",
+   "sec": "P1 CROSSROADS",
+   "start": 462.787,
+   "dur": 13.675
+  },
+  {
+   "id": "P035",
+   "sec": "P1 CROSSROADS",
+   "start": 477.211,
+   "dur": 7.552
+  },
+  {
+   "id": "P036",
+   "sec": "P1 CROSSROADS",
+   "start": 485.513,
+   "dur": 7.04
+  },
+  {
+   "id": "P037",
+   "sec": "P1 END",
+   "start": 494.253,
+   "dur": 12.864
+  },
+  {
+   "id": "P038",
+   "sec": "P2 COLD OPEN",
+   "start": 508.817,
+   "dur": 17.131
+  },
+  {
+   "id": "P039",
+   "sec": "P2 COLD OPEN",
+   "start": 526.698,
+   "dur": 10.112
+  },
+  {
+   "id": "P040",
+   "sec": "P2 COLD OPEN",
+   "start": 537.56,
+   "dur": 15.872
+  },
+  {
+   "id": "P041",
+   "sec": "P2 KHOR VIRAP",
+   "start": 555.132,
+   "dur": 21.973
+  },
+  {
+   "id": "P042",
+   "sec": "P2 THE LEGEND",
+   "start": 578.805,
+   "dur": 18.603
+  },
+  {
+   "id": "P043",
+   "sec": "P2 THE LEGEND",
+   "start": 598.158,
+   "dur": 6.827
+  },
+  {
+   "id": "P044",
+   "sec": "P2 THE LEGEND",
+   "start": 605.735,
+   "dur": 14.891
+  },
+  {
+   "id": "P045",
+   "sec": "P2 THE LEGEND",
+   "start": 621.375,
+   "dur": 7.232
+  },
+  {
+   "id": "P046",
+   "sec": "P2 THE DATE",
+   "start": 630.307,
+   "dur": 9.152
+  },
+  {
+   "id": "P047",
+   "sec": "P2 THE DATE",
+   "start": 640.209,
+   "dur": 16.512
+  },
+  {
+   "id": "P048",
+   "sec": "P2 THE DATE",
+   "start": 657.471,
+   "dur": 14.315
+  },
+  {
+   "id": "P049",
+   "sec": "P2 ETCHMIADZIN",
+   "start": 673.486,
+   "dur": 9.536
+  },
+  {
+   "id": "P050",
+   "sec": "P2 ETCHMIADZIN",
+   "start": 683.772,
+   "dur": 24.405
+  },
+  {
+   "id": "P051",
+   "sec": "P2 ETCHMIADZIN",
+   "start": 708.927,
+   "dur": 14.784
+  },
+  {
+   "id": "P235",
+   "sec": "P2 CHRISTMAS IN JANUARY",
+   "start": 725.411,
+   "dur": 17.088
+  },
+  {
+   "id": "P236",
+   "sec": "P2 CHRISTMAS IN JANUARY",
+   "start": 743.249,
+   "dur": 24.875
+  },
+  {
+   "id": "P052",
+   "sec": "P2 ZVARTNOTS",
+   "start": 769.824,
+   "dur": 15.125
+  },
+  {
+   "id": "P053",
+   "sec": "P2 ZVARTNOTS",
+   "start": 785.699,
+   "dur": 21.717
+  },
+  {
+   "id": "P054",
+   "sec": "P2 GARNI",
+   "start": 809.117,
+   "dur": 8.917
+  },
+  {
+   "id": "P055",
+   "sec": "P2 GARNI",
+   "start": 818.784,
+   "dur": 14.763
+  },
+  {
+   "id": "P056",
+   "sec": "P2 GARNI",
+   "start": 834.297,
+   "dur": 16.213
+  },
+  {
+   "id": "P057",
+   "sec": "P2 GARNI",
+   "start": 851.26,
+   "dur": 22.528
+  },
+  {
+   "id": "P058",
+   "sec": "P2 SYMPHONY OF STONES",
+   "start": 875.488,
+   "dur": 14.976
+  },
+  {
+   "id": "P059",
+   "sec": "P2 SYMPHONY OF STONES",
+   "start": 891.214,
+   "dur": 10.453
+  },
+  {
+   "id": "P060",
+   "sec": "P2 GEGHARD",
+   "start": 903.367,
+   "dur": 10.176
+  },
+  {
+   "id": "P061",
+   "sec": "P2 GEGHARD",
+   "start": 914.293,
+   "dur": 12.928
+  },
+  {
+   "id": "P062",
+   "sec": "P2 GEGHARD",
+   "start": 927.971,
+   "dur": 18.539
+  },
+  {
+   "id": "P063",
+   "sec": "P2 ALPHABET",
+   "start": 948.21,
+   "dur": 15.04
+  },
+  {
+   "id": "P064",
+   "sec": "P2 ALPHABET",
+   "start": 964.0,
+   "dur": 21.824
+  },
+  {
+   "id": "P065",
+   "sec": "P2 ALPHABET",
+   "start": 986.574,
+   "dur": 10.581
+  },
+  {
+   "id": "P066",
+   "sec": "P2 MATENADARAN",
+   "start": 998.855,
+   "dur": 5.035
+  },
+  {
+   "id": "P067",
+   "sec": "P2 MATENADARAN",
+   "start": 1004.64,
+   "dur": 12.16
+  },
+  {
+   "id": "P068",
+   "sec": "P2 MATENADARAN",
+   "start": 1017.55,
+   "dur": 25.429
+  },
+  {
+   "id": "P247",
+   "sec": "P2 SAGHMOSAVANK",
+   "start": 1044.679,
+   "dur": 16.171
+  },
+  {
+   "id": "P248",
+   "sec": "P2 SAGHMOSAVANK",
+   "start": 1061.6,
+   "dur": 28.053
+  },
+  {
+   "id": "P069",
+   "sec": "P2 END",
+   "start": 1091.353,
+   "dur": 5.845
+  },
+  {
+   "id": "P070",
+   "sec": "P2 END",
+   "start": 1097.949,
+   "dur": 14.4
+  },
+  {
+   "id": "P071",
+   "sec": "P3 COLD OPEN",
+   "start": 1114.049,
+   "dur": 14.293
+  },
+  {
+   "id": "P072",
+   "sec": "P3 COLD OPEN",
+   "start": 1129.092,
+   "dur": 8.875
+  },
+  {
+   "id": "P073",
+   "sec": "P3 COLD OPEN",
+   "start": 1138.717,
+   "dur": 11.968
+  },
+  {
+   "id": "P074",
+   "sec": "P3 COLD OPEN",
+   "start": 1151.435,
+   "dur": 5.525
+  },
+  {
+   "id": "P075",
+   "sec": "P3 THE ROAD SOUTH",
+   "start": 1158.66,
+   "dur": 10.219
+  },
+  {
+   "id": "P076",
+   "sec": "P3 THE ROAD SOUTH",
+   "start": 1169.629,
+   "dur": 10.411
+  },
+  {
+   "id": "P077",
+   "sec": "P3 THE ROAD SOUTH",
+   "start": 1180.789,
+   "dur": 12.181
+  },
+  {
+   "id": "P078",
+   "sec": "P3 TATEV MONASTERY",
+   "start": 1194.671,
+   "dur": 13.888
+  },
+  {
+   "id": "P079",
+   "sec": "P3 TATEV MONASTERY",
+   "start": 1209.309,
+   "dur": 21.995
+  },
+  {
+   "id": "P080",
+   "sec": "P3 GAVAZAN",
+   "start": 1233.003,
+   "dur": 10.389
+  },
+  {
+   "id": "P081",
+   "sec": "P3 GAVAZAN",
+   "start": 1244.143,
+   "dur": 17.664
+  },
+  {
+   "id": "P082",
+   "sec": "P3 DEVIL'S BRIDGE",
+   "start": 1263.507,
+   "dur": 17.067
+  },
+  {
+   "id": "P083",
+   "sec": "P3 DEVIL'S BRIDGE",
+   "start": 1281.323,
+   "dur": 11.776
+  },
+  {
+   "id": "P084",
+   "sec": "P3 KHNDZORESK",
+   "start": 1294.799,
+   "dur": 10.709
+  },
+  {
+   "id": "P085",
+   "sec": "P3 KHNDZORESK",
+   "start": 1306.259,
+   "dur": 17.6
+  },
+  {
+   "id": "P086",
+   "sec": "P3 KHNDZORESK",
+   "start": 1324.609,
+   "dur": 12.501
+  },
+  {
+   "id": "P087",
+   "sec": "P3 JERMUK",
+   "start": 1338.81,
+   "dur": 20.928
+  },
+  {
+   "id": "P088",
+   "sec": "P3 JERMUK",
+   "start": 1360.488,
+   "dur": 9.6
+  },
+  {
+   "id": "P089",
+   "sec": "P3 NORAVANK",
+   "start": 1371.788,
+   "dur": 16.107
+  },
+  {
+   "id": "P090",
+   "sec": "P3 NORAVANK",
+   "start": 1388.645,
+   "dur": 13.76
+  },
+  {
+   "id": "P091",
+   "sec": "P3 NORAVANK",
+   "start": 1403.155,
+   "dur": 8.896
+  },
+  {
+   "id": "P092",
+   "sec": "P3 KHACHKARS",
+   "start": 1413.751,
+   "dur": 9.088
+  },
+  {
+   "id": "P093",
+   "sec": "P3 KHACHKARS",
+   "start": 1423.589,
+   "dur": 19.2
+  },
+  {
+   "id": "P094",
+   "sec": "P3 ARENI",
+   "start": 1444.489,
+   "dur": 12.416
+  },
+  {
+   "id": "P095",
+   "sec": "P3 ARENI",
+   "start": 1457.655,
+   "dur": 11.179
+  },
+  {
+   "id": "P096",
+   "sec": "P3 ARENI",
+   "start": 1469.583,
+   "dur": 15.637
+  },
+  {
+   "id": "P097",
+   "sec": "P3 ARENI",
+   "start": 1485.971,
+   "dur": 14.165
+  },
+  {
+   "id": "P237",
+   "sec": "P3 SHAKI WATERFALL",
+   "start": 1501.836,
+   "dur": 13.739
+  },
+  {
+   "id": "P238",
+   "sec": "P3 SHAKI WATERFALL",
+   "start": 1516.325,
+   "dur": 27.733
+  },
+  {
+   "id": "P098",
+   "sec": "P3 ZORATS KARER",
+   "start": 1545.758,
+   "dur": 7.509
+  },
+  {
+   "id": "P099",
+   "sec": "P3 ZORATS KARER",
+   "start": 1554.017,
+   "dur": 14.251
+  },
+  {
+   "id": "P100",
+   "sec": "P3 ZORATS KARER",
+   "start": 1569.018,
+   "dur": 12.971
+  },
+  {
+   "id": "P101",
+   "sec": "P3 ZORATS KARER",
+   "start": 1582.739,
+   "dur": 23.701
+  },
+  {
+   "id": "P102",
+   "sec": "P3 END",
+   "start": 1608.14,
+   "dur": 14.997
+  },
+  {
+   "id": "P103",
+   "sec": "P4 COLD OPEN",
+   "start": 1624.837,
+   "dur": 8.235
+  },
+  {
+   "id": "P104",
+   "sec": "P4 COLD OPEN",
+   "start": 1633.822,
+   "dur": 11.989
+  },
+  {
+   "id": "P105",
+   "sec": "P4 COLD OPEN",
+   "start": 1646.561,
+   "dur": 12.8
+  },
+  {
+   "id": "P106",
+   "sec": "P4 COLD OPEN",
+   "start": 1660.111,
+   "dur": 5.461
+  },
+  {
+   "id": "P107",
+   "sec": "P4 SEVAN",
+   "start": 1667.273,
+   "dur": 14.656
+  },
+  {
+   "id": "P108",
+   "sec": "P4 SEVAN",
+   "start": 1682.679,
+   "dur": 14.997
+  },
+  {
+   "id": "P109",
+   "sec": "P4 SEVANAVANK",
+   "start": 1699.376,
+   "dur": 10.539
+  },
+  {
+   "id": "P110",
+   "sec": "P4 SEVANAVANK",
+   "start": 1710.665,
+   "dur": 13.632
+  },
+  {
+   "id": "P111",
+   "sec": "P4 RESCUE",
+   "start": 1725.997,
+   "dur": 20.715
+  },
+  {
+   "id": "P112",
+   "sec": "P4 RESCUE",
+   "start": 1747.461,
+   "dur": 13.589
+  },
+  {
+   "id": "P113",
+   "sec": "P4 ISHKHAN",
+   "start": 1762.751,
+   "dur": 9.067
+  },
+  {
+   "id": "P114",
+   "sec": "P4 ISHKHAN",
+   "start": 1772.567,
+   "dur": 14.869
+  },
+  {
+   "id": "P115",
+   "sec": "P4 TSAGHKADZOR",
+   "start": 1789.137,
+   "dur": 18.475
+  },
+  {
+   "id": "P116",
+   "sec": "P4 TSAGHKADZOR",
+   "start": 1808.361,
+   "dur": 13.504
+  },
+  {
+   "id": "P117",
+   "sec": "P4 DILIJAN",
+   "start": 1823.565,
+   "dur": 11.008
+  },
+  {
+   "id": "P118",
+   "sec": "P4 DILIJAN",
+   "start": 1835.323,
+   "dur": 12.736
+  },
+  {
+   "id": "P119",
+   "sec": "P4 DILIJAN",
+   "start": 1848.809,
+   "dur": 11.52
+  },
+  {
+   "id": "P239",
+   "sec": "P4 LAKE PARZ",
+   "start": 1862.029,
+   "dur": 10.837
+  },
+  {
+   "id": "P240",
+   "sec": "P4 LAKE PARZ",
+   "start": 1873.617,
+   "dur": 25.045
+  },
+  {
+   "id": "P120",
+   "sec": "P4 SHARAMBEYAN",
+   "start": 1900.362,
+   "dur": 18.283
+  },
+  {
+   "id": "P121",
+   "sec": "P4 SHARAMBEYAN",
+   "start": 1919.395,
+   "dur": 8.021
+  },
+  {
+   "id": "P122",
+   "sec": "P4 HAGHARTSIN",
+   "start": 1929.116,
+   "dur": 8.0
+  },
+  {
+   "id": "P123",
+   "sec": "P4 HAGHARTSIN",
+   "start": 1937.866,
+   "dur": 26.155
+  },
+  {
+   "id": "P124",
+   "sec": "P4 GOSHAVANK",
+   "start": 1965.721,
+   "dur": 19.051
+  },
+  {
+   "id": "P125",
+   "sec": "P4 GOSHAVANK",
+   "start": 1985.521,
+   "dur": 9.237
+  },
+  {
+   "id": "P126",
+   "sec": "P4 MOLOKANS",
+   "start": 1996.459,
+   "dur": 10.411
+  },
+  {
+   "id": "P127",
+   "sec": "P4 MOLOKANS",
+   "start": 2007.619,
+   "dur": 22.144
+  },
+  {
+   "id": "P128",
+   "sec": "P4 DEBED CANYON",
+   "start": 2031.463,
+   "dur": 11.883
+  },
+  {
+   "id": "P129",
+   "sec": "P4 DEBED CANYON",
+   "start": 2044.096,
+   "dur": 8.576
+  },
+  {
+   "id": "P130",
+   "sec": "P4 DEBED CANYON",
+   "start": 2053.422,
+   "dur": 11.136
+  },
+  {
+   "id": "P131",
+   "sec": "P4 MIG",
+   "start": 2066.258,
+   "dur": 9.152
+  },
+  {
+   "id": "P132",
+   "sec": "P4 MIG",
+   "start": 2076.16,
+   "dur": 16.213
+  },
+  {
+   "id": "P133",
+   "sec": "P4 MIG",
+   "start": 2093.123,
+   "dur": 9.088
+  },
+  {
+   "id": "P134",
+   "sec": "P4 ODZUN",
+   "start": 2103.911,
+   "dur": 23.659
+  },
+  {
+   "id": "P135",
+   "sec": "P4 ODZUN",
+   "start": 2128.32,
+   "dur": 9.6
+  },
+  {
+   "id": "P136",
+   "sec": "P4 AKHTALA",
+   "start": 2139.62,
+   "dur": 21.333
+  },
+  {
+   "id": "P137",
+   "sec": "P4 AKHTALA",
+   "start": 2161.703,
+   "dur": 11.776
+  },
+  {
+   "id": "P138",
+   "sec": "P4 END",
+   "start": 2175.179,
+   "dur": 12.16
+  },
+  {
+   "id": "P139",
+   "sec": "P5 COLD OPEN",
+   "start": 2189.039,
+   "dur": 10.944
+  },
+  {
+   "id": "P140",
+   "sec": "P5 COLD OPEN",
+   "start": 2200.733,
+   "dur": 5.355
+  },
+  {
+   "id": "P141",
+   "sec": "P5 COLD OPEN",
+   "start": 2206.838,
+   "dur": 12.459
+  },
+  {
+   "id": "P142",
+   "sec": "P5 COLD OPEN",
+   "start": 2220.047,
+   "dur": 10.709
+  },
+  {
+   "id": "P143",
+   "sec": "P5 HOMELAND",
+   "start": 2232.456,
+   "dur": 14.037
+  },
+  {
+   "id": "P144",
+   "sec": "P5 HOMELAND",
+   "start": 2247.243,
+   "dur": 19.691
+  },
+  {
+   "id": "P145",
+   "sec": "P5 HOMELAND",
+   "start": 2267.684,
+   "dur": 6.592
+  },
+  {
+   "id": "P146",
+   "sec": "P5 1915",
+   "start": 2275.976,
+   "dur": 16.107
+  },
+  {
+   "id": "P147",
+   "sec": "P5 1915",
+   "start": 2292.833,
+   "dur": 19.371
+  },
+  {
+   "id": "P148",
+   "sec": "P5 1915",
+   "start": 2312.953,
+   "dur": 12.181
+  },
+  {
+   "id": "P149",
+   "sec": "P5 MUSA DAGH",
+   "start": 2326.835,
+   "dur": 18.901
+  },
+  {
+   "id": "P150",
+   "sec": "P5 MUSA DAGH",
+   "start": 2346.486,
+   "dur": 15.125
+  },
+  {
+   "id": "P151",
+   "sec": "P5 LEMKIN",
+   "start": 2363.311,
+   "dur": 17.685
+  },
+  {
+   "id": "P152",
+   "sec": "P5 RECOGNITION",
+   "start": 2382.697,
+   "dur": 14.848
+  },
+  {
+   "id": "P153",
+   "sec": "P5 RECOGNITION",
+   "start": 2398.295,
+   "dur": 20.672
+  },
+  {
+   "id": "P154",
+   "sec": "P5 AMERICA",
+   "start": 2420.667,
+   "dur": 13.547
+  },
+  {
+   "id": "P155",
+   "sec": "P5 AMERICA",
+   "start": 2434.963,
+   "dur": 16.576
+  },
+  {
+   "id": "P156",
+   "sec": "P5 AMERICA",
+   "start": 2452.289,
+   "dur": 7.061
+  },
+  {
+   "id": "P157",
+   "sec": "P5 GORKY",
+   "start": 2461.051,
+   "dur": 13.739
+  },
+  {
+   "id": "P158",
+   "sec": "P5 GORKY",
+   "start": 2475.539,
+   "dur": 22.144
+  },
+  {
+   "id": "P159",
+   "sec": "P5 SARDARAPAT",
+   "start": 2499.383,
+   "dur": 22.144
+  },
+  {
+   "id": "P160",
+   "sec": "P5 SARDARAPAT",
+   "start": 2522.277,
+   "dur": 17.28
+  },
+  {
+   "id": "P161",
+   "sec": "P5 SOVIET ARMENIA",
+   "start": 2541.257,
+   "dur": 16.768
+  },
+  {
+   "id": "P241",
+   "sec": "P5 NEVER FORGET",
+   "start": 2559.725,
+   "dur": 28.523
+  },
+  {
+   "id": "P242",
+   "sec": "P5 NEVER FORGET",
+   "start": 2588.998,
+   "dur": 28.949
+  },
+  {
+   "id": "P162",
+   "sec": "P5 NEVER FORGET",
+   "start": 2618.697,
+   "dur": 5.248
+  },
+  {
+   "id": "P163",
+   "sec": "P5 1988",
+   "start": 2625.645,
+   "dur": 10.133
+  },
+  {
+   "id": "P164",
+   "sec": "P5 1988",
+   "start": 2636.529,
+   "dur": 17.173
+  },
+  {
+   "id": "P165",
+   "sec": "P5 1988",
+   "start": 2654.452,
+   "dur": 8.512
+  },
+  {
+   "id": "P166",
+   "sec": "P5 THE WORLD RESPONDS",
+   "start": 2664.664,
+   "dur": 13.376
+  },
+  {
+   "id": "P167",
+   "sec": "P5 THE WORLD RESPONDS",
+   "start": 2678.79,
+   "dur": 13.355
+  },
+  {
+   "id": "P168",
+   "sec": "P5 GYUMRI",
+   "start": 2693.845,
+   "dur": 14.656
+  },
+  {
+   "id": "P169",
+   "sec": "P5 GYUMRI",
+   "start": 2709.251,
+   "dur": 23.253
+  },
+  {
+   "id": "P170",
+   "sec": "P5 END",
+   "start": 2734.204,
+   "dur": 13.525
+  },
+  {
+   "id": "P171",
+   "sec": "P6 COLD OPEN",
+   "start": 2749.429,
+   "dur": 20.523
+  },
+  {
+   "id": "P172",
+   "sec": "P6 COLD OPEN",
+   "start": 2770.702,
+   "dur": 11.691
+  },
+  {
+   "id": "P173",
+   "sec": "P6 COLD OPEN",
+   "start": 2783.143,
+   "dur": 12.885
+  },
+  {
+   "id": "P174",
+   "sec": "P6 INDEPENDENCE",
+   "start": 2797.728,
+   "dur": 13.099
+  },
+  {
+   "id": "P175",
+   "sec": "P6 INDEPENDENCE",
+   "start": 2811.577,
+   "dur": 20.139
+  },
+  {
+   "id": "P176",
+   "sec": "P6 KARABAKH",
+   "start": 2833.415,
+   "dur": 14.016
+  },
+  {
+   "id": "P177",
+   "sec": "P6 KARABAKH",
+   "start": 2848.181,
+   "dur": 18.795
+  },
+  {
+   "id": "P178",
+   "sec": "P6 2020 AND 2023",
+   "start": 2868.676,
+   "dur": 10.112
+  },
+  {
+   "id": "P179",
+   "sec": "P6 2020 AND 2023",
+   "start": 2879.538,
+   "dur": 23.019
+  },
+  {
+   "id": "P180",
+   "sec": "P6 2020 AND 2023",
+   "start": 2903.307,
+   "dur": 7.531
+  },
+  {
+   "id": "P181",
+   "sec": "P6 PEACE",
+   "start": 2912.537,
+   "dur": 15.061
+  },
+  {
+   "id": "P182",
+   "sec": "P6 PEACE",
+   "start": 2928.349,
+   "dur": 24.512
+  },
+  {
+   "id": "P183",
+   "sec": "P6 SAFE",
+   "start": 2954.561,
+   "dur": 7.616
+  },
+  {
+   "id": "P184",
+   "sec": "P6 SAFE",
+   "start": 2962.927,
+   "dur": 16.32
+  },
+  {
+   "id": "P185",
+   "sec": "P6 SAFE",
+   "start": 2979.997,
+   "dur": 18.581
+  },
+  {
+   "id": "P186",
+   "sec": "P6 VISITING",
+   "start": 3000.278,
+   "dur": 25.92
+  },
+  {
+   "id": "P187",
+   "sec": "P6 VERNISSAGE",
+   "start": 3027.898,
+   "dur": 18.197
+  },
+  {
+   "id": "P188",
+   "sec": "P6 VERNISSAGE",
+   "start": 3046.845,
+   "dur": 11.968
+  },
+  {
+   "id": "P189",
+   "sec": "P6 WILD ARMENIA",
+   "start": 3060.513,
+   "dur": 19.797
+  },
+  {
+   "id": "P190",
+   "sec": "P6 WILD ARMENIA",
+   "start": 3081.061,
+   "dur": 15.061
+  },
+  {
+   "id": "P243",
+   "sec": "P6 ARAGATS",
+   "start": 3097.822,
+   "dur": 18.496
+  },
+  {
+   "id": "P244",
+   "sec": "P6 ARAGATS",
+   "start": 3117.068,
+   "dur": 25.685
+  },
+  {
+   "id": "P191",
+   "sec": "P6 YEREVAN NIGHTS",
+   "start": 3144.453,
+   "dur": 14.784
+  },
+  {
+   "id": "P192",
+   "sec": "P6 YEREVAN NIGHTS",
+   "start": 3159.987,
+   "dur": 18.56
+  },
+  {
+   "id": "P193",
+   "sec": "P6 WINE REVIVAL",
+   "start": 3180.247,
+   "dur": 28.736
+  },
+  {
+   "id": "P194",
+   "sec": "P6 WINE REVIVAL",
+   "start": 3209.733,
+   "dur": 12.523
+  },
+  {
+   "id": "P195",
+   "sec": "P6 TECH",
+   "start": 3223.956,
+   "dur": 15.36
+  },
+  {
+   "id": "P196",
+   "sec": "P6 TECH",
+   "start": 3240.066,
+   "dur": 19.499
+  },
+  {
+   "id": "P197",
+   "sec": "P6 NEW ARRIVALS",
+   "start": 3261.265,
+   "dur": 22.72
+  },
+  {
+   "id": "P198",
+   "sec": "P6 FUTURE",
+   "start": 3285.685,
+   "dur": 14.72
+  },
+  {
+   "id": "P199",
+   "sec": "P6 FUTURE",
+   "start": 3301.155,
+   "dur": 6.848
+  },
+  {
+   "id": "P200",
+   "sec": "P6 END",
+   "start": 3309.703,
+   "dur": 16.811
+  },
+  {
+   "id": "P201",
+   "sec": "P7 COLD OPEN",
+   "start": 3328.213,
+   "dur": 13.845
+  },
+  {
+   "id": "P202",
+   "sec": "P7 COLD OPEN",
+   "start": 3342.809,
+   "dur": 16.789
+  },
+  {
+   "id": "P203",
+   "sec": "P7 COLD OPEN",
+   "start": 3360.348,
+   "dur": 4.971
+  },
+  {
+   "id": "P204",
+   "sec": "P7 CHESS STARS",
+   "start": 3367.019,
+   "dur": 13.547
+  },
+  {
+   "id": "P205",
+   "sec": "P7 CHESS STARS",
+   "start": 3381.315,
+   "dur": 20.821
+  },
+  {
+   "id": "P206",
+   "sec": "P7 LAVASH",
+   "start": 3403.837,
+   "dur": 6.272
+  },
+  {
+   "id": "P207",
+   "sec": "P7 LAVASH",
+   "start": 3410.859,
+   "dur": 24.256
+  },
+  {
+   "id": "P208",
+   "sec": "P7 LAVASH",
+   "start": 3435.865,
+   "dur": 8.085
+  },
+  {
+   "id": "P209",
+   "sec": "P7 KHOROVATS",
+   "start": 3445.65,
+   "dur": 12.821
+  },
+  {
+   "id": "P210",
+   "sec": "P7 KHOROVATS",
+   "start": 3459.221,
+   "dur": 11.307
+  },
+  {
+   "id": "P211",
+   "sec": "P7 APRICOT",
+   "start": 3472.228,
+   "dur": 11.584
+  },
+  {
+   "id": "P212",
+   "sec": "P7 APRICOT",
+   "start": 3484.562,
+   "dur": 19.477
+  },
+  {
+   "id": "P245",
+   "sec": "P7 POMEGRANATE",
+   "start": 3505.739,
+   "dur": 14.613
+  },
+  {
+   "id": "P246",
+   "sec": "P7 POMEGRANATE",
+   "start": 3521.103,
+   "dur": 35.663
+  },
+  {
+   "id": "P213",
+   "sec": "P7 DUDUK",
+   "start": 3558.466,
+   "dur": 9.557
+  },
+  {
+   "id": "P214",
+   "sec": "P7 DUDUK",
+   "start": 3568.773,
+   "dur": 12.331
+  },
+  {
+   "id": "P215",
+   "sec": "P7 DUDUK",
+   "start": 3581.854,
+   "dur": 15.083
+  },
+  {
+   "id": "P216",
+   "sec": "P7 COFFEE AND GATA",
+   "start": 3598.637,
+   "dur": 22.571
+  },
+  {
+   "id": "P217",
+   "sec": "P7 VARDAVAR",
+   "start": 3622.907,
+   "dur": 18.773
+  },
+  {
+   "id": "P218",
+   "sec": "P7 VARDAVAR",
+   "start": 3642.431,
+   "dur": 15.104
+  },
+  {
+   "id": "P219",
+   "sec": "P7 BRANDY",
+   "start": 3659.235,
+   "dur": 10.325
+  },
+  {
+   "id": "P220",
+   "sec": "P7 BRANDY",
+   "start": 3670.31,
+   "dur": 19.072
+  },
+  {
+   "id": "P221",
+   "sec": "P7 DIASPORA",
+   "start": 3691.082,
+   "dur": 2.752
+  },
+  {
+   "id": "P222",
+   "sec": "P7 DIASPORA",
+   "start": 3694.584,
+   "dur": 14.997
+  },
+  {
+   "id": "P223",
+   "sec": "P7 DIASPORA",
+   "start": 3710.331,
+   "dur": 18.197
+  },
+  {
+   "id": "P224",
+   "sec": "P7 FAMOUS",
+   "start": 3730.229,
+   "dur": 17.067
+  },
+  {
+   "id": "P225",
+   "sec": "P7 FAMOUS",
+   "start": 3748.045,
+   "dur": 13.355
+  },
+  {
+   "id": "P226",
+   "sec": "P7 INVENTIONS",
+   "start": 3763.1,
+   "dur": 27.925
+  },
+  {
+   "id": "P227",
+   "sec": "P7 INVENTIONS",
+   "start": 3791.775,
+   "dur": 12.928
+  },
+  {
+   "id": "P228",
+   "sec": "P7 RETURN TO ARARAT",
+   "start": 3806.403,
+   "dur": 14.229
+  },
+  {
+   "id": "P229",
+   "sec": "P7 RETURN TO ARARAT",
+   "start": 3821.383,
+   "dur": 16.043
+  },
+  {
+   "id": "P230",
+   "sec": "P7 FINALE",
+   "start": 3839.125,
+   "dur": 12.992
+  },
+  {
+   "id": "P231",
+   "sec": "P7 FINALE",
+   "start": 3852.867,
+   "dur": 7.915
+  },
+  {
+   "id": "P232",
+   "sec": "P7 END",
+   "start": 3862.482,
+   "dur": 11.52
+  }
+ ],
+ "sections": [
+  {
+   "sec": "P1 COLD OPEN",
+   "t0": 0,
+   "t1": 40.218
+  },
+  {
+   "sec": "P1 WINERY",
+   "t0": 40.218,
+   "t1": 63.489
+  },
+  {
+   "sec": "P1 PROMISE",
+   "t0": 63.489,
+   "t1": 122.839
+  },
+  {
+   "sec": "P1 HAYASTAN",
+   "t0": 122.839,
+   "t1": 165.719
+  },
+  {
+   "sec": "P1 WHERE IS ARMENIA",
+   "t0": 165.719,
+   "t1": 232.776
+  },
+  {
+   "sec": "P1 ARARAT",
+   "t0": 232.776,
+   "t1": 302.009
+  },
+  {
+   "sec": "P1 EREBUNI",
+   "t0": 302.009,
+   "t1": 374.613
+  },
+  {
+   "sec": "P1 PINK CITY",
+   "t0": 374.613,
+   "t1": 408.576
+  },
+  {
+   "sec": "P1 CASCADE",
+   "t0": 408.576,
+   "t1": 448.658
+  },
+  {
+   "sec": "P1 CROSSROADS",
+   "t0": 448.658,
+   "t1": 493.653
+  },
+  {
+   "sec": "P1 END",
+   "t0": 493.653,
+   "t1": 508.217
+  },
+  {
+   "sec": "P2 COLD OPEN",
+   "t0": 508.217,
+   "t1": 554.532
+  },
+  {
+   "sec": "P2 KHOR VIRAP",
+   "t0": 554.532,
+   "t1": 578.205
+  },
+  {
+   "sec": "P2 THE LEGEND",
+   "t0": 578.205,
+   "t1": 629.707
+  },
+  {
+   "sec": "P2 THE DATE",
+   "t0": 629.707,
+   "t1": 672.886
+  },
+  {
+   "sec": "P2 ETCHMIADZIN",
+   "t0": 672.886,
+   "t1": 724.811
+  },
+  {
+   "sec": "P2 CHRISTMAS IN JANUARY",
+   "t0": 724.811,
+   "t1": 769.224
+  },
+  {
+   "sec": "P2 ZVARTNOTS",
+   "t0": 769.224,
+   "t1": 808.517
+  },
+  {
+   "sec": "P2 GARNI",
+   "t0": 808.517,
+   "t1": 874.888
+  },
+  {
+   "sec": "P2 SYMPHONY OF STONES",
+   "t0": 874.888,
+   "t1": 902.767
+  },
+  {
+   "sec": "P2 GEGHARD",
+   "t0": 902.767,
+   "t1": 947.61
+  },
+  {
+   "sec": "P2 ALPHABET",
+   "t0": 947.61,
+   "t1": 998.255
+  },
+  {
+   "sec": "P2 MATENADARAN",
+   "t0": 998.255,
+   "t1": 1044.079
+  },
+  {
+   "sec": "P2 SAGHMOSAVANK",
+   "t0": 1044.079,
+   "t1": 1090.753
+  },
+  {
+   "sec": "P2 END",
+   "t0": 1090.753,
+   "t1": 1113.449
+  },
+  {
+   "sec": "P3 COLD OPEN",
+   "t0": 1113.449,
+   "t1": 1158.06
+  },
+  {
+   "sec": "P3 THE ROAD SOUTH",
+   "t0": 1158.06,
+   "t1": 1194.071
+  },
+  {
+   "sec": "P3 TATEV MONASTERY",
+   "t0": 1194.071,
+   "t1": 1232.403
+  },
+  {
+   "sec": "P3 GAVAZAN",
+   "t0": 1232.403,
+   "t1": 1262.907
+  },
+  {
+   "sec": "P3 DEVIL'S BRIDGE",
+   "t0": 1262.907,
+   "t1": 1294.199
+  },
+  {
+   "sec": "P3 KHNDZORESK",
+   "t0": 1294.199,
+   "t1": 1338.21
+  },
+  {
+   "sec": "P3 JERMUK",
+   "t0": 1338.21,
+   "t1": 1371.188
+  },
+  {
+   "sec": "P3 NORAVANK",
+   "t0": 1371.188,
+   "t1": 1413.151
+  },
+  {
+   "sec": "P3 KHACHKARS",
+   "t0": 1413.151,
+   "t1": 1443.889
+  },
+  {
+   "sec": "P3 ARENI",
+   "t0": 1443.889,
+   "t1": 1501.236
+  },
+  {
+   "sec": "P3 SHAKI WATERFALL",
+   "t0": 1501.236,
+   "t1": 1545.158
+  },
+  {
+   "sec": "P3 ZORATS KARER",
+   "t0": 1545.158,
+   "t1": 1607.54
+  },
+  {
+   "sec": "P3 END",
+   "t0": 1607.54,
+   "t1": 1624.237
+  },
+  {
+   "sec": "P4 COLD OPEN",
+   "t0": 1624.237,
+   "t1": 1666.673
+  },
+  {
+   "sec": "P4 SEVAN",
+   "t0": 1666.673,
+   "t1": 1698.776
+  },
+  {
+   "sec": "P4 SEVANAVANK",
+   "t0": 1698.776,
+   "t1": 1725.397
+  },
+  {
+   "sec": "P4 RESCUE",
+   "t0": 1725.397,
+   "t1": 1762.151
+  },
+  {
+   "sec": "P4 ISHKHAN",
+   "t0": 1762.151,
+   "t1": 1788.537
+  },
+  {
+   "sec": "P4 TSAGHKADZOR",
+   "t0": 1788.537,
+   "t1": 1822.965
+  },
+  {
+   "sec": "P4 DILIJAN",
+   "t0": 1822.965,
+   "t1": 1861.429
+  },
+  {
+   "sec": "P4 LAKE PARZ",
+   "t0": 1861.429,
+   "t1": 1899.762
+  },
+  {
+   "sec": "P4 SHARAMBEYAN",
+   "t0": 1899.762,
+   "t1": 1928.516
+  },
+  {
+   "sec": "P4 HAGHARTSIN",
+   "t0": 1928.516,
+   "t1": 1965.121
+  },
+  {
+   "sec": "P4 GOSHAVANK",
+   "t0": 1965.121,
+   "t1": 1995.859
+  },
+  {
+   "sec": "P4 MOLOKANS",
+   "t0": 1995.859,
+   "t1": 2030.863
+  },
+  {
+   "sec": "P4 DEBED CANYON",
+   "t0": 2030.863,
+   "t1": 2065.658
+  },
+  {
+   "sec": "P4 MIG",
+   "t0": 2065.658,
+   "t1": 2103.311
+  },
+  {
+   "sec": "P4 ODZUN",
+   "t0": 2103.311,
+   "t1": 2139.02
+  },
+  {
+   "sec": "P4 AKHTALA",
+   "t0": 2139.02,
+   "t1": 2174.579
+  },
+  {
+   "sec": "P4 END",
+   "t0": 2174.579,
+   "t1": 2188.439
+  },
+  {
+   "sec": "P5 COLD OPEN",
+   "t0": 2188.439,
+   "t1": 2231.856
+  },
+  {
+   "sec": "P5 HOMELAND",
+   "t0": 2231.856,
+   "t1": 2275.376
+  },
+  {
+   "sec": "P5 1915",
+   "t0": 2275.376,
+   "t1": 2326.235
+  },
+  {
+   "sec": "P5 MUSA DAGH",
+   "t0": 2326.235,
+   "t1": 2362.711
+  },
+  {
+   "sec": "P5 LEMKIN",
+   "t0": 2362.711,
+   "t1": 2382.097
+  },
+  {
+   "sec": "P5 RECOGNITION",
+   "t0": 2382.097,
+   "t1": 2420.067
+  },
+  {
+   "sec": "P5 AMERICA",
+   "t0": 2420.067,
+   "t1": 2460.451
+  },
+  {
+   "sec": "P5 GORKY",
+   "t0": 2460.451,
+   "t1": 2498.783
+  },
+  {
+   "sec": "P5 SARDARAPAT",
+   "t0": 2498.783,
+   "t1": 2540.657
+  },
+  {
+   "sec": "P5 SOVIET ARMENIA",
+   "t0": 2540.657,
+   "t1": 2559.125
+  },
+  {
+   "sec": "P5 NEVER FORGET",
+   "t0": 2559.125,
+   "t1": 2625.045
+  },
+  {
+   "sec": "P5 1988",
+   "t0": 2625.045,
+   "t1": 2664.064
+  },
+  {
+   "sec": "P5 THE WORLD RESPONDS",
+   "t0": 2664.064,
+   "t1": 2693.245
+  },
+  {
+   "sec": "P5 GYUMRI",
+   "t0": 2693.245,
+   "t1": 2733.604
+  },
+  {
+   "sec": "P5 END",
+   "t0": 2733.604,
+   "t1": 2748.829
+  },
+  {
+   "sec": "P6 COLD OPEN",
+   "t0": 2748.829,
+   "t1": 2797.128
+  },
+  {
+   "sec": "P6 INDEPENDENCE",
+   "t0": 2797.128,
+   "t1": 2832.815
+  },
+  {
+   "sec": "P6 KARABAKH",
+   "t0": 2832.815,
+   "t1": 2868.076
+  },
+  {
+   "sec": "P6 2020 AND 2023",
+   "t0": 2868.076,
+   "t1": 2911.937
+  },
+  {
+   "sec": "P6 PEACE",
+   "t0": 2911.937,
+   "t1": 2953.961
+  },
+  {
+   "sec": "P6 SAFE",
+   "t0": 2953.961,
+   "t1": 2999.678
+  },
+  {
+   "sec": "P6 VISITING",
+   "t0": 2999.678,
+   "t1": 3027.298
+  },
+  {
+   "sec": "P6 VERNISSAGE",
+   "t0": 3027.298,
+   "t1": 3059.913
+  },
+  {
+   "sec": "P6 WILD ARMENIA",
+   "t0": 3059.913,
+   "t1": 3097.222
+  },
+  {
+   "sec": "P6 ARAGATS",
+   "t0": 3097.222,
+   "t1": 3143.853
+  },
+  {
+   "sec": "P6 YEREVAN NIGHTS",
+   "t0": 3143.853,
+   "t1": 3179.647
+  },
+  {
+   "sec": "P6 WINE REVIVAL",
+   "t0": 3179.647,
+   "t1": 3223.356
+  },
+  {
+   "sec": "P6 TECH",
+   "t0": 3223.356,
+   "t1": 3260.665
+  },
+  {
+   "sec": "P6 NEW ARRIVALS",
+   "t0": 3260.665,
+   "t1": 3285.085
+  },
+  {
+   "sec": "P6 FUTURE",
+   "t0": 3285.085,
+   "t1": 3309.103
+  },
+  {
+   "sec": "P6 END",
+   "t0": 3309.103,
+   "t1": 3327.613
+  },
+  {
+   "sec": "P7 COLD OPEN",
+   "t0": 3327.613,
+   "t1": 3366.419
+  },
+  {
+   "sec": "P7 CHESS STARS",
+   "t0": 3366.419,
+   "t1": 3403.237
+  },
+  {
+   "sec": "P7 LAVASH",
+   "t0": 3403.237,
+   "t1": 3445.05
+  },
+  {
+   "sec": "P7 KHOROVATS",
+   "t0": 3445.05,
+   "t1": 3471.628
+  },
+  {
+   "sec": "P7 APRICOT",
+   "t0": 3471.628,
+   "t1": 3505.139
+  },
+  {
+   "sec": "P7 POMEGRANATE",
+   "t0": 3505.139,
+   "t1": 3557.866
+  },
+  {
+   "sec": "P7 DUDUK",
+   "t0": 3557.866,
+   "t1": 3598.037
+  },
+  {
+   "sec": "P7 COFFEE AND GATA",
+   "t0": 3598.037,
+   "t1": 3622.307
+  },
+  {
+   "sec": "P7 VARDAVAR",
+   "t0": 3622.307,
+   "t1": 3658.635
+  },
+  {
+   "sec": "P7 BRANDY",
+   "t0": 3658.635,
+   "t1": 3690.482
+  },
+  {
+   "sec": "P7 DIASPORA",
+   "t0": 3690.482,
+   "t1": 3729.629
+  },
+  {
+   "sec": "P7 FAMOUS",
+   "t0": 3729.629,
+   "t1": 3762.5
+  },
+  {
+   "sec": "P7 INVENTIONS",
+   "t0": 3762.5,
+   "t1": 3805.803
+  },
+  {
+   "sec": "P7 RETURN TO ARARAT",
+   "t0": 3805.803,
+   "t1": 3838.525
+  },
+  {
+   "sec": "P7 FINALE",
+   "t0": 3838.525,
+   "t1": 3861.882
+  },
+  {
+   "sec": "P7 END",
+   "t0": 3861.882,
+   "t1": 3881.002
+  }
+ ]
+}
