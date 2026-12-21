@@ -1,0 +1,390 @@
+{
+ "total": 630.161,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 9.835
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 13.085,
+   "dur": 12.48
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 26.315,
+   "dur": 16.128
+  },
+  {
+   "id": "P004",
+   "sec": "THE HIDDEN RIVER",
+   "start": 44.143,
+   "dur": 7.744
+  },
+  {
+   "id": "P005",
+   "sec": "THE HIDDEN RIVER",
+   "start": 52.637,
+   "dur": 13.653
+  },
+  {
+   "id": "P006",
+   "sec": "THE HIDDEN RIVER",
+   "start": 67.04,
+   "dur": 6.571
+  },
+  {
+   "id": "P007",
+   "sec": "NUMBER 7 THE VAMPIRE FISH",
+   "start": 75.311,
+   "dur": 4.885
+  },
+  {
+   "id": "P008",
+   "sec": "NUMBER 7 THE VAMPIRE FISH",
+   "start": 80.946,
+   "dur": 10.645
+  },
+  {
+   "id": "P009",
+   "sec": "NUMBER 7 THE VAMPIRE FISH",
+   "start": 92.341,
+   "dur": 8.0
+  },
+  {
+   "id": "P010",
+   "sec": "NUMBER 7 THE VAMPIRE FISH",
+   "start": 101.091,
+   "dur": 6.805
+  },
+  {
+   "id": "P011",
+   "sec": "NUMBER 6 THE RIVER STINGRAY",
+   "start": 109.597,
+   "dur": 7.36
+  },
+  {
+   "id": "P012",
+   "sec": "NUMBER 6 THE RIVER STINGRAY",
+   "start": 117.707,
+   "dur": 9.749
+  },
+  {
+   "id": "P013",
+   "sec": "NUMBER 6 THE RIVER STINGRAY",
+   "start": 128.206,
+   "dur": 16.021
+  },
+  {
+   "id": "P014",
+   "sec": "NUMBER 6 THE RIVER STINGRAY",
+   "start": 144.977,
+   "dur": 9.109
+  },
+  {
+   "id": "P015",
+   "sec": "NUMBER 6 THE RIVER STINGRAY",
+   "start": 154.837,
+   "dur": 12.16
+  },
+  {
+   "id": "P016",
+   "sec": "NUMBER 5 THE ELECTRIC EEL",
+   "start": 168.697,
+   "dur": 6.123
+  },
+  {
+   "id": "P017",
+   "sec": "NUMBER 5 THE ELECTRIC EEL",
+   "start": 175.569,
+   "dur": 15.68
+  },
+  {
+   "id": "P018",
+   "sec": "NUMBER 5 THE ELECTRIC EEL",
+   "start": 191.999,
+   "dur": 15.275
+  },
+  {
+   "id": "P019",
+   "sec": "NUMBER 5 THE ELECTRIC EEL",
+   "start": 208.024,
+   "dur": 15.061
+  },
+  {
+   "id": "P020",
+   "sec": "NUMBER 5 THE ELECTRIC EEL",
+   "start": 223.835,
+   "dur": 8.96
+  },
+  {
+   "id": "P021",
+   "sec": "NUMBER 5 THE ELECTRIC EEL",
+   "start": 233.545,
+   "dur": 6.955
+  },
+  {
+   "id": "P022",
+   "sec": "NUMBER 4 THE ARAPAIMA",
+   "start": 242.2,
+   "dur": 7.339
+  },
+  {
+   "id": "P023",
+   "sec": "NUMBER 4 THE ARAPAIMA",
+   "start": 250.289,
+   "dur": 11.499
+  },
+  {
+   "id": "P024",
+   "sec": "NUMBER 4 THE ARAPAIMA",
+   "start": 262.537,
+   "dur": 12.523
+  },
+  {
+   "id": "P025",
+   "sec": "NUMBER 4 THE ARAPAIMA",
+   "start": 275.81,
+   "dur": 9.515
+  },
+  {
+   "id": "P026",
+   "sec": "NUMBER 3 THE BULL SHARK",
+   "start": 287.025,
+   "dur": 4.757
+  },
+  {
+   "id": "P027",
+   "sec": "NUMBER 3 THE BULL SHARK",
+   "start": 292.532,
+   "dur": 10.155
+  },
+  {
+   "id": "P028",
+   "sec": "NUMBER 3 THE BULL SHARK",
+   "start": 303.437,
+   "dur": 17.771
+  },
+  {
+   "id": "P029",
+   "sec": "NUMBER 3 THE BULL SHARK",
+   "start": 321.957,
+   "dur": 12.501
+  },
+  {
+   "id": "P030",
+   "sec": "NUMBER 3 THE BULL SHARK",
+   "start": 335.209,
+   "dur": 4.565
+  },
+  {
+   "id": "P031",
+   "sec": "WHAT REALLY HURTS PEOPLE",
+   "start": 341.474,
+   "dur": 9.621
+  },
+  {
+   "id": "P032",
+   "sec": "WHAT REALLY HURTS PEOPLE",
+   "start": 351.845,
+   "dur": 14.997
+  },
+  {
+   "id": "P033",
+   "sec": "WHAT REALLY HURTS PEOPLE",
+   "start": 367.593,
+   "dur": 10.965
+  },
+  {
+   "id": "P034",
+   "sec": "WHAT REALLY HURTS PEOPLE",
+   "start": 379.308,
+   "dur": 13.632
+  },
+  {
+   "id": "P035",
+   "sec": "WHAT REALLY HURTS PEOPLE",
+   "start": 393.69,
+   "dur": 7.595
+  },
+  {
+   "id": "P036",
+   "sec": "NUMBER 2 THE PIRAIBA",
+   "start": 402.985,
+   "dur": 6.315
+  },
+  {
+   "id": "P037",
+   "sec": "NUMBER 2 THE PIRAIBA",
+   "start": 410.049,
+   "dur": 11.499
+  },
+  {
+   "id": "P038",
+   "sec": "NUMBER 2 THE PIRAIBA",
+   "start": 422.298,
+   "dur": 17.515
+  },
+  {
+   "id": "P039",
+   "sec": "NUMBER 2 THE PIRAIBA",
+   "start": 440.563,
+   "dur": 8.789
+  },
+  {
+   "id": "P040",
+   "sec": "NUMBER 2 THE PIRAIBA",
+   "start": 450.102,
+   "dur": 4.608
+  },
+  {
+   "id": "P041",
+   "sec": "NUMBER 1 THE LOST GIANT",
+   "start": 456.41,
+   "dur": 6.208
+  },
+  {
+   "id": "P042",
+   "sec": "NUMBER 1 THE LOST GIANT",
+   "start": 463.368,
+   "dur": 13.845
+  },
+  {
+   "id": "P043",
+   "sec": "NUMBER 1 THE LOST GIANT",
+   "start": 477.963,
+   "dur": 17.749
+  },
+  {
+   "id": "P044",
+   "sec": "NUMBER 1 THE LOST GIANT",
+   "start": 496.463,
+   "dur": 8.789
+  },
+  {
+   "id": "P045",
+   "sec": "NUMBER 1 THE LOST GIANT",
+   "start": 506.002,
+   "dur": 11.797
+  },
+  {
+   "id": "P046",
+   "sec": "THE TWIST",
+   "start": 519.499,
+   "dur": 4.459
+  },
+  {
+   "id": "P047",
+   "sec": "THE TWIST",
+   "start": 524.708,
+   "dur": 19.328
+  },
+  {
+   "id": "P048",
+   "sec": "THE TWIST",
+   "start": 544.786,
+   "dur": 11.179
+  },
+  {
+   "id": "P049",
+   "sec": "THE TWIST",
+   "start": 556.715,
+   "dur": 13.248
+  },
+  {
+   "id": "P050",
+   "sec": "IS IT SAFE TO SWIM",
+   "start": 571.663,
+   "dur": 8.512
+  },
+  {
+   "id": "P051",
+   "sec": "IS IT SAFE TO SWIM",
+   "start": 580.925,
+   "dur": 13.44
+  },
+  {
+   "id": "P052",
+   "sec": "ENDING",
+   "start": 596.065,
+   "dur": 10.923
+  },
+  {
+   "id": "P053",
+   "sec": "ENDING",
+   "start": 607.737,
+   "dur": 15.424
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 43.543
+  },
+  {
+   "sec": "THE HIDDEN RIVER",
+   "t0": 43.543,
+   "t1": 74.711
+  },
+  {
+   "sec": "NUMBER 7 THE VAMPIRE FISH",
+   "t0": 74.711,
+   "t1": 108.997
+  },
+  {
+   "sec": "NUMBER 6 THE RIVER STINGRAY",
+   "t0": 108.997,
+   "t1": 168.097
+  },
+  {
+   "sec": "NUMBER 5 THE ELECTRIC EEL",
+   "t0": 168.097,
+   "t1": 241.6
+  },
+  {
+   "sec": "NUMBER 4 THE ARAPAIMA",
+   "t0": 241.6,
+   "t1": 286.425
+  },
+  {
+   "sec": "NUMBER 3 THE BULL SHARK",
+   "t0": 286.425,
+   "t1": 340.874
+  },
+  {
+   "sec": "WHAT REALLY HURTS PEOPLE",
+   "t0": 340.874,
+   "t1": 402.385
+  },
+  {
+   "sec": "NUMBER 2 THE PIRAIBA",
+   "t0": 402.385,
+   "t1": 455.81
+  },
+  {
+   "sec": "NUMBER 1 THE LOST GIANT",
+   "t0": 455.81,
+   "t1": 518.899
+  },
+  {
+   "sec": "THE TWIST",
+   "t0": 518.899,
+   "t1": 571.063
+  },
+  {
+   "sec": "IS IT SAFE TO SWIM",
+   "t0": 571.063,
+   "t1": 595.465
+  },
+  {
+   "sec": "ENDING",
+   "t0": 595.465,
+   "t1": 630.161
+  }
+ ]
+}

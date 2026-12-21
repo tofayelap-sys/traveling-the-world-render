@@ -1,0 +1,363 @@
+{
+"name": "AMAZON_EP011_RIVER_MONSTERS_ch4",
+"a0": 455.81,
+"a1": 630.161,
+"audio": "audio_ch4.m4a",
+"shots": [
+{
+"id": "26861311",
+"key": "uwr7",
+"url": "https://videos.pexels.com/video-files/26861311/12023271_2880_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.309,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "NUMBER 1 THE LOST GIANT",
+"t0": 455.81,
+"text": [
+{
+"t": "#1 PURUSSAURUS",
+"sub": "The lost giant",
+"at": 0.5
+}
+]
+},
+{
+"id": "34494655",
+"key": "rva6",
+"url": "https://videos.pexels.com/video-files/34494655/14615858_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.309,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "NUMBER 1 THE LOST GIANT",
+"t0": 462.119
+},
+{
+"id": "34494654",
+"key": "rva8",
+"url": "https://videos.pexels.com/video-files/34494654/14615936_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.309,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "NUMBER 1 THE LOST GIANT",
+"t0": 468.428
+},
+{
+"id": "10041486",
+"key": "fos1",
+"url": "https://videos.pexels.com/video-files/10041486/10041486-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.309,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "NUMBER 1 THE LOST GIANT",
+"t0": 474.737,
+"note": "Illustrative footage"
+},
+{
+"id": "10041489",
+"key": "fos2",
+"url": "https://videos.pexels.com/video-files/10041489/10041489-hd_1920_1080_24fps.mp4",
+"start": 7.02,
+"dur": 6.309,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "NUMBER 1 THE LOST GIANT",
+"t0": 481.046,
+"note": "Illustrative footage"
+},
+{
+"id": "6423036",
+"key": "crc8",
+"url": "https://videos.pexels.com/video-files/6423036/6423036-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.309,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "NUMBER 1 THE LOST GIANT",
+"t0": 487.355,
+"note": "Illustrative: living crocodile"
+},
+{
+"id": "2885406",
+"key": "crc13",
+"url": "https://videos.pexels.com/video-files/2885406/2885406-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.309,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 1 THE LOST GIANT",
+"t0": 493.664,
+"note": "Illustrative: living crocodile"
+},
+{
+"id": "27588715",
+"key": "cro2",
+"url": "https://videos.pexels.com/video-files/27588715/12176688_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.309,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "NUMBER 1 THE LOST GIANT",
+"t0": 499.973,
+"note": "Illustrative: living crocodile"
+},
+{
+"id": "27770603",
+"key": "swp2",
+"url": "https://videos.pexels.com/video-files/27770603/12220290_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.309,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 1 THE LOST GIANT",
+"t0": 506.282
+},
+{
+"id": "6498490",
+"key": "fos4",
+"url": "https://videos.pexels.com/video-files/6498490/6498490-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.308,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "NUMBER 1 THE LOST GIANT",
+"t0": 512.591
+},
+{
+"id": "34494614",
+"key": "rva5",
+"url": "https://videos.pexels.com/video-files/34494614/14615833_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.52,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 518.899,
+"text": [
+{
+"t": "THE TWIST",
+"sub": "",
+"at": 0.5
+}
+]
+},
+{
+"id": "5114303",
+"key": "mkt8",
+"url": "https://videos.pexels.com/video-files/5114303/5114303-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.52,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 525.419,
+"note": "Illustrative: other catfish"
+},
+{
+"id": "33655185",
+"key": "and4",
+"url": "https://videos.pexels.com/video-files/33655185/14300583_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.52,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE TWIST",
+"t0": 531.939
+},
+{
+"id": "34494247",
+"key": "dlt2",
+"url": "https://videos.pexels.com/video-files/34494247/14616132_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.52,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 538.459
+},
+{
+"id": "27114531",
+"key": "dam7",
+"url": "https://videos.pexels.com/video-files/27114531/12076639_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.52,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 544.979,
+"note": "Illustrative: other dams"
+},
+{
+"id": "30372395",
+"key": "dam4",
+"url": "https://videos.pexels.com/video-files/30372395/13017165_3072_1440_24fps.mp4",
+"start": 0.3,
+"dur": 6.52,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 551.499,
+"note": "Illustrative: other dams"
+},
+{
+"id": "34494548",
+"key": "rva7",
+"url": "https://videos.pexels.com/video-files/34494548/14616368_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.52,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 558.019
+},
+{
+"id": "32740689",
+"key": "rva11",
+"url": "https://videos.pexels.com/video-files/32740689/13958789_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.524,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 564.539
+},
+{
+"id": "27781479",
+"key": "amz3",
+"url": "https://videos.pexels.com/video-files/27781479/12223006_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.101,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "IS IT SAFE TO SWIM",
+"t0": 571.063,
+"text": [
+{
+"t": "IS IT SAFE TO SWIM?",
+"sub": "",
+"at": 0.5
+}
+]
+},
+{
+"id": "39323229",
+"key": "swm10",
+"url": "https://videos.pexels.com/video-files/39323229/16733019_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.101,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "IS IT SAFE TO SWIM",
+"t0": 577.164
+},
+{
+"id": "27788200",
+"key": "swm9",
+"url": "https://videos.pexels.com/video-files/27788200/12225055_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.101,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "IS IT SAFE TO SWIM",
+"t0": 583.265
+},
+{
+"id": "9550464",
+"key": "mkt15",
+"url": "https://videos.pexels.com/video-files/9550464/9550464-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.099,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "IS IT SAFE TO SWIM",
+"t0": 589.366
+},
+{
+"id": "32458348",
+"key": "rva21",
+"url": "https://videos.pexels.com/video-files/32458348/13843324_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.939,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 595.465
+},
+{
+"id": "40983471",
+"key": "amz8",
+"url": "https://videos.pexels.com/video-files/40983471/17531504_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.939,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 602.404
+},
+{
+"id": "36627781",
+"key": "rva24",
+"url": "https://videos.pexels.com/video-files/36627781/15529132_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.939,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 609.343
+},
+{
+"id": "32729984",
+"key": "sun5",
+"url": "https://videos.pexels.com/video-files/32729984/13953660_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.939,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 616.282
+},
+{
+"id": "34945023",
+"key": "ara12",
+"url": "https://videos.pexels.com/video-files/34945023/14802604_3840_2160_25fps.mp4",
+"start": 7.63,
+"dur": 6.94,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 623.221,
+"note": "Pacu: a relative of the piranha",
+"fade_out": 2.5
+}
+]
+}

@@ -1,0 +1,581 @@
+{
+ "name": "AMAZON_EP011_RIVER_MONSTERS",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "fet6",
+    "mud15",
+    "cat3",
+    "sha1",
+    "ara10",
+    "fos2",
+    "swm14"
+   ],
+   "card": null,
+   "music": "mountainking",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     1.5,
+     0.35
+    ],
+    [
+     "splash",
+     1.6,
+     0.5
+    ],
+    [
+     "impact",
+     12.0,
+     0.3
+    ]
+   ]
+  },
+  "THE HIDDEN RIVER": {
+   "keys": [
+    "amz1",
+    "mud5",
+    "mud11",
+    "rva2",
+    "uwr1"
+   ],
+   "card": null,
+   "music": "moldau",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "NUMBER 7 THE VAMPIRE FISH": {
+   "keys": [
+    "pir23",
+    "bar3",
+    "bar2",
+    "bar11",
+    "uwr2"
+   ],
+   "card": [
+    "#7 THE VAMPIRE FISH",
+    "Payara"
+   ],
+   "music": "mountainking",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "NUMBER 6 THE RIVER STINGRAY": {
+   "keys": [
+    "ray11",
+    "ray5",
+    "swm2",
+    "ray1",
+    "ray2",
+    "fet3",
+    "ray7",
+    "fis7",
+    "ray14"
+   ],
+   "card": [
+    "#6 RIVER STINGRAY",
+    "Potamotrygonidae"
+   ],
+   "music": "morning",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "NUMBER 5 THE ELECTRIC EEL": {
+   "keys": [
+    "ara6",
+    "eel1",
+    "ele3",
+    "eel7",
+    "ltn3",
+    "eel1",
+    "amz7",
+    "pir15",
+    "ele3",
+    "jmp1",
+    "cat1"
+   ],
+   "card": [
+    "#5 ELECTRIC EEL",
+    "860 volts"
+   ],
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "zap",
+     13.9,
+     0.4
+    ],
+    [
+     "thunder",
+     27.2,
+     0.5
+    ],
+    [
+     "zap",
+     54.0,
+     0.4
+    ]
+   ]
+  },
+  "NUMBER 4 THE ARAPAIMA": {
+   "keys": [
+    "ara3",
+    "ara8",
+    "ara3",
+    "drk6",
+    "fis5",
+    "mkt5",
+    "drk5"
+   ],
+   "card": [
+    "#4 ARAPAIMA",
+    "Arapaima gigas"
+   ],
+   "music": "moldau",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     20.2,
+     0.6
+    ]
+   ]
+  },
+  "NUMBER 3 THE BULL SHARK": {
+   "keys": [
+    "sha9",
+    "sha1",
+    "rva22",
+    "amz9",
+    "sha17",
+    "sha8",
+    "sha3",
+    "swm13"
+   ],
+   "card": [
+    "#3 BULL SHARK",
+    "Carcharhinus leucas"
+   ],
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "WHAT REALLY HURTS PEOPLE": {
+   "keys": [
+    "ara12",
+    "mud13",
+    "ara10",
+    "pir3",
+    "fis4",
+    "fis2",
+    "ray5",
+    "cat8",
+    "fis10"
+   ],
+   "card": null,
+   "music": "beethoven6",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "NUMBER 2 THE PIRAIBA": {
+   "keys": [
+    "cat3",
+    "ara14",
+    "ray3",
+    "fis5",
+    "fis14",
+    "drk2",
+    "mud15",
+    "drk1"
+   ],
+   "card": [
+    "#2 PIRAIBA",
+    "The goliath catfish"
+   ],
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "NUMBER 1 THE LOST GIANT": {
+   "keys": [
+    "uwr7",
+    "rva6",
+    "rva8",
+    "fos1",
+    "fos2",
+    "crc8",
+    "crc13",
+    "cro2",
+    "swp2",
+    "fos4"
+   ],
+   "card": [
+    "#1 PURUSSAURUS",
+    "The lost giant"
+   ],
+   "music": "mountainking",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.3
+    ]
+   ]
+  },
+  "THE TWIST": {
+   "keys": [
+    "rva5",
+    "mkt8",
+    "and4",
+    "dlt2",
+    "dam7",
+    "dam4",
+    "rva7",
+    "rva11"
+   ],
+   "card": [
+    "THE TWIST",
+    ""
+   ],
+   "music": "moldau",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "IS IT SAFE TO SWIM": {
+   "keys": [
+    "amz3",
+    "swm10",
+    "swm9",
+    "mkt15"
+   ],
+   "card": [
+    "IS IT SAFE TO SWIM?",
+    ""
+   ],
+   "music": "morning",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "ENDING": {
+   "keys": [
+    "rva21",
+    "amz8",
+    "rva24",
+    "sun5",
+    "ara12"
+   ],
+   "card": null,
+   "music": "moldau",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  }
+ },
+ "fallback": [
+  "rva4",
+  "rva5",
+  "rva6",
+  "rva7",
+  "rva8",
+  "rva11",
+  "rva14",
+  "rva16",
+  "rva18",
+  "rva19"
+ ],
+ "chapters": [
+  [
+   "COLD OPEN",
+   "THE HIDDEN RIVER",
+   "NUMBER 7 THE VAMPIRE FISH"
+  ],
+  [
+   "NUMBER 6 THE RIVER STINGRAY",
+   "NUMBER 5 THE ELECTRIC EEL",
+   "NUMBER 4 THE ARAPAIMA"
+  ],
+  [
+   "NUMBER 3 THE BULL SHARK",
+   "WHAT REALLY HURTS PEOPLE",
+   "NUMBER 2 THE PIRAIBA"
+  ],
+  [
+   "NUMBER 1 THE LOST GIANT",
+   "THE TWIST",
+   "IS IT SAFE TO SWIM",
+   "ENDING"
+  ]
+ ],
+ "stand_in": [],
+ "hd_ok": [
+  "cat3",
+  "ara3",
+  "ara4",
+  "ara18",
+  "pir2",
+  "pir11",
+  "pir16",
+  "bar1",
+  "bar2",
+  "bar3",
+  "bar4",
+  "bar5",
+  "bar7",
+  "bar8",
+  "ray4",
+  "ray6",
+  "ray8",
+  "ray9",
+  "ray10",
+  "sha4",
+  "sha8",
+  "sha13",
+  "eel3",
+  "eel4",
+  "eel5",
+  "eel6",
+  "eel9",
+  "ltn5",
+  "mkt5",
+  "mkt8",
+  "mkt9",
+  "fis1",
+  "fis7",
+  "fis10",
+  "fis13",
+  "amz1",
+  "amz3",
+  "amz7",
+  "amz8",
+  "amz9",
+  "mud2",
+  "mud7",
+  "mud8",
+  "mud13",
+  "drk2",
+  "drk6",
+  "uwr6",
+  "uwr7",
+  "fld1",
+  "swm1",
+  "swm9",
+  "fet2",
+  "fet3",
+  "fet6",
+  "dam1",
+  "dam4",
+  "crc8",
+  "crc10",
+  "crc13",
+  "fos1",
+  "fos2",
+  "fos3",
+  "rva1",
+  "rva2",
+  "rva3",
+  "rva12",
+  "rva13",
+  "rva15",
+  "rva20",
+  "rva21",
+  "swp2",
+  "swp4",
+  "swp6",
+  "swp7",
+  "bar10",
+  "bar11",
+  "bar12",
+  "bar13",
+  "bar14",
+  "bar15",
+  "bar16",
+  "bar17",
+  "bar18",
+  "bar19",
+  "swm13",
+  "swm14",
+  "fis22",
+  "mkt15",
+  "dam8",
+  "dam10",
+  "sun5"
+ ],
+ "notes": {
+  "cat1": "Redtail catfish and arapaima",
+  "cat3": "Redtail catfish: a smaller Amazon relative",
+  "cat8": "Illustrative: other small catfish",
+  "ara6": "Illustrative: other knifefish",
+  "ara8": "Illustrative: other fish",
+  "ara9": "Illustrative: other fish",
+  "ara10": "Pacu: a relative of the piranha",
+  "ara11": "Pacu: a relative of the piranha",
+  "ara12": "Pacu: a relative of the piranha",
+  "ara14": "Illustrative: a giant grouper",
+  "pir3": "Illustrative: other fish",
+  "pir15": "Illustrative: other fish",
+  "bar1": "Illustrative: barracuda",
+  "bar2": "Illustrative: barracuda",
+  "bar3": "Illustrative: barracuda",
+  "bar4": "Illustrative: barracuda",
+  "bar5": "Illustrative: barracuda",
+  "bar6": "Illustrative: barracuda",
+  "bar7": "Illustrative: barracuda",
+  "bar8": "Illustrative: barracuda",
+  "ray1": "Illustrative: other ray species",
+  "ray2": "Illustrative: other ray species",
+  "ray3": "Illustrative: other ray species",
+  "ray4": "Illustrative: other ray species",
+  "ray5": "Illustrative: other ray species",
+  "ray6": "Illustrative: other ray species",
+  "ray7": "Illustrative: other ray species",
+  "ray8": "Illustrative: other ray species",
+  "ray9": "Illustrative: other ray species",
+  "ray10": "Illustrative: other ray species",
+  "ray11": "Illustrative: other ray species",
+  "ray12": "Illustrative: other ray species",
+  "ray13": "Illustrative: other ray species",
+  "ray14": "Illustrative: other ray species",
+  "sha1": "Illustrative: other shark species",
+  "sha2": "Illustrative: other shark species",
+  "sha3": "Illustrative: other shark species",
+  "sha4": "Illustrative: other shark species",
+  "sha5": "Illustrative: other shark species",
+  "sha6": "Illustrative: other shark species",
+  "sha7": "Illustrative: other shark species",
+  "sha8": "Illustrative: other shark species",
+  "sha9": "Illustrative: other shark species",
+  "sha10": "Illustrative: other shark species",
+  "sha11": "Illustrative: other shark species",
+  "sha12": "Illustrative: other shark species",
+  "sha13": "Illustrative: other shark species",
+  "sha14": "Illustrative: other shark species",
+  "sha15": "Illustrative: other shark species",
+  "sha16": "Illustrative: other shark species",
+  "sha17": "Illustrative: other shark species",
+  "eel1": "Illustrative: moray eel, not an electric eel",
+  "eel2": "Illustrative: moray eel, not an electric eel",
+  "eel3": "Illustrative: moray eel, not an electric eel",
+  "eel4": "Illustrative: moray eel, not an electric eel",
+  "eel5": "Illustrative: moray eel, not an electric eel",
+  "eel6": "Illustrative: moray eel, not an electric eel",
+  "eel7": "Illustrative: moray eel, not an electric eel",
+  "eel8": "Illustrative: moray eel, not an electric eel",
+  "eel9": "Illustrative: moray eel, not an electric eel",
+  "ele1": "Illustrative: plasma globe",
+  "ele2": "Illustrative: plasma globe",
+  "ele3": "Illustrative: plasma globe",
+  "mkt8": "Illustrative: other catfish",
+  "fis10": "Illustrative: small catfish",
+  "dam1": "Illustrative: other dams",
+  "dam2": "Illustrative: other dams",
+  "dam3": "Illustrative: other dams",
+  "dam4": "Illustrative: other dams",
+  "dam5": "Illustrative: other dams",
+  "dam6": "Illustrative: other dams",
+  "dam7": "Illustrative: other dams",
+  "crc1": "Illustrative: living crocodile",
+  "crc2": "Illustrative: living crocodile",
+  "crc3": "Illustrative: living crocodile",
+  "crc4": "Illustrative: living crocodile",
+  "crc5": "Illustrative: living crocodile",
+  "crc6": "Illustrative: living crocodile",
+  "crc7": "Illustrative: living crocodile",
+  "crc8": "Illustrative: living crocodile",
+  "crc9": "Illustrative: living crocodile",
+  "crc10": "Illustrative: living crocodile",
+  "crc11": "Illustrative: living crocodile",
+  "crc12": "Illustrative: living crocodile",
+  "crc13": "Illustrative: living crocodile",
+  "crc14": "Illustrative: living crocodile",
+  "fos1": "Illustrative footage",
+  "fos2": "Illustrative footage",
+  "fos3": "Illustrative footage",
+  "cro2": "Illustrative: living crocodile",
+  "bar9": "Illustrative: barracuda",
+  "bar10": "Illustrative: barracuda",
+  "bar11": "Illustrative: barracuda",
+  "bar12": "Illustrative: barracuda",
+  "bar13": "Illustrative: barracuda",
+  "bar14": "Illustrative: barracuda",
+  "bar15": "Illustrative: barracuda",
+  "bar16": "Illustrative: barracuda",
+  "bar17": "Illustrative: barracuda",
+  "bar18": "Illustrative: barracuda",
+  "bar19": "Illustrative: barracuda",
+  "jmp1": "Illustrative: leaping fish",
+  "jmp2": "Illustrative: leaping fish",
+  "jmp3": "Illustrative: leaping fish",
+  "jmp4": "Illustrative: leaping fish",
+  "pir23": "Illustrative: a pike, not a payara",
+  "dam8": "Illustrative: other dams",
+  "dam9": "Illustrative: other dams",
+  "dam10": "Illustrative: other dams"
+ }
+}

@@ -1,0 +1,53 @@
+P001 fet6 mud15
+P002 cat3 sha1
+P003 ara10 fos2 swm14
+P004 amz1 amz3
+P005 mud5 mud11 rva2
+P006 uwr1 uwr2
+P007 pir23
+P008 pir23 bar3 bar2
+P009 bar11 bar10
+P010 uwr2 ray11
+P011 ray11 ray4
+P012 ray5 swm2
+P013 ray1 ray2 ray8
+P014 fet3 ray7
+P015 fis7 ray14
+P016 ara6
+P017 eel1 ele3 eel7
+P018 ltn3 ele1 eel1 uwr5
+P019 amz7 pir15
+P020 ele3 jmp1
+P021 cat1
+P022 ara3
+P023 ara8 ara3
+P024 drk6 fis5 fis1
+P025 mkt5 drk5
+P026 sha9
+P027 sha1 sha5 dlt2
+P028 rva22 amz9 sha17 rva12
+P029 sha8 sha3 sha4
+P030 swm13 swm14
+P031 ara12 mud13
+P032 ara10 pir3 ara9
+P033 fis4 fis2 fis8
+P034 ray5 cat8
+P035 fis10
+P036 cat3
+P037 ara14 ray3
+P038 fis5 fis14 drk2 fis1
+P039 mud15
+P040 drk1 cat3
+P041 uwr7
+P042 rva6 rva8 fos1 dlt1
+P043 fos2 crc10 crc8
+P044 crc13 cro2 crc10
+P045 swp2 fos4
+P046 rva5 sun4
+P047 mkt8 and4 dlt2 rva20
+P048 dam7 dam4 dam1
+P049 rva7 rva11 fis9
+P050 amz3 swm10
+P051 swm9 mkt15
+P052 rva21 amz8
+P053 rva24 sun5 ara12
