@@ -347,7 +347,7 @@
 "key": "ara6",
 "url": "https://videos.pexels.com/video-files/15978300/15978300-uhd_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "pan_r",
 "fps": 30,
 "speed": 1.0,
@@ -367,12 +367,12 @@
 "key": "eel1",
 "url": "https://videos.pexels.com/video-files/7036652/7036652-uhd_4096_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 174.779,
+"t0": 174.713,
 "note": "Illustrative: moray eel, not an electric eel"
 },
 {
@@ -380,12 +380,12 @@
 "key": "ele3",
 "url": "https://videos.pexels.com/video-files/6738901/6738901-uhd_3840_2160_25fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "pan_l",
 "fps": 25,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 181.461,
+"t0": 181.329,
 "note": "Illustrative: plasma globe"
 },
 {
@@ -393,12 +393,12 @@
 "key": "eel7",
 "url": "https://videos.pexels.com/video-files/10106765/10106765-hd_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "rise",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 188.143,
+"t0": 187.945,
 "note": "Illustrative: moray eel, not an electric eel"
 },
 {
@@ -406,62 +406,61 @@
 "key": "ltn3",
 "url": "https://videos.pexels.com/video-files/32943917/14040736_3840_2160_60fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "none",
 "fps": 60,
 "speed": 0.8,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 194.825
+"t0": 194.561
 },
 {
-"id": "7036652",
-"key": "eel1",
-"url": "https://videos.pexels.com/video-files/7036652/7036652-uhd_4096_2160_30fps.mp4",
-"start": 7.48,
-"dur": 6.682,
+"id": "4317423",
+"key": "uwr5",
+"url": "https://videos.pexels.com/video-files/4317423/4317423-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.616,
 "move": "pan_r",
-"fps": 30,
+"fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 201.507,
-"note": "Illustrative: moray eel, not an electric eel"
+"t0": 201.177
 },
 {
 "id": "19869864",
 "key": "amz7",
 "url": "https://videos.pexels.com/video-files/19869864/19869864-hd_1920_1080_30fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 208.189
+"t0": 207.793
 },
 {
 "id": "12313435",
 "key": "pir15",
 "url": "https://videos.pexels.com/video-files/12313435/12313435-uhd_3840_2160_60fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "pan_l",
 "fps": 60,
 "speed": 0.8,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 214.871,
+"t0": 214.409,
 "note": "Illustrative: other fish"
 },
 {
 "id": "6738901",
 "key": "ele3",
 "url": "https://videos.pexels.com/video-files/6738901/6738901-uhd_3840_2160_25fps.mp4",
-"start": 7.48,
-"dur": 6.682,
+"start": 7.42,
+"dur": 6.616,
 "move": "rise",
 "fps": 25,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 221.553,
+"t0": 221.025,
 "note": "Illustrative: plasma globe"
 },
 {
@@ -469,12 +468,12 @@
 "key": "jmp1",
 "url": "https://videos.pexels.com/video-files/11354883/11354883-uhd_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 228.235,
+"t0": 227.641,
 "note": "Illustrative: leaping fish"
 },
 {
@@ -482,12 +481,12 @@
 "key": "cat1",
 "url": "https://videos.pexels.com/video-files/37278785/15792341_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.683,
+"dur": 6.618,
 "move": "pan_r",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 234.917,
+"t0": 234.257,
 "note": "Redtail catfish and arapaima"
 },
 {
@@ -495,12 +494,12 @@
 "key": "ara3",
 "url": "https://videos.pexels.com/video-files/3824575/3824575-hd_1920_1080_30fps.mp4",
 "start": 0.3,
-"dur": 6.404,
+"dur": 6.175,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 241.6,
+"t0": 240.875,
 "text": [
 {
 "t": "#4 ARAPAIMA",
@@ -514,73 +513,73 @@
 "key": "ara8",
 "url": "https://videos.pexels.com/video-files/34945016/14802630_3840_2160_25fps.mp4",
 "start": 0.3,
-"dur": 6.404,
+"dur": 6.175,
 "move": "pan_l",
 "fps": 25,
 "speed": 1.0,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 248.004,
+"t0": 247.05,
 "note": "Illustrative: other fish"
 },
 {
 "id": "3824575",
 "key": "ara3",
 "url": "https://videos.pexels.com/video-files/3824575/3824575-hd_1920_1080_30fps.mp4",
-"start": 7.2,
-"dur": 6.404,
+"start": 6.97,
+"dur": 6.175,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 254.408
+"t0": 253.225
 },
 {
 "id": "34666821",
 "key": "drk6",
 "url": "https://videos.pexels.com/video-files/34666821/14694098_1920_1080_60fps.mp4",
-"start": 0.3,
-"dur": 6.404,
+"start": 1.4,
+"dur": 6.175,
 "move": "none",
 "fps": 60,
 "speed": 0.8,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 260.812
+"t0": 259.4
 },
 {
 "id": "37773964",
 "key": "fis5",
 "url": "https://videos.pexels.com/video-files/37773964/16022255_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.404,
+"dur": 6.175,
 "move": "pan_r",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 267.216
+"t0": 265.575
 },
 {
 "id": "27590038",
 "key": "mkt5",
 "url": "https://videos.pexels.com/video-files/27590038/12177063_1920_1080_60fps.mp4",
 "start": 0.3,
-"dur": 6.404,
+"dur": 6.175,
 "move": "none",
 "fps": 60,
 "speed": 0.8,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 273.62
+"t0": 271.75
 },
 {
 "id": "31202645",
 "key": "drk5",
 "url": "https://videos.pexels.com/video-files/31202645/13328480_4096_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.401,
+"dur": 6.174,
 "move": "pan_l",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 280.024
+"t0": 277.925
 },
 {
 "id": "13192266",
@@ -592,7 +591,7 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "NUMBER 3 THE BULL SHARK",
-"t0": 286.425,
+"t0": 284.099,
 "text": [
 {
 "t": "#3 BULL SHARK",
@@ -612,7 +611,7 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 3 THE BULL SHARK",
-"t0": 293.231,
+"t0": 290.905,
 "note": "Illustrative: other shark species"
 },
 {
@@ -625,7 +624,7 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 3 THE BULL SHARK",
-"t0": 300.037
+"t0": 297.711
 },
 {
 "id": "27852823",
@@ -637,7 +636,7 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "NUMBER 3 THE BULL SHARK",
-"t0": 306.843
+"t0": 304.517
 },
 {
 "id": "18052777",
@@ -649,7 +648,7 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 3 THE BULL SHARK",
-"t0": 313.649,
+"t0": 311.323,
 "note": "Illustrative: other shark species"
 },
 {
@@ -662,7 +661,7 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 3 THE BULL SHARK",
-"t0": 320.455,
+"t0": 318.129,
 "note": "Illustrative: other shark species"
 },
 {
@@ -675,7 +674,7 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 3 THE BULL SHARK",
-"t0": 327.261,
+"t0": 324.935,
 "note": "Illustrative: other shark species"
 },
 {
@@ -683,24 +682,24 @@
 "key": "swm13",
 "url": "https://videos.pexels.com/video-files/13420659/13420659-hd_1920_1080_30fps.mp4",
 "start": 0.3,
-"dur": 6.807,
+"dur": 6.808,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 3 THE BULL SHARK",
-"t0": 334.067
+"t0": 331.741
 },
 {
 "id": "34945023",
 "key": "ara12",
 "url": "https://videos.pexels.com/video-files/34945023/14802604_3840_2160_25fps.mp4",
-"start": 0.3,
-"dur": 6.835,
+"start": 14.0,
+"dur": 6.628,
 "move": "none",
 "fps": 25,
 "speed": 1.0,
 "sec": "WHAT REALLY HURTS PEOPLE",
-"t0": 340.874,
+"t0": 338.549,
 "note": "Pacu: a relative of the piranha"
 },
 {
@@ -708,37 +707,37 @@
 "key": "mud13",
 "url": "https://videos.pexels.com/video-files/32458353/13843232_1920_1080_30fps.mp4",
 "start": 0.3,
-"dur": 6.835,
+"dur": 6.628,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "WHAT REALLY HURTS PEOPLE",
-"t0": 347.709
+"t0": 345.177
 },
 {
-"id": "34945021",
-"key": "ara10",
-"url": "https://videos.pexels.com/video-files/34945021/14802644_3840_2160_25fps.mp4",
-"start": 7.02,
-"dur": 6.835,
+"id": "34945020",
+"key": "ara9",
+"url": "https://videos.pexels.com/video-files/34945020/14802649_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.628,
 "move": "rise",
 "fps": 25,
 "speed": 1.0,
 "sec": "WHAT REALLY HURTS PEOPLE",
-"t0": 354.544,
-"note": "Pacu: a relative of the piranha"
+"t0": 351.805,
+"note": "Illustrative: other fish"
 },
 {
 "id": "35756706",
 "key": "pir3",
 "url": "https://videos.pexels.com/video-files/35756706/15158164_3840_2160_50fps.mp4",
 "start": 0.3,
-"dur": 6.835,
+"dur": 6.628,
 "move": "none",
 "fps": 50,
 "speed": 0.8,
 "sec": "WHAT REALLY HURTS PEOPLE",
-"t0": 361.379,
+"t0": 358.433,
 "note": "Illustrative: other fish"
 },
 {
@@ -746,36 +745,36 @@
 "key": "fis4",
 "url": "https://videos.pexels.com/video-files/37774361/16022389_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.835,
+"dur": 6.628,
 "move": "pan_r",
 "fps": 30,
 "speed": 1.0,
 "sec": "WHAT REALLY HURTS PEOPLE",
-"t0": 368.214
+"t0": 365.061
 },
 {
 "id": "19678702",
 "key": "fis2",
 "url": "https://videos.pexels.com/video-files/19678702/19678702-uhd_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 6.835,
+"dur": 6.628,
 "move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "WHAT REALLY HURTS PEOPLE",
-"t0": 375.049
+"t0": 371.689
 },
 {
 "id": "19120688",
 "key": "ray5",
 "url": "https://videos.pexels.com/video-files/19120688/19120688-uhd_3840_2160_25fps.mp4",
 "start": 7.37,
-"dur": 6.835,
+"dur": 6.628,
 "move": "pan_l",
 "fps": 25,
 "speed": 1.0,
 "sec": "WHAT REALLY HURTS PEOPLE",
-"t0": 381.884,
+"t0": 378.317,
 "note": "Illustrative: other ray species"
 },
 {
@@ -783,12 +782,12 @@
 "key": "cat8",
 "url": "https://videos.pexels.com/video-files/37660381/15964876_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.835,
+"dur": 6.628,
 "move": "rise",
 "fps": 30,
 "speed": 1.0,
 "sec": "WHAT REALLY HURTS PEOPLE",
-"t0": 388.719,
+"t0": 384.945,
 "note": "Illustrative: other small catfish"
 },
 {
@@ -796,12 +795,12 @@
 "key": "fis10",
 "url": "https://videos.pexels.com/video-files/20594663/20594663-hd_1920_1080_24fps.mp4",
 "start": 0.3,
-"dur": 6.831,
+"dur": 6.63,
 "move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "WHAT REALLY HURTS PEOPLE",
-"t0": 395.554,
+"t0": 391.573,
 "note": "Illustrative: small catfish"
 },
 {
@@ -809,12 +808,12 @@
 "key": "cat3",
 "url": "https://videos.pexels.com/video-files/11284727/11284727-hd_1920_1080_60fps.mp4",
 "start": 5.78,
-"dur": 6.678,
+"dur": 6.556,
 "move": "none",
 "fps": 60,
 "speed": 0.8,
 "sec": "NUMBER 2 THE PIRAIBA",
-"t0": 402.385,
+"t0": 398.203,
 "text": [
 {
 "t": "#2 PIRAIBA",
@@ -829,12 +828,12 @@
 "key": "ara14",
 "url": "https://videos.pexels.com/video-files/18900106/18900106-uhd_3840_2160_25fps.mp4",
 "start": 0.3,
-"dur": 6.678,
+"dur": 6.556,
 "move": "none",
 "fps": 25,
 "speed": 1.0,
 "sec": "NUMBER 2 THE PIRAIBA",
-"t0": 409.063,
+"t0": 404.759,
 "note": "Illustrative: a giant grouper"
 },
 {
@@ -842,85 +841,85 @@
 "key": "ray3",
 "url": "https://videos.pexels.com/video-files/11342028/11342028-uhd_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.678,
+"dur": 6.556,
 "move": "pan_l",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 2 THE PIRAIBA",
-"t0": 415.741,
+"t0": 411.315,
 "note": "Illustrative: other ray species"
 },
 {
 "id": "37773964",
 "key": "fis5",
 "url": "https://videos.pexels.com/video-files/37773964/16022255_3840_2160_30fps.mp4",
-"start": 7.2,
-"dur": 6.678,
+"start": 6.97,
+"dur": 6.556,
 "move": "rise",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 2 THE PIRAIBA",
-"t0": 422.419
+"t0": 417.871
 },
 {
 "id": "2423413",
 "key": "fis14",
 "url": "https://videos.pexels.com/video-files/2423413/2423413-uhd_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 6.678,
+"dur": 6.556,
 "move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 2 THE PIRAIBA",
-"t0": 429.097
+"t0": 424.427
 },
 {
 "id": "32864351",
 "key": "drk2",
 "url": "https://videos.pexels.com/video-files/32864351/14007539_1920_1080_24fps.mp4",
 "start": 0.3,
-"dur": 6.678,
+"dur": 6.556,
 "move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 2 THE PIRAIBA",
-"t0": 435.775
+"t0": 430.983
 },
 {
 "id": "32726979",
 "key": "mud15",
 "url": "https://videos.pexels.com/video-files/32726979/13953594_3840_2160_24fps.mp4",
 "start": 7.02,
-"dur": 6.678,
+"dur": 6.556,
 "move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 2 THE PIRAIBA",
-"t0": 442.453
+"t0": 437.539
 },
 {
 "id": "10577610",
 "key": "drk1",
 "url": "https://videos.pexels.com/video-files/10577610/10577610-hd_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 6.679,
+"dur": 6.552,
 "move": "pan_l",
 "fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 2 THE PIRAIBA",
-"t0": 449.131
+"t0": 444.095
 },
 {
 "id": "26861311",
 "key": "uwr7",
 "url": "https://videos.pexels.com/video-files/26861311/12023271_2880_2160_24fps.mp4",
 "start": 0.3,
-"dur": 6.309,
+"dur": 6.858,
 "move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 1 THE LOST GIANT",
-"t0": 455.81,
+"t0": 450.647,
 "text": [
 {
 "t": "#1 PURUSSAURUS",
@@ -934,36 +933,24 @@
 "key": "rva6",
 "url": "https://videos.pexels.com/video-files/34494655/14615858_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 6.309,
+"dur": 6.858,
 "move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 1 THE LOST GIANT",
-"t0": 462.119
-},
-{
-"id": "34494654",
-"key": "rva8",
-"url": "https://videos.pexels.com/video-files/34494654/14615936_3840_2160_24fps.mp4",
-"start": 0.3,
-"dur": 6.309,
-"move": "pan_r",
-"fps": 24,
-"speed": 1.0,
-"sec": "NUMBER 1 THE LOST GIANT",
-"t0": 468.428
+"t0": 457.505
 },
 {
 "id": "10041486",
 "key": "fos1",
 "url": "https://videos.pexels.com/video-files/10041486/10041486-hd_1920_1080_24fps.mp4",
 "start": 0.3,
-"dur": 6.309,
+"dur": 6.858,
 "move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 1 THE LOST GIANT",
-"t0": 474.737,
+"t0": 464.363,
 "note": "Illustrative footage"
 },
 {
@@ -971,12 +958,12 @@
 "key": "fos2",
 "url": "https://videos.pexels.com/video-files/10041489/10041489-hd_1920_1080_24fps.mp4",
 "start": 7.02,
-"dur": 6.309,
+"dur": 6.858,
 "move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 1 THE LOST GIANT",
-"t0": 481.046,
+"t0": 471.221,
 "note": "Illustrative footage"
 },
 {
@@ -984,25 +971,12 @@
 "key": "crc8",
 "url": "https://videos.pexels.com/video-files/6423036/6423036-hd_1920_1080_25fps.mp4",
 "start": 0.3,
-"dur": 6.309,
+"dur": 6.858,
 "move": "none",
 "fps": 25,
 "speed": 1.0,
 "sec": "NUMBER 1 THE LOST GIANT",
-"t0": 487.355,
-"note": "Illustrative: living crocodile"
-},
-{
-"id": "2885406",
-"key": "crc13",
-"url": "https://videos.pexels.com/video-files/2885406/2885406-hd_1920_1080_30fps.mp4",
-"start": 0.3,
-"dur": 6.309,
-"move": "none",
-"fps": 30,
-"speed": 1.0,
-"sec": "NUMBER 1 THE LOST GIANT",
-"t0": 493.664,
+"t0": 478.079,
 "note": "Illustrative: living crocodile"
 },
 {
@@ -1010,12 +984,25 @@
 "key": "cro2",
 "url": "https://videos.pexels.com/video-files/27588715/12176688_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 6.309,
-"move": "pan_r",
+"dur": 6.858,
+"move": "rise",
 "fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 1 THE LOST GIANT",
-"t0": 499.973,
+"t0": 484.937,
+"note": "Illustrative: living crocodile"
+},
+{
+"id": "2885406",
+"key": "crc13",
+"url": "https://videos.pexels.com/video-files/2885406/2885406-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.858,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "NUMBER 1 THE LOST GIANT",
+"t0": 491.795,
 "note": "Illustrative: living crocodile"
 },
 {
@@ -1023,36 +1010,36 @@
 "key": "swp2",
 "url": "https://videos.pexels.com/video-files/27770603/12220290_1920_1080_30fps.mp4",
 "start": 0.3,
-"dur": 6.309,
+"dur": 6.858,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 1 THE LOST GIANT",
-"t0": 506.282
+"t0": 498.653
 },
 {
 "id": "6498490",
 "key": "fos4",
 "url": "https://videos.pexels.com/video-files/6498490/6498490-uhd_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 6.308,
-"move": "pan_l",
+"dur": 6.86,
+"move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 1 THE LOST GIANT",
-"t0": 512.591
+"t0": 505.511
 },
 {
 "id": "34494614",
 "key": "rva5",
 "url": "https://videos.pexels.com/video-files/34494614/14615833_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 6.52,
-"move": "rise",
+"dur": 6.278,
+"move": "pan_l",
 "fps": 24,
 "speed": 1.0,
 "sec": "THE TWIST",
-"t0": 518.899,
+"t0": 512.371,
 "text": [
 {
 "t": "THE TWIST",
@@ -1066,12 +1053,12 @@
 "key": "mkt8",
 "url": "https://videos.pexels.com/video-files/5114303/5114303-hd_1920_1080_25fps.mp4",
 "start": 0.3,
-"dur": 6.52,
+"dur": 6.278,
 "move": "none",
 "fps": 25,
 "speed": 1.0,
 "sec": "THE TWIST",
-"t0": 525.419,
+"t0": 518.649,
 "note": "Illustrative: other catfish"
 },
 {
@@ -1079,36 +1066,36 @@
 "key": "and4",
 "url": "https://videos.pexels.com/video-files/33655185/14300583_3840_2160_60fps.mp4",
 "start": 0.3,
-"dur": 6.52,
-"move": "pan_r",
+"dur": 6.278,
+"move": "none",
 "fps": 60,
 "speed": 0.8,
 "sec": "THE TWIST",
-"t0": 531.939
+"t0": 524.927
 },
 {
 "id": "34494247",
 "key": "dlt2",
 "url": "https://videos.pexels.com/video-files/34494247/14616132_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 6.52,
-"move": "none",
+"dur": 6.278,
+"move": "pan_r",
 "fps": 24,
 "speed": 1.0,
 "sec": "THE TWIST",
-"t0": 538.459
+"t0": 531.205
 },
 {
 "id": "27114531",
 "key": "dam7",
 "url": "https://videos.pexels.com/video-files/27114531/12076639_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 6.52,
-"move": "pan_l",
+"dur": 6.278,
+"move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "THE TWIST",
-"t0": 544.979,
+"t0": 537.483,
 "note": "Illustrative: other dams"
 },
 {
@@ -1116,12 +1103,12 @@
 "key": "dam4",
 "url": "https://videos.pexels.com/video-files/30372395/13017165_3072_1440_24fps.mp4",
 "start": 0.3,
-"dur": 6.52,
+"dur": 6.278,
 "move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "THE TWIST",
-"t0": 551.499,
+"t0": 543.761,
 "note": "Illustrative: other dams"
 },
 {
@@ -1129,24 +1116,24 @@
 "key": "rva7",
 "url": "https://videos.pexels.com/video-files/34494548/14616368_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 6.52,
-"move": "none",
+"dur": 6.278,
+"move": "rise",
 "fps": 24,
 "speed": 1.0,
 "sec": "THE TWIST",
-"t0": 558.019
+"t0": 550.039
 },
 {
 "id": "32740689",
 "key": "rva11",
 "url": "https://videos.pexels.com/video-files/32740689/13958789_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 6.524,
-"move": "pan_r",
+"dur": 6.276,
+"move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "THE TWIST",
-"t0": 564.539
+"t0": 556.317
 },
 {
 "id": "27781479",
@@ -1158,7 +1145,7 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "IS IT SAFE TO SWIM",
-"t0": 571.063,
+"t0": 562.593,
 "text": [
 {
 "t": "IS IT SAFE TO SWIM?",
@@ -1173,11 +1160,11 @@
 "url": "https://videos.pexels.com/video-files/39323229/16733019_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 6.101,
-"move": "pan_l",
+"move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "IS IT SAFE TO SWIM",
-"t0": 577.164
+"t0": 568.694
 },
 {
 "id": "27788200",
@@ -1189,7 +1176,7 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "IS IT SAFE TO SWIM",
-"t0": 583.265
+"t0": 574.795
 },
 {
 "id": "9550464",
@@ -1201,7 +1188,7 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "IS IT SAFE TO SWIM",
-"t0": 589.366
+"t0": 580.896
 },
 {
 "id": "32458348",
@@ -1213,7 +1200,7 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "ENDING",
-"t0": 595.465
+"t0": 586.995
 },
 {
 "id": "40983471",
@@ -1225,7 +1212,7 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "ENDING",
-"t0": 602.404
+"t0": 593.934
 },
 {
 "id": "36627781",
@@ -1233,11 +1220,11 @@
 "url": "https://videos.pexels.com/video-files/36627781/15529132_3840_2160_24fps.mp4",
 "start": 0.3,
 "dur": 6.939,
-"move": "pan_l",
+"move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "ENDING",
-"t0": 609.343
+"t0": 600.873
 },
 {
 "id": "32729984",
@@ -1249,19 +1236,19 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "ENDING",
-"t0": 616.282
+"t0": 607.812
 },
 {
 "id": "34945023",
 "key": "ara12",
 "url": "https://videos.pexels.com/video-files/34945023/14802604_3840_2160_25fps.mp4",
-"start": 7.63,
-"dur": 6.94,
-"move": "none",
+"start": 21.13,
+"dur": 6.941,
+"move": "rise",
 "fps": 25,
 "speed": 1.0,
 "sec": "ENDING",
-"t0": 623.221,
+"t0": 614.751,
 "note": "Pacu: a relative of the piranha",
 "fade_out": 2.5
 }
