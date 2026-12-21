@@ -6,22 +6,22 @@ def rows(p):
     return [l.rstrip('\n').split('\t') for l in open(p) if l.strip()]
 pr={}
 import glob
-for p in sorted(glob.glob('amz00[1-9]*/probe/probe*.tsv'))+['amz010/probe/probe_main.tsv','amz010r/probe/probe.tsv']:
+for p in sorted(glob.glob('amz00[1-9]*/probe/probe*.tsv'))+['amz010/probe/probe_main.tsv','amz010r/probe/probe.tsv','amz010b/probe/probe.tsv']:
     for a in rows(p):
-        if len(a)>=6 and not a[0].isdigit():
+        if len(a)>=6 and not a[0].isdigit() and not a[0].startswith('px'):
             m=re.search(r'/video-files/(\d+)/',a[5]); 
             if m: a[0]=m[1]
-        if len(a)>=6 and a[0].isdigit() and a[1].isdigit() and int(a[1])>0 and a[5].startswith('http'):
+        if len(a)>=6 and (a[0].isdigit() or a[0].startswith('px')) and a[1].isdigit() and int(a[1])>0 and a[5].startswith('http'):
             if a[0] not in pr or int(a[1])>int(pr[a[0]][1]): pr[a[0]]=a
 open(f'{E}/probe/probe_merged.tsv','w').write(''.join('\t'.join(a)+'\n' for a in pr.values()))
 cand={}
 for p in [f'{E}/candidates.txt']:
     for l in open(p):
         a=l.split()
-        if len(a)==2 and a[1] not in cand and a[0] not in cand.values(): cand[a[1]]=a[0]
+        if len(a)>=2 and a[1] not in cand and a[0] not in cand.values(): cand[a[1]]=a[0]
 
 REJIDS=set(open(f'{E}/reject_ids.txt').read().split()); REJECT={k for k,i in cand.items() if i in REJIDS}
-HD_CATS=('frg','spi','cen','kf','owl','bat','ott','mky','wcat','her','web','man','stk','liz','ngt','riv','prey')
+HD_CATS=('frg','spi','cen','kf','owl','bat','ott','mky','wcat','her','web','man','stk','liz','ngt','riv','prey','x','bfrg','bott','bbat','brod','bmon','bisl','bdam','bsed')
 USED=set(open(f'{E}/used_edl_ids.txt').read().split())
 def ok(k):
     i=cand.get(k); a=pr.get(i)
@@ -96,6 +96,9 @@ LBL={'frg':'Illustrative: other frog species, not the horned frog','pfrg':'Illus
  'kf':'Illustrative: other kingfisher species','owl':'Illustrative: other owl species','bat':'Illustrative: fruit bats, not the bulldog bat',
  'ott':'Illustrative: smaller otter species, not the giant otter','pott':'Illustrative: smaller otter species','mky':'Illustrative: marmosets/tamarins, not pied tamarins','pmky':'Illustrative: other monkey species',
  'wcat':'Illustrative: other small wild cats, not the margay','liz':'Illustrative footage','pliz':'Illustrative footage','stk':'Illustrative footage','pstk':'Illustrative footage',
+ 'xfrg':'Illustrative: a related horned frog species','bfrg':'Illustrative: other frog species','xcen':'Illustrative: other centipede species','xowl':'Illustrative: owl species outside the Amazon','xkf':'Illustrative: other kingfisher species',
+ 'bbat':'Illustrative: other bat species, not the bulldog bat','xbat':'Illustrative: other bat species, not the bulldog bat','xott':'Illustrative: smaller otter species, not the giant otter','bott':'Illustrative: smaller otter species, not the giant otter',
+ 'bdam':'Illustrative: a hydroelectric dam, not Guri','bisl':'Illustrative: forested lake islands, not Lake Guri','brod':'Illustrative: rodents (agouti/capybara)','bmon':'Illustrative footage','bsed':'Illustrative footage',
  'prey':'Illustrative footage','pprey':'Illustrative footage','prap':'Illustrative footage','pfsh':'Illustrative footage'}
 stand=[k for k in cand if cat(k) in LBL]
 notes={k:LBL[cat(k)] for k in stand}
