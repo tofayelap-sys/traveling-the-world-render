@@ -1,0 +1,43 @@
+P001 her pher riv priv
+P002 prf pstk ngt
+P003 prf priv riv prap
+P004 frg pfrg
+P005 frg pfrg stk
+P006 frg pfrg liz pliz
+P007 man
+P008 man stk pstk
+P009 her pher
+P010 her pher
+P011 kf
+P012 kf her pher ngt
+P013 spi pspi
+P014 spi pspi ngt pngt
+P015 spi pspi
+P016 cen pcen
+P017 cen pcen bat
+P018 spi cen pcen prey
+P019 web
+P020 web spi
+P021 web prey
+P022 web ngt pngt
+P023 owl
+P024 bat riv
+P025 bat riv priv
+P026 bat ngt pngt riv
+P027 ott pott
+P028 ott pott pfsh
+P029 ott pott priv
+P030 ott pott wcat
+P031 mky pmky
+P032 mky pmky wcat
+P033 mky pmky wcat
+P034 wcat mky pmky
+P035 prap man spi owl ott
+P036 priv riv
+P037 prf riv priv
+P038 pmky mky pprey
+P039 prf pstk
+P040 wcat frg ott
+P041 her owl web
+P042 prf riv priv
+P043 riv priv her

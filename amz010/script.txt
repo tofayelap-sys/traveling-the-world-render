@@ -1,0 +1,43 @@
+P001|COLD OPEN|Somewhere on this riverbank, a hunter is watching you right now. You will not see it. And by the time you do, it will already be over.
+P002|COLD OPEN|In the Amazon, being a predator is not easy. Prey is fast, hidden, and often poisonous. So how do predators survive in the world's largest rainforest?
+P003|COLD OPEN|The answer is seven survival rules. Some are clever. Some are terrifying. And the last one is the reason this forest still exists at all.
+P004|RULE 1 BECOME INVISIBLE|Rule number one. Become invisible. On the forest floor lives the Amazonian horned frog, Ceratophrys cornuta. It digs into the leaf litter until only its face is showing.
+P005|RULE 1 BECOME INVISIBLE|Its brown, blotchy skin matches the dead leaves, and the pointed horns over its eyes may even look like the stem of a leaf. Then it simply waits.
+P006|RULE 1 BECOME INVISIBLE|When a mouse, a lizard or another frog wanders past, the huge mouth snaps shut. Scientists say it eats almost anything that passes, as long as it fits in its mouth.
+P007|RULE 1 BECOME INVISIBLE|Praying mantises use the same trick in the leaves above. Many mantises even rock gently from side to side, like a leaf moving in the breeze, before they strike.
+P008|RULE 1 BECOME INVISIBLE|Camouflage answers one of the most searched questions about the rainforest: how do predators catch prey they can barely see? They let the prey come to them. But waiting is a skill of its own.
+P009|RULE 2 PATIENCE WINS|Rule number two. Patience wins. Along the rivers, herons stand perfectly still in the shallows for long minutes, watching the water.
+P010|RULE 2 PATIENCE WINS|The cocoi heron, the largest heron in South America, hunts exactly like this. One fast stab of the beak, and a fish is gone.
+P011|RULE 2 PATIENCE WINS|The Amazon kingfisher, about thirty centimeters long, waits on a branch above the water. It dives head first, sometimes after hovering in midair, and grabs small fish and crabs.
+P012|RULE 2 PATIENCE WINS|Waiting costs very little energy, and in a forest where food is hard to find, saving energy is survival. But some predators don't wait at all. They walk out at night and look for you.
+P013|RULE 3 CARRY A WEAPON|Rule number three. Carry a weapon. Meet the Brazilian wandering spiders, the genus Phoneutria, and some species live in the Amazon.
+P014|RULE 3 CARRY A WEAPON|They don't build webs. At night they wander across the forest floor, actively hunting, and by day they hide under logs and in crevices.
+P015|RULE 3 CARRY A WEAPON|Threaten one, and it rears up on its back legs and shows its fangs. Brazil records about four thousand bites a year, but only about half of one percent are severe, and deaths are very rare.
+P016|RULE 3 CARRY A WEAPON|Now picture a centipede longer than thirty centimeters. The Amazonian giant centipede, Scolopendra gigantea, lives in northern South America.
+P017|RULE 3 CARRY A WEAPON|Its venom comes from a pair of legs turned into fangs. It eats frogs, lizards, mice and even snakes. And in some caves, large centipedes climb the ceiling, hang on with a few legs, and catch bats in midair.
+P018|RULE 3 CARRY A WEAPON|Venom lets a small hunter kill something big, fast, before it can fight back. But what if you could catch prey without moving at all?
+P019|RULE 4 SET A TRAP|Rule number four. Set a trap. Orb weaver spiders hang silk across the paths that flying insects use, and then they wait for the vibration.
+P020|RULE 4 SET A TRAP|And some Amazon spiders build traps together. The social spider Anelosimus eximius lives in colonies that can hold several thousand spiders, with shared webs more than three meters across.
+P021|RULE 4 SET A TRAP|When a big insect hits the web, thirty to fifty spiders or more rush out together, and they can bring down prey far larger than any one of them could handle.
+P022|RULE 4 SET A TRAP|A trap works while you sleep. But in the Amazon, the real hunting shift starts when the sun goes down.
+P023|RULE 5 OWN THE NIGHT|Rule number five. Own the night. After dark, owls take over the hunting. Soft, fringed feathers muffle the sound of their wings, so their approach is almost silent.
+P024|RULE 5 OWN THE NIGHT|Over the rivers, an even stranger night hunter is flying. The greater bulldog bat is a bat that catches fish.
+P025|RULE 5 OWN THE NIGHT|It uses echolocation to sense tiny ripples made by fish near the surface. Then it drops low, rakes the water with its long feet, and hooks the fish with its claws.
+P026|RULE 5 OWN THE NIGHT|In the dry season, fish become its main food. Darkness hides the hunter from its prey. But one Amazon predator doesn't need to hide at all, because it never hunts alone.
+P027|RULE 6 HUNT AS A FAMILY|Rule number six. Hunt as a family. Giant otters can reach one point eight meters long, the longest member of the weasel family.
+P028|RULE 6 HUNT AS A FAMILY|They live in family groups, usually three to eight otters, and each adult eats about three kilograms of fish a day. In Brazil they are called ariranha, a Tupi name that means water jaguar.
+P029|RULE 6 HUNT AS A FAMILY|Most of the time they fish alone or in pairs. But when the prey is too big for one otter, such as a young black caiman or a small anaconda, the family can work together.
+P030|RULE 6 HUNT AS A FAMILY|Teamwork lets them take on prey that no single otter could handle. And the next rule is the strangest of all. It is a lie.
+P031|RULE 7 LIE TO YOUR PREY|Rule number seven. Lie to your prey. In 2005, in the Adolpho Ducke Forest Reserve near Manaus, researchers watched a group of eight pied tamarins feeding in a fig tree.
+P032|RULE 7 LIE TO YOUR PREY|Then they heard baby tamarin calls. But the calls were not coming from a tamarin. They were coming from a margay, a small spotted wild cat.
+P033|RULE 7 LIE TO YOUR PREY|A tamarin guard climbed down to check, and four more followed. The margay crept closer. At the last moment the guard sounded the alarm, and the monkeys escaped.
+P034|RULE 7 LIE TO YOUR PREY|It was one single observation, and the hunt failed. But it was the first scientific record of a wild cat in the Americas imitating the calls of its prey.
+P035|RULE 7 LIE TO YOUR PREY|Hide, wait, poison, trap, hunt in the dark, team up and deceive. Those are the seven rules. But here is the twist. The forest needs these predators even more than they need the forest.
+P036|THE TWIST|In 1986, a giant dam in Venezuela flooded a valley and created Lake Guri. Hilltops became islands, and on the smallest islands, the predators disappeared.
+P037|THE TWIST|Scientists led by John Terborgh studied what happened next, and they published the results in the journal Science in 2001.
+P038|THE TWIST|Without predators, rodents were thirty-five times more common than on the mainland. Leaf-cutter ants were a hundred times more common. Howler monkeys reached about one thousand per square kilometer, compared with twenty to forty.
+P039|THE TWIST|The plant eaters ate the young plants almost as fast as they appeared, and older trees were dying faster than normal. The forest was starting to fall apart.
+P040|THE TWIST|So what is the top predator of the Amazon? On land, it is the jaguar. But every hunter in this story, from the frog in the leaves to the otters in the river, is part of the same balance.
+P041|THE ENDING|That is how predators survive in the Amazon. Not with size alone, but with patience, poison, silk, darkness, family and deception.
+P042|THE ENDING|And that is why the forest survives too. Take away the hunters, and the whole rainforest starts to change.
+P043|THE ENDING|So the next time you walk along an Amazon riverbank, remember. Something is watching you. And that is exactly how it should be.
