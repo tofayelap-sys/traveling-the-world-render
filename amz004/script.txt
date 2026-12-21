@@ -1,0 +1,51 @@
+P001|COLD OPEN|It can weigh as much as three grown men. It can stay underwater for about ten minutes without a breath. And it hunts from water so still you could stand beside it and never know.
+P002|COLD OPEN|This is the green anaconda, the heaviest snake on Earth.
+P003|COLD OPEN|But in 2024, scientists made a discovery about this animal that nobody expected. The giant everyone thought they knew turned out to be two.
+P004|COLD OPEN|Tonight, we go inside the life of the Amazon's biggest snake. How big it really gets. How it kills. Whether it eats people. And the strange secrets of how it is born.
+P005|HOW BIG IS IT REALLY|First, the question everyone asks. How big is the biggest anaconda?
+P006|HOW BIG IS IT REALLY|Old stories from explorers described monsters forty, sixty, even eighty feet long. Scientists today call those sightings exaggerated. The Natural History Museum in London says green anacondas rarely grow beyond about twenty feet.
+P007|HOW BIG IS IT REALLY|But length is only half the story. The heaviest anaconda on record weighed about five hundred pounds, roughly two hundred and twenty seven kilograms, and was more than twenty seven feet long.
+P008|HOW BIG IS IT REALLY|So is the anaconda the biggest snake in the world? It depends on how you measure. The reticulated python of Southeast Asia is longer. The longest one ever recorded reached about thirty three feet.
+P009|HOW BIG IS IT REALLY|But the anaconda is built like a tree trunk. A seventeen foot anaconda weighs about the same as a twenty four foot python. By weight, nothing alive comes close.
+P010|HOW BIG IS IT REALLY|And here is the strangest part. The giants are always female. Females average around twenty feet. Males average around ten. In this species, the mother is the monster.
+P011|WHERE ANACONDAS LIVE|Green anacondas live in northern South America, in the Amazon and Orinoco river basins, and on the island of Trinidad.
+P012|WHERE ANACONDAS LIVE|They are most at home in swamps, marshes and slow, muddy streams, and on the vast seasonal grasslands of Venezuela called the Llanos, where the dry season squeezes animals into shrinking pools.
+P013|WHERE ANACONDAS LIVE|The name of the genus, Eunectes, means good swimmer. On land, an adult is slow and heavy. In water, it becomes almost weightless, and very hard to see.
+P014|WHERE ANACONDAS LIVE|Look closely at the head. The eyes and nostrils sit on top, so the snake can breathe and watch while the rest of its body stays hidden below the surface.
+P015|WHERE ANACONDAS LIVE|And when it needs to vanish completely, it can hold its breath for about ten minutes. So what is it waiting for down there?
+P016|THE AMBUSH|Anything that comes to drink.
+P017|THE AMBUSH|Young anacondas eat fish, birds and small mammals. Adults take far bigger prey: deer, capybaras, peccaries, turtles, wading birds, and caimans.
+P018|THE AMBUSH|National Geographic even lists jaguars among its prey. That is how big this animal can get.
+P019|THE AMBUSH|The attack is almost always the same. The snake waits in the shallows, sometimes for hours. When an animal steps close, the head strikes and the jaws lock on.
+P020|THE AMBUSH|Then the coils come. Loop after loop wraps around the victim and tightens every time it breathes out. Researchers describe death by respiratory arrest and circulatory failure. Because the fight happens in the water, prey may also drown.
+P021|THE AMBUSH|And no, the anaconda is not venomous. It does not need to be.
+P022|THE AMBUSH|Its lower jaw is joined by stretchy ligaments, so its mouth can open around an animal far wider than its own head. It swallows its prey whole, usually head first.
+P023|THE AMBUSH|After a big meal, a giant anaconda can go a long time without eating. Even in zoos, an adult may be fed only about once a month.
+P024|THE AMBUSH|But the hunter can become the hunted. Jaguars and caimans kill and eat young anacondas, especially the smaller males. Only the biggest females have almost nothing to fear.
+P025|DOES IT EAT HUMANS|Which brings us to the question people search more than any other. Does the anaconda eat humans?
+P026|DOES IT EAT HUMANS|According to National Geographic, there is no evidence that a green anaconda has ever eaten a person. The Smithsonian's National Zoo says the same, and calls reports of attacks on humans rare.
+P027|DOES IT EAT HUMANS|Could the very largest females physically do it? Some scientists think it might be possible. But the documented cases of giant snakes swallowing people come from Asia, and they involve reticulated pythons, not anacondas.
+P028|DOES IT EAT HUMANS|The real danger runs the other way. Anacondas are killed out of fear, hunted for their skins, and pushed out as wetlands and forests are cleared. And in 2024, scientists learned that one population may be far more fragile than anyone thought.
+P029|THE SECOND ANACONDA|The discovery began deep in the Ecuadorian Amazon, in the Bameno region of Waorani territory.
+P030|THE SECOND ANACONDA|The Waorani people, who consider these snakes sacred, invited a team of scientists led by Professor Bryan Fry of the University of Queensland on a ten day expedition. They were filming with National Geographic for the series Pole to Pole with Will Smith.
+P031|THE SECOND ANACONDA|Paddling the rivers, the team found anacondas lying in the shallows, waiting for prey. One female they measured was about twenty and a half feet long. The Waorani told of others more than twenty four feet long, and much heavier, though those were never measured.
+P032|THE SECOND ANACONDA|Then came the genetics. Comparing samples from across South America, the researchers found that green anacondas in the north differ from those in the south by five and a half percent of their DNA.
+P033|THE SECOND ANACONDA|To put that in perspective, humans and chimpanzees differ by only about two percent.
+P034|THE SECOND ANACONDA|The team concluded the two lineages split almost ten million years ago. They named the northern snake a new species, the northern green anaconda, Eunectes akayima. The southern snake keeps the old name, Eunectes murinus.
+P035|THE SECOND ANACONDA|To the naked eye, the two look almost identical. The name itself even sparked an argument among scientists, and the team published a second, formal description later in 2024. But the message was clear. What we thought was one giant snake may be two, and each has a smaller range to survive in.
+P036|THE BREEDING BALL|If the discovery surprised scientists, the way anacondas mate is even stranger.
+P037|THE BREEDING BALL|During the dry season, a single large female can attract a crowd of males. Researchers have counted up to twelve or thirteen of them wrapped around her at once, in a tangled knot called a breeding ball.
+P038|THE BREEDING BALL|The males wrestle in slow motion, each one trying to position his tail next to hers. The struggle can go on for weeks, and mating can last up to a month.
+P039|THE BREEDING BALL|And for some males, it ends badly. Females sometimes eat the males, especially during the breeding season. Remember, she can be twice as long and far heavier. For her, a small male is a meal that came to her.
+P040|BORN READY|Then the female does something most people do not expect from a snake. She does not lay eggs.
+P041|BORN READY|Green anacondas give birth to live young. The babies develop inside the mother for about seven months.
+P042|BORN READY|A typical litter is twenty to forty babies. The largest on record was eighty two.
+P043|BORN READY|Each newborn is about two feet long, and from its first minutes it is completely alone. It can swim and hunt almost immediately. The mother gives no care at all.
+P044|BORN READY|Most will not survive. Birds, caimans, jaguars and other predators eat them. The few that make it reach maturity in three or four years, and in the wild may live around ten years.
+P045|BORN READY|But in 2019, at the New England Aquarium in Boston, an anaconda named Anna did something that should have been impossible.
+P046|BORN READY|She shared her exhibit only with other females. There was no male. And yet she gave birth.
+P047|BORN READY|DNA tests showed her babies carried only her genes. It was a virgin birth, known to scientists as parthenogenesis. Only one other case had been documented in anacondas, at a zoo in the United Kingdom in 2014.
+P048|ENDING|So here is the green anaconda. Not a man eater, as the movies claim. But a real giant, the heaviest snake alive, a patient hunter that can hide in a muddy river and take down a caiman.
+P049|ENDING|A snake whose females are giants, whose males risk being eaten to mate, whose babies face the jungle alone from their very first minute.
+P050|ENDING|And a snake that, after centuries of stories, was only just discovered to be two species, hiding in plain sight.
+P051|ENDING|Which leaves one last question. The heaviest anaconda ever measured weighed about five hundred pounds. The Waorani say they have seen bigger. Somewhere in the rivers of the Amazon, the largest anaconda alive may still be out there, waiting in the water, and no scientist has ever measured it.
