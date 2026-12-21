@@ -4,7 +4,7 @@
   "COLD OPEN": {
    "keys": [
     "air1",
-    "ins3",
+    "air7",
     "ant15",
     "ant23",
     "rf17",
@@ -133,8 +133,8 @@
     "mic8",
     "mic10",
     "mic11",
-    "lab6",
-    "lab5",
+    "hos10",
+    "hos11",
     "ant65"
    ],
    "card": [
@@ -188,14 +188,14 @@
    "keys": [
     "hut2",
     "hut5",
+    "ins3",
     "ins4",
-    "ins6",
-    "lab7",
-    "rf20",
+    "hos12",
+    "hos13",
     "aca3",
-    "rf22",
-    "rf23",
-    "rf3",
+    "aca7",
+    "hos14",
+    "hos16",
     "mos8"
    ],
    "card": [
@@ -216,13 +216,13 @@
     "mos4",
     "swp2",
     "swp4",
-    "rf5",
-    "rf4",
+    "hos18",
+    "hos20",
+    "air10",
+    "air8",
     "min3",
-    "min4",
-    "min5",
-    "rf11",
-    "mos7"
+    "rf20",
+    "rf22"
    ],
    "card": [
     "#1 THE MOSQUITO",
@@ -245,12 +245,12 @@
   },
   "THE TWIST": {
    "keys": [
+    "ins6",
     "ins18",
-    "ins19",
     "ant25",
     "ant59",
-    "hut5",
-    "hut5"
+    "lab6",
+    "lab9"
    ],
    "card": [
     "THE TWIST",
@@ -267,12 +267,12 @@
   },
   "ENDING": {
    "keys": [
-    "mky1",
-    "mky2",
-    "swp6",
-    "swp8",
-    "swp9",
-    "swp10"
+    "rf23",
+    "rf3",
+    "rf5",
+    "rf4",
+    "rf11",
+    "swp6"
    ],
    "card": null,
    "music": "scheherazade_festival",
@@ -566,7 +566,19 @@
   "lab7",
   "rf4",
   "rf11",
-  "brd4"
+  "brd4",
+  "hos10",
+  "hos11",
+  "hos12",
+  "hos13",
+  "hos14",
+  "hos16",
+  "hos18",
+  "hos20",
+  "hos21",
+  "hos23",
+  "air8",
+  "aca7"
  ],
  "notes": {
   "ant1": "Illustrative: other ant species",
@@ -794,6 +806,40 @@
   "lab8": "Illustrative footage",
   "hmk1": "Illustrative footage",
   "hmk2": "Illustrative footage",
-  "hmk3": "Illustrative footage"
+  "hmk3": "Illustrative footage",
+  "lab9": "Illustrative footage",
+  "lab10": "Illustrative footage",
+  "lab11": "Illustrative footage",
+  "lab12": "Illustrative footage",
+  "lab13": "Illustrative footage",
+  "lab14": "Illustrative footage",
+  "lab15": "Illustrative footage",
+  "lab16": "Illustrative footage",
+  "lab17": "Illustrative footage",
+  "lab18": "Illustrative footage",
+  "lab19": "Illustrative footage",
+  "lab20": "Illustrative footage",
+  "lab21": "Illustrative footage",
+  "mic12": "Illustrative footage",
+  "hos10": "Illustrative footage",
+  "hos11": "Illustrative footage",
+  "hos12": "Illustrative footage",
+  "hos13": "Illustrative footage",
+  "hos14": "Illustrative footage",
+  "hos15": "Illustrative footage",
+  "hos16": "Illustrative footage",
+  "hos17": "Illustrative footage",
+  "hos18": "Illustrative footage",
+  "hos19": "Illustrative footage",
+  "hos20": "Illustrative footage",
+  "hos21": "Illustrative footage",
+  "hos22": "Illustrative footage",
+  "hos23": "Illustrative footage",
+  "aca6": "Illustrative footage",
+  "aca7": "Illustrative footage",
+  "aca8": "Illustrative footage",
+  "aca9": "Illustrative footage",
+  "aca10": "Illustrative footage",
+  "aca11": "Illustrative footage"
  }
 }
