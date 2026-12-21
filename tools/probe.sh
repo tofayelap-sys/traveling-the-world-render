@@ -9,7 +9,7 @@ while read -u3 id url; do
   grep -q "^$id	" $T && continue
   if [ "$url" != "-" ]; then
     loc="$url"
-    if [[ "$url" == *pixabay.com* ]]; then curl -sS -m 120 -L -A "$UA" -e "https://pixabay.com/" -o /tmp/px_$id.mp4 "$url"; loc=/tmp/px_$id.mp4; fi
+    if [[ "$url" == *pixabay.com* ]]; then curl -sS -m 120 -L -A "$UA" -e "https://pixabay.com/" -H "Accept: */*" -o /tmp/px_$id.mp4 -w "http=%{http_code} size=%{size_download}\n" "$url" >&2; loc=/tmp/px_$id.mp4; fi
     read W H F <<< $(timeout 60 ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of csv=p=0:s=' ' "$loc" 2>/dev/null | head -1 | awk '{split($3,a,"/"); f=(a[2]>0)?int(a[1]/a[2]+0.5):0; print $1, $2, f}')
     W=${W:-0}; H=${H:-0}; F=${F:-0}
   else
