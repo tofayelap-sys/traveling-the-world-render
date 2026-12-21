@@ -36,7 +36,7 @@ def take(k,d,sp):
     s=used.get(i,0.3); need=d*sp
     if s+need>probe[i]['dur']-0.2: return None
     used[i]=s+need+0.5; return i,s
-shots=[]; standin=set(P.get('stand_in',[])); miss=[]
+reuses={}; shots=[]; standin=set(P.get('stand_in',[])); miss=[]
 for s in secs:
     sp_=P['sections'][s['sec']]; keys=sp_['keys']; span=s['t1']-s['t0']
     n=max(1,round(span/6.5))
@@ -51,6 +51,19 @@ for s in secs:
             if tries>=len(keys): k=P['fallback'][(ki+tries)%len(P['fallback'])]
             pr=probe.get(key2id.get(k,''),{}); sp=0.8 if pr.get('fps',25)>=50 else 1.0
             got=take(k,d,sp); tries+=1
+        if got is None and P.get('reuse'):
+            # second pass: reuse the least-used clip (section keys first, then fallback), not the previous shot's clip
+            prev_id=shots[-1]['id'] if shots else None; best=None
+            for pri,kk in [(0,x) for x in keys]+[(1,x) for x in P['fallback']]:
+                ii=key2id.get(kk)
+                if not ii or ii not in probe or ii==prev_id: continue
+                pr=probe[ii]; spd=0.8 if pr.get('fps',25)>=50 else 1.0; need=d*spd
+                if pr['dur']-0.5<need: continue
+                sc=(reuses.get(ii,0)+(0.5 if pri else 0),pri)
+                if best is None or sc<best[0]: best=(sc,kk,ii,need)
+            if best:
+                _,k,ii,need=best; c=reuses.get(ii,0); reuses[ii]=c+1
+                st=round(((0.37+0.61*c)%1.0)*max(0,probe[ii]['dur']-0.3-need)+0.2,2); got=(ii,st)
         if got is None: miss.append((s['sec'],j)); k=None
         ki+=1
         if got is None: continue
@@ -59,6 +72,7 @@ for s in secs:
                 fps=probe[i]['fps'],speed=0.8 if probe[i]['fps']>=50 else 1.0,sec=s['sec'],t0=round(t,3))
         if j==0 and sp_.get('card'): sh['text']=[dict(t=sp_['card'][0],sub=sp_['card'][1],at=0.5)]
         if k in standin: sh['note']=P.get('stand_in_note','Illustrative footage: related species')
+        if sp_.get('illus') and k not in sp_.get('exact',[]): sh['note']=sp_.get('note_text','Illustrative footage')
         shots.append(sh); t+=d
 if shots: shots[0]['fade_in']=1.5; shots[-1]['fade_out']=2.5
 # chapters
