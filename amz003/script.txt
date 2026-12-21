@@ -1,0 +1,55 @@
+P001|COLD OPEN|Most big cats kill by the throat. They clamp down, and wait for their prey to suffocate.
+P002|COLD OPEN|The jaguar doesn't wait. It bites straight through the skull.
+P003|COLD OPEN|It can crack the shell of a turtle. It can pierce the armored hide of a caiman. And it does something few big cats on Earth will do. It hunts in the water.
+P004|COLD OPEN|This is the jaguar, the most powerful predator in the Amazon. And by the end of this film, you'll know why scientists recently had to rethink how many of them are still out there.
+P005|MEET THE JAGUAR|The jaguar is the largest cat in the Americas, and the third-largest cat in the world, after the lion and the tiger.
+P006|MEET THE JAGUAR|Most adults weigh between one hundred fifty and two hundred fifty pounds, and they can reach about six feet long, not counting the tail.
+P007|MEET THE JAGUAR|Its range stretches across about eighteen countries, from Mexico down to Argentina. But the heart of jaguar country is the Amazon rainforest, and the vast wetlands of the Pantanal to its south.
+P008|MEET THE JAGUAR|Its name is often traced to an Indigenous word, yaguareté, frequently translated as, he who kills with one leap. Whether or not that translation is exact, the jaguar has earned it.
+P009|JAGUAR OR LEOPARD|So here's the question people search more than almost any other. Is a jaguar just a leopard that lives in South America?
+P010|JAGUAR OR LEOPARD|No. They are separate species, on separate continents. Leopards live in Africa and Asia. Jaguars live only in the Americas.
+P011|JAGUAR OR LEOPARD|Look at the spots. Both cats wear rosettes, rings of dark spots. But a jaguar's rosettes are bigger and blockier, and many of them have smaller spots inside. A leopard's rosettes are usually empty.
+P012|JAGUAR OR LEOPARD|The jaguar is also stockier and more muscular, with a bigger, heavier head. A large jaguar can weigh around two hundred fifty pounds. A large leopard, closer to one hundred seventy-five.
+P013|JAGUAR OR LEOPARD|And that massive head is the key to everything that makes the jaguar different.
+P014|THE BITE|Pound for pound, the jaguar has the strongest bite of any big cat.
+P015|THE BITE|In raw force, a tiger still bites harder. One study comparing nine cat species found the jaguar's bite was about three quarters as strong as a tiger's. But the jaguar is a much smaller animal. Relative to its size, nothing in the cat family comes close.
+P016|THE BITE|Its bite force is often quoted at around fifteen hundred pounds per square inch. Treat that number with caution, because bite measurements vary widely. What is not in doubt is what the bite can do.
+P017|THE BITE|Lions and tigers usually kill large prey by clamping the throat. The jaguar often goes for the head, driving its canines through bone.
+P018|THE BITE|The wild cat conservation group Panthera describes jaguars as the only felines uniquely adapted to hunt the large, hard-skinned reptiles of the American tropics.
+P019|THE WATER CAT|Which leads to the second question viewers ask. Can jaguars swim?
+P020|THE WATER CAT|They don't just swim. They love the water. Biologists describe the jaguar as the most aquatic of all the big cats.
+P021|THE WATER CAT|Jaguars patrol riverbanks, wade through flooded forest, and cross wide rivers. One researcher called the rivers of the Pantanal, the jaguars' supermarket.
+P022|THE WATER CAT|In a sequence featured by National Geographic in twenty seventeen, a male jaguar known as Scarface was photographed killing a caiman in Brazil's Pantanal. His bite punctured the caiman's spine.
+P023|THE WATER CAT|A caiman is a relative of the alligator. And yet, for a jaguar, it is simply another meal.
+P024|WHAT JAGUARS EAT|So what do jaguars eat? Almost anything they can catch.
+P025|WHAT JAGUARS EAT|Scientists have recorded more than eighty-five different prey species in the jaguar's diet. Deer, peccaries, capybaras, tapirs, monkeys, armadillos, fish, and caimans.
+P026|WHAT JAGUARS EAT|Capybaras, the world's largest rodents, gather along the rivers where jaguars hunt. Peccaries, pig-like animals that travel in groups, are another common target.
+P027|WHAT JAGUARS EAT|On the coast of Costa Rica, jaguars even take adult sea turtles that come ashore to nest. They are the only land predators known to do it.
+P028|WHAT JAGUARS EAT|The jaguar is an ambush hunter. It doesn't chase prey for long distances like a cheetah. It waits, hidden in cover, and strikes from close range.
+P029|BLACK JAGUARS|Now, some jaguars are almost completely black.
+P030|BLACK JAGUARS|This is not a different species. It's a genetic trait called melanism, a gene that produces extra dark pigment. In jaguars, that gene is dominant.
+P031|BLACK JAGUARS|So what is a black panther? It's not a species at all. It's a popular name for a black big cat, usually a melanistic jaguar in the Americas, or a melanistic leopard in Africa and Asia.
+P032|BLACK JAGUARS|And here is the surprise. The spots are still there. In the right light, you can see the rosettes hidden in the dark fur.
+P033|A SOLITARY LIFE|Jaguars live alone.
+P034|A SOLITARY LIFE|A male may defend a range of up to about eighty to ninety square kilometers. That's more than thirty square miles of forest, river and swamp.
+P035|A SOLITARY LIFE|Jaguars cannot purr. Like lions and tigers, they roar instead, a deep, rasping call that carries through the forest.
+P036|A SOLITARY LIFE|A female may give birth to up to four cubs. They stay with her for about two years, learning to hunt, before they leave to find territories of their own.
+P037|DO JAGUARS ATTACK HUMANS|Which brings us to the question that worries travelers most. Do jaguars attack people?
+P038|DO JAGUARS ATTACK HUMANS|Very rarely. Panthera calls the jaguar the least dangerous of all the wild cats, and notes there are no cases of wild jaguars systematically hunting people.
+P039|DO JAGUARS ATTACK HUMANS|Most of the rare attacks on record were defensive, or involved jaguars that had been baited by people.
+P040|DO JAGUARS ATTACK HUMANS|Humans are not part of the jaguar's diet. For most of history, the danger has flowed the other way.
+P041|THE THREATS|In the nineteen sixties, jaguar fur was in fashion. Up to eighteen thousand jaguars were killed every year for their pelts, until a global trade ban in nineteen seventy-three.
+P042|THE THREATS|The ban helped. But today the jaguar faces a slower threat. Losing the forest itself.
+P043|THE THREATS|Jaguars have been wiped out from roughly half of their historic range. They have disappeared from El Salvador and Uruguay. And in the United States, there has been no breeding population for nearly a hundred years.
+P044|THE THREATS|Forest is cleared for cattle and crops. Some ranchers kill jaguars that take livestock. And fire is spreading.
+P045|THE THREATS|In twenty twenty, wildfires in Brazil's Pantanal killed an estimated seventeen million vertebrate animals, and burned some of the best jaguar habitat on Earth.
+P046|THE THREATS|Today, the jaguar is listed as Near Threatened, and across its range, its numbers are falling.
+P047|THE TWIST|So how many jaguars are left in the wild?
+P048|THE TWIST|The IUCN has used a figure of around sixty-four thousand. Then, in twenty twenty-five, a team led by Guilherme Alvarenga of the University of Oxford reported a huge camera-trap study across protected areas in Brazil, Colombia, Peru and Ecuador.
+P049|THE TWIST|They identified three hundred eighty-nine individual jaguars by their unique spot patterns. The average density was about three jaguars per hundred square kilometers. Triple the figure the IUCN uses for Amazon jaguars.
+P050|THE TWIST|In the small part of the Amazon they assessed, about two and a half percent of the basin, they estimated more than six thousand three hundred jaguars.
+P051|THE TWIST|If that holds, the world population could be closer to one hundred seventy-three thousand. The Amazon is not just home to jaguars. It is their great stronghold.
+P052|ENDING|But there's a catch. Those jaguars were counted inside protected areas. Outside them, the forest is still being cut.
+P053|ENDING|The most powerful predator in the Amazon can bite through a skull, swim a river, and take down a caiman. What it cannot survive is losing the jungle it was built for.
+P054|ENDING|In the next episode, we meet the giant of the Amazon's rivers. The green anaconda.
+P055|ENDING|And tell us in the comments. Jaguar or leopard, which cat is the stronger hunter?
