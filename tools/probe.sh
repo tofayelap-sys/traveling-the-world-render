@@ -7,7 +7,9 @@ grep -v '^#' $E/candidates.txt | awk '$1 ~ /^(px)?[0-9]+$/ {print $1, ($3 ~ /^ht
 while read id url; do
   grep -q "^$id	" $T && continue
   if [ "$url" != "-" ]; then
-    loc="$url"; read W H F <<< $(timeout 60 ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of csv=p=0:s=' ' "$loc" 2>/dev/null | awk '{split($3,a,"/"); f=(a[2]>0)?int(a[1]/a[2]+0.5):0; print $1, $2, f}')
+    loc="$url"
+    if [[ "$url" == *pixabay.com* ]]; then curl -sS -m 120 -L -A "$UA" -e "https://pixabay.com/" -o /tmp/px_$id.mp4 -w "PXHTTP %{http_code} %{size_download}\n" "$url"; [ -s /tmp/px_$id.mp4 ] && loc=/tmp/px_$id.mp4; fi
+    read W H F <<< $(timeout 60 ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of csv=p=0:s=' ' "$loc" 2>/dev/null | awk '{split($3,a,"/"); f=(a[2]>0)?int(a[1]/a[2]+0.5):0; print $1, $2, f}')
     W=${W:-0}; H=${H:-0}; F=${F:-0}
   else
   loc=$(curl -sS -m 40 -I -L -A "$UA" "https://www.pexels.com/download/video/$id/" | tr -d '\r' | awk 'tolower($1)=="location:"{l=$2} END{print l}')
@@ -19,7 +21,7 @@ while read id url; do
     for p in 0.1 0.5 0.9; do t=$(python3 -c "print(round(float('$d')*$p,2))"); timeout 90 ffmpeg -v error -ss $t -i "$loc" -frames:v 1 -vf scale=384:-2 -y /tmp/f_$p.jpg; done
     convert /tmp/f_0.1.jpg /tmp/f_0.5.jpg /tmp/f_0.9.jpg +append -gravity NorthWest -fill yellow -undercolor black -pointsize 22 -annotate +4+4 "$id  ${d%.*}s ${F}fps" $E/probe/f/$id.jpg
   fi
-  printf "%s\t%s\t%s\t%s\t%s\t%s\n" $id $W $H $F $d "$loc" >> $T
+  pl="$loc"; [[ "$url" == *pixabay.com* ]] && pl="$url"; printf "%s\t%s\t%s\t%s\t%s\t%s\n" $id $W $H $F $d "$pl" >> $T
   echo "$id $W x $H $F $d"
 done < /tmp/cand_pairs
 # contact sheets, 8 rows each
