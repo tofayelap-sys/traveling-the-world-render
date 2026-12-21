@@ -90,7 +90,7 @@ MUS={'COLD OPEN':'mountainking','THE HIDDEN RIVER':'moldau','NUMBER 7 THE VAMPIR
 CARD={'NUMBER 7 THE VAMPIRE FISH':['#7 THE VAMPIRE FISH','Payara'],'NUMBER 6 THE RIVER STINGRAY':['#6 RIVER STINGRAY','Potamotrygonidae'],'NUMBER 5 THE ELECTRIC EEL':['#5 ELECTRIC EEL','860 volts'],
  'NUMBER 4 THE ARAPAIMA':['#4 ARAPAIMA','Arapaima gigas'],'NUMBER 3 THE BULL SHARK':['#3 BULL SHARK','Carcharhinus leucas'],'NUMBER 2 THE PIRAIBA':['#2 PIRAIBA','The goliath catfish'],
  'NUMBER 1 THE LOST GIANT':['#1 PURUSSAURUS','The lost giant'],'THE TWIST':['THE TWIST',''],'IS IT SAFE TO SWIM':['IS IT SAFE TO SWIM?','']}
-SFX={'COLD OPEN':[['heartbeat',1.5,0.35],['splash',1.6,0.5],['impact',12.0,0.3]],'NUMBER 1 THE LOST GIANT':[['impact',0.3,0.3]],'NUMBER 4 THE ARAPAIMA':[['splash',19.2,0.6]],'NUMBER 5 THE ELECTRIC EEL':[['zap',13.9,0.4],['thunder',27.2,0.5],['zap',54.0,0.4]]}
+SFX={'COLD OPEN':[['heartbeat',1.5,0.35],['splash',1.6,0.5],['impact',12.0,0.3]],'NUMBER 1 THE LOST GIANT':[['impact',0.3,0.3]],'NUMBER 4 THE ARAPAIMA':[['splash',18.55,0.6]],'NUMBER 5 THE ELECTRIC EEL':[['zap',13.9,0.4],['thunder',27.2,0.5],['zap',54.0,0.4]]}
 LBL=dict(l.rstrip('\n').split('\t') for l in open(f'{E}/labels.tsv') if '\t' in l)
 notes={k:(LBL.get(k) or LBL.get(cat(k)+'*')) for k in cand}; notes={k:v for k,v in notes.items() if v and v!='-'}
 ch=[SECS[:3],SECS[3:6],SECS[6:9],SECS[9:]]

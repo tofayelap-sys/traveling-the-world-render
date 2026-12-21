@@ -1,7 +1,7 @@
 {
 "name": "AMAZON_EP011_RIVER_MONSTERS_ch2",
 "a0": 108.997,
-"a1": 286.425,
+"a1": 284.099,
 "audio": "audio_ch2.m4a",
 "shots": [
 {
@@ -130,7 +130,7 @@
 "key": "ara6",
 "url": "https://videos.pexels.com/video-files/15978300/15978300-uhd_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "pan_r",
 "fps": 30,
 "speed": 1.0,
@@ -150,12 +150,12 @@
 "key": "eel1",
 "url": "https://videos.pexels.com/video-files/7036652/7036652-uhd_4096_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 174.779,
+"t0": 174.713,
 "note": "Illustrative: moray eel, not an electric eel"
 },
 {
@@ -163,12 +163,12 @@
 "key": "ele3",
 "url": "https://videos.pexels.com/video-files/6738901/6738901-uhd_3840_2160_25fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "pan_l",
 "fps": 25,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 181.461,
+"t0": 181.329,
 "note": "Illustrative: plasma globe"
 },
 {
@@ -176,12 +176,12 @@
 "key": "eel7",
 "url": "https://videos.pexels.com/video-files/10106765/10106765-hd_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "rise",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 188.143,
+"t0": 187.945,
 "note": "Illustrative: moray eel, not an electric eel"
 },
 {
@@ -189,61 +189,61 @@
 "key": "ltn3",
 "url": "https://videos.pexels.com/video-files/32943917/14040736_3840_2160_60fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "none",
 "fps": 60,
 "speed": 0.8,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 194.825
+"t0": 194.561
 },
 {
 "id": "4317423",
 "key": "uwr5",
 "url": "https://videos.pexels.com/video-files/4317423/4317423-uhd_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "pan_r",
 "fps": 24,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 201.507
+"t0": 201.177
 },
 {
 "id": "19869864",
 "key": "amz7",
 "url": "https://videos.pexels.com/video-files/19869864/19869864-hd_1920_1080_30fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 208.189
+"t0": 207.793
 },
 {
 "id": "12313435",
 "key": "pir15",
 "url": "https://videos.pexels.com/video-files/12313435/12313435-uhd_3840_2160_60fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "pan_l",
 "fps": 60,
 "speed": 0.8,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 214.871,
+"t0": 214.409,
 "note": "Illustrative: other fish"
 },
 {
 "id": "6738901",
 "key": "ele3",
 "url": "https://videos.pexels.com/video-files/6738901/6738901-uhd_3840_2160_25fps.mp4",
-"start": 7.48,
-"dur": 6.682,
+"start": 7.42,
+"dur": 6.616,
 "move": "rise",
 "fps": 25,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 221.553,
+"t0": 221.025,
 "note": "Illustrative: plasma globe"
 },
 {
@@ -251,12 +251,12 @@
 "key": "jmp1",
 "url": "https://videos.pexels.com/video-files/11354883/11354883-uhd_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.682,
+"dur": 6.616,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 228.235,
+"t0": 227.641,
 "note": "Illustrative: leaping fish"
 },
 {
@@ -264,12 +264,12 @@
 "key": "cat1",
 "url": "https://videos.pexels.com/video-files/37278785/15792341_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.683,
+"dur": 6.618,
 "move": "pan_r",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 5 THE ELECTRIC EEL",
-"t0": 234.917,
+"t0": 234.257,
 "note": "Redtail catfish and arapaima"
 },
 {
@@ -277,12 +277,12 @@
 "key": "ara3",
 "url": "https://videos.pexels.com/video-files/3824575/3824575-hd_1920_1080_30fps.mp4",
 "start": 0.3,
-"dur": 6.404,
+"dur": 6.175,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 241.6,
+"t0": 240.875,
 "text": [
 {
 "t": "#4 ARAPAIMA",
@@ -296,73 +296,73 @@
 "key": "ara8",
 "url": "https://videos.pexels.com/video-files/34945016/14802630_3840_2160_25fps.mp4",
 "start": 0.3,
-"dur": 6.404,
+"dur": 6.175,
 "move": "pan_l",
 "fps": 25,
 "speed": 1.0,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 248.004,
+"t0": 247.05,
 "note": "Illustrative: other fish"
 },
 {
 "id": "3824575",
 "key": "ara3",
 "url": "https://videos.pexels.com/video-files/3824575/3824575-hd_1920_1080_30fps.mp4",
-"start": 7.2,
-"dur": 6.404,
+"start": 6.97,
+"dur": 6.175,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 254.408
+"t0": 253.225
 },
 {
 "id": "34666821",
 "key": "drk6",
 "url": "https://videos.pexels.com/video-files/34666821/14694098_1920_1080_60fps.mp4",
 "start": 1.4,
-"dur": 6.404,
+"dur": 6.175,
 "move": "none",
 "fps": 60,
 "speed": 0.8,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 260.812
+"t0": 259.4
 },
 {
 "id": "37773964",
 "key": "fis5",
 "url": "https://videos.pexels.com/video-files/37773964/16022255_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.404,
+"dur": 6.175,
 "move": "pan_r",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 267.216
+"t0": 265.575
 },
 {
 "id": "27590038",
 "key": "mkt5",
 "url": "https://videos.pexels.com/video-files/27590038/12177063_1920_1080_60fps.mp4",
 "start": 0.3,
-"dur": 6.404,
+"dur": 6.175,
 "move": "none",
 "fps": 60,
 "speed": 0.8,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 273.62
+"t0": 271.75
 },
 {
 "id": "31202645",
 "key": "drk5",
 "url": "https://videos.pexels.com/video-files/31202645/13328480_4096_2160_30fps.mp4",
 "start": 0.3,
-"dur": 6.401,
+"dur": 6.174,
 "move": "pan_l",
 "fps": 30,
 "speed": 1.0,
 "sec": "NUMBER 4 THE ARAPAIMA",
-"t0": 280.024
+"t0": 277.925
 }
 ]
 }

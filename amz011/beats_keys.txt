@@ -39,9 +39,9 @@ P038 fis5 fis14 drk2 fis1
 P039 mud15
 P040 drk1 cat3
 P041 uwr7
-P042 rva6 rva8 fos1 dlt1
-P043 fos2 crc10 crc8
-P044 crc13 cro2 crc10
+P042 rva6 fos1
+P043 fos2 crc8 cro2
+P044 crc13
 P045 swp2 fos4
 P046 rva5 sun4
 P047 mkt8 and4 dlt2 rva20
