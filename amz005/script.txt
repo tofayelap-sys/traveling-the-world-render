@@ -1,0 +1,59 @@
+P001|COLD OPEN|At night, on a quiet lake in the Amazon, two red lights glow just above the water.
+P002|COLD OPEN|They don't blink. They don't move. And by the time a capybara at the shoreline notices them, it is already too late.
+P003|COLD OPEN|This is the black caiman. The largest predator in the Amazon basin. A reptile that was hunted to the edge of extinction, and then did something almost nobody expected.
+P004|COLD OPEN|In the next few minutes, you'll find out how big it really gets, what it eats, whether it attacks people, and why its comeback is causing a brand-new problem.
+P005|MEET THE BLACK CAIMAN|First, what exactly is a black caiman? Its scientific name is Melanosuchus niger, which simply means black crocodile.
+P006|MEET THE BLACK CAIMAN|But it is not a crocodile. Caimans belong to the alligator family, and the black caiman is the largest living member of that entire family.
+P007|MEET THE BLACK CAIMAN|It looks a lot like an American alligator, with a broad, heavy snout. But biologically, it is closer to the other caimans of South America.
+P008|MEET THE BLACK CAIMAN|There are six species of caiman alive today. This one is the biggest of them all, by a wide margin.
+P009|HOW BIG|So how big is a black caiman? Most adults measure between about seven and nine and a half feet long.
+P010|HOW BIG|Mature males of eleven to thirteen feet can weigh around six hundred and sixty pounds.
+P011|HOW BIG|And the oldest males can pass sixteen feet and weigh more than eight hundred and eighty pounds. That puts it in the same size class as the American crocodile and the Orinoco crocodile.
+P012|HOW BIG|Females are much smaller. Nesting females average a little over nine feet.
+P013|HOW BIG|And the bite? Scientists measured a ten-foot black caiman at about nine hundred and seventy pounds of force. That was a medium-sized animal. The giants were never tested.
+P014|WHERE IT LIVES|So where does it live? The black caiman is found across the Amazon basin, in Brazil, Peru, Ecuador, Colombia, Bolivia, Guyana and French Guiana.
+P015|WHERE IT LIVES|It prefers slow water. Quiet rivers, oxbow lakes, swamps, and the vast forests that flood every rainy season.
+P016|WHERE IT LIVES|Its strongholds are the nutrient-rich white-water floodplains, the várzea. In dark, acidic blackwater rivers like the Rio Negro, it lives at much lower numbers.
+P017|WHERE IT LIVES|And that dark skin is not an accident. Black scales help it vanish into shadowy water at night, and may also help it soak up heat during the day.
+P018|THE NIGHT HUNTER|Here's where it gets interesting. The black caiman is mainly a night hunter.
+P019|THE NIGHT HUNTER|Behind its eyes is a reflective layer called the tapetum lucidum. Shine a flashlight across a lake, and the eyes glow red. Researchers actually count caimans this way, boat by boat, eye by eye.
+P020|THE NIGHT HUNTER|Compared with smaller caimans, it more often hunts on land at night, using sharp hearing and eyesight.
+P021|THE NIGHT HUNTER|Most of the time, though, it simply waits at the water's edge. Mammals and birds are usually taken right where the land meets the river.
+P022|WHAT IT EATS|So what does a black caiman eat? The answer changes as it grows.
+P023|WHAT IT EATS|Hatchlings eat snails, insects, crustaceans, frogs and small fish.
+P024|WHAT IT EATS|Adults still eat a lot of fish. Piranhas and catfish make up a large part of the diet.
+P025|WHAT IT EATS|But where they are common, the favorite large prey are capybaras, the world's biggest rodent, and white-lipped peccaries.
+P026|WHAT IT EATS|The full menu is long. Turtles, snakes, wading birds, deer, and even tapirs.
+P027|WHAT IT EATS|It has been recorded eating anacondas, giant otters and river dolphins. Large males sometimes eat smaller caimans too.
+P028|JAGUAR AND ANACONDA|Which raises the question everyone asks. Black caiman versus jaguar. Who wins?
+P029|JAGUAR AND ANACONDA|The honest answer depends on size. Jaguars do kill young and half-grown caimans, and they raid nests for eggs.
+P030|JAGUAR AND ANACONDA|But a fully grown black caiman has no natural predators. Scientists describe it as sitting higher in the food chain than even the jaguar.
+P031|JAGUAR AND ANACONDA|And in exceptional cases, a large male may turn the tables and take a jaguar itself.
+P032|JAGUAR AND ANACONDA|The green anaconda and the giant otter are rivals and occasional prey. In the Amazon, the biggest reptile on the riverbank answers to no one.
+P033|A MOTHER'S WATCH|Yet this giant starts life as a fragile egg.
+P034|A MOTHER'S WATCH|In the dry season, the female builds a nest mound near the water and digs an egg chamber with her hind feet.
+P035|A MOTHER'S WATCH|She usually lays between thirty and sixty eggs. Each one weighs about five ounces, more than twice the weight of a chicken egg.
+P036|A MOTHER'S WATCH|The eggs incubate for around two to three months, and the female stays close by.
+P037|A MOTHER'S WATCH|The danger is constant. Coatis, rodents, herons, vultures and egg-eating snakes all raid unguarded nests. In one study in Guyana, tegu lizards reached more than thirty percent of the nests.
+P038|A MOTHER'S WATCH|At hatching time, the mother scrapes the nest open and guards the hatchlings in the water. Even so, most of them will never reach adulthood.
+P039|HUNTED TO THE EDGE|And for most of the twentieth century, the biggest threat wasn't a jaguar. It was us.
+P040|HUNTED TO THE EDGE|Black caiman skin made valuable leather. Commercial hunting took off in the nineteen thirties and forties.
+P041|HUNTED TO THE EDGE|In the nineteen sixties alone, about four and a half million black and spectacled caiman skins were exported from Brazil.
+P042|HUNTED TO THE EDGE|By some estimates, the black caiman lost around ninety-nine percent of its population. Brazil banned caiman hunting in nineteen sixty-seven, and by the nineteen seventies the species was officially endangered.
+P043|THE COMEBACK|Then, something remarkable happened.
+P044|THE COMEBACK|With protection, the black caiman came back. Populations recovered dramatically from their lows in the nineteen seventies.
+P045|THE COMEBACK|Brazil took it off its national endangered list in two thousand and three. And in twenty twenty-five, the global Red List moved it to Least Concern.
+P046|THE COMEBACK|In some places, returning black caimans even pushed the smaller spectacled caimans back out of flooded forest habitats.
+P047|THE COMEBACK|Not everywhere, though. In Colombia, the species is still considered endangered, and illegal hunting and habitat loss remain real threats.
+P048|ATTACKS ON HUMANS|So, does the black caiman attack humans? Yes. Rarely, but yes.
+P049|ATTACKS ON HUMANS|A 2023 study counted eighty-six crocodilian incidents with people in Brazil between two thousand and twenty twenty-two.
+P050|ATTACKS ON HUMANS|The black caiman was involved in fifty-eight of them, and in every fatal case in that period. Around one in five incidents ended in a death.
+P051|ATTACKS ON HUMANS|Most happened during fishing or from boats. And in one remote region of the western Amazon, researchers recorded at least nine fatal attacks between two thousand seven and twenty twenty.
+P052|THE TWIST|And here is the twist. The comeback that conservationists celebrate is also creating a new conflict.
+P053|THE TWIST|Fishers set gill nets overnight. Big caimans tear into them to steal the catch. On some stretches of river, more than half of the nets left out overnight have been ruined.
+P054|THE TWIST|In the western Amazon, local fishers now rank the black caiman as their number one problem animal. Yet one study argued that by wrecking nets, caimans actually protect the fish stocks from being overharvested.
+P055|THE TWIST|A predator that nearly vanished is now shaping the river again, for the fish, and for the people who depend on them.
+P056|ENDING|The black caiman outlasted the skin hunters, the leather trade, and decades on the endangered list.
+P057|ENDING|Its future now depends on whether people and giant predators can learn to share the same water.
+P058|ENDING|The next time you see two red eyes glowing on an Amazon lake, remember. You're looking at one of the greatest comebacks in the rainforest.
+P059|ENDING|If you want to see the rest of the Amazon's top predators, the next film in this series is waiting for you.
