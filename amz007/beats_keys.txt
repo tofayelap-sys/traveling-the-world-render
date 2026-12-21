@@ -1,0 +1,51 @@
+P001 ngt1 snk4 ngt7
+P002 snk5 lea2 ngt7
+P003 snk2 rf1 snk3 snk6 rf3
+P004 fog5 fog3
+P005 snk7 lea4
+P006 lea6 lea8 snk8 wlk2
+P007 rf4 rf5 trn1 trn2
+P008 snk9 snk10
+P009 snk11 snk6
+P010 cob1 snk1
+P011 snx2 lea9 snk4
+P012 rf6 rf7 rf2 fog1 trn3
+P013 rf8 fog4 rn1
+P014 rod6 rod11 lea19 parm2
+P015 ngt4 ngt6
+P016 ngt2 lea10 rod1 snk12
+P017 plm1 plm3 lea11 snk2
+P018 snk3 snk7 ngt1
+P019 rod2 rod5 rod4 rod7 ngt3 pfrog1
+P020 snk13 snk14 rod10
+P021 ven1 med8
+P022 ven1 med12
+P023 med1 med11 med14
+P024 med16 med17
+P025 med4 med18 med19 med2
+P026 trl1 snk5
+P027 amb1 amb3 med6
+P028 ptor3 ptor4 wlk1 snk4
+P029 rf9 med15 med3
+P030 snk9 trl4
+P031 med7 med9 med10 med5
+P032 amb2 rf10 rf11
+P033 trl2 trl3 snk2
+P034 snk6 snx1
+P035 def1 trl7 rf12 fog2
+P036 fog6 lea19 lea20
+P037 egg4 egg1
+P038 egg3 rod6 lea12
+P039 egg2 egg5 lea13
+P040 ngt5 egg6 lea14
+P041 snx1
+P042 snk10 rod5
+P043 snk11
+P044 def2 def3
+P045 rf1 fog3 lea3
+P046 med13 med12 ven1
+P047 def1 def2 rf5
+P048 lea5 rod3 snk1
+P049 egg1 snk13 lea1
+P050 fog7 ngt4
+P051 rf2 fog8

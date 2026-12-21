@@ -1,0 +1,465 @@
+{
+ "name": "AMAZON_EP007_BUSHMASTER",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "snk4",
+    "snk4",
+    "snk4",
+    "snk2",
+    "snk2",
+    "snk2"
+   ],
+   "card": null,
+   "music": "brahms1",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.4,
+     0.35
+    ]
+   ]
+  },
+  "THE SILENT FATE": {
+   "keys": [
+    "snk7",
+    "lea6",
+    "snk7",
+    "snk7",
+    "lea6",
+    "snk8",
+    "rf5",
+    "trn1"
+   ],
+   "card": [
+    "SILENT FATE",
+    "Lachesis muta"
+   ],
+   "music": "funebre",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "HOW BIG IS A BUSHMASTER": {
+   "keys": [
+    "snk9",
+    "snk9",
+    "snk9",
+    "snx2",
+    "snk9",
+    "snx2",
+    "snx2",
+    "lea9"
+   ],
+   "card": [
+    "HOW BIG?",
+    "Longest viper in the Americas"
+   ],
+   "music": "dvorak9a",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "WHERE BUSHMASTERS LIVE": {
+   "keys": [
+    "rf2",
+    "fog1",
+    "trn3",
+    "rn1",
+    "rn1",
+    "lea19",
+    "parm2",
+    "lea19",
+    "rf2"
+   ],
+   "card": [
+    "WHERE IT LIVES",
+    "East of the Andes \u00b7 Amazon \u00b7 Trinidad"
+   ],
+   "music": "eroica",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "THE ULTIMATE AMBUSH": {
+   "keys": [
+    "ngt2",
+    "rod1",
+    "plm3",
+    "lea11",
+    "snk7",
+    "snk7",
+    "rod5",
+    "rod4",
+    "snk13",
+    "rod10"
+   ],
+   "card": [
+    "THE AMBUSH",
+    "Waiting in the dark"
+   ],
+   "music": "brahms1",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "THE VENOM": {
+   "keys": [
+    "ven1",
+    "ven1",
+    "ven1",
+    "ven1",
+    "med1",
+    "med11",
+    "med16",
+    "med16",
+    "med4",
+    "med4",
+    "trl1"
+   ],
+   "card": [
+    "THE VENOM",
+    "200 to 400+ mg per bite"
+   ],
+   "music": "dvorak9a",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     40,
+     0.5
+    ]
+   ]
+  },
+  "HOW DANGEROUS IS IT TO PEOPLE": {
+   "keys": [
+    "amb3",
+    "amb3",
+    "ptor3",
+    "ptor4",
+    "rf9",
+    "med3",
+    "snk9",
+    "snk9",
+    "med7",
+    "amb2",
+    "amb2",
+    "amb2",
+    "trl3"
+   ],
+   "card": [
+    "CAN IT KILL YOU?",
+    "What the hospital data says"
+   ],
+   "music": "funebre",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.3
+    ]
+   ]
+  },
+  "BUSHMASTER VS FER-DE-LANCE": {
+   "keys": [
+    "snx1",
+    "def1",
+    "trl7",
+    "fog2",
+    "lea19",
+    "lea20"
+   ],
+   "card": [
+    "BUSHMASTER VS FER-DE-LANCE",
+    ""
+   ],
+   "music": "eroica",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "A MOTHER UNDERGROUND": {
+   "keys": [
+    "egg5",
+    "lea13",
+    "egg5",
+    "lea13",
+    "egg5",
+    "egg6",
+    "egg6"
+   ],
+   "card": [
+    "A MOTHER UNDERGROUND",
+    "The New World\u2019s only egg-laying pit viper"
+   ],
+   "music": "eroica",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "BORN DANGEROUS": {
+   "keys": [
+    "snx1",
+    "snx1",
+    "rod5",
+    "snx1",
+    "rod5",
+    "def2"
+   ],
+   "card": [
+    "BORN DANGEROUS",
+    "Fangs and venom from day one"
+   ],
+   "music": "eroica",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  },
+  "THE TWIST": {
+   "keys": [
+    "med12",
+    "ven1",
+    "def1",
+    "med12",
+    "ven1",
+    "med12",
+    "def1",
+    "def2"
+   ],
+   "card": [
+    "THE TWIST",
+    ""
+   ],
+   "music": "brahms1",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.3,
+     0.3
+    ]
+   ]
+  },
+  "ENDING": {
+   "keys": [
+    "lea5",
+    "lea5",
+    "snk13",
+    "lea1",
+    "lea5",
+    "rf2",
+    "rf2",
+    "rf2"
+   ],
+   "card": null,
+   "music": "dvorak9a",
+   "amb": [
+    [
+     "forest_day",
+     0.9
+    ]
+   ],
+   "sfx": []
+  }
+ },
+ "fallback": [
+  "fog1",
+  "fog2",
+  "lea18",
+  "plm3",
+  "lea11",
+  "trn1",
+  "rod1",
+  "lea1",
+  "lea5",
+  "rn3"
+ ],
+ "chapters": [
+  [
+   "COLD OPEN",
+   "THE SILENT FATE",
+   "HOW BIG IS A BUSHMASTER"
+  ],
+  [
+   "WHERE BUSHMASTERS LIVE",
+   "THE ULTIMATE AMBUSH"
+  ],
+  [
+   "THE VENOM",
+   "HOW DANGEROUS IS IT TO PEOPLE"
+  ],
+  [
+   "BUSHMASTER VS FER-DE-LANCE",
+   "A MOTHER UNDERGROUND",
+   "BORN DANGEROUS",
+   "THE TWIST",
+   "ENDING"
+  ]
+ ],
+ "stand_in": [
+  "snk1",
+  "snk2",
+  "snk3",
+  "snk4",
+  "snk5",
+  "snk6",
+  "snk7",
+  "snk8",
+  "snk9",
+  "snk10",
+  "snk11",
+  "snk12",
+  "snk13",
+  "snk14",
+  "cob1",
+  "snx1",
+  "snx2",
+  "snx3",
+  "snx4",
+  "snx5",
+  "psnl2"
+ ],
+ "hd_ok": [
+  "snk2",
+  "snk4",
+  "snk7",
+  "snk8",
+  "snk9",
+  "snk12",
+  "snk13",
+  "ven1",
+  "egg1",
+  "egg3",
+  "egg4",
+  "egg6",
+  "med11",
+  "med16",
+  "med19",
+  "med20",
+  "amb1",
+  "amb3",
+  "rod2",
+  "rod4",
+  "rod5",
+  "rod6",
+  "rod11",
+  "ngt1",
+  "ngt2",
+  "ngt3",
+  "lea2",
+  "lea6",
+  "lea8",
+  "lea9",
+  "lea10",
+  "wlk1",
+  "wlk2",
+  "rn1",
+  "rn2",
+  "plm1",
+  "rf2",
+  "rf5",
+  "rf9",
+  "med3",
+  "med4",
+  "med7",
+  "med12",
+  "trl2",
+  "trl4",
+  "def1",
+  "def2",
+  "def3",
+  "fog6",
+  "fog7",
+  "lea19",
+  "lea13",
+  "lea15",
+  "med14",
+  "med15",
+  "med6",
+  "snx1",
+  "liz1"
+ ],
+ "notes": {
+  "snk1": "Illustrative: another snake species, not a bushmaster",
+  "snk2": "Illustrative: another snake species, not a bushmaster",
+  "snk3": "Illustrative: another snake species, not a bushmaster",
+  "snk4": "Illustrative: another snake species, not a bushmaster",
+  "snk5": "Illustrative: another snake species, not a bushmaster",
+  "snk6": "Illustrative: another snake species, not a bushmaster",
+  "snk7": "Illustrative: another snake species, not a bushmaster",
+  "snk8": "Illustrative: a related viper, not a bushmaster",
+  "snk9": "Illustrative: a related viper, not a bushmaster",
+  "snk10": "Illustrative: another snake species, not a bushmaster",
+  "snk11": "Illustrative: another snake species, not a bushmaster",
+  "snk12": "Illustrative: another snake species, not a bushmaster",
+  "snk13": "Illustrative: another snake species, not a bushmaster",
+  "snk14": "Illustrative: another snake species, not a bushmaster",
+  "cob1": "Illustrative: another snake species, not a bushmaster",
+  "snx1": "Illustrative: another snake species, not a bushmaster",
+  "snx2": "Illustrative: another snake species, not a bushmaster",
+  "snx3": "Illustrative: another snake species, not a bushmaster",
+  "snx4": "Illustrative: another snake species, not a bushmaster",
+  "snx5": "Illustrative: another snake species, not a bushmaster",
+  "psnl2": "Illustrative: another snake species, not a bushmaster",
+  "egg1": "Illustrative: bird eggs",
+  "egg2": "Illustrative: bird eggs",
+  "egg3": "Illustrative: bird eggs",
+  "egg4": "Illustrative: bird eggs",
+  "egg5": "Illustrative: bird eggs",
+  "egg6": "Illustrative: bird eggs",
+  "ven1": "Illustrative: venom extraction",
+  "liz1": "Illustrative footage",
+  "liz2": "Illustrative footage",
+  "liz3": "Illustrative footage"
+ }
+}
