@@ -16,12 +16,13 @@ for p in [f'{E}/candidates_main.txt','amz007b/candidates.txt',f'{E}/pool_cand.tx
         a=l.split()
         if len(a)==2 and a[1] not in cand: cand[a[1]]=a[0]
 open(f'{E}/candidates.txt','w').write(''.join(f'{i} {k}\n' for k,i in cand.items()))
-HD_OK=['snk2','snk4','snk7','snk8','snk9','snk12','snk13','ven1','egg1','egg3','egg4','egg6','med11','med16','med19','med20','amb1','amb3','rod2','rod4','rod5','rod6','rod11','ngt1','ngt2','ngt3','lea2','lea6','lea8','lea9','lea10','wlk1','wlk2','rn1','rn2','plm1','rf2','rf5','rf9','med3','med4','med7','med12','trl2','trl4','def1','def2','def3','fog6','fog7','lea19','lea13','lea15','med14','med15','med6','snx1','liz1']
+HD_OK=['cob1','lea4','lea14','med2','med18','snk2','snk4','snk7','snk8','snk9','snk12','snk13','ven1','egg1','egg3','egg4','egg6','med11','med16','med19','med20','amb1','amb3','rod2','rod4','rod5','rod6','rod11','ngt1','ngt2','ngt3','lea2','lea6','lea8','lea9','lea10','wlk1','wlk2','rn1','rn2','plm1','rf2','rf5','rf9','med3','med4','med7','med12','trl2','trl4','def1','def2','def3','fog6','fog7','lea19','lea13','lea15','med14','med15','med6','snx1','liz1']
+USED=set(open(f'{E}/used_edl_ids.txt').read().split())
 def ok(k):
     i=cand.get(k); a=pr.get(i)
-    if not a: return False
+    if not a or i in USED: return False
     w,h,d=int(a[1]),int(a[2]),float(a[4] or 0)
-    if w<h: return False
+    if w<h or k in ('snk11','snx2','snk10'): return False
     if w>=3840 and h>=2160 and d>=5.5: return True
     return k in HD_OK and w>=1920 and d>=5.5
 hd_used=set()
@@ -43,7 +44,8 @@ for b in beats:
     if not secs or secs[-1]['sec']!=b['sec']: secs.append(dict(sec=b['sec'],t0=b['start']))
 for i,s in enumerate(secs): s['t0']=0 if i==0 else s['t0']-0.6
 for i,s in enumerate(secs): s['t1']=secs[i+1]['t0'] if i+1<len(secs) else total
-keys_by_sec={}; report=[]
+keys_by_sec={}; report=[]; budget={}
+P_FALL=[k for k in ['fog1','fog2','plm3','lea11','trn1','rod1','lea1','rn3','priv43','pstr9'] if ok(k)]
 for s in secs:
     span=s['t1']-s['t0']; n=max(1,round(span/6.5))
     while span/n>8: n+=1
@@ -54,7 +56,17 @@ for s in secs:
         a0=s['t0']+j*base; mid=a0+base/2
         b=min(sb,key=lambda b:0 if b['start']<=mid<=b['end']+GAP else min(abs(mid-b['start']),abs(mid-b['end'])))
         lst=BK[b['id']] or [k for bb in sb for k in BK[bb['id']]]
-        k=lst[ptr.get(b['id'],0)%len(lst)]; ptr[b['id']]=ptr.get(b['id'],0)+1
+        def fits(k):
+            a=pr[cand[k]]; sp=0.8 if int(a[3])>=50 else 1.0
+            return budget.get(k,0.3)+base*sp <= float(a[4])-0.2
+        def use(k):
+            a=pr[cand[k]]; sp=0.8 if int(a[3])>=50 else 1.0; budget[k]=budget.get(k,0.3)+base*sp+0.5
+        p0=ptr.get(b['id'],0); order=[lst[(p0+x)%len(lst)] for x in range(len(lst))]
+        if ks and len(order)>1 and order[0]==ks[-1]: order=order[1:]+order[:1]
+        nb=[k for bb in sorted(sb,key=lambda bb:abs(bb['start']-b['start'])) for k in BK[bb['id']]]
+        k=next((x for x in order+nb+P_FALL if fits(x)),None)
+        if k is None: raise SystemExit(f'no clip left for {b["id"]}')
+        use(k); ptr[b['id']]=p0+1
         ks.append(k); report.append((s['sec'],j,round(a0,1),b['id'],k))
     keys_by_sec[s['sec']]=ks
 json.dump(report,open(f'{E}/beat_map.json','w'))

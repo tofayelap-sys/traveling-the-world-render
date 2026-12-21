@@ -1,0 +1,253 @@
+{
+"name": "AMAZON_EP007_BUSHMASTER_ch2",
+"a0": 148.893,
+"a1": 269.565,
+"audio": "audio_ch2.m4a",
+"shots": [
+{
+"id": "30770305",
+"key": "fog1",
+"url": "https://videos.pexels.com/video-files/30770305/13162099_3840_2160_30fps.mp4",
+"start": 7.6,
+"dur": 6.216,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHERE BUSHMASTERS LIVE",
+"t0": 148.893,
+"text": [
+{
+"t": "WHERE IT LIVES",
+"sub": "East of the Andes \u00b7 Amazon \u00b7 Trinidad",
+"at": 0.5
+}
+]
+},
+{
+"id": "19909915",
+"key": "trn3",
+"url": "https://videos.pexels.com/video-files/19909915/19909915-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.216,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHERE BUSHMASTERS LIVE",
+"t0": 155.109
+},
+{
+"id": "19909908",
+"key": "trn4",
+"url": "https://videos.pexels.com/video-files/19909908/19909908-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.216,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHERE BUSHMASTERS LIVE",
+"t0": 161.325
+},
+{
+"id": "9934612",
+"key": "pcan8",
+"url": "https://videos.pexels.com/video-files/9934612/9934612-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.216,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHERE BUSHMASTERS LIVE",
+"t0": 167.541
+},
+{
+"id": "32640541",
+"key": "fog4",
+"url": "https://videos.pexels.com/video-files/32640541/13918231_3840_2160_60fps.mp4",
+"start": 6.15,
+"dur": 6.216,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "WHERE BUSHMASTERS LIVE",
+"t0": 173.757
+},
+{
+"id": "5340061",
+"key": "parm2",
+"url": "https://videos.pexels.com/video-files/5340061/5340061-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.216,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHERE BUSHMASTERS LIVE",
+"t0": 179.973
+},
+{
+"id": "37122830",
+"key": "rod7",
+"url": "https://videos.pexels.com/video-files/37122830/15726635_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.216,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHERE BUSHMASTERS LIVE",
+"t0": 186.189
+},
+{
+"id": "29111334",
+"key": "rod1",
+"url": "https://videos.pexels.com/video-files/29111334/12575888_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.216,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHERE BUSHMASTERS LIVE",
+"t0": 192.405
+},
+{
+"id": "18573526",
+"key": "ptor2",
+"url": "https://videos.pexels.com/video-files/18573526/18573526-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.212,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "WHERE BUSHMASTERS LIVE",
+"t0": 198.621
+},
+{
+"id": "34226579",
+"key": "ptor1",
+"url": "https://videos.pexels.com/video-files/34226579/14505526_3840_2160_60fps.mp4",
+"start": 6.24,
+"dur": 6.473,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE ULTIMATE AMBUSH",
+"t0": 204.833,
+"text": [
+{
+"t": "THE AMBUSH",
+"sub": "Waiting in the dark",
+"at": 0.5
+}
+]
+},
+{
+"id": "20559041",
+"key": "lea14",
+"url": "https://videos.pexels.com/video-files/20559041/20559041-hd_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.473,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE ULTIMATE AMBUSH",
+"t0": 211.306
+},
+{
+"id": "37453853",
+"key": "plm3",
+"url": "https://videos.pexels.com/video-files/37453853/15863865_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.473,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE ULTIMATE AMBUSH",
+"t0": 217.779
+},
+{
+"id": "6988904",
+"key": "lea11",
+"url": "https://videos.pexels.com/video-files/6988904/6988904-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.473,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE ULTIMATE AMBUSH",
+"t0": 224.252
+},
+{
+"id": "9973514",
+"key": "snk7",
+"url": "https://videos.pexels.com/video-files/9973514/9973514-hd_1920_1080_24fps.mp4",
+"start": 22.27,
+"dur": 6.473,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE ULTIMATE AMBUSH",
+"t0": 230.725,
+"note": "Illustrative: another snake species, not a bushmaster"
+},
+{
+"id": "9973514",
+"key": "snk7",
+"url": "https://videos.pexels.com/video-files/9973514/9973514-hd_1920_1080_24fps.mp4",
+"start": 29.24,
+"dur": 6.473,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE ULTIMATE AMBUSH",
+"t0": 237.198,
+"note": "Illustrative: another snake species, not a bushmaster"
+},
+{
+"id": "4309716",
+"key": "rod5",
+"url": "https://videos.pexels.com/video-files/4309716/4309716-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.473,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE ULTIMATE AMBUSH",
+"t0": 243.671
+},
+{
+"id": "29111334",
+"key": "rod1",
+"url": "https://videos.pexels.com/video-files/29111334/12575888_3840_2160_30fps.mp4",
+"start": 7.02,
+"dur": 6.473,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE ULTIMATE AMBUSH",
+"t0": 250.144
+},
+{
+"id": "7723545",
+"key": "snk13",
+"url": "https://videos.pexels.com/video-files/7723545/7723545-hd_1920_1080_25fps.mp4",
+"start": 7.62,
+"dur": 6.473,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE ULTIMATE AMBUSH",
+"t0": 256.617,
+"note": "Illustrative: another snake species, not a bushmaster"
+},
+{
+"id": "17959311",
+"key": "rod10",
+"url": "https://videos.pexels.com/video-files/17959311/17959311-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.475,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE ULTIMATE AMBUSH",
+"t0": 263.09
+}
+]
+}

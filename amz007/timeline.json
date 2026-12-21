@@ -1,0 +1,373 @@
+{
+ "total": 650.623,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 10.091
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 13.341,
+   "dur": 8.064
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 22.155,
+   "dur": 17.536
+  },
+  {
+   "id": "P004",
+   "sec": "THE SILENT FATE",
+   "start": 41.391,
+   "dur": 12.821
+  },
+  {
+   "id": "P005",
+   "sec": "THE SILENT FATE",
+   "start": 54.962,
+   "dur": 9.963
+  },
+  {
+   "id": "P006",
+   "sec": "THE SILENT FATE",
+   "start": 65.675,
+   "dur": 15.061
+  },
+  {
+   "id": "P007",
+   "sec": "THE SILENT FATE",
+   "start": 81.486,
+   "dur": 11.733
+  },
+  {
+   "id": "P008",
+   "sec": "HOW BIG IS A BUSHMASTER",
+   "start": 94.919,
+   "dur": 11.456
+  },
+  {
+   "id": "P009",
+   "sec": "HOW BIG IS A BUSHMASTER",
+   "start": 107.125,
+   "dur": 13.995
+  },
+  {
+   "id": "P010",
+   "sec": "HOW BIG IS A BUSHMASTER",
+   "start": 121.87,
+   "dur": 12.992
+  },
+  {
+   "id": "P011",
+   "sec": "HOW BIG IS A BUSHMASTER",
+   "start": 135.612,
+   "dur": 12.181
+  },
+  {
+   "id": "P012",
+   "sec": "WHERE BUSHMASTERS LIVE",
+   "start": 149.493,
+   "dur": 18.432
+  },
+  {
+   "id": "P013",
+   "sec": "WHERE BUSHMASTERS LIVE",
+   "start": 168.675,
+   "dur": 10.667
+  },
+  {
+   "id": "P014",
+   "sec": "WHERE BUSHMASTERS LIVE",
+   "start": 180.092,
+   "dur": 16.107
+  },
+  {
+   "id": "P015",
+   "sec": "WHERE BUSHMASTERS LIVE",
+   "start": 196.949,
+   "dur": 6.784
+  },
+  {
+   "id": "P016",
+   "sec": "THE ULTIMATE AMBUSH",
+   "start": 205.433,
+   "dur": 12.181
+  },
+  {
+   "id": "P017",
+   "sec": "THE ULTIMATE AMBUSH",
+   "start": 218.364,
+   "dur": 11.883
+  },
+  {
+   "id": "P018",
+   "sec": "THE ULTIMATE AMBUSH",
+   "start": 230.997,
+   "dur": 13.013
+  },
+  {
+   "id": "P019",
+   "sec": "THE ULTIMATE AMBUSH",
+   "start": 244.76,
+   "dur": 13.184
+  },
+  {
+   "id": "P020",
+   "sec": "THE ULTIMATE AMBUSH",
+   "start": 258.694,
+   "dur": 9.771
+  },
+  {
+   "id": "P021",
+   "sec": "THE VENOM",
+   "start": 270.165,
+   "dur": 16.363
+  },
+  {
+   "id": "P022",
+   "sec": "THE VENOM",
+   "start": 287.277,
+   "dur": 7.253
+  },
+  {
+   "id": "P023",
+   "sec": "THE VENOM",
+   "start": 295.281,
+   "dur": 13.931
+  },
+  {
+   "id": "P024",
+   "sec": "THE VENOM",
+   "start": 309.961,
+   "dur": 9.429
+  },
+  {
+   "id": "P025",
+   "sec": "THE VENOM",
+   "start": 320.141,
+   "dur": 12.907
+  },
+  {
+   "id": "P026",
+   "sec": "THE VENOM",
+   "start": 333.797,
+   "dur": 4.992
+  },
+  {
+   "id": "P027",
+   "sec": "HOW DANGEROUS IS IT TO PEOPLE",
+   "start": 340.489,
+   "dur": 12.779
+  },
+  {
+   "id": "P028",
+   "sec": "HOW DANGEROUS IS IT TO PEOPLE",
+   "start": 354.018,
+   "dur": 8.725
+  },
+  {
+   "id": "P029",
+   "sec": "HOW DANGEROUS IS IT TO PEOPLE",
+   "start": 363.493,
+   "dur": 12.501
+  },
+  {
+   "id": "P030",
+   "sec": "HOW DANGEROUS IS IT TO PEOPLE",
+   "start": 376.745,
+   "dur": 12.843
+  },
+  {
+   "id": "P031",
+   "sec": "HOW DANGEROUS IS IT TO PEOPLE",
+   "start": 390.337,
+   "dur": 10.624
+  },
+  {
+   "id": "P032",
+   "sec": "HOW DANGEROUS IS IT TO PEOPLE",
+   "start": 401.711,
+   "dur": 14.016
+  },
+  {
+   "id": "P033",
+   "sec": "HOW DANGEROUS IS IT TO PEOPLE",
+   "start": 416.477,
+   "dur": 7.509
+  },
+  {
+   "id": "P034",
+   "sec": "BUSHMASTER VS FER-DE-LANCE",
+   "start": 425.687,
+   "dur": 6.976
+  },
+  {
+   "id": "P035",
+   "sec": "BUSHMASTER VS FER-DE-LANCE",
+   "start": 433.413,
+   "dur": 14.848
+  },
+  {
+   "id": "P036",
+   "sec": "BUSHMASTER VS FER-DE-LANCE",
+   "start": 449.011,
+   "dur": 11.584
+  },
+  {
+   "id": "P037",
+   "sec": "A MOTHER UNDERGROUND",
+   "start": 462.295,
+   "dur": 10.411
+  },
+  {
+   "id": "P038",
+   "sec": "A MOTHER UNDERGROUND",
+   "start": 473.455,
+   "dur": 10.368
+  },
+  {
+   "id": "P039",
+   "sec": "A MOTHER UNDERGROUND",
+   "start": 484.573,
+   "dur": 10.709
+  },
+  {
+   "id": "P040",
+   "sec": "A MOTHER UNDERGROUND",
+   "start": 496.033,
+   "dur": 9.067
+  },
+  {
+   "id": "P041",
+   "sec": "BORN DANGEROUS",
+   "start": 506.799,
+   "dur": 9.173
+  },
+  {
+   "id": "P042",
+   "sec": "BORN DANGEROUS",
+   "start": 516.723,
+   "dur": 12.203
+  },
+  {
+   "id": "P043",
+   "sec": "BORN DANGEROUS",
+   "start": 529.675,
+   "dur": 9.664
+  },
+  {
+   "id": "P044",
+   "sec": "BORN DANGEROUS",
+   "start": 540.089,
+   "dur": 7.083
+  },
+  {
+   "id": "P045",
+   "sec": "THE TWIST",
+   "start": 548.872,
+   "dur": 13.973
+  },
+  {
+   "id": "P046",
+   "sec": "THE TWIST",
+   "start": 563.595,
+   "dur": 21.461
+  },
+  {
+   "id": "P047",
+   "sec": "THE TWIST",
+   "start": 585.807,
+   "dur": 10.325
+  },
+  {
+   "id": "P048",
+   "sec": "ENDING",
+   "start": 597.832,
+   "dur": 10.432
+  },
+  {
+   "id": "P049",
+   "sec": "ENDING",
+   "start": 609.014,
+   "dur": 11.328
+  },
+  {
+   "id": "P050",
+   "sec": "ENDING",
+   "start": 621.092,
+   "dur": 8.597
+  },
+  {
+   "id": "P051",
+   "sec": "ENDING",
+   "start": 630.439,
+   "dur": 13.184
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 40.791
+  },
+  {
+   "sec": "THE SILENT FATE",
+   "t0": 40.791,
+   "t1": 94.319
+  },
+  {
+   "sec": "HOW BIG IS A BUSHMASTER",
+   "t0": 94.319,
+   "t1": 148.893
+  },
+  {
+   "sec": "WHERE BUSHMASTERS LIVE",
+   "t0": 148.893,
+   "t1": 204.833
+  },
+  {
+   "sec": "THE ULTIMATE AMBUSH",
+   "t0": 204.833,
+   "t1": 269.565
+  },
+  {
+   "sec": "THE VENOM",
+   "t0": 269.565,
+   "t1": 339.889
+  },
+  {
+   "sec": "HOW DANGEROUS IS IT TO PEOPLE",
+   "t0": 339.889,
+   "t1": 425.087
+  },
+  {
+   "sec": "BUSHMASTER VS FER-DE-LANCE",
+   "t0": 425.087,
+   "t1": 461.695
+  },
+  {
+   "sec": "A MOTHER UNDERGROUND",
+   "t0": 461.695,
+   "t1": 506.199
+  },
+  {
+   "sec": "BORN DANGEROUS",
+   "t0": 506.199,
+   "t1": 548.272
+  },
+  {
+   "sec": "THE TWIST",
+   "t0": 548.272,
+   "t1": 597.232
+  },
+  {
+   "sec": "ENDING",
+   "t0": 597.232,
+   "t1": 650.623
+  }
+ ]
+}

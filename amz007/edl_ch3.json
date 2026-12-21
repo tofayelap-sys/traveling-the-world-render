@@ -1,0 +1,313 @@
+{
+"name": "AMAZON_EP007_BUSHMASTER_ch3",
+"a0": 269.565,
+"a1": 425.087,
+"audio": "audio_ch3.m4a",
+"shots": [
+{
+"id": "6423035",
+"key": "ven1",
+"url": "https://videos.pexels.com/video-files/6423035/6423035-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.393,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE VENOM",
+"t0": 269.565,
+"text": [
+{
+"t": "THE VENOM",
+"sub": "200 to 400+ mg per bite",
+"at": 0.5
+}
+],
+"note": "Illustrative: venom extraction"
+},
+{
+"id": "8413544",
+"key": "med13",
+"url": "https://videos.pexels.com/video-files/8413544/8413544-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.393,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE VENOM",
+"t0": 275.958
+},
+{
+"id": "6423035",
+"key": "ven1",
+"url": "https://videos.pexels.com/video-files/6423035/6423035-hd_1920_1080_25fps.mp4",
+"start": 7.19,
+"dur": 6.393,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE VENOM",
+"t0": 282.351,
+"note": "Illustrative: venom extraction"
+},
+{
+"id": "8944970",
+"key": "med9",
+"url": "https://videos.pexels.com/video-files/8944970/8944970-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.393,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE VENOM",
+"t0": 288.744
+},
+{
+"id": "6010955",
+"key": "med1",
+"url": "https://videos.pexels.com/video-files/6010955/6010955-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.393,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE VENOM",
+"t0": 295.137
+},
+{
+"id": "15643047",
+"key": "med11",
+"url": "https://videos.pexels.com/video-files/15643047/15643047-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.393,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE VENOM",
+"t0": 301.53
+},
+{
+"id": "6130125",
+"key": "med20",
+"url": "https://videos.pexels.com/video-files/6130125/6130125-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.393,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE VENOM",
+"t0": 307.923
+},
+{
+"id": "6130551",
+"key": "med18",
+"url": "https://videos.pexels.com/video-files/6130551/6130551-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.393,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE VENOM",
+"t0": 314.316
+},
+{
+"id": "6130120",
+"key": "med4",
+"url": "https://videos.pexels.com/video-files/6130120/6130120-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.393,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE VENOM",
+"t0": 320.709
+},
+{
+"id": "5453380",
+"key": "med21",
+"url": "https://videos.pexels.com/video-files/5453380/5453380-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.393,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE VENOM",
+"t0": 327.102
+},
+{
+"id": "6316134",
+"key": "trl1",
+"url": "https://videos.pexels.com/video-files/6316134/6316134-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.394,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE VENOM",
+"t0": 333.495
+},
+{
+"id": "8944419",
+"key": "amb3",
+"url": "https://videos.pexels.com/video-files/8944419/8944419-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.554,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "HOW DANGEROUS IS IT TO PEOPLE",
+"t0": 339.889,
+"text": [
+{
+"t": "CAN IT KILL YOU?",
+"sub": "What the hospital data says",
+"at": 0.5
+}
+]
+},
+{
+"id": "6520287",
+"key": "amb2",
+"url": "https://videos.pexels.com/video-files/6520287/6520287-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.554,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "HOW DANGEROUS IS IT TO PEOPLE",
+"t0": 346.443
+},
+{
+"id": "4083114",
+"key": "wlk2",
+"url": "https://videos.pexels.com/video-files/4083114/4083114-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.554,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "HOW DANGEROUS IS IT TO PEOPLE",
+"t0": 352.997
+},
+{
+"id": "4083114",
+"key": "wlk2",
+"url": "https://videos.pexels.com/video-files/4083114/4083114-hd_1920_1080_30fps.mp4",
+"start": 7.35,
+"dur": 6.554,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "HOW DANGEROUS IS IT TO PEOPLE",
+"t0": 359.551
+},
+{
+"id": "5453380",
+"key": "med21",
+"url": "https://videos.pexels.com/video-files/5453380/5453380-uhd_3840_2160_25fps.mp4",
+"start": 7.19,
+"dur": 6.554,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "HOW DANGEROUS IS IT TO PEOPLE",
+"t0": 366.105
+},
+{
+"id": "6130110",
+"key": "med3",
+"url": "https://videos.pexels.com/video-files/6130110/6130110-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.554,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "HOW DANGEROUS IS IT TO PEOPLE",
+"t0": 372.659
+},
+{
+"id": "19284380",
+"key": "snk12",
+"url": "https://videos.pexels.com/video-files/19284380/19284380-hd_1920_1080_30fps.mp4",
+"start": 7.6,
+"dur": 6.554,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "HOW DANGEROUS IS IT TO PEOPLE",
+"t0": 379.213,
+"note": "Illustrative: another snake species, not a bushmaster"
+},
+{
+"id": "36657221",
+"key": "trl5",
+"url": "https://videos.pexels.com/video-files/36657221/15540476_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.554,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "HOW DANGEROUS IS IT TO PEOPLE",
+"t0": 385.767
+},
+{
+"id": "5973485",
+"key": "med7",
+"url": "https://videos.pexels.com/video-files/5973485/5973485-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.554,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "HOW DANGEROUS IS IT TO PEOPLE",
+"t0": 392.321
+},
+{
+"id": "40983469",
+"key": "rf5",
+"url": "https://videos.pexels.com/video-files/40983469/17531490_1920_1080_30fps.mp4",
+"start": 7.49,
+"dur": 6.554,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "HOW DANGEROUS IS IT TO PEOPLE",
+"t0": 398.875
+},
+{
+"id": "40983469",
+"key": "rf5",
+"url": "https://videos.pexels.com/video-files/40983469/17531490_1920_1080_30fps.mp4",
+"start": 14.54,
+"dur": 6.554,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "HOW DANGEROUS IS IT TO PEOPLE",
+"t0": 405.429
+},
+{
+"id": "40983469",
+"key": "rf5",
+"url": "https://videos.pexels.com/video-files/40983469/17531490_1920_1080_30fps.mp4",
+"start": 21.6,
+"dur": 6.554,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "HOW DANGEROUS IS IT TO PEOPLE",
+"t0": 411.983
+},
+{
+"id": "29636628",
+"key": "trl3",
+"url": "https://videos.pexels.com/video-files/29636628/12751699_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.55,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "HOW DANGEROUS IS IT TO PEOPLE",
+"t0": 418.537
+}
+]
+}

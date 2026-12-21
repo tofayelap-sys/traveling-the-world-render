@@ -3,12 +3,12 @@
  "sections": {
   "COLD OPEN": {
    "keys": [
+    "ptor1",
     "snk4",
-    "snk4",
-    "snk4",
-    "snk2",
-    "snk2",
-    "snk2"
+    "snk9",
+    "snk8",
+    "fog1",
+    "snk12"
    ],
    "card": null,
    "music": "brahms1",
@@ -28,12 +28,12 @@
   },
   "THE SILENT FATE": {
    "keys": [
-    "snk7",
-    "lea6",
-    "snk7",
-    "snk7",
-    "lea6",
-    "snk8",
+    "fog4",
+    "fog2",
+    "snk2",
+    "lea13",
+    "lea1",
+    "snk9",
     "rf5",
     "trn1"
    ],
@@ -52,14 +52,14 @@
   },
   "HOW BIG IS A BUSHMASTER": {
    "keys": [
-    "snk9",
-    "snk9",
-    "snk9",
-    "snx2",
-    "snk9",
-    "snx2",
-    "snx2",
-    "lea9"
+    "snk13",
+    "snk7",
+    "snk8",
+    "snk7",
+    "cob1",
+    "snk2",
+    "snk7",
+    "snk4"
    ],
    "card": [
     "HOW BIG?",
@@ -76,15 +76,15 @@
   },
   "WHERE BUSHMASTERS LIVE": {
    "keys": [
-    "rf2",
     "fog1",
     "trn3",
-    "rn1",
-    "rn1",
-    "lea19",
+    "trn4",
+    "pcan8",
+    "fog4",
     "parm2",
-    "lea19",
-    "rf2"
+    "rod7",
+    "rod1",
+    "ptor2"
    ],
    "card": [
     "WHERE IT LIVES",
@@ -101,14 +101,14 @@
   },
   "THE ULTIMATE AMBUSH": {
    "keys": [
-    "ngt2",
-    "rod1",
+    "ptor1",
+    "lea14",
     "plm3",
     "lea11",
     "snk7",
     "snk7",
     "rod5",
-    "rod4",
+    "rod1",
     "snk13",
     "rod10"
    ],
@@ -128,15 +128,15 @@
   "THE VENOM": {
    "keys": [
     "ven1",
+    "med13",
     "ven1",
-    "ven1",
-    "ven1",
+    "med9",
     "med1",
     "med11",
-    "med16",
-    "med16",
+    "med20",
+    "med18",
     "med4",
-    "med4",
+    "med21",
     "trl1"
    ],
    "card": [
@@ -161,17 +161,17 @@
   "HOW DANGEROUS IS IT TO PEOPLE": {
    "keys": [
     "amb3",
-    "amb3",
-    "ptor3",
-    "ptor4",
-    "rf9",
+    "amb2",
+    "wlk2",
+    "wlk2",
+    "med21",
     "med3",
-    "snk9",
-    "snk9",
+    "snk12",
+    "trl5",
     "med7",
-    "amb2",
-    "amb2",
-    "amb2",
+    "rf5",
+    "rf5",
+    "rf5",
     "trl3"
    ],
    "card": [
@@ -196,10 +196,10 @@
   "BUSHMASTER VS FER-DE-LANCE": {
    "keys": [
     "snx1",
-    "def1",
-    "trl7",
     "fog2",
-    "lea19",
+    "plm3",
+    "fog2",
+    "fog1",
     "lea20"
    ],
    "card": [
@@ -218,12 +218,12 @@
   "A MOTHER UNDERGROUND": {
    "keys": [
     "egg5",
-    "lea13",
     "egg5",
-    "lea13",
+    "rod7",
+    "lea11",
     "egg5",
-    "egg6",
-    "egg6"
+    "ptor2",
+    "egg5"
    ],
    "card": [
     "A MOTHER UNDERGROUND",
@@ -240,12 +240,12 @@
   },
   "BORN DANGEROUS": {
    "keys": [
-    "snx1",
-    "snx1",
-    "rod5",
-    "snx1",
-    "rod5",
-    "def2"
+    "snk12",
+    "snk12",
+    "snk2",
+    "snk7",
+    "snk7",
+    "pfir3"
    ],
    "card": [
     "BORN DANGEROUS",
@@ -262,14 +262,14 @@
   },
   "THE TWIST": {
    "keys": [
+    "fog4",
+    "fog4",
+    "fog4",
     "med12",
-    "ven1",
-    "def1",
-    "med12",
-    "ven1",
-    "med12",
-    "def1",
-    "def2"
+    "rod5",
+    "rod5",
+    "def2",
+    "def3"
    ],
    "card": [
     "THE TWIST",
@@ -292,14 +292,14 @@
   },
   "ENDING": {
    "keys": [
-    "lea5",
-    "lea5",
-    "snk13",
-    "lea1",
-    "lea5",
-    "rf2",
-    "rf2",
-    "rf2"
+    "rod1",
+    "rod1",
+    "snk2",
+    "lea20",
+    "fog1",
+    "rf5",
+    "fog2",
+    "trn1"
    ],
    "card": null,
    "music": "dvorak9a",
@@ -370,6 +370,11 @@
   "psnl2"
  ],
  "hd_ok": [
+  "cob1",
+  "lea4",
+  "lea14",
+  "med2",
+  "med18",
   "snk2",
   "snk4",
   "snk7",

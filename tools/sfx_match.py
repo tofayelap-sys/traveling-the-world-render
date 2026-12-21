@@ -14,7 +14,7 @@ def cls(i):
     if has(s,'ambulance','paramedic','paramedics','emt'): return 'street'
     if has(s,'hospital','patient','doctor','nurse','syringe','syringes','vaccine','iv','intravenous','clinic','monitor','laboratory','medicine','vials','injection','jar','eggs','egg'): return 'indoor'
     if has(s,'underwater','aquarium','fish','shoal','eel'): return 'underwater'
-    if has(s,'rain','raindrop','rainfall','storm','drench','rains'): return 'rain'
+    if has(s,'rain','rainy','raindrop','rainfall','storm','drench','rains'): return 'rain'
     if has(s,'fire','wildfire','smoke','burnt','burned','charred','scorched'): return 'fire'
     if has(s,'beach','shore','sand'): return 'beach'
     if has(s,'cattle','cows','cowboys','pasture','farm','savanna','savannah','grassland','plains'): return 'field'
