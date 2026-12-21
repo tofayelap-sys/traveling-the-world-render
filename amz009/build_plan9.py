@@ -1,0 +1,103 @@
+# build_plan9.py : merge amz009 + amz009b probes, map script beats -> shot keys by category, write amz009/plan.json (consumed by tools/plan_amz.py)
+import json,os,re,soundfile as sf
+E='amz009'
+def rows(p):
+    if not os.path.exists(p): return []
+    return [l.rstrip('\n').split('\t') for l in open(p) if l.strip()]
+pr={}
+for p in [f'{E}/probe/probe_main.tsv','amz009b/probe/probe.tsv','amz009r/probe/probe.tsv']:
+    for a in rows(p):
+        if len(a)>=6 and not a[0].isdigit():
+            m=re.search(r'/video-files/(\d+)/',a[5]); 
+            if m: a[0]=m[1]
+        if len(a)>=6 and a[0].isdigit() and a[1].isdigit() and int(a[1])>0 and a[5].startswith('http'):
+            if a[0] not in pr or int(a[1])>int(pr[a[0]][1]): pr[a[0]]=a
+open(f'{E}/probe/probe.tsv','w').write(''.join('\t'.join(a)+'\n' for a in pr.values()))
+cand={}
+for p in [f'{E}/candidates_main.txt','amz009b/candidates.txt']:
+    for l in open(p):
+        a=l.split()
+        if len(a)==2 and a[1] not in cand: cand[a[1]]=a[0]
+open(f'{E}/candidates.txt','w').write(''.join(f'{i} {k}\n' for k,i in cand.items()))
+REJECT=set(open(f'{E}/reject.txt').read().split()) if os.path.exists(f'{E}/reject.txt') else set()
+HD_CATS=('mos','fly','cat','ant','lct','bee','ins','aca','hut','min')
+USED=set(open(f'{E}/used_edl_ids.txt').read().split())
+def ok(k):
+    i=cand.get(k); a=pr.get(i)
+    if not a or i in USED or k in REJECT: return False
+    w,h,d=int(a[1]),int(a[2]),float(a[4] or 0)
+    if w<h: return False
+    if w>=3840 and h>=2160 and d>=5.5: return True
+    return k.startswith(HD_CATS) and w>=1920 and d>=5.5
+HD_OK=[k for k in cand if ok(k) and int(pr[cand[k]][1])<3840]
+def cat(k): return re.match(r'[a-z]+',k)[0]
+bycat={}
+for k in cand:
+    if ok(k): bycat.setdefault(cat(k),[]).append(k)
+# 4K first inside each category
+for c in bycat: bycat[c].sort(key=lambda k:(int(pr[cand[k]][1])<3840))
+BK={}
+for l in open(f'{E}/beats_cats.txt'):
+    a=l.split(); BK[a[0]]=[k for c in a[1:] for k in bycat.get(c,[])]
+LEAD,GAP,SECGAP,TAIL=2.5,0.75,1.7,7.0
+beats=[];t=LEAD;prev=None
+for l in open(f'{E}/script.txt'):
+    if not l.startswith('P'): continue
+    pid,sec,_=l.rstrip('\n').split('|',2)
+    if prev and sec!=prev: t+=SECGAP-GAP
+    d=sf.info(f'{E}/tts/{pid}.wav').duration
+    beats.append(dict(id=pid,sec=sec,start=t,end=t+d)); t+=d+GAP; prev=sec
+total=t-GAP+TAIL
+secs=[]
+for b in beats:
+    if not secs or secs[-1]['sec']!=b['sec']: secs.append(dict(sec=b['sec'],t0=b['start']))
+for i,s in enumerate(secs): s['t0']=0 if i==0 else s['t0']-0.6
+for i,s in enumerate(secs): s['t1']=secs[i+1]['t0'] if i+1<len(secs) else total
+keys_by_sec={}; report=[]; budget={}; ptr={}
+P_FALL=[k for k in bycat.get('rf',[])+bycat.get('air',[])]
+for s in secs:
+    span=s['t1']-s['t0']; n=max(1,round(span/6.5))
+    while span/n>8: n+=1
+    while n>1 and span/n<5: n-=1
+    base=span/n; ks=[]
+    sb=[b for b in beats if b['sec']==s['sec']]
+    for j in range(n):
+        a0=s['t0']+j*base; mid=a0+base/2
+        b=min(sb,key=lambda b:0 if b['start']<=mid<=b['end']+GAP else min(abs(mid-b['start']),abs(mid-b['end'])))
+        lst=BK[b['id']]
+        def fits(k):
+            a=pr[cand[k]]; sp=0.8 if int(a[3])>=50 else 1.0
+            return budget.get(k,0.3)+base*sp <= float(a[4])-0.2
+        def use(k):
+            a=pr[cand[k]]; sp=0.8 if int(a[3])>=50 else 1.0; budget[k]=budget.get(k,0.3)+base*sp+0.5
+        # prefer clips not yet used at all, then partially used
+        fresh=[k for k in lst if k not in budget]; old=[k for k in lst if k in budget]
+        order=fresh+old
+        if ks and order and order[0]==ks[-1]: order=order[1:]+order[:1]
+        k=next((x for x in order+P_FALL if fits(x)),None)
+        if k is None: raise SystemExit(f'no clip left for {b["id"]}')
+        use(k); ks.append(k); report.append((s['sec'],j,round(a0,1),b['id'],k))
+    keys_by_sec[s['sec']]=ks
+json.dump(report,open(f'{E}/beat_map.json','w'))
+SECS=[s['sec'] for s in secs]
+MUS={'COLD OPEN':'williamtell','NUMBER 8 ARMY ANTS':'scheherazade_festival','NUMBER 7 THE HUMAN BOTFLY':'hebrides','NUMBER 6 THE ASSASSIN CATERPILLAR':'grieg_aase',
+     'NUMBER 5 KILLER BEES':'brahms_hd','NUMBER 4 SAND FLIES':'hebrides','NUMBER 3 THE BULLET ANT':'williamtell','NUMBER 2 THE KISSING BUG':'grieg_aase',
+     'NUMBER 1 THE MOSQUITO':'scheherazade_festival','THE TWIST':'hebrides','ENDING':'scheherazade_festival'}
+CARD={'NUMBER 8 ARMY ANTS':['#8 ARMY ANTS','Eciton burchellii'],'NUMBER 7 THE HUMAN BOTFLY':['#7 HUMAN BOTFLY','Dermatobia hominis'],
+      'NUMBER 6 THE ASSASSIN CATERPILLAR':['#6 ASSASSIN CATERPILLAR','Lonomia'],'NUMBER 5 KILLER BEES':['#5 KILLER BEES','Africanized honey bees'],
+      'NUMBER 4 SAND FLIES':['#4 SAND FLIES','Carriers of leishmaniasis'],'NUMBER 3 THE BULLET ANT':['#3 BULLET ANT','Paraponera clavata'],
+      'NUMBER 2 THE KISSING BUG':['#2 KISSING BUG','Chagas disease'],'NUMBER 1 THE MOSQUITO':['#1 THE MOSQUITO','Malaria · dengue'],'THE TWIST':['THE TWIST','']}
+SFX={'COLD OPEN':[['impact',0.4,0.35]],'NUMBER 3 THE BULLET ANT':[['impact',0.3,0.3]],'NUMBER 1 THE MOSQUITO':[['impact',0.3,0.3]]}
+stand=[k for k in cand if cat(k) in ('ant','lct','cat','fly','mos','ins','wsp','mth','bee')]
+LBL={'ant':'Illustrative: other ant species','lct':'Illustrative: leafcutter/weaver ants','cat':'Illustrative: other caterpillar species, not Lonomia',
+     'fly':'Illustrative: other fly species','mos':'Illustrative: other insects','ins':'Illustrative: other insects','wsp':'Illustrative footage','mth':'Illustrative footage','bee':'Illustrative: honey bees (Africanized bees look the same)'}
+notes={k:LBL[cat(k)] for k in stand}
+for k in cand:
+    if cat(k) in ('hos','lab','mic','aca','min','hut','hmk'): notes[k]='Illustrative footage'
+ch=[SECS[:3],SECS[3:6],SECS[6:8],SECS[8:]]
+P=dict(name='AMAZON_EP009_DANGEROUS_INSECTS',sections={s:dict(keys=keys_by_sec[s],card=CARD.get(s),music=MUS[s],amb=[['forest_day',0.9]],sfx=SFX.get(s,[])) for s in SECS},
+       fallback=P_FALL[:10],chapters=ch,stand_in=stand,hd_ok=HD_OK,notes=notes)
+json.dump(P,open(f'{E}/plan.json','w'),indent=1)
+print('cats',{c:len(v) for c,v in bycat.items()})
+print('beats with no usable key:',[b for b,v in BK.items() if not v])
+print('total',round(total,1),'shots',len(report),'hd shots',sum(1 for r in report if r[4] in HD_OK))
