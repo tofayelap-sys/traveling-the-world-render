@@ -1,6 +1,6 @@
-requiem|Requiem Lacrimosa Mozart
-aquarium|Carnival of the Animals Aquarium Saint-Saens
-beethoven5|Symphony No. 5 Beethoven first movement Allegro con brio
-moonlight|Moonlight Sonata first movement Beethoven
-swan|Carnival of the Animals The Swan Saint-Saens
-morning|Peer Gynt Morning Mood Grieg
+beethoven5|Beethoven Symphony No. 5 Allegro con brio
+tchaik6|Tchaikovsky Symphony No. 6 Pathetique Adagio
+brahms3|Brahms Symphony No. 3 Poco allegretto
+swan|Saint-Saens The Swan
+moonlight|Beethoven Moonlight Sonata Adagio sostenuto
+nuages|Debussy Nocturnes Nuages
