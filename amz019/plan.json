@@ -1,0 +1,558 @@
+{
+ "name": "AMAZON_EP019_AMAZON_RIVER_AT_NIGHT",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "37796552_1",
+    "34209258_2",
+    "12510184_3",
+    "6813182",
+    "11805484_5",
+    "38774227_6",
+    "31210334_7",
+    "36213546"
+   ],
+   "card": null,
+   "music": "hebrides",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     23.2,
+     0.25
+    ],
+    [
+     "heartbeat",
+     37.8,
+     0.3
+    ]
+   ]
+  },
+  "SIX PM": {
+   "keys": [
+    "17479442",
+    "24863022",
+    "12276464",
+    "px108366_12",
+    "px27784_13",
+    "7010435_14",
+    "27999843",
+    "9870516"
+   ],
+   "card": [
+    "6:00 PM",
+    "Are piranhas active at night?"
+   ],
+   "music": "hebrides",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "SEVEN PM": {
+   "keys": [
+    "9763020_17",
+    "31349922",
+    "38774227_19",
+    "9763020_20",
+    "856905",
+    "854241",
+    "29732953",
+    "15049265"
+   ],
+   "card": [
+    "7:00 PM",
+    "The flower that takes prisoners"
+   ],
+   "music": "scheherazade_prince",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     48.5,
+     0.2
+    ]
+   ]
+  },
+  "EIGHT PM": {
+   "keys": [
+    "27533899",
+    "11284186_26",
+    "34660143",
+    "3824572",
+    "6134625_29",
+    "36388587_30",
+    "5950830",
+    "20600433_32"
+   ],
+   "card": [
+    "8:00 PM",
+    "The night shift"
+   ],
+   "music": "borodin_steppes",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "NINE PM": {
+   "keys": [
+    "18359613",
+    "31210334_34",
+    "19323491_35",
+    "14919483",
+    "11839732",
+    "19323491_38",
+    "10577610_39",
+    "12366399_40",
+    "11179194_41",
+    "20600433_42",
+    "10557668_43",
+    "17026461_44",
+    "17026461_45"
+   ],
+   "card": [
+    "9:00 PM",
+    "Why do caiman eyes glow?"
+   ],
+   "music": "mountainking",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     7.0,
+     0.3
+    ],
+    [
+     "impact",
+     50.5,
+     0.25
+    ]
+   ]
+  },
+  "TEN PM": {
+   "keys": [
+    "37842047",
+    "4148339",
+    "34743427",
+    "30281924_49",
+    "px67495_50",
+    "41018753",
+    "10072115",
+    "30265677",
+    "20173622"
+   ],
+   "card": [
+    "10:00 PM",
+    "The bat that goes fishing"
+   ],
+   "music": "scheherazade_kalender",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "ELEVEN PM": {
+   "keys": [
+    "4317423_55",
+    "34917979",
+    "30143834_57",
+    "30143834_58",
+    "3824572_59",
+    "11805484_60",
+    "38924524",
+    "34645278",
+    "12366399_63",
+    "12999252"
+   ],
+   "card": [
+    "11:00 PM",
+    "Eight thousand silent signals"
+   ],
+   "music": "nocturne",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "MIDNIGHT": {
+   "keys": [
+    "33000377",
+    "27379212_66",
+    "33000377_67",
+    "20142904",
+    "27379210_69",
+    "10557668_70",
+    "34776107"
+   ],
+   "card": [
+    "12:00 AM",
+    "Something is breathing"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     3.4,
+     0.5
+    ]
+   ]
+  },
+  "ONE AM": {
+   "keys": [
+    "11391501_72",
+    "31940568",
+    "32781393",
+    "34595565",
+    "13521007_76",
+    "13521007_77",
+    "34595564_78"
+   ],
+   "card": [
+    "1:00 AM",
+    "Forty-one thousand visitors"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "THREE AM": {
+   "keys": [
+    "39598557_79",
+    "28166130",
+    "27645925",
+    "40312777",
+    "10904401",
+    "29628756",
+    "29756785",
+    "35461543",
+    "28318014",
+    "6831478"
+   ],
+   "card": [
+    "3:00 AM",
+    "The lights that eat"
+   ],
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     24.0,
+     0.22
+    ]
+   ]
+  },
+  "DAWN": {
+   "keys": [
+    "28647793",
+    "38774227_90",
+    "4402163",
+    "39405313",
+    "11584753",
+    "35770225",
+    "32723569",
+    "40455193_96",
+    "9403828",
+    "2882182",
+    "34226579_99"
+   ],
+   "card": [
+    "5:30 AM",
+    "The bird that hates the light"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "ENDING": {
+   "keys": [
+    "6877258",
+    "37137791_101",
+    "17045230",
+    "29581749",
+    "27379212_104",
+    "34989117"
+   ],
+   "card": null,
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     24.5,
+     0.2
+    ]
+   ]
+  }
+ },
+ "fallback": [
+  "37796552_1"
+ ],
+ "chapters": [
+  [
+   "COLD OPEN",
+   "SIX PM",
+   "SEVEN PM"
+  ],
+  [
+   "EIGHT PM",
+   "NINE PM"
+  ],
+  [
+   "TEN PM",
+   "ELEVEN PM",
+   "MIDNIGHT"
+  ],
+  [
+   "ONE AM",
+   "THREE AM",
+   "DAWN",
+   "ENDING"
+  ]
+ ],
+ "stand_in": [],
+ "pad": 0.1,
+ "starts": {
+  "37796552_1": 6.5,
+  "34209258_2": 8.0,
+  "12510184_3": 8.0,
+  "11805484_5": 8.0,
+  "38774227_6": 0.3,
+  "31210334_7": 22.3,
+  "px108366_12": 7.2,
+  "px27784_13": 7.4,
+  "7010435_14": 0.5,
+  "9763020_17": 0.3,
+  "38774227_19": 7.6,
+  "9763020_20": 9.0,
+  "11284186_26": 8.0,
+  "6134625_29": 7.1,
+  "36388587_30": 7.5,
+  "20600433_32": 7.0,
+  "31210334_34": 29.5,
+  "19323491_35": 14.8,
+  "19323491_38": 22.5,
+  "10577610_39": 8.0,
+  "12366399_40": 8.0,
+  "11179194_41": 7.4,
+  "20600433_42": 14.5,
+  "10557668_43": 0.3,
+  "17026461_44": 0.3,
+  "17026461_45": 8.0,
+  "30281924_49": 10.0,
+  "px67495_50": 8.2,
+  "4317423_55": 8.0,
+  "30143834_57": 14.0,
+  "30143834_58": 21.5,
+  "3824572_59": 10.0,
+  "11805484_60": 15.0,
+  "12366399_63": 20.0,
+  "27379212_66": 24.9,
+  "33000377_67": 9.0,
+  "27379210_69": 25.8,
+  "10557668_70": 15.0,
+  "11391501_72": 8.0,
+  "13521007_76": 0.3,
+  "13521007_77": 16.0,
+  "34595564_78": 7.0,
+  "39598557_79": 8.0,
+  "38774227_90": 15.5,
+  "40455193_96": 8.0,
+  "34226579_99": 12.1,
+  "37137791_101": 8.5,
+  "27379212_104": 11.0
+ },
+ "hd_ok": [
+  "11391501_72",
+  "11584753",
+  "12366399_40",
+  "12366399_63",
+  "17045230",
+  "19323491_35",
+  "19323491_38",
+  "27533899",
+  "27645925",
+  "28166130",
+  "28318014",
+  "29756785",
+  "30265677",
+  "32723569",
+  "33000377",
+  "33000377_67",
+  "34595564_78",
+  "34595565",
+  "34660143",
+  "34743427",
+  "34776107",
+  "36213546",
+  "3824572",
+  "3824572_59",
+  "41018753",
+  "4148339",
+  "6813182",
+  "854241",
+  "9763020_17",
+  "9763020_20"
+ ],
+ "notes": {
+  "37796552_1": "Illustrative",
+  "34209258_2": "The Amazon",
+  "12510184_3": "Illustrative",
+  "6813182": "Illustrative",
+  "11805484_5": "Illustrative: other fish",
+  "38774227_6": "Illustrative: water lilies, other species",
+  "31210334_7": "Illustrative: crocodilians",
+  "36213546": "Illustrative: other herons",
+  "17479442": "Illustrative: another river",
+  "24863022": "Illustrative: another river",
+  "12276464": "Illustrative: another river",
+  "px108366_12": "Illustrative: other fish",
+  "px27784_13": "Illustrative: other fish",
+  "7010435_14": "Illustrative: other fish",
+  "27999843": "Illustrative: another river",
+  "9870516": "Illustrative: another river",
+  "9763020_17": "Illustrative: water lilies, other species",
+  "31349922": "Illustrative: water lilies, other species",
+  "38774227_19": "Illustrative: water lilies, other species",
+  "9763020_20": "Illustrative: water lilies, other species",
+  "856905": "Illustrative: water lilies, other species",
+  "854241": "Illustrative",
+  "29732953": "Illustrative",
+  "15049265": "Illustrative: water lilies, other species",
+  "27533899": "Illustrative",
+  "11284186_26": "Illustrative: other fish",
+  "34660143": "Illustrative: other fish",
+  "3824572": "Angelfish, an Amazon species",
+  "6134625_29": "Illustrative",
+  "36388587_30": "Redtail catfish, an Amazon species",
+  "5950830": "Illustrative",
+  "20600433_32": "Illustrative: crocodilians",
+  "18359613": "Illustrative",
+  "31210334_34": "Illustrative: crocodilians",
+  "19323491_35": "Illustrative: crocodilians",
+  "14919483": "Illustrative",
+  "11839732": "Illustrative",
+  "19323491_38": "Illustrative: crocodilians",
+  "10577610_39": "Illustrative",
+  "12366399_40": "Illustrative",
+  "11179194_41": "Illustrative: crocodilians",
+  "20600433_42": "Illustrative: crocodilians",
+  "10557668_43": "Illustrative",
+  "17026461_44": "Illustrative: another ray",
+  "17026461_45": "Illustrative: another ray",
+  "37842047": "Illustrative: other bats",
+  "4148339": "Illustrative: other bats",
+  "34743427": "Illustrative",
+  "30281924_49": "Illustrative",
+  "px67495_50": "Illustrative: other bats",
+  "41018753": "Illustrative: other bats",
+  "10072115": "Illustrative: a cormorant",
+  "30265677": "Illustrative: other herons",
+  "20173622": "Illustrative: a cormorant",
+  "4317423_55": "Illustrative",
+  "34917979": "Illustrative: other fish",
+  "30143834_57": "Illustrative: other fish",
+  "30143834_58": "Illustrative: other fish",
+  "3824572_59": "Angelfish, an Amazon species",
+  "11805484_60": "Illustrative: other fish",
+  "38924524": "Illustrative: another river",
+  "34645278": "Illustrative",
+  "12366399_63": "Illustrative",
+  "12999252": "Illustrative",
+  "33000377": "Illustrative",
+  "27379212_66": "Aquarium: large river fish",
+  "33000377_67": "Illustrative",
+  "20142904": "Illustrative",
+  "27379210_69": "Aquarium: large river fish",
+  "10557668_70": "Illustrative",
+  "34776107": "Illustrative",
+  "11391501_72": "Illustrative: another turtle species",
+  "31940568": "Illustrative: another turtle species",
+  "32781393": "Illustrative: another turtle species",
+  "34595565": "Illustrative: sea turtle hatchling",
+  "13521007_76": "Illustrative: another turtle species",
+  "13521007_77": "Illustrative: another turtle species",
+  "34595564_78": "Illustrative: sea turtle hatchling",
+  "39598557_79": "Illustrative",
+  "28166130": "Illustrative",
+  "27645925": "Illustrative",
+  "40312777": "Illustrative",
+  "10904401": "Illustrative",
+  "29628756": "Illustrative",
+  "29756785": "Illustrative: points of light",
+  "35461543": "Illustrative: a firefly",
+  "28318014": "Illustrative: insects at a lamp",
+  "6831478": "Illustrative",
+  "28647793": "Illustrative: another river",
+  "38774227_90": "Illustrative: water lilies, other species",
+  "4402163": "Illustrative: water lilies, other species",
+  "39405313": "Illustrative: water lilies, other species",
+  "11584753": "Illustrative",
+  "35770225": "Illustrative: water lilies, other species",
+  "32723569": "Illustrative: other herons",
+  "40455193_96": "Illustrative: other herons",
+  "9403828": "Illustrative",
+  "2882182": "Illustrative",
+  "34226579_99": "Illustrative",
+  "6877258": "Illustrative",
+  "37137791_101": "Illustrative",
+  "17045230": "The Amazon",
+  "29581749": "Illustrative: another river",
+  "27379212_104": "Aquarium: large river fish",
+  "34989117": "Illustrative: another river"
+ }
+}

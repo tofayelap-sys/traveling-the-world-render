@@ -1,0 +1,427 @@
+{
+ "total": 676.616,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 11.115
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 14.365,
+   "dur": 9.024
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 24.139,
+   "dur": 3.968
+  },
+  {
+   "id": "P004",
+   "sec": "COLD OPEN",
+   "start": 28.857,
+   "dur": 12.544
+  },
+  {
+   "id": "P005",
+   "sec": "COLD OPEN",
+   "start": 42.151,
+   "dur": 6.549
+  },
+  {
+   "id": "P006",
+   "sec": "SIX PM",
+   "start": 50.4,
+   "dur": 12.331
+  },
+  {
+   "id": "P007",
+   "sec": "SIX PM",
+   "start": 63.481,
+   "dur": 7.616
+  },
+  {
+   "id": "P008",
+   "sec": "SIX PM",
+   "start": 71.847,
+   "dur": 10.005
+  },
+  {
+   "id": "P009",
+   "sec": "SIX PM",
+   "start": 82.602,
+   "dur": 11.947
+  },
+  {
+   "id": "P010",
+   "sec": "SIX PM",
+   "start": 95.299,
+   "dur": 6.571
+  },
+  {
+   "id": "P011",
+   "sec": "SEVEN PM",
+   "start": 103.569,
+   "dur": 11.285
+  },
+  {
+   "id": "P012",
+   "sec": "SEVEN PM",
+   "start": 115.605,
+   "dur": 13.141
+  },
+  {
+   "id": "P013",
+   "sec": "SEVEN PM",
+   "start": 129.496,
+   "dur": 7.936
+  },
+  {
+   "id": "P014",
+   "sec": "SEVEN PM",
+   "start": 138.182,
+   "dur": 9.643
+  },
+  {
+   "id": "P015",
+   "sec": "SEVEN PM",
+   "start": 148.575,
+   "dur": 8.043
+  },
+  {
+   "id": "P016",
+   "sec": "EIGHT PM",
+   "start": 158.317,
+   "dur": 8.661
+  },
+  {
+   "id": "P017",
+   "sec": "EIGHT PM",
+   "start": 167.729,
+   "dur": 10.773
+  },
+  {
+   "id": "P018",
+   "sec": "EIGHT PM",
+   "start": 179.252,
+   "dur": 9.813
+  },
+  {
+   "id": "P019",
+   "sec": "EIGHT PM",
+   "start": 189.815,
+   "dur": 9.109
+  },
+  {
+   "id": "P020",
+   "sec": "EIGHT PM",
+   "start": 199.675,
+   "dur": 9.685
+  },
+  {
+   "id": "P021",
+   "sec": "NINE PM",
+   "start": 211.06,
+   "dur": 10.645
+  },
+  {
+   "id": "P022",
+   "sec": "NINE PM",
+   "start": 222.455,
+   "dur": 11.925
+  },
+  {
+   "id": "P023",
+   "sec": "NINE PM",
+   "start": 235.131,
+   "dur": 7.339
+  },
+  {
+   "id": "P024",
+   "sec": "NINE PM",
+   "start": 243.219,
+   "dur": 12.715
+  },
+  {
+   "id": "P025",
+   "sec": "NINE PM",
+   "start": 256.684,
+   "dur": 7.488
+  },
+  {
+   "id": "P026",
+   "sec": "NINE PM",
+   "start": 264.922,
+   "dur": 16.768
+  },
+  {
+   "id": "P027",
+   "sec": "NINE PM",
+   "start": 282.44,
+   "dur": 10.88
+  },
+  {
+   "id": "P028",
+   "sec": "TEN PM",
+   "start": 295.02,
+   "dur": 8.896
+  },
+  {
+   "id": "P029",
+   "sec": "TEN PM",
+   "start": 304.666,
+   "dur": 12.501
+  },
+  {
+   "id": "P030",
+   "sec": "TEN PM",
+   "start": 317.917,
+   "dur": 8.405
+  },
+  {
+   "id": "P031",
+   "sec": "TEN PM",
+   "start": 327.073,
+   "dur": 8.725
+  },
+  {
+   "id": "P032",
+   "sec": "TEN PM",
+   "start": 336.548,
+   "dur": 10.411
+  },
+  {
+   "id": "P033",
+   "sec": "TEN PM",
+   "start": 347.709,
+   "dur": 6.208
+  },
+  {
+   "id": "P034",
+   "sec": "ELEVEN PM",
+   "start": 355.617,
+   "dur": 12.075
+  },
+  {
+   "id": "P035",
+   "sec": "ELEVEN PM",
+   "start": 368.441,
+   "dur": 10.923
+  },
+  {
+   "id": "P036",
+   "sec": "ELEVEN PM",
+   "start": 380.114,
+   "dur": 11.627
+  },
+  {
+   "id": "P037",
+   "sec": "ELEVEN PM",
+   "start": 392.491,
+   "dur": 14.037
+  },
+  {
+   "id": "P038",
+   "sec": "ELEVEN PM",
+   "start": 407.278,
+   "dur": 8.405
+  },
+  {
+   "id": "P039",
+   "sec": "MIDNIGHT",
+   "start": 417.383,
+   "dur": 9.195
+  },
+  {
+   "id": "P040",
+   "sec": "MIDNIGHT",
+   "start": 427.328,
+   "dur": 10.283
+  },
+  {
+   "id": "P041",
+   "sec": "MIDNIGHT",
+   "start": 438.361,
+   "dur": 11.136
+  },
+  {
+   "id": "P042",
+   "sec": "MIDNIGHT",
+   "start": 450.247,
+   "dur": 13.781
+  },
+  {
+   "id": "P043",
+   "sec": "ONE AM",
+   "start": 465.728,
+   "dur": 6.784
+  },
+  {
+   "id": "P044",
+   "sec": "ONE AM",
+   "start": 473.262,
+   "dur": 12.011
+  },
+  {
+   "id": "P045",
+   "sec": "ONE AM",
+   "start": 486.023,
+   "dur": 14.315
+  },
+  {
+   "id": "P046",
+   "sec": "ONE AM",
+   "start": 501.087,
+   "dur": 7.211
+  },
+  {
+   "id": "P047",
+   "sec": "THREE AM",
+   "start": 509.998,
+   "dur": 11.669
+  },
+  {
+   "id": "P048",
+   "sec": "THREE AM",
+   "start": 522.417,
+   "dur": 18.261
+  },
+  {
+   "id": "P049",
+   "sec": "THREE AM",
+   "start": 541.429,
+   "dur": 8.149
+  },
+  {
+   "id": "P050",
+   "sec": "THREE AM",
+   "start": 550.328,
+   "dur": 11.435
+  },
+  {
+   "id": "P051",
+   "sec": "THREE AM",
+   "start": 562.513,
+   "dur": 7.979
+  },
+  {
+   "id": "P052",
+   "sec": "DAWN",
+   "start": 572.191,
+   "dur": 9.28
+  },
+  {
+   "id": "P053",
+   "sec": "DAWN",
+   "start": 582.221,
+   "dur": 12.459
+  },
+  {
+   "id": "P054",
+   "sec": "DAWN",
+   "start": 595.43,
+   "dur": 12.501
+  },
+  {
+   "id": "P055",
+   "sec": "DAWN",
+   "start": 608.681,
+   "dur": 11.648
+  },
+  {
+   "id": "P056",
+   "sec": "DAWN",
+   "start": 621.079,
+   "dur": 7.403
+  },
+  {
+   "id": "P057",
+   "sec": "DAWN",
+   "start": 629.232,
+   "dur": 9.92
+  },
+  {
+   "id": "P058",
+   "sec": "ENDING",
+   "start": 640.852,
+   "dur": 9.707
+  },
+  {
+   "id": "P059",
+   "sec": "ENDING",
+   "start": 651.309,
+   "dur": 7.488
+  },
+  {
+   "id": "P060",
+   "sec": "ENDING",
+   "start": 659.547,
+   "dur": 10.069
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 49.8
+  },
+  {
+   "sec": "SIX PM",
+   "t0": 49.8,
+   "t1": 102.969
+  },
+  {
+   "sec": "SEVEN PM",
+   "t0": 102.969,
+   "t1": 157.717
+  },
+  {
+   "sec": "EIGHT PM",
+   "t0": 157.717,
+   "t1": 210.46
+  },
+  {
+   "sec": "NINE PM",
+   "t0": 210.46,
+   "t1": 294.42
+  },
+  {
+   "sec": "TEN PM",
+   "t0": 294.42,
+   "t1": 355.017
+  },
+  {
+   "sec": "ELEVEN PM",
+   "t0": 355.017,
+   "t1": 416.783
+  },
+  {
+   "sec": "MIDNIGHT",
+   "t0": 416.783,
+   "t1": 465.128
+  },
+  {
+   "sec": "ONE AM",
+   "t0": 465.128,
+   "t1": 509.398
+  },
+  {
+   "sec": "THREE AM",
+   "t0": 509.398,
+   "t1": 571.591
+  },
+  {
+   "sec": "DAWN",
+   "t0": 571.591,
+   "t1": 640.252
+  },
+  {
+   "sec": "ENDING",
+   "t0": 640.252,
+   "t1": 676.616
+  }
+ ]
+}
