@@ -74,7 +74,7 @@
 74 zoo2 0.5
 75 31320313 1
 76 otter1 7.6
-77 cargoship5 3
+77 furcoat3 2
 78 canoerive14 2
 79 binocular4 2
 80 otter6 33
