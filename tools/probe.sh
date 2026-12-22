@@ -21,6 +21,12 @@ while read -u3 id url; do
     d=$(timeout 60 ffprobe -v error -show_entries format=duration -of csv=p=0 "$loc")
     for p in 0.1 0.5 0.9; do t=$(python3 -c "print(round(float('$d')*$p,2))"); timeout 90 ffmpeg -v error -ss $t -i "$loc" -frames:v 1 -vf scale=384:-2 -y /tmp/f_$p.jpg; done
     convert /tmp/f_0.1.jpg /tmp/f_0.5.jpg /tmp/f_0.9.jpg +append -gravity NorthWest -fill yellow -undercolor black -pointsize 22 -annotate +4+4 "$id  ${d%.*}s ${F}fps" $E/probe/f/$id.jpg
+    if grep -q "^$id .*dense" $E/candidates.txt; then   # "id key dense": one frame every 2.5 s, 6 per row
+      n=0; rm -f /tmp/dn_*.jpg
+      for t in $(python3 -c "d=float('$d'); t=0.2
+while t<d: print(round(t,1)); t+=2.5"); do timeout 90 ffmpeg -v error -ss $t -i "$loc" -frames:v 1 -vf scale=192:-2 -y /tmp/dn_$(printf %03d $n).jpg && convert /tmp/dn_$(printf %03d $n).jpg -fill yellow -undercolor black -pointsize 16 -annotate +2+14 "$t" /tmp/dn_$(printf %03d $n).jpg; n=$((n+1)); done
+      montage /tmp/dn_*.jpg -tile 6x -geometry 192x108+0+0 $E/probe/f/${id}_dense.jpg
+    fi
   fi
   pl="$loc"; [[ "$url" == *pixabay.com* ]] && pl="$url"; printf "%s\t%s\t%s\t%s\t%s\t%s\n" $id $W $H $F $d "$pl" >> $T
   echo "$id $W x $H $F $d"
