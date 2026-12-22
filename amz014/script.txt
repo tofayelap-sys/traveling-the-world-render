@@ -1,0 +1,57 @@
+P001|COLD OPEN|This fish can drown. It can weigh more than two grown men, and it lives its whole life in a river. But if it stays under for too long, it will die.
+P002|COLD OPEN|So every ten to twenty minutes, it has to come up. The surface breaks, and there's a sound that carries far across the lake. It sounds like a cough.
+P003|COLD OPEN|Piranhas can't bite through its armor. But for a long time, that one breath gave it away to the only hunter it couldn't escape. Us.
+P004|COLD OPEN|How big does it really get? Can it hurt you? Why does a fish need air? And how did the breath that almost wiped it out become the very thing that saved it?
+P005|WHAT IS AN ARAPAIMA|This is the arapaima. In Brazil, they call it the pirarucu. The name comes from two Tupi words. Fish, and red, for the color that burns along its tail.
+P006|WHAT IS AN ARAPAIMA|In Peru, it's the paiche. It lives in the slow rivers, lakes and flooded forests of the Amazon. And its family is very old. Fossils almost identical to it, found in Colombia, are millions of years old.
+P007|WHAT IS AN ARAPAIMA|Mountains rose. Rivers changed direction. And this fish barely changed at all. So what was it getting so right?
+P008|HOW BIG DO ARAPAIMA GET|Let's start with the question everyone asks. How big does an arapaima get? You'll often read fifteen feet. But nobody has reported a fish that size for many years.
+P009|HOW BIG DO ARAPAIMA GET|The longest one ever verified was just over ten feet. And the top weight is about four hundred and forty pounds. That still makes it one of the biggest freshwater fish on Earth.
+P010|HOW BIG DO ARAPAIMA GET|Most of the ones people see today are seven or eight feet long, and around two hundred pounds. Picture that, passing under a small wooden canoe.
+P011|HOW BIG DO ARAPAIMA GET|And it gets big at a shocking speed. A baby just a few inches long can reach about three feet in a single rainy season. To grow like that, it needs a lot of food, and a lot of oxygen. And in these waters, oxygen is the problem.
+P012|WHY DOES IT BREATHE AIR|When the dry season comes, the river pulls back. Lakes are cut off. They shrink, and they heat up. And the oxygen in the water runs low.
+P013|WHY DOES IT BREATHE AIR|For most fish, that's a trap. They get slower. They struggle at the surface. But the arapaima just comes up, takes one gulp of air, and sinks back into the dark.
+P014|WHY DOES IT BREATHE AIR|It does it with the swim bladder, the same organ that other fish use to float. In the arapaima, it opens into the mouth, and works like a lung.
+P015|WHY DOES IT BREATHE AIR|So when everything around it is running out of breath, the giant is still at full power. Now think about what that means, if you happen to be a smaller fish in the same lake.
+P016|HOW DO ARAPAIMA HUNT|It doesn't chase. It waits, close to the surface, almost without moving. Its mouth is turned up, toward the light. And when something comes close enough, the mouth opens.
+P017|HOW DO ARAPAIMA HUNT|Water rushes in, and the prey goes with it. One gulp. It's so loud that people compare it to a clap.
+P018|HOW DO ARAPAIMA HUNT|Then comes the strangest part. Its tongue is made of bone, and it's covered in teeth. It presses its food against the roof of its mouth, and crushes it.
+P019|HOW DO ARAPAIMA HUNT|It mostly eats fish. But it also takes fruit, seeds and insects. And if a bird is resting on a branch, just above the water, that branch isn't as safe as it looks.
+P020|HOW DO ARAPAIMA HUNT|Because an arapaima can launch itself out of the river, in one short burst. National Geographic lists birds, lizards, even small monkeys among its prey. But there's one famous neighbor that it doesn't have to fear.
+P021|PIRANHA-PROOF|It shares these lakes with piranhas. So engineers in California asked a simple question. What happens when a piranha bites an arapaima?
+P022|PIRANHA-PROOF|They built a machine to find out. They fixed real piranha teeth to a steel punch, and pressed them into an arapaima's scale. The teeth went part of the way in. And then they cracked.
+P023|PIRANHA-PROOF|It wasn't the armor that broke. It was the piranha. Those scales can grow up to four inches long, each one as thick as a grain of rice.
+P024|PIRANHA-PROOF|The outside is hard, like enamel. The inside is made of tough, twisted layers of collagen, that bend instead of snapping. If a crack starts, the scale holds it in one place.
+P025|PIRANHA-PROOF|Now scientists study it, hoping to design better body armor for people. But this armored giant has a gentle side that almost nobody expects.
+P026|THE FATHER|After the eggs hatch, the father doesn't leave. For up to three months, he swims with a cloud of tiny young, gathered just above his head.
+P027|THE FATHER|His head turns dark. Researchers think it helps to hide the babies against it, because they're dark, too. And they also have to come up for air. So he rises with them.
+P028|THE FATHER|And then there's the milk. Indigenous people have a name for it. Arapaima milk. They say the young feed from their parents' heads. It sounds like a legend. Fish don't make milk.
+P029|THE FATHER|But a whitish fluid really does come out of the parents' heads. In 2017, scientists tested it. They found more than four hundred proteins. And one of the hormones in it was prolactin. The same hormone that helps human mothers make milk.
+P030|THE FATHER|Does it feed the babies? Protect them? Call them back? Nobody has proved it yet. But one thing is certain. This is a father that you don't want to surprise.
+P031|IS THE ARAPAIMA DANGEROUS|So, is the arapaima dangerous to humans? It doesn't hunt people. We couldn't find one reliable record of an arapaima eating a person.
+P032|IS THE ARAPAIMA DANGEROUS|But the head is solid bone. And when it's trapped, or guarding its young, it can leap. One fish biologist called that head a missile.
+P033|IS THE ARAPAIMA DANGEROUS|There are stories along the river of men knocked unconscious, and even killed. Those stories are hard to confirm. But two hundred pounds, flying at a small canoe? The people who fish for it take that seriously.
+P034|IS THE ARAPAIMA DANGEROUS|And yet, for all of that power, every one of these giants has the same weakness. It can't stay hidden. And the fishermen knew it.
+P035|THE BREATH THAT BETRAYED IT|Here is how the hunt worked. A man stands in a canoe, with a harpoon. He sees a ripple. He hears the breath. He marks the spot. And then, he doesn't move.
+P036|THE BREATH THAT BETRAYED IT|Ten minutes. Fifteen. He knows that it has to come back. It has no choice. And when the water opens again, he throws.
+P037|THE BREATH THAT BETRAYED IT|With a harpoon, most throws still missed. The fish had a chance. But from the 1960s, bigger boats came, and commercial fishing took over. And the fish that couldn't hide began to disappear.
+P038|THE BREATH THAT BETRAYED IT|By the 1970s, catches were falling. Lake after lake went quiet. The arapaima was placed under an international treaty, the one that controls trade in threatened wildlife.
+P039|THE BREATH THAT BETRAYED IT|Fishing bans came. But in a forest this big, a ban is only a piece of paper. The fish were simply sold in secret. So who could protect a giant that nobody was watching?
+P040|THE MEN WHO COUNT BREATHS|The answer was already sitting in the canoes. At the Mamirauá Reserve, in Brazil, the biologist Leandro Castello learned something from the local fishermen.
+P041|THE MEN WHO COUNT BREATHS|They could tell the fish apart by their breaths. An angry one. A calm one. From one short glimpse, they could judge its size, and its weight. They even had their own words for it.
+P042|THE MEN WHO COUNT BREATHS|So the men who used to hunt by the breath began to count by it. They sit in silence, each one watching his own piece of the lake. And every time a giant comes up, they add it to the list.
+P043|THE MEN WHO COUNT BREATHS|When scientists checked those counts against fish that had been caught and tagged, the two matched closely. No radar. No cameras. Just people, listening.
+P044|THE MEN WHO COUNT BREATHS|Then came the deal. Count the fish. Guard the lake. And you can catch up to thirty percent of the adults. The rest have to stay. It's their lake, so it's their future.
+P045|THE MEN WHO COUNT BREATHS|Did it work? In one area, they counted about three hundred and sixty adults in 1999. A year later, almost a thousand. Two years later, more than fourteen hundred.
+P046|THE MEN WHO COUNT BREATHS|Along another river, scientists compared the lakes. In the open ones, they found an average of nine arapaima. In the lakes that families were guarding? Three hundred and five.
+P047|THE MEN WHO COUNT BREATHS|But guarding them isn't free. Families take turns at floating guard posts, at the mouth of the lake. And standing up to poachers can be deadly. In 2022, a journalist who was investigating illegal fishing was killed in the western Amazon, along with the Indigenous rights expert at his side.
+P048|LISTENING TO GIANTS|The people here are still watching. But when the river floods, the arapaima swim away into the drowned forest, where it's almost impossible to count them. For months, they seem to vanish.
+P049|LISTENING TO GIANTS|Until someone put a microphone in the water. A team led from Cornell University left six recorders in that reserve for ten months. And they trained a computer to pick out one sound.
+P050|LISTENING TO GIANTS|It heard fifty thousand, two hundred and seventy-three breaths. By day, by night, and even in the flooded forest. The study came out in November, 2026.
+P051|LISTENING TO GIANTS|It showed them leaving the lakes with the flood, and coming home when the water fell. And it showed something else. The giants were most active in the dark.
+P052|THE WRONG RIVER|But there's a twist. Because there's one place where people don't want this fish to win. In 1976, heavy rain flooded a fish hatchery in Peru. Young arapaima were washed out by accident, into a river that runs to Bolivia.
+P053|THE WRONG RIVER|It had never lived there before. Now it's spreading by about twenty miles a year. And in Bolivia's main fishing areas, it makes up seventy percent of what the fishermen catch.
+P054|THE WRONG RIVER|For some families, it's a gift. For the native fish? No one knows yet. The same animal, rescued in one country, is a stranger in the next. And in 2021, a dead one washed up in Florida, most likely dumped by an aquarium owner.
+P055|ENDING|So remember that sound. For a very long time, it meant only one thing. Here I am. And a harpoon was the answer.
+P056|ENDING|Today, on quiet lakes across the Amazon, a giant comes up in the dark, and breathes. Someone is listening. And this time, he picks up a pencil.
+P057|ENDING|Would you sit in a small canoe, waiting for that breath? Tell us in the comments. And next, we go from the biggest fish in the river to one of the smallest. And the most feared. The candiru.
