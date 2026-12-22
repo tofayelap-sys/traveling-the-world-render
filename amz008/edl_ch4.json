@@ -1,0 +1,353 @@
+{
+"name": "AMAZON_EP008_POISON_DART_FROGS_ch4",
+"a0": 477.651,
+"a1": 643.088,
+"audio": "audio_ch4.m4a",
+"shots": [
+{
+"id": "39593734",
+"key": "for7",
+"url": "https://videos.pexels.com/video-files/39593734/16877084_1920_1080_60fps.mp4",
+"start": 6.11,
+"dur": 6.55,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "WHAT EATS POISON DART FROGS",
+"t0": 477.651,
+"text": [
+{
+"t": "WHAT EATS THEM?",
+"sub": "Erythrolamprus epinephalus",
+"at": 0.5
+}
+]
+},
+{
+"id": "4483537",
+"key": "rn5",
+"url": "https://videos.pexels.com/video-files/4483537/4483537-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.55,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHAT EATS POISON DART FROGS",
+"t0": 484.201
+},
+{
+"id": "5407975",
+"key": "rn7",
+"url": "https://videos.pexels.com/video-files/5407975/5407975-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.55,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHAT EATS POISON DART FROGS",
+"t0": 490.751
+},
+{
+"id": "31844563",
+"key": "btl3",
+"url": "https://videos.pexels.com/video-files/31844563/13566190_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.55,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHAT EATS POISON DART FROGS",
+"t0": 497.301
+},
+{
+"id": "10147445",
+"key": "btl4",
+"url": "https://videos.pexels.com/video-files/10147445/10147445-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.55,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHAT EATS POISON DART FROGS",
+"t0": 503.851
+},
+{
+"id": "9244195",
+"key": "lab12",
+"url": "https://videos.pexels.com/video-files/9244195/9244195-hd_1920_1080_25fps.mp4",
+"start": 7.11,
+"dur": 6.549,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHAT EATS POISON DART FROGS",
+"t0": 510.401
+},
+{
+"id": "13532394",
+"key": "lab2",
+"url": "https://videos.pexels.com/video-files/13532394/13532394-hd_1920_1080_60fps.mp4",
+"start": 5.85,
+"dur": 6.276,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "FROM POISON TO MEDICINE",
+"t0": 516.95,
+"text": [
+{
+"t": "FROM POISON TO MEDICINE",
+"sub": "Epibatidine",
+"at": 0.5
+}
+]
+},
+{
+"id": "9244192",
+"key": "lab14",
+"url": "https://videos.pexels.com/video-files/9244192/9244192-hd_1920_1080_25fps.mp4",
+"start": 7.52,
+"dur": 6.276,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "FROM POISON TO MEDICINE",
+"t0": 523.226
+},
+{
+"id": "12866100",
+"key": "lab13",
+"url": "https://videos.pexels.com/video-files/12866100/12866100-hd_1920_1080_60fps.mp4",
+"start": 12.23,
+"dur": 6.276,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "FROM POISON TO MEDICINE",
+"t0": 529.502
+},
+{
+"id": "39485465",
+"key": "rn12",
+"url": "https://videos.pexels.com/video-files/39485465/16819875_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.276,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "FROM POISON TO MEDICINE",
+"t0": 535.778
+},
+{
+"id": "9632861",
+"key": "rn14",
+"url": "https://videos.pexels.com/video-files/9632861/9632861-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.276,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "FROM POISON TO MEDICINE",
+"t0": 542.054
+},
+{
+"id": "5447348",
+"key": "rn15",
+"url": "https://videos.pexels.com/video-files/5447348/5447348-hd_2048_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.277,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "FROM POISON TO MEDICINE",
+"t0": 548.33
+},
+{
+"id": "px108101",
+"key": "pdf1",
+"url": "https://cdn.pixabay.com/video/2022/02/18/108101-680697404_large.mp4",
+"start": 0.3,
+"dur": 5.892,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "ARE THEY ENDANGERED",
+"t0": 554.607,
+"text": [
+{
+"t": "ARE THEY ENDANGERED?",
+"sub": "",
+"at": 0.5
+}
+],
+"note": "Poison dart frog (captive or wild, species not confirmed by source)"
+},
+{
+"id": "854302",
+"key": "frg14",
+"url": "https://videos.pexels.com/video-files/854302/854302-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 5.892,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "ARE THEY ENDANGERED",
+"t0": 560.499,
+"note": "Illustrative: another frog species"
+},
+{
+"id": "px397",
+"key": "pdf13",
+"url": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_large.mp4",
+"start": 0.3,
+"dur": 5.892,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "ARE THEY ENDANGERED",
+"t0": 566.391,
+"note": "Illustrative: another frog species"
+},
+{
+"id": "7078274",
+"key": "def2",
+"url": "https://videos.pexels.com/video-files/7078274/7078274-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 5.892,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "ARE THEY ENDANGERED",
+"t0": 572.283
+},
+{
+"id": "32179534",
+"key": "aer1",
+"url": "https://videos.pexels.com/video-files/32179534/13722896_2560_1440_60fps.mp4",
+"start": 6.11,
+"dur": 5.893,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "ARE THEY ENDANGERED",
+"t0": 578.175
+},
+{
+"id": "7962036",
+"key": "frg2",
+"url": "https://videos.pexels.com/video-files/7962036/7962036-uhd_3840_2160_24fps.mp4",
+"start": 7.62,
+"dur": 5.819,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 584.068,
+"text": [
+{
+"t": "THE TWIST",
+"sub": "",
+"at": 0.5
+}
+],
+"note": "Illustrative: another frog species"
+},
+{
+"id": "18330235",
+"key": "ant5",
+"url": "https://videos.pexels.com/video-files/18330235/18330235-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 5.819,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE TWIST",
+"t0": 589.887
+},
+{
+"id": "9118980",
+"key": "ant7",
+"url": "https://videos.pexels.com/video-files/9118980/9118980-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 5.819,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 595.706
+},
+{
+"id": "7078274",
+"key": "def2",
+"url": "https://videos.pexels.com/video-files/7078274/7078274-hd_1920_1080_24fps.mp4",
+"start": 6.69,
+"dur": 5.818,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 601.525
+},
+{
+"id": "32339980",
+"key": "aer2",
+"url": "https://videos.pexels.com/video-files/32339980/13795748_1920_1080_60fps.mp4",
+"start": 6.11,
+"dur": 7.149,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "ENDING",
+"t0": 607.343
+},
+{
+"id": "9632861",
+"key": "rn14",
+"url": "https://videos.pexels.com/video-files/9632861/9632861-uhd_3840_2160_24fps.mp4",
+"start": 7.08,
+"dur": 7.149,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 614.492
+},
+{
+"id": "13831215",
+"key": "col5",
+"url": "https://videos.pexels.com/video-files/13831215/13831215-uhd_3840_2160_60fps.mp4",
+"start": 6.28,
+"dur": 7.149,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "ENDING",
+"t0": 621.641
+},
+{
+"id": "19304190",
+"key": "col1",
+"url": "https://videos.pexels.com/video-files/19304190/19304190-uhd_3840_2160_30fps.mp4",
+"start": 7.11,
+"dur": 7.149,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 628.79
+},
+{
+"id": "30219073",
+"key": "col6",
+"url": "https://videos.pexels.com/video-files/30219073/12956203_3840_2160_24fps.mp4",
+"start": 7.62,
+"dur": 7.149,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 635.939,
+"fade_out": 2.5
+}
+]
+}

@@ -1,0 +1,388 @@
+{
+"name": "AMAZON_EP006_HARPY_EAGLE_ch2",
+"a0": 156.839,
+"a1": 331.817,
+"audio": "audio_ch2.m4a",
+"shots": [
+{
+"id": "36588980",
+"key": "slo7",
+"url": "https://videos.pexels.com/video-files/36588980/15512767_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.416,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "WHAT HARPY EAGLES EAT",
+"t0": 156.839,
+"text": [
+{
+"t": "WHAT DO HARPY EAGLES EAT?",
+"sub": "Sloths and monkeys first",
+"at": 0.5
+}
+]
+},
+{
+"id": "13899315",
+"key": "slo4",
+"url": "https://videos.pexels.com/video-files/13899315/13899315-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.416,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHAT HARPY EAGLES EAT",
+"t0": 163.255
+},
+{
+"id": "17452653",
+"key": "mon5",
+"url": "https://videos.pexels.com/video-files/17452653/17452653-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.416,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHAT HARPY EAGLES EAT",
+"t0": 169.671
+},
+{
+"id": "17452654",
+"key": "mon7",
+"url": "https://videos.pexels.com/video-files/17452654/17452654-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.416,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHAT HARPY EAGLES EAT",
+"t0": 176.087
+},
+{
+"id": "27038106",
+"key": "mon11",
+"url": "https://videos.pexels.com/video-files/27038106/12053520_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.416,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "WHAT HARPY EAGLES EAT",
+"t0": 182.503
+},
+{
+"id": "10597383",
+"key": "por4",
+"url": "https://videos.pexels.com/video-files/10597383/10597383-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.416,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHAT HARPY EAGLES EAT",
+"t0": 188.919,
+"note": "Opossum"
+},
+{
+"id": "15052158",
+"key": "igu6",
+"url": "https://videos.pexels.com/video-files/15052158/15052158-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.416,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "WHAT HARPY EAGLES EAT",
+"t0": 195.335
+},
+{
+"id": "6808433",
+"key": "igu1",
+"url": "https://videos.pexels.com/video-files/6808433/6808433-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.416,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHAT HARPY EAGLES EAT",
+"t0": 201.751
+},
+{
+"id": "13899360",
+"key": "slo6",
+"url": "https://videos.pexels.com/video-files/13899360/13899360-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.416,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHAT HARPY EAGLES EAT",
+"t0": 208.167
+},
+{
+"id": "12654434",
+"key": "egb7",
+"url": "https://videos.pexels.com/video-files/12654434/12654434-uhd_3840_2160_30fps.mp4",
+"start": 7.81,
+"dur": 6.416,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHAT HARPY EAGLES EAT",
+"t0": 214.583,
+"note": "Illustrative: bird of prey feeding"
+},
+{
+"id": "36153126",
+"key": "can5",
+"url": "https://videos.pexels.com/video-files/36153126/15332018_2560_1440_60fps.mp4",
+"start": 0.3,
+"dur": 6.049,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE NEST",
+"t0": 220.999,
+"text": [
+{
+"t": "THE NEST",
+"sub": "~130 ft up a forest giant",
+"at": 0.5
+}
+]
+},
+{
+"id": "36153126",
+"key": "can5",
+"url": "https://videos.pexels.com/video-files/36153126/15332018_2560_1440_60fps.mp4",
+"start": 5.64,
+"dur": 6.049,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE NEST",
+"t0": 227.048
+},
+{
+"id": "36153127",
+"key": "can2",
+"url": "https://videos.pexels.com/video-files/36153127/15332023_2560_1440_60fps.mp4",
+"start": 0.3,
+"dur": 6.049,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE NEST",
+"t0": 233.097
+},
+{
+"id": "36671432",
+"key": "tou1",
+"url": "https://videos.pexels.com/video-files/36671432/15546050_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.049,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE NEST",
+"t0": 239.146,
+"note": "Toucans in a rainforest tree"
+},
+{
+"id": "11887276",
+"key": "aer2",
+"url": "https://videos.pexels.com/video-files/11887276/11887276-uhd_3840_2160_25fps.mp4",
+"start": 6.93,
+"dur": 6.049,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE NEST",
+"t0": 245.195
+},
+{
+"id": "36671432",
+"key": "tou1",
+"url": "https://videos.pexels.com/video-files/36671432/15546050_3840_2160_60fps.mp4",
+"start": 5.64,
+"dur": 6.046,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE NEST",
+"t0": 251.244,
+"note": "Toucans in a rainforest tree"
+},
+{
+"id": "32338541",
+"key": "chk5",
+"url": "https://videos.pexels.com/video-files/32338541/13795127_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.139,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "ONE CHICK EVERY TWO YEARS",
+"t0": 257.29,
+"text": [
+{
+"t": "ONE CHICK EVERY 2\u20133 YEARS",
+"sub": "The slowest family on the canopy",
+"at": 0.5
+}
+],
+"note": "Illustrative: songbird chicks"
+},
+{
+"id": "36517198",
+"key": "eag15",
+"url": "https://videos.pexels.com/video-files/36517198/15484027_3840_2160_24fps.mp4",
+"start": 7.26,
+"dur": 6.139,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "ONE CHICK EVERY TWO YEARS",
+"t0": 263.429,
+"note": "Illustrative: bald eagle (not a harpy eagle)"
+},
+{
+"id": "39548711",
+"key": "eag29",
+"url": "https://videos.pexels.com/video-files/39548711/16852450_3840_2160_24fps.mp4",
+"start": 7.81,
+"dur": 6.139,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "ONE CHICK EVERY TWO YEARS",
+"t0": 269.568,
+"note": "Illustrative: bald eagle (not a harpy eagle)"
+},
+{
+"id": "16902422",
+"key": "eag28",
+"url": "https://videos.pexels.com/video-files/16902422/16902422-uhd_3840_2160_30fps.mp4",
+"start": 6.93,
+"dur": 6.139,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "ONE CHICK EVERY TWO YEARS",
+"t0": 275.707,
+"note": "Illustrative: bald eagle (not a harpy eagle)"
+},
+{
+"id": "34422789",
+"key": "rap14",
+"url": "https://videos.pexels.com/video-files/34422789/14582535_3840_2160_24fps.mp4",
+"start": 6.93,
+"dur": 6.139,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "ONE CHICK EVERY TWO YEARS",
+"t0": 281.846,
+"note": "Illustrative: related bird of prey"
+},
+{
+"id": "36503072",
+"key": "eag9",
+"url": "https://videos.pexels.com/video-files/36503072/15478431_3840_2160_24fps.mp4",
+"start": 6.93,
+"dur": 6.139,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "ONE CHICK EVERY TWO YEARS",
+"t0": 287.985,
+"note": "Illustrative: bald eagle (not a harpy eagle)"
+},
+{
+"id": "7037850",
+"key": "eag25",
+"url": "https://videos.pexels.com/video-files/7037850/7037850-uhd_3840_2160_30fps.mp4",
+"start": 6.93,
+"dur": 6.138,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "ONE CHICK EVERY TWO YEARS",
+"t0": 294.124,
+"note": "Illustrative: related eagle"
+},
+{
+"id": "33404877",
+"key": "owl2",
+"url": "https://videos.pexels.com/video-files/33404877/14219312_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.311,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE FACE THAT LISTENS",
+"t0": 300.262,
+"text": [
+{
+"t": "THE FACE OF AN OWL",
+"sub": "A facial disc for hearing",
+"at": 0.5
+}
+],
+"note": "Illustrative: owl, for comparison"
+},
+{
+"id": "34450876",
+"key": "owl3",
+"url": "https://videos.pexels.com/video-files/34450876/14598311_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.311,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE FACE THAT LISTENS",
+"t0": 306.573,
+"note": "Illustrative: owl, for comparison"
+},
+{
+"id": "34457347",
+"key": "owl8",
+"url": "https://videos.pexels.com/video-files/34457347/14600395_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.311,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE FACE THAT LISTENS",
+"t0": 312.884,
+"note": "Illustrative: owl, for comparison"
+},
+{
+"id": "39018606",
+"key": "owl7",
+"url": "https://videos.pexels.com/video-files/39018606/16603847_2880_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.311,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE FACE THAT LISTENS",
+"t0": 319.195,
+"note": "Illustrative: crested owl, for comparison"
+},
+{
+"id": "39018606",
+"key": "owl7",
+"url": "https://videos.pexels.com/video-files/39018606/16603847_2880_2160_30fps.mp4",
+"start": 7.11,
+"dur": 6.311,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE FACE THAT LISTENS",
+"t0": 325.506,
+"note": "Illustrative: crested owl, for comparison"
+}
+]
+}

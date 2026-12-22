@@ -1,0 +1,358 @@
+{
+ "total": 639.048,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 11.691
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 14.941,
+   "dur": 3.797
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 19.488,
+   "dur": 10.923
+  },
+  {
+   "id": "P004",
+   "sec": "COLD OPEN",
+   "start": 31.161,
+   "dur": 11.968
+  },
+  {
+   "id": "P005",
+   "sec": "HOW BIG IS IT REALLY",
+   "start": 44.829,
+   "dur": 4.864
+  },
+  {
+   "id": "P006",
+   "sec": "HOW BIG IS IT REALLY",
+   "start": 50.443,
+   "dur": 18.283
+  },
+  {
+   "id": "P007",
+   "sec": "HOW BIG IS IT REALLY",
+   "start": 69.475,
+   "dur": 13.141
+  },
+  {
+   "id": "P008",
+   "sec": "HOW BIG IS IT REALLY",
+   "start": 83.367,
+   "dur": 14.229
+  },
+  {
+   "id": "P009",
+   "sec": "HOW BIG IS IT REALLY",
+   "start": 98.346,
+   "dur": 11.605
+  },
+  {
+   "id": "P010",
+   "sec": "HOW BIG IS IT REALLY",
+   "start": 110.701,
+   "dur": 12.928
+  },
+  {
+   "id": "P011",
+   "sec": "WHERE ANACONDAS LIVE",
+   "start": 125.329,
+   "dur": 9.365
+  },
+  {
+   "id": "P012",
+   "sec": "WHERE ANACONDAS LIVE",
+   "start": 135.445,
+   "dur": 14.4
+  },
+  {
+   "id": "P013",
+   "sec": "WHERE ANACONDAS LIVE",
+   "start": 150.595,
+   "dur": 10.581
+  },
+  {
+   "id": "P014",
+   "sec": "WHERE ANACONDAS LIVE",
+   "start": 161.926,
+   "dur": 10.261
+  },
+  {
+   "id": "P015",
+   "sec": "WHERE ANACONDAS LIVE",
+   "start": 172.937,
+   "dur": 7.616
+  },
+  {
+   "id": "P016",
+   "sec": "THE AMBUSH",
+   "start": 182.253,
+   "dur": 2.027
+  },
+  {
+   "id": "P017",
+   "sec": "THE AMBUSH",
+   "start": 185.03,
+   "dur": 11.371
+  },
+  {
+   "id": "P018",
+   "sec": "THE AMBUSH",
+   "start": 197.151,
+   "dur": 6.784
+  },
+  {
+   "id": "P019",
+   "sec": "THE AMBUSH",
+   "start": 204.685,
+   "dur": 11.243
+  },
+  {
+   "id": "P020",
+   "sec": "THE AMBUSH",
+   "start": 216.677,
+   "dur": 16.448
+  },
+  {
+   "id": "P021",
+   "sec": "THE AMBUSH",
+   "start": 233.875,
+   "dur": 4.523
+  },
+  {
+   "id": "P022",
+   "sec": "THE AMBUSH",
+   "start": 239.148,
+   "dur": 12.267
+  },
+  {
+   "id": "P023",
+   "sec": "THE AMBUSH",
+   "start": 252.165,
+   "dur": 10.155
+  },
+  {
+   "id": "P024",
+   "sec": "THE AMBUSH",
+   "start": 263.069,
+   "dur": 12.288
+  },
+  {
+   "id": "P025",
+   "sec": "DOES IT EAT HUMANS",
+   "start": 277.057,
+   "dur": 6.229
+  },
+  {
+   "id": "P026",
+   "sec": "DOES IT EAT HUMANS",
+   "start": 284.037,
+   "dur": 14.101
+  },
+  {
+   "id": "P027",
+   "sec": "DOES IT EAT HUMANS",
+   "start": 298.888,
+   "dur": 16.277
+  },
+  {
+   "id": "P028",
+   "sec": "DOES IT EAT HUMANS",
+   "start": 315.915,
+   "dur": 18.197
+  },
+  {
+   "id": "P029",
+   "sec": "THE SECOND ANACONDA",
+   "start": 335.813,
+   "dur": 7.68
+  },
+  {
+   "id": "P030",
+   "sec": "THE SECOND ANACONDA",
+   "start": 344.243,
+   "dur": 18.645
+  },
+  {
+   "id": "P031",
+   "sec": "THE SECOND ANACONDA",
+   "start": 363.638,
+   "dur": 17.813
+  },
+  {
+   "id": "P032",
+   "sec": "THE SECOND ANACONDA",
+   "start": 382.201,
+   "dur": 13.568
+  },
+  {
+   "id": "P033",
+   "sec": "THE SECOND ANACONDA",
+   "start": 396.519,
+   "dur": 5.888
+  },
+  {
+   "id": "P034",
+   "sec": "THE SECOND ANACONDA",
+   "start": 403.157,
+   "dur": 17.131
+  },
+  {
+   "id": "P035",
+   "sec": "THE SECOND ANACONDA",
+   "start": 421.038,
+   "dur": 22.485
+  },
+  {
+   "id": "P036",
+   "sec": "THE BREEDING BALL",
+   "start": 445.223,
+   "dur": 5.803
+  },
+  {
+   "id": "P037",
+   "sec": "THE BREEDING BALL",
+   "start": 451.776,
+   "dur": 13.568
+  },
+  {
+   "id": "P038",
+   "sec": "THE BREEDING BALL",
+   "start": 466.094,
+   "dur": 10.773
+  },
+  {
+   "id": "P039",
+   "sec": "THE BREEDING BALL",
+   "start": 477.617,
+   "dur": 15.168
+  },
+  {
+   "id": "P040",
+   "sec": "BORN READY",
+   "start": 494.485,
+   "dur": 5.931
+  },
+  {
+   "id": "P041",
+   "sec": "BORN READY",
+   "start": 501.166,
+   "dur": 6.933
+  },
+  {
+   "id": "P042",
+   "sec": "BORN READY",
+   "start": 508.849,
+   "dur": 5.696
+  },
+  {
+   "id": "P043",
+   "sec": "BORN READY",
+   "start": 515.295,
+   "dur": 11.477
+  },
+  {
+   "id": "P044",
+   "sec": "BORN READY",
+   "start": 527.523,
+   "dur": 13.483
+  },
+  {
+   "id": "P045",
+   "sec": "BORN READY",
+   "start": 541.755,
+   "dur": 9.131
+  },
+  {
+   "id": "P046",
+   "sec": "BORN READY",
+   "start": 551.636,
+   "dur": 6.059
+  },
+  {
+   "id": "P047",
+   "sec": "BORN READY",
+   "start": 558.445,
+   "dur": 18.005
+  },
+  {
+   "id": "P048",
+   "sec": "ENDING",
+   "start": 578.15,
+   "dur": 13.952
+  },
+  {
+   "id": "P049",
+   "sec": "ENDING",
+   "start": 592.852,
+   "dur": 9.237
+  },
+  {
+   "id": "P050",
+   "sec": "ENDING",
+   "start": 602.839,
+   "dur": 7.936
+  },
+  {
+   "id": "P051",
+   "sec": "ENDING",
+   "start": 611.525,
+   "dur": 20.523
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 44.229
+  },
+  {
+   "sec": "HOW BIG IS IT REALLY",
+   "t0": 44.229,
+   "t1": 124.729
+  },
+  {
+   "sec": "WHERE ANACONDAS LIVE",
+   "t0": 124.729,
+   "t1": 181.653
+  },
+  {
+   "sec": "THE AMBUSH",
+   "t0": 181.653,
+   "t1": 276.457
+  },
+  {
+   "sec": "DOES IT EAT HUMANS",
+   "t0": 276.457,
+   "t1": 335.213
+  },
+  {
+   "sec": "THE SECOND ANACONDA",
+   "t0": 335.213,
+   "t1": 444.623
+  },
+  {
+   "sec": "THE BREEDING BALL",
+   "t0": 444.623,
+   "t1": 493.885
+  },
+  {
+   "sec": "BORN READY",
+   "t0": 493.885,
+   "t1": 577.55
+  },
+  {
+   "sec": "ENDING",
+   "t0": 577.55,
+   "t1": 639.048
+  }
+ ]
+}

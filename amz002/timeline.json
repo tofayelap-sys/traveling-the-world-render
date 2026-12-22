@@ -1,0 +1,351 @@
+{
+ "total": 632.887,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 17.131
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 20.381,
+   "dur": 2.176
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 23.307,
+   "dur": 6.677
+  },
+  {
+   "id": "P004",
+   "sec": "THE QUESTION",
+   "start": 31.684,
+   "dur": 10.219
+  },
+  {
+   "id": "P005",
+   "sec": "THE QUESTION",
+   "start": 42.653,
+   "dur": 15.531
+  },
+  {
+   "id": "P006",
+   "sec": "THE QUESTION",
+   "start": 58.933,
+   "dur": 18.411
+  },
+  {
+   "id": "P007",
+   "sec": "THE QUESTION",
+   "start": 78.094,
+   "dur": 2.517
+  },
+  {
+   "id": "P008",
+   "sec": "THE SKY: HARPY EAGLE",
+   "start": 82.311,
+   "dur": 8.448
+  },
+  {
+   "id": "P009",
+   "sec": "THE SKY: HARPY EAGLE",
+   "start": 91.509,
+   "dur": 13.845
+  },
+  {
+   "id": "P010",
+   "sec": "THE SKY: HARPY EAGLE",
+   "start": 106.105,
+   "dur": 12.949
+  },
+  {
+   "id": "P011",
+   "sec": "THE SKY: HARPY EAGLE",
+   "start": 119.804,
+   "dur": 6.357
+  },
+  {
+   "id": "P012",
+   "sec": "THE SKY: HARPY EAGLE",
+   "start": 126.911,
+   "dur": 17.771
+  },
+  {
+   "id": "P013",
+   "sec": "THE WATER'S EDGE: GREEN ANACONDA",
+   "start": 146.382,
+   "dur": 3.989
+  },
+  {
+   "id": "P014",
+   "sec": "THE WATER'S EDGE: GREEN ANACONDA",
+   "start": 151.121,
+   "dur": 14.891
+  },
+  {
+   "id": "P015",
+   "sec": "THE WATER'S EDGE: GREEN ANACONDA",
+   "start": 166.762,
+   "dur": 19.691
+  },
+  {
+   "id": "P016",
+   "sec": "THE WATER'S EDGE: GREEN ANACONDA",
+   "start": 187.203,
+   "dur": 4.757
+  },
+  {
+   "id": "P017",
+   "sec": "THE WATER'S EDGE: GREEN ANACONDA",
+   "start": 192.71,
+   "dur": 13.035
+  },
+  {
+   "id": "P018",
+   "sec": "THE WATER'S EDGE: GREEN ANACONDA",
+   "start": 206.495,
+   "dur": 18.432
+  },
+  {
+   "id": "P019",
+   "sec": "THE RIVER: BLACK CAIMAN",
+   "start": 226.627,
+   "dur": 4.203
+  },
+  {
+   "id": "P020",
+   "sec": "THE RIVER: BLACK CAIMAN",
+   "start": 231.579,
+   "dur": 18.901
+  },
+  {
+   "id": "P021",
+   "sec": "THE RIVER: BLACK CAIMAN",
+   "start": 251.231,
+   "dur": 21.931
+  },
+  {
+   "id": "P022",
+   "sec": "THE RIVER: BLACK CAIMAN",
+   "start": 273.911,
+   "dur": 10.283
+  },
+  {
+   "id": "P023",
+   "sec": "THE RIVER: BLACK CAIMAN",
+   "start": 284.944,
+   "dur": 14.912
+  },
+  {
+   "id": "P024",
+   "sec": "THE RIVER: BLACK CAIMAN",
+   "start": 300.606,
+   "dur": 5.568
+  },
+  {
+   "id": "P025",
+   "sec": "THE PACK: GIANT OTTER",
+   "start": 307.874,
+   "dur": 7.424
+  },
+  {
+   "id": "P026",
+   "sec": "THE PACK: GIANT OTTER",
+   "start": 316.048,
+   "dur": 16.192
+  },
+  {
+   "id": "P027",
+   "sec": "THE PACK: GIANT OTTER",
+   "start": 332.99,
+   "dur": 13.163
+  },
+  {
+   "id": "P028",
+   "sec": "THE PACK: GIANT OTTER",
+   "start": 346.903,
+   "dur": 16.384
+  },
+  {
+   "id": "P029",
+   "sec": "THE PACK: GIANT OTTER",
+   "start": 364.037,
+   "dur": 12.693
+  },
+  {
+   "id": "P030",
+   "sec": "THE FOREST FLOOR: JAGUAR",
+   "start": 378.43,
+   "dur": 3.093
+  },
+  {
+   "id": "P031",
+   "sec": "THE FOREST FLOOR: JAGUAR",
+   "start": 382.273,
+   "dur": 22.272
+  },
+  {
+   "id": "P032",
+   "sec": "THE FOREST FLOOR: JAGUAR",
+   "start": 405.295,
+   "dur": 10.773
+  },
+  {
+   "id": "P033",
+   "sec": "THE FOREST FLOOR: JAGUAR",
+   "start": 416.819,
+   "dur": 22.379
+  },
+  {
+   "id": "P034",
+   "sec": "THE FOREST FLOOR: JAGUAR",
+   "start": 439.947,
+   "dur": 19.328
+  },
+  {
+   "id": "P035",
+   "sec": "THE FOREST FLOOR: JAGUAR",
+   "start": 460.025,
+   "dur": 13.931
+  },
+  {
+   "id": "P036",
+   "sec": "HEAD TO HEAD",
+   "start": 475.656,
+   "dur": 3.221
+  },
+  {
+   "id": "P037",
+   "sec": "HEAD TO HEAD",
+   "start": 479.627,
+   "dur": 16.96
+  },
+  {
+   "id": "P038",
+   "sec": "HEAD TO HEAD",
+   "start": 497.337,
+   "dur": 8.341
+  },
+  {
+   "id": "P039",
+   "sec": "HEAD TO HEAD",
+   "start": 506.429,
+   "dur": 12.459
+  },
+  {
+   "id": "P040",
+   "sec": "HEAD TO HEAD",
+   "start": 519.637,
+   "dur": 9.6
+  },
+  {
+   "id": "P041",
+   "sec": "HEAD TO HEAD",
+   "start": 529.987,
+   "dur": 7.616
+  },
+  {
+   "id": "P042",
+   "sec": "THE REAL RULER",
+   "start": 539.303,
+   "dur": 6.037
+  },
+  {
+   "id": "P043",
+   "sec": "THE REAL RULER",
+   "start": 546.091,
+   "dur": 14.037
+  },
+  {
+   "id": "P044",
+   "sec": "THE REAL RULER",
+   "start": 560.878,
+   "dur": 9.984
+  },
+  {
+   "id": "P045",
+   "sec": "THE REAL RULER",
+   "start": 571.612,
+   "dur": 18.987
+  },
+  {
+   "id": "P046",
+   "sec": "ENDING",
+   "start": 592.299,
+   "dur": 2.325
+  },
+  {
+   "id": "P047",
+   "sec": "ENDING",
+   "start": 595.374,
+   "dur": 10.624
+  },
+  {
+   "id": "P048",
+   "sec": "ENDING",
+   "start": 606.748,
+   "dur": 10.069
+  },
+  {
+   "id": "P049",
+   "sec": "ENDING",
+   "start": 617.567,
+   "dur": 8.32
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 31.084
+  },
+  {
+   "sec": "THE QUESTION",
+   "t0": 31.084,
+   "t1": 81.711
+  },
+  {
+   "sec": "THE SKY: HARPY EAGLE",
+   "t0": 81.711,
+   "t1": 145.782
+  },
+  {
+   "sec": "THE WATER'S EDGE: GREEN ANACONDA",
+   "t0": 145.782,
+   "t1": 226.027
+  },
+  {
+   "sec": "THE RIVER: BLACK CAIMAN",
+   "t0": 226.027,
+   "t1": 307.274
+  },
+  {
+   "sec": "THE PACK: GIANT OTTER",
+   "t0": 307.274,
+   "t1": 377.83
+  },
+  {
+   "sec": "THE FOREST FLOOR: JAGUAR",
+   "t0": 377.83,
+   "t1": 475.056
+  },
+  {
+   "sec": "HEAD TO HEAD",
+   "t0": 475.056,
+   "t1": 538.703
+  },
+  {
+   "sec": "THE REAL RULER",
+   "t0": 538.703,
+   "t1": 591.699
+  },
+  {
+   "sec": "ENDING",
+   "t0": 591.699,
+   "t1": 632.887
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+"name": "AMAZON_EP005_BLACK_CAIMAN_ch3",
+"a0": 361.904,
+"a1": 570.107,
+"audio": "audio_ch3.m4a",
+"shots": [
+{
+"id": "6653244",
+"key": "lea1",
+"url": "https://videos.pexels.com/video-files/6653244/6653244-uhd_4096_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.568,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "HUNTED TO THE EDGE",
+"t0": 361.904,
+"text": [
+{
+"t": "HUNTED TO THE EDGE",
+"sub": "Skin trade, 1940s\u20131970s",
+"at": 0.5
+}
+]
+},
+{
+"id": "6653242",
+"key": "lea3",
+"url": "https://videos.pexels.com/video-files/6653242/6653242-uhd_4096_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.568,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "HUNTED TO THE EDGE",
+"t0": 368.472
+},
+{
+"id": "17239219",
+"key": "cro42",
+"url": "https://videos.pexels.com/video-files/17239219/17239219-hd_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.568,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "HUNTED TO THE EDGE",
+"t0": 375.04,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "6661932",
+"key": "lea4",
+"url": "https://videos.pexels.com/video-files/6661932/6661932-uhd_4096_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.568,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "HUNTED TO THE EDGE",
+"t0": 381.608
+},
+{
+"id": "6653246",
+"key": "lea6",
+"url": "https://videos.pexels.com/video-files/6653246/6653246-uhd_4096_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.568,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "HUNTED TO THE EDGE",
+"t0": 388.176
+},
+{
+"id": "6922877",
+"key": "boat10",
+"url": "https://videos.pexels.com/video-files/6922877/6922877-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.566,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "HUNTED TO THE EDGE",
+"t0": 394.744
+},
+{
+"id": "29060594",
+"key": "sun7",
+"url": "https://videos.pexels.com/video-files/29060594/12561360_3840_2160_30fps.mp4",
+"start": 7.4,
+"dur": 6.218,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE COMEBACK",
+"t0": 401.31,
+"text": [
+{
+"t": "THE COMEBACK",
+"sub": "IUCN: Lower Risk / Least Concern",
+"at": 0.5
+}
+]
+},
+{
+"id": "30219147",
+"key": "boat3",
+"url": "https://videos.pexels.com/video-files/30219147/12956353_3840_2160_24fps.mp4",
+"start": 14.41,
+"dur": 6.218,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE COMEBACK",
+"t0": 407.528
+},
+{
+"id": "14551938",
+"key": "riv11",
+"url": "https://videos.pexels.com/video-files/14551938/14551938-uhd_3840_2160_30fps.mp4",
+"start": 7.4,
+"dur": 6.218,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE COMEBACK",
+"t0": 413.746
+},
+{
+"id": "14551938",
+"key": "riv11",
+"url": "https://videos.pexels.com/video-files/14551938/14551938-uhd_3840_2160_30fps.mp4",
+"start": 14.11,
+"dur": 6.218,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE COMEBACK",
+"t0": 419.964
+},
+{
+"id": "10041464",
+"key": "cro30",
+"url": "https://videos.pexels.com/video-files/10041464/10041464-hd_1920_1080_24fps.mp4",
+"start": 7.61,
+"dur": 6.218,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE COMEBACK",
+"t0": 426.182,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "19669264",
+"key": "str7",
+"url": "https://videos.pexels.com/video-files/19669264/19669264-uhd_3840_2160_25fps.mp4",
+"start": 7.4,
+"dur": 6.218,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE COMEBACK",
+"t0": 432.4
+},
+{
+"id": "29060594",
+"key": "sun7",
+"url": "https://videos.pexels.com/video-files/29060594/12561360_3840_2160_30fps.mp4",
+"start": 14.11,
+"dur": 6.219,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE COMEBACK",
+"t0": 438.618
+},
+{
+"id": "28864298",
+"key": "net3",
+"url": "https://videos.pexels.com/video-files/28864298/12498540_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.884,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "ATTACKS ON HUMANS",
+"t0": 444.837,
+"text": [
+{
+"t": "DOES IT ATTACK HUMANS?",
+"sub": "Rare \u2014 but real",
+"at": 0.5
+}
+]
+},
+{
+"id": "19939646",
+"key": "boat6",
+"url": "https://videos.pexels.com/video-files/19939646/19939646-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.884,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "ATTACKS ON HUMANS",
+"t0": 451.721
+},
+{
+"id": "16515988",
+"key": "cro52",
+"url": "https://videos.pexels.com/video-files/16515988/16515988-hd_1920_1080_30fps.mp4",
+"start": 27.69,
+"dur": 6.884,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "ATTACKS ON HUMANS",
+"t0": 458.605,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "10041468",
+"key": "cro9",
+"url": "https://videos.pexels.com/video-files/10041468/10041468-hd_1920_1080_24fps.mp4",
+"start": 6.87,
+"dur": 6.884,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "ATTACKS ON HUMANS",
+"t0": 465.489,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "32927556",
+"key": "mud3",
+"url": "https://videos.pexels.com/video-files/32927556/14034010_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.884,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "ATTACKS ON HUMANS",
+"t0": 472.373
+},
+{
+"id": "18473294",
+"key": "net5",
+"url": "https://videos.pexels.com/video-files/18473294/18473294-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.884,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "ATTACKS ON HUMANS",
+"t0": 479.257
+},
+{
+"id": "8824354",
+"key": "net10",
+"url": "https://videos.pexels.com/video-files/8824354/8824354-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.455,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 486.141,
+"text": [
+{
+"t": "THE TWIST",
+"sub": "Caimans and fishers' catches",
+"at": 0.5
+}
+]
+},
+{
+"id": "6739542",
+"key": "net9",
+"url": "https://videos.pexels.com/video-files/6739542/6739542-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.455,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 492.596
+},
+{
+"id": "19678703",
+"key": "boat7",
+"url": "https://videos.pexels.com/video-files/19678703/19678703-uhd_3840_2160_24fps.mp4",
+"start": 6.87,
+"dur": 6.455,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 499.051
+},
+{
+"id": "32229051",
+"key": "net11",
+"url": "https://videos.pexels.com/video-files/32229051/13745190_1920_1080_100fps.mp4",
+"start": 0.3,
+"dur": 6.455,
+"move": "none",
+"fps": 100,
+"speed": 0.8,
+"sec": "THE TWIST",
+"t0": 505.506
+},
+{
+"id": "10041465",
+"key": "cro18",
+"url": "https://videos.pexels.com/video-files/10041465/10041465-hd_1920_1080_24fps.mp4",
+"start": 7.61,
+"dur": 6.455,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 511.961,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "27117889",
+"key": "fish5",
+"url": "https://videos.pexels.com/video-files/27117889/12077891_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.455,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 518.416
+},
+{
+"id": "28864298",
+"key": "net3",
+"url": "https://videos.pexels.com/video-files/28864298/12498540_3840_2160_30fps.mp4",
+"start": 7.68,
+"dur": 6.458,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE TWIST",
+"t0": 524.871
+},
+{
+"id": "30219147",
+"key": "boat3",
+"url": "https://videos.pexels.com/video-files/30219147/12956353_3840_2160_24fps.mp4",
+"start": 21.13,
+"dur": 6.463,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 531.329
+},
+{
+"id": "27588718",
+"key": "cro38",
+"url": "https://videos.pexels.com/video-files/27588718/12176797_3840_2160_24fps.mp4",
+"start": 7.51,
+"dur": 6.463,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 537.792,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "5742215",
+"key": "cro51",
+"url": "https://videos.pexels.com/video-files/5742215/5742215-hd_1920_1080_30fps.mp4",
+"start": 7.51,
+"dur": 6.463,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 544.255,
+"note": "Illustrative: related crocodilian"
+},
+{
+"id": "12931138",
+"key": "brd3",
+"url": "https://videos.pexels.com/video-files/12931138/12931138-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.463,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 550.718
+},
+{
+"id": "6922877",
+"key": "boat10",
+"url": "https://videos.pexels.com/video-files/6922877/6922877-uhd_3840_2160_25fps.mp4",
+"start": 7.37,
+"dur": 6.463,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 557.181
+},
+{
+"id": "38751532",
+"key": "str9",
+"url": "https://videos.pexels.com/video-files/38751532/16464214_3840_2160_25fps.mp4",
+"start": 21.28,
+"dur": 6.463,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "ENDING",
+"t0": 563.644,
+"fade_out": 2.5
+}
+]
+}

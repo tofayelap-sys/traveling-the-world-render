@@ -1,0 +1,62 @@
+P001|COLD OPEN|Somewhere on the floor of a South American rainforest sits a frog no bigger than a paper clip. It is painted in colors so bright they almost glow.
+P002|COLD OPEN|It doesn't hide. It doesn't run. It doesn't need to. Because the most famous member of its family carries enough poison to kill ten grown men.
+P003|COLD OPEN|These are the poison dart frogs. In the next few minutes you'll learn where their poison really comes from, whether you can touch one, how they raise their babies, and why a poison dart frog born in a zoo is completely harmless.
+P004|A FAMILY OF JEWELS|Poison dart frogs belong to a family called Dendrobatidae. Scientists recognize about two hundred species, spread across the warm forests of Central and South America.
+P005|A FAMILY OF JEWELS|Most are tiny. Many adults are shorter than an inch and a half, and some are smaller than your fingernail.
+P006|A FAMILY OF JEWELS|And many of the most famous live in the Amazon. The dyeing poison frog hops through sunny gaps where giant trees have fallen. The three-striped poison frog patrols the leaf litter from Bolivia to Venezuela. In the forests of eastern Peru, a frog called the mimic poison frog has a secret we'll come back to.
+P007|A FAMILY OF JEWELS|But first, the question everyone asks. Why would an animal this small dress itself in neon?
+P008|WHY SO COLORFUL|The answer is a warning. Biologists call it aposematic coloration.
+P009|WHY SO COLORFUL|Most small frogs survive by blending in. Poison dart frogs do the opposite. Their yellow, red, blue and orange skin is a billboard that says, eat me, and you'll regret it.
+P010|WHY SO COLORFUL|A bird or a snake that tries one learns fast. And species that are dull brown in this family are often the ones that carry no poison at all.
+P011|WHY SO COLORFUL|So how strong is the poison behind those colors? For one frog, the answer is almost hard to believe.
+P012|THE MOST POISONOUS FROG|Meet the golden poison frog, Phyllobates terribilis. Scientists call it the most poisonous frog on Earth.
+P013|THE MOST POISONOUS FROG|Its skin carries batrachotoxin. National Geographic reports that a single two-inch golden poison frog has enough venom to kill ten grown men. Other sources put it at ten to twenty people.
+P014|THE MOST POISONOUS FROG|Batrachotoxin locks open the sodium channels in nerve cells. Nerves keep firing, muscles stay contracted, and the result can be paralysis and heart failure.
+P015|THE MOST POISONOUS FROG|In one famous case, researchers studying this frog accidentally killed a chicken and a dog that had eaten garbage the frogs had touched.
+P016|THE MOST POISONOUS FROG|And here's the first twist. The golden poison frog doesn't live in the Amazon at all. It lives in a tiny patch of rainforest on the Pacific coast of Colombia, on the other side of the Andes.
+P017|THE MOST POISONOUS FROG|Which raises a bigger question. Where does a frog get a poison this powerful?
+P018|WHERE THE POISON COMES FROM|Here's the surprise. Poison dart frogs don't make their poison. They eat it.
+P019|WHERE THE POISON COMES FROM|Their toxins come from the tiny animals they hunt on the forest floor: ants, mites, termites and other small invertebrates. Scientists call this the dietary hypothesis.
+P020|WHERE THE POISON COMES FROM|The frog stores these chemicals in special glands in its skin, building up a defense one bite at a time.
+P021|WHERE THE POISON COMES FROM|For the golden poison frog, the main suspect is a small beetle. The exact insect has never been confirmed.
+P022|WHERE THE POISON COMES FROM|And that explains one of the strangest facts in the animal world. Poison dart frogs raised in captivity, fed on crickets and fruit flies, never develop their poison.
+P023|WHERE THE POISON COMES FROM|Take the rainforest away, and the deadliest frog on Earth becomes harmless. The poison isn't really the frog's. It belongs to the forest.
+P024|THE DART HUNTERS|Now, the name. Why dart frogs?
+P025|THE DART HUNTERS|In western Colombia, Emberá hunters have used golden poison frogs to poison the tips of blowgun darts.
+P026|THE DART HUNTERS|According to the American Museum of Natural History, hunters rub their darts along the frog's back, and the frog is not killed. One frog can poison thirty to fifty darts.
+P027|THE DART HUNTERS|But of the roughly two hundred species in this family, only a handful, all in the genus Phyllobates, are documented as being used on darts. Most poison dart frogs have never tipped a single dart.
+P028|THE DART HUNTERS|So if you met one on a rainforest trail, could you safely pick it up?
+P029|CAN YOU TOUCH ONE|The honest answer is no, and you shouldn't try.
+P030|CAN YOU TOUCH ONE|Many Amazon species carry milder toxins than the golden frog. But wild frogs can keep their poison for a long time, and handbooks warn that they must be handled with care.
+P031|CAN YOU TOUCH ONE|Toxins can enter through cuts or be carried from your fingers to your mouth or eyes. There's also a second reason: frog skin is delicate, and our hands can carry chemicals and diseases that harm them.
+P032|CAN YOU TOUCH ONE|Look, don't touch. And the less you disturb them, the more you might see one of the most surprising things these frogs do.
+P033|DEVOTED PARENTS|Because these tiny poisonous frogs are some of the most devoted parents in the rainforest.
+P034|DEVOTED PARENTS|Most frogs lay hundreds of eggs and swim away. Poison dart frogs lay just a few eggs on land, and a parent stays to guard them.
+P035|DEVOTED PARENTS|When the tadpoles hatch, they wriggle onto a parent's back. The parent then climbs, sometimes high into the trees, carrying them like a living backpack.
+P036|DEVOTED PARENTS|The destination is a tiny pool of water, often inside a bromeliad or a tree hole. In the dyeing poison frog, fathers usually carry one tadpole at a time.
+P037|DEVOTED PARENTS|Why separate pools? Because in many species, tadpoles will eat their own brothers and sisters.
+P038|DEVOTED PARENTS|And in the strawberry poison frog of Central America, the mother comes back to each pool and lays unfertilized eggs as food. Those eggs even pass her toxins to the tadpole.
+P039|DEVOTED PARENTS|But one Amazon frog takes family life even further.
+P040|THE MIMIC|In eastern Peru lives the mimic poison frog, Ranitomeya imitator.
+P041|THE MIMIC|It comes in several color patterns, and each one copies a different poisonous neighbor. Where its neighbors are striped, it's striped. Where they're spotted, it's spotted.
+P042|THE MIMIC|Because both frogs are toxic, predators only have to learn the warning once. Two species, one shared advertisement.
+P043|THE MIMIC|And the mimic poison frog made scientific history. It was the first amphibian shown to be monogamous.
+P044|THE MIMIC|The father carries each tadpole to its own tiny pool. Then he calls beside it, and the mother arrives to lay a food egg. A team of two, raising one or a few babies at a time.
+P045|THE MIMIC|So with all this poison, does anything dare to eat them?
+P046|WHAT EATS POISON DART FROGS|Very few predators can. But one does.
+P047|WHAT EATS POISON DART FROGS|A small South American snake, Erythrolamprus epinephalus, has shown resistance to several frog toxins, including batrachotoxin, and eats young golden poison frogs.
+P048|WHAT EATS POISON DART FROGS|For the frogs, the hidden danger is different. Tadpoles in their little pools can be eaten by insects, by other tadpoles, and by the open mouths of their own kind.
+P049|WHAT EATS POISON DART FROGS|And the toxins that protect them have caught the attention of a very different hunter: medical science.
+P050|FROM POISON TO MEDICINE|From the skin of a small poison frog from Ecuador, Epipedobates tricolor, researchers isolated a chemical called epibatidine.
+P051|FROM POISON TO MEDICINE|It turned out to be about two hundred times as potent as morphine as a painkiller.
+P052|FROM POISON TO MEDICINE|The catch? The helpful dose was dangerously close to a fatal one. A safer version reached human trials, then was dropped because of side effects.
+P053|FROM POISON TO MEDICINE|The search goes on. Every species we lose could be a medicine we never get to discover.
+P054|ARE THEY ENDANGERED|And we are losing them. The golden poison frog is listed as Endangered.
+P055|ARE THEY ENDANGERED|Poison dart frogs face habitat loss, illegal collection for the pet trade, and a deadly fungal disease called chytrid that has wiped out amphibians around the world.
+P056|ARE THEY ENDANGERED|Many Amazon species are still listed as Least Concern. But their forests are being cleared for farms, cattle and logging.
+P057|THE TWIST|Which brings us back to the strangest truth about these frogs.
+P058|THE TWIST|A poison dart frog's poison is borrowed. It's built from ants and mites, from leaf litter and rain, from thousands of tiny lives on the rainforest floor.
+P059|THE TWIST|Cut down the forest, and you don't just lose the frog. You lose the recipe.
+P060|ENDING|So the next time you see a poison dart frog glowing like a jewel on a dark leaf, remember what that color is really saying.
+P061|ENDING|It's not just a warning to predators. It's a sign that the forest around it is still alive.
+P062|ENDING|If you want to know what else lives on that rainforest floor, watch our next film on the most dangerous insects in the Amazon. Subscribe, and we'll see you in the jungle.

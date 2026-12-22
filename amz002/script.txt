@@ -1,0 +1,49 @@
+P001|COLD OPEN|In the Amazon, a cat can kill an armored reptile with a single bite to the skull. A snake can swallow a caiman whole. And a family of otters once ate a five-foot caiman — skull, bones and all — in forty-five minutes.
+P002|COLD OPEN|So who really rules this jungle?
+P003|COLD OPEN|Five hunters. Three worlds. One throne. And the answer is not the one most people expect.
+P004|THE QUESTION|Type "apex predator of the Amazon" into a search bar, and you will usually get one name. The jaguar. But biologists see it differently.
+P005|THE QUESTION|An apex predator is a hunter that, as an adult, has no regular natural enemy. In a forest this big, that throne is split three ways: the sky, the rivers, and the forest floor. Each world has its own champion.
+P006|THE QUESTION|Tonight we put all five contenders side by side — the harpy eagle, the green anaconda, the black caiman, the giant otter and the jaguar — and we answer the questions people actually ask. Who eats whom? Who would win? And what can kill a jaguar?
+P007|THE QUESTION|Let's start at the top. Literally.
+P008|THE SKY: HARPY EAGLE|One hundred and thirty feet above the ground, in the crown of a giant tree, sits one of the most powerful eagles on Earth.
+P009|THE SKY: HARPY EAGLE|The harpy eagle stands about three feet tall, with a wingspan of up to six and a half feet. Females can weigh twice as much as males. And the rear talons on each foot are three to four inches long.
+P010|THE SKY: HARPY EAGLE|It does not soar over open country. It flies through the canopy, between branches, and plucks sloths and howler monkeys straight off the trees. It can go a week or more without eating.
+P011|THE SKY: HARPY EAGLE|In the treetops, nothing hunts an adult harpy. It is the undisputed ruler of the sky.
+P012|THE SKY: HARPY EAGLE|But here is its weakness. A pair raises just one chick, usually only every two years. Researchers have found that harpy eagles disappear where more than half of the forest has been cut. The strongest eagle on Earth depends completely on the trees.
+P013|THE WATER'S EDGE: GREEN ANACONDA|Now drop down — from the canopy to the edge of the water.
+P014|THE WATER'S EDGE: GREEN ANACONDA|The green anaconda is the heaviest snake in the world. The Smithsonian's National Zoo lists it at up to thirty feet long and around five hundred and fifty pounds, and the females are far larger than the males.
+P015|THE WATER'S EDGE: GREEN ANACONDA|It hunts by waiting. Half submerged, perfectly still, it ambushes deer, capybaras, large birds — and even caimans. It seizes with its jaws, wraps its body around the prey, and squeezes until the animal stops breathing. Then it swallows it whole.
+P016|THE WATER'S EDGE: GREEN ANACONDA|After a meal that size, an adult may not need to eat again for weeks.
+P017|THE WATER'S EDGE: GREEN ANACONDA|So could an anaconda kill a jaguar? Some sources say a big one could. But there is not a single verified report of it happening. And the reverse? That has been caught on camera.
+P018|THE WATER'S EDGE: GREEN ANACONDA|In 2017, a wildlife photographer on Brazil's Cuiabá River watched a jaguar grab a yellow anaconda, a smaller relative. The snake bit the cat on the nose more than once. Ninety seconds later, the jaguar had won.
+P019|THE RIVER: BLACK CAIMAN|Which brings us to the river itself, and the biggest predator in it.
+P020|THE RIVER: BLACK CAIMAN|The black caiman is the largest member of the alligator family on Earth. Adult males can grow past thirteen to sixteen feet. Dark-scaled and almost invisible at night, it can take fish, capybaras, deer — almost anything that comes to drink.
+P021|THE RIVER: BLACK CAIMAN|And yet, not long ago, it nearly vanished. Between 1950 and 1965, an estimated seven and a half million caiman skins were exported from the Brazilian state of Amazonas alone. By the 1970s, the black caiman was considered endangered.
+P022|THE RIVER: BLACK CAIMAN|Then the hunting was brought under control — and the population came back dramatically. Brazil took it off its national endangered list in 2003.
+P023|THE RIVER: BLACK CAIMAN|In deep water, a giant black caiman may be the most dangerous animal in the Amazon. Could it drown a jaguar? It is widely thought that it could. But once again, no one has ever documented it.
+P024|THE RIVER: BLACK CAIMAN|And the next contender does not wait to be attacked. It hunts caimans in a gang.
+P025|THE PACK: GIANT OTTER|Meet the giant otter — the largest otter in the world. Up to six feet long, and around seventy pounds.
+P026|THE PACK: GIANT OTTER|Alone, it would be no match for a caiman. But giant otters rarely live alone. They travel in tight family groups — often six to eight animals — and each one eats six to nine pounds of food a day, mostly fish.
+P027|THE PACK: GIANT OTTER|Biologists in Peru watched a family of giant otters kill and eat a five-foot caiman in forty-five minutes. The same researcher saw a family hunt an anaconda.
+P028|THE PACK: GIANT OTTER|Even a jaguar thinks twice. In Brazil's Pantanal, a guide filmed a jaguar facing a family of giant otters at their den. The standoff lasted nearly three hours. In the end, the jaguar gave up and walked away.
+P029|THE PACK: GIANT OTTER|But there is a dark side to this story too. Fur hunters shot these otters by the tens of thousands in the 1960s, and today the species is still listed as endangered.
+P030|THE FOREST FLOOR: JAGUAR|And now, the cat everyone has been waiting for.
+P031|THE FOREST FLOOR: JAGUAR|The jaguar is the largest cat in the Americas, and for its size, it has the strongest bite of any big cat — stronger, pound for pound, than a lion or a tiger. Guinness World Records lists a bite of more than eleven hundred pounds of force at the canine teeth for a jaguar of about two hundred and twenty pounds.
+P032|THE FOREST FLOOR: JAGUAR|That bite lets it split the shells of river turtles. And it changes how it kills. Most big cats go for the throat. The jaguar often goes for the skull.
+P033|THE FOREST FLOOR: JAGUAR|In 2013, a tourist on a river in Brazil filmed a jaguar stalk along a riverbank and seize a caiman by the head. A caiman has almost no neck to grab — so the cat bit straight into the brain, which, as one National Geographic expert put it, is probably the size of a walnut.
+P034|THE FOREST FLOOR: JAGUAR|This is not a rare stunt. In one study in Brazil's southern Pantanal — the great wetland just south of the Amazon — researchers followed ten radio-collared jaguars and found four hundred and thirty-one of their kills. Roughly one in four was a caiman.
+P035|THE FOREST FLOOR: JAGUAR|A jaguar swims. It climbs. It hunts on land, in the trees and in the water. That is its real superpower. It is the only contender here that invades almost every other contender's world.
+P036|HEAD TO HEAD|So let's settle the matchups people search for most.
+P037|HEAD TO HEAD|Jaguar versus caiman? On the bank and in the shallows, the jaguar wins — again and again, on film and in the data. In deep water, the odds may flip, but there is no recorded case of a caiman killing a jaguar.
+P038|HEAD TO HEAD|Jaguar versus anaconda? Jaguars have been photographed killing anacondas. The reverse has never been verified.
+P039|HEAD TO HEAD|Jaguar versus giant otters? One otter alone, caught out of the water, can lose — there is one verified case. But a whole family at its den sent a jaguar walking.
+P040|HEAD TO HEAD|And jaguar versus harpy eagle? They almost never meet. One rules the ground, the other rules the canopy. Two kings, two kingdoms.
+P041|HEAD TO HEAD|So what eats a jaguar? Almost nothing. A healthy adult has no regular natural predator. Except one.
+P042|THE REAL RULER|There is a sixth hunter in the Amazon, and it is the only one every other contender fears.
+P043|THE REAL RULER|Jaguars now live in less than half of their historical range. In the last two decades, the species is estimated to have declined by twenty to twenty-five percent, and it is listed as near threatened.
+P044|THE REAL RULER|The harpy eagle is vulnerable. The giant otter is endangered. Every one of these predators shrank — not because of each other, but because of us.
+P045|THE REAL RULER|But here is the twist. When the skin trade was stopped, the black caiman came roaring back. Giant otters, hunted almost to oblivion, began to recover once the pelt trade was banned. Give the Amazon's predators a chance, and they rebuild their kingdoms on their own.
+P046|ENDING|So, who really rules the Amazon?
+P047|ENDING|In the sky, the harpy eagle. In the deep rivers, the black caiman. At the water's edge, the anaconda. In the channels, the giant otter family.
+P048|ENDING|But only one hunter moves through all of those worlds — and wins in nearly every one of them. If the Amazon has a king, it is the jaguar.
+P049|ENDING|In the next film, we follow that king up close: how it hunts, why it swims, and how many are really left. Stay with us.

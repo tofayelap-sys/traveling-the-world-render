@@ -1,0 +1,344 @@
+{
+ "total": 612.519,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 10.731
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 13.981,
+   "dur": 14.869
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 29.6,
+   "dur": 9.941
+  },
+  {
+   "id": "P004",
+   "sec": "NUMBER 8 ARMY ANTS",
+   "start": 41.241,
+   "dur": 8.171
+  },
+  {
+   "id": "P005",
+   "sec": "NUMBER 8 ARMY ANTS",
+   "start": 50.162,
+   "dur": 16.107
+  },
+  {
+   "id": "P006",
+   "sec": "NUMBER 8 ARMY ANTS",
+   "start": 67.019,
+   "dur": 11.392
+  },
+  {
+   "id": "P007",
+   "sec": "NUMBER 8 ARMY ANTS",
+   "start": 79.161,
+   "dur": 17.152
+  },
+  {
+   "id": "P008",
+   "sec": "NUMBER 8 ARMY ANTS",
+   "start": 97.063,
+   "dur": 7.872
+  },
+  {
+   "id": "P009",
+   "sec": "NUMBER 7 THE HUMAN BOTFLY",
+   "start": 106.635,
+   "dur": 9.621
+  },
+  {
+   "id": "P010",
+   "sec": "NUMBER 7 THE HUMAN BOTFLY",
+   "start": 117.006,
+   "dur": 15.509
+  },
+  {
+   "id": "P011",
+   "sec": "NUMBER 7 THE HUMAN BOTFLY",
+   "start": 133.265,
+   "dur": 8.597
+  },
+  {
+   "id": "P012",
+   "sec": "NUMBER 7 THE HUMAN BOTFLY",
+   "start": 142.613,
+   "dur": 11.435
+  },
+  {
+   "id": "P013",
+   "sec": "NUMBER 6 THE ASSASSIN CATERPILLAR",
+   "start": 155.747,
+   "dur": 5.909
+  },
+  {
+   "id": "P014",
+   "sec": "NUMBER 6 THE ASSASSIN CATERPILLAR",
+   "start": 162.407,
+   "dur": 12.203
+  },
+  {
+   "id": "P015",
+   "sec": "NUMBER 6 THE ASSASSIN CATERPILLAR",
+   "start": 175.359,
+   "dur": 13.717
+  },
+  {
+   "id": "P016",
+   "sec": "NUMBER 6 THE ASSASSIN CATERPILLAR",
+   "start": 189.827,
+   "dur": 14.187
+  },
+  {
+   "id": "P017",
+   "sec": "NUMBER 6 THE ASSASSIN CATERPILLAR",
+   "start": 204.763,
+   "dur": 6.955
+  },
+  {
+   "id": "P018",
+   "sec": "NUMBER 5 KILLER BEES",
+   "start": 213.418,
+   "dur": 8.192
+  },
+  {
+   "id": "P019",
+   "sec": "NUMBER 5 KILLER BEES",
+   "start": 222.36,
+   "dur": 14.677
+  },
+  {
+   "id": "P020",
+   "sec": "NUMBER 5 KILLER BEES",
+   "start": 237.787,
+   "dur": 10.304
+  },
+  {
+   "id": "P021",
+   "sec": "NUMBER 5 KILLER BEES",
+   "start": 248.841,
+   "dur": 17.152
+  },
+  {
+   "id": "P022",
+   "sec": "NUMBER 5 KILLER BEES",
+   "start": 266.743,
+   "dur": 8.768
+  },
+  {
+   "id": "P023",
+   "sec": "NUMBER 4 SAND FLIES",
+   "start": 277.211,
+   "dur": 7.723
+  },
+  {
+   "id": "P024",
+   "sec": "NUMBER 4 SAND FLIES",
+   "start": 285.684,
+   "dur": 16.469
+  },
+  {
+   "id": "P025",
+   "sec": "NUMBER 4 SAND FLIES",
+   "start": 302.903,
+   "dur": 10.197
+  },
+  {
+   "id": "P026",
+   "sec": "NUMBER 4 SAND FLIES",
+   "start": 313.851,
+   "dur": 6.699
+  },
+  {
+   "id": "P027",
+   "sec": "NUMBER 3 THE BULLET ANT",
+   "start": 322.249,
+   "dur": 9.707
+  },
+  {
+   "id": "P028",
+   "sec": "NUMBER 3 THE BULLET ANT",
+   "start": 332.706,
+   "dur": 11.072
+  },
+  {
+   "id": "P029",
+   "sec": "NUMBER 3 THE BULLET ANT",
+   "start": 344.528,
+   "dur": 13.419
+  },
+  {
+   "id": "P030",
+   "sec": "NUMBER 3 THE BULLET ANT",
+   "start": 358.697,
+   "dur": 8.64
+  },
+  {
+   "id": "P031",
+   "sec": "NUMBER 3 THE BULLET ANT",
+   "start": 368.087,
+   "dur": 21.483
+  },
+  {
+   "id": "P032",
+   "sec": "NUMBER 3 THE BULLET ANT",
+   "start": 390.319,
+   "dur": 11.264
+  },
+  {
+   "id": "P033",
+   "sec": "NUMBER 2 THE KISSING BUG",
+   "start": 403.283,
+   "dur": 11.563
+  },
+  {
+   "id": "P034",
+   "sec": "NUMBER 2 THE KISSING BUG",
+   "start": 415.596,
+   "dur": 11.627
+  },
+  {
+   "id": "P035",
+   "sec": "NUMBER 2 THE KISSING BUG",
+   "start": 427.973,
+   "dur": 13.483
+  },
+  {
+   "id": "P036",
+   "sec": "NUMBER 2 THE KISSING BUG",
+   "start": 442.205,
+   "dur": 20.8
+  },
+  {
+   "id": "P037",
+   "sec": "NUMBER 2 THE KISSING BUG",
+   "start": 463.755,
+   "dur": 8.107
+  },
+  {
+   "id": "P038",
+   "sec": "NUMBER 1 THE MOSQUITO",
+   "start": 473.562,
+   "dur": 5.696
+  },
+  {
+   "id": "P039",
+   "sec": "NUMBER 1 THE MOSQUITO",
+   "start": 480.008,
+   "dur": 14.464
+  },
+  {
+   "id": "P040",
+   "sec": "NUMBER 1 THE MOSQUITO",
+   "start": 495.222,
+   "dur": 11.904
+  },
+  {
+   "id": "P041",
+   "sec": "NUMBER 1 THE MOSQUITO",
+   "start": 507.876,
+   "dur": 18.944
+  },
+  {
+   "id": "P042",
+   "sec": "NUMBER 1 THE MOSQUITO",
+   "start": 527.57,
+   "dur": 9.344
+  },
+  {
+   "id": "P043",
+   "sec": "THE TWIST",
+   "start": 538.614,
+   "dur": 11.541
+  },
+  {
+   "id": "P044",
+   "sec": "THE TWIST",
+   "start": 550.905,
+   "dur": 12.288
+  },
+  {
+   "id": "P045",
+   "sec": "THE TWIST",
+   "start": 563.943,
+   "dur": 9.579
+  },
+  {
+   "id": "P046",
+   "sec": "ENDING",
+   "start": 575.222,
+   "dur": 13.909
+  },
+  {
+   "id": "P047",
+   "sec": "ENDING",
+   "start": 589.881,
+   "dur": 15.637
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 40.641
+  },
+  {
+   "sec": "NUMBER 8 ARMY ANTS",
+   "t0": 40.641,
+   "t1": 106.035
+  },
+  {
+   "sec": "NUMBER 7 THE HUMAN BOTFLY",
+   "t0": 106.035,
+   "t1": 155.147
+  },
+  {
+   "sec": "NUMBER 6 THE ASSASSIN CATERPILLAR",
+   "t0": 155.147,
+   "t1": 212.818
+  },
+  {
+   "sec": "NUMBER 5 KILLER BEES",
+   "t0": 212.818,
+   "t1": 276.611
+  },
+  {
+   "sec": "NUMBER 4 SAND FLIES",
+   "t0": 276.611,
+   "t1": 321.649
+  },
+  {
+   "sec": "NUMBER 3 THE BULLET ANT",
+   "t0": 321.649,
+   "t1": 402.683
+  },
+  {
+   "sec": "NUMBER 2 THE KISSING BUG",
+   "t0": 402.683,
+   "t1": 472.962
+  },
+  {
+   "sec": "NUMBER 1 THE MOSQUITO",
+   "t0": 472.962,
+   "t1": 538.014
+  },
+  {
+   "sec": "THE TWIST",
+   "t0": 538.014,
+   "t1": 574.622
+  },
+  {
+   "sec": "ENDING",
+   "t0": 574.622,
+   "t1": 612.519
+  }
+ ]
+}

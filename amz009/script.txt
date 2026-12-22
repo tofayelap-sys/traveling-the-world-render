@@ -1,0 +1,47 @@
+P001|COLD OPEN|In the Amazon, the animals that send people to the hospital are not the jaguars or the anacondas. They are small enough to sit on your fingertip.
+P002|COLD OPEN|One of them delivers what scientists rank as the most painful sting of any insect. Another hides its eggs on a mosquito. And the deadliest of all kills more people than every big predator in the jungle combined.
+P003|COLD OPEN|These are the most dangerous insects in the Amazon. We'll count down from eight to one, and the number one spot might not be the insect you expect.
+P004|NUMBER 8 ARMY ANTS|Number eight. Army ants. Picture a living carpet of hundreds of thousands of ants pouring across the forest floor.
+P005|NUMBER 8 ARMY ANTS|A single colony of the army ant Eciton burchellii can hold up to six hundred thousand adults. A raid can be twenty meters wide and two hundred meters long, and it swallows almost every small creature in its path.
+P006|NUMBER 8 ARMY ANTS|Their soldiers carry huge, sickle-shaped jaws. They don't build a nest. At night they link their own bodies together into a living shelter called a bivouac.
+P007|NUMBER 8 ARMY ANTS|So can army ants kill a person? No. You can simply step away. But the animals that can't move fast are in serious trouble. And the birds know it. Hundreds of bird species follow the swarms, snapping up insects that flee the ants.
+P008|NUMBER 8 ARMY ANTS|Army ants are terrifying to watch. But the next insect is far more personal. It wants to live inside you.
+P009|NUMBER 7 THE HUMAN BOTFLY|Number seven. The human botfly, Dermatobia hominis. It lives from southern Mexico to northern Argentina.
+P010|NUMBER 7 THE HUMAN BOTFLY|The botfly has a strange trick. A female grabs a mosquito in midair and glues her eggs onto its body. When that mosquito lands on a warm animal to bite, the eggs hatch, and the tiny larva slips into the skin.
+P011|NUMBER 7 THE HUMAN BOTFLY|For about eight weeks it grows under the skin, breathing through a small hole. Then it drops to the ground to finish turning into a fly.
+P012|NUMBER 7 THE HUMAN BOTFLY|It sounds like a horror movie, and it is very unpleasant. But it is rarely life-threatening. The next creature looks soft and harmless, and it is far more dangerous.
+P013|NUMBER 6 THE ASSASSIN CATERPILLAR|Number six. The Lonomia caterpillar, sometimes called the assassin caterpillar.
+P014|NUMBER 6 THE ASSASSIN CATERPILLAR|These spiny caterpillars often rest on tree trunks, where their colors blend into the bark. Brush against them, and their spines inject a venom that stops your blood from clotting.
+P015|NUMBER 6 THE ASSASSIN CATERPILLAR|The result can be bleeding under the skin, kidney failure and even bleeding in the brain. Contact with one species, Lonomia obliqua, has been linked to at least five hundred deaths.
+P016|NUMBER 6 THE ASSASSIN CATERPILLAR|Here's the twist. That species lives mainly in southern Brazil, far south of the Amazon. Doctors there now use an antivenom made by Brazil's Butantan Institute that reverses the bleeding.
+P017|NUMBER 6 THE ASSASSIN CATERPILLAR|A caterpillar that can make you bleed is frightening. But what about an insect that chases you in thousands?
+P018|NUMBER 5 KILLER BEES|Number five. Africanized honey bees, the bees people call killer bees. And their story starts with a mistake.
+P019|NUMBER 5 KILLER BEES|In 1956, African honey bees were brought to Brazil to breed a better honey bee. The next year, twenty-six African queens escaped from an experimental apiary in São Paulo state.
+P020|NUMBER 5 KILLER BEES|Their descendants spread across South America and the Amazon at one hundred to two hundred miles a year, and reached Texas in 1990.
+P021|NUMBER 5 KILLER BEES|Their venom is no stronger than a normal honey bee's. The danger is behavior. According to the Smithsonian, they react ten times faster, chase a person up to a quarter of a mile, and their victims receive about ten times as many stings.
+P022|NUMBER 5 KILLER BEES|They have killed around a thousand people since they arrived in Brazil. But the next insect is so small you might never see it at all.
+P023|NUMBER 4 SAND FLIES|Number four. Sand flies. These tiny biting flies are so small that most people never notice the bite.
+P024|NUMBER 4 SAND FLIES|Female sand flies can carry a parasite called Leishmania. In the Americas, the Pan American Health Organization counts an average of fifty-six thousand cases of skin and mucosal leishmaniasis every year.
+P025|NUMBER 4 SAND FLIES|The bite leaves a wound that can turn into a slow, open sore that won't heal. In some cases the parasite attacks the nose and mouth years later.
+P026|NUMBER 4 SAND FLIES|It is treatable. But the insect at number three doesn't need a parasite. It hurts you all by itself.
+P027|NUMBER 3 THE BULLET ANT|Number three. The bullet ant, Paraponera clavata. At up to three centimeters long, it is one of the largest ants in the world.
+P028|NUMBER 3 THE BULLET ANT|It gets its name because the sting is said to feel like being shot. On Justin Schmidt's famous sting pain index, it sits at the very top, level four plus.
+P029|NUMBER 3 THE BULLET ANT|Schmidt described it as pure, intense, brilliant pain, like walking over flaming charcoal with a three-inch nail in your heel. And it can keep burning in waves for up to twenty-four hours.
+P030|NUMBER 3 THE BULLET ANT|The culprit is a nerve toxin called poneratoxin. Yet a bullet ant sting is very rarely deadly to a healthy person.
+P031|NUMBER 3 THE BULLET ANT|And here is the most surprising part. In Brazil, young men of the Sateré-Mawé people choose to be stung. Around eighty sedated ants are woven into gloves. The boys wear them for five to ten minutes, and the ritual is repeated twenty times, over months or even years.
+P032|NUMBER 3 THE BULLET ANT|That is the most painful insect in the Amazon. But pain is not the same as danger. The two insects left are quiet, almost painless, and far more deadly.
+P033|NUMBER 2 THE KISSING BUG|Number two. The kissing bug. It hides in cracks of walls and palm roofs by day and comes out at night to feed on blood, often near the face of a sleeping person.
+P034|NUMBER 2 THE KISSING BUG|The bite itself is harmless. The danger is in the bug's droppings, which can carry a parasite called Trypanosoma cruzi. It causes Chagas disease.
+P035|NUMBER 2 THE KISSING BUG|The World Health Organization estimates about eight million people are infected, and more than ten thousand die every year. Decades later, up to a third of patients develop heart problems.
+P036|NUMBER 2 THE KISSING BUG|And in the Amazon there's a twist. In 2006, eleven people in Barcarena, in the Brazilian state of Pará, fell ill after a shared meal, and the suspected source was açaí juice. Researchers believe bugs or their droppings were crushed with the fruit.
+P037|NUMBER 2 THE KISSING BUG|Eight million infected sounds enormous. But the number one insect makes every other animal on Earth look harmless.
+P038|NUMBER 1 THE MOSQUITO|Number one. The mosquito. The CDC calls it the world's deadliest animal.
+P039|NUMBER 1 THE MOSQUITO|In the Amazon, the most important malaria carrier is a mosquito called Anopheles darlingi. It breeds in large, clear water, in lakes, swamps, and flooded forest along the rivers.
+P040|NUMBER 1 THE MOSQUITO|Worldwide, the World Health Organization estimates two hundred eighty-seven million malaria cases and six hundred thirty-four thousand deaths in 2025.
+P041|NUMBER 1 THE MOSQUITO|The Americas reported more than five hundred thirty-six thousand malaria cases in 2024, mostly in South America. Indigenous people in the Amazon forest are among those most at risk, and up to forty percent of cases are found among mine workers.
+P042|NUMBER 1 THE MOSQUITO|Mosquitoes in the region also spread dengue and other viruses. No jaguar, no snake and no caiman comes close to that toll.
+P043|THE TWIST|So here's the final twist. Almost every insect on this list is dangerous for the same reason. Not because it hunts us, but because it is small enough to be ignored.
+P044|THE TWIST|The bullet ant hurts the most. The caterpillar bleeds you from the inside. But the quiet bites, from sand flies, kissing bugs and mosquitoes, are the ones that change lives.
+P045|THE TWIST|And the good news is that most of these dangers can be prevented with nets, repellent, covered skin, clean food and fast medical care.
+P046|ENDING|The Amazon is home to millions of insect species, and only a tiny few are a threat to people. The rest pollinate its flowers, recycle its leaves and feed its birds, frogs and monkeys.
+P047|ENDING|The jungle's smallest creatures are also its most important. Which insect on this list surprised you most? Tell us in the comments, and next time we head into the world of the Amazon's predators to see how they really survive.
