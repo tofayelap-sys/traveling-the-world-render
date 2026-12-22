@@ -2,7 +2,7 @@ L={
 "Illustrative: alligator":"caiman8","Illustrative: crocodile":"39018596 croc8 caiman4","Illustrative: crocodiles in a zoo":"caiman10",
 "Giant otters (filmed in a zoo)":"px251835",
 "Illustrative: sea otters":"2554522 otter5 px3342 otter10 otter1",
-"Illustrative: smaller otter species":"34945109 34945108 34945107 px301139 px306490 34945110",
+"Illustrative: another otter species":"34945109 34945108 34945107 px301139 px306490 34945110",
 "Illustrative: another species":"otter6 px65595 otter20",
 "Illustrative: gray wolf":"wolves11","Illustrative: leopard":"cat1 cat5 cat3",
 "Illustrative: ferret, same family":"weasel7","Illustrative: young alligator":"caiman2",
