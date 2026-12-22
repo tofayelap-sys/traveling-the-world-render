@@ -27,7 +27,7 @@ while read -u3 id url; do
     if grep -q "^$id .*dense" $E/candidates.txt; then   # "id key dense": one frame every 2.5 s, 6 per row
       n=0; rm -f /tmp/dn_*.jpg
       for t in $(python3 -c "d=float('$d'); t=0.2
-while t<d: print(round(t,1)); t+=2.5"); do timeout 90 ffmpeg -v error -ss $t -i "$loc" -frames:v 1 -vf scale=192:-2 -y /tmp/dn_$(printf %03d $n).jpg && convert /tmp/dn_$(printf %03d $n).jpg -fill yellow -undercolor black -pointsize 16 -annotate +2+14 "$t" /tmp/dn_$(printf %03d $n).jpg; n=$((n+1)); done
+while t<d: print(round(t,1)); t+=2.5"); do timeout 90 ffmpeg -v error -ss $t -i "$loc" -frames:v 1 -vf "$vf,scale=192:-2" -y /tmp/dn_$(printf %03d $n).jpg && convert /tmp/dn_$(printf %03d $n).jpg -fill yellow -undercolor black -pointsize 16 -annotate +2+14 "$t" /tmp/dn_$(printf %03d $n).jpg; n=$((n+1)); done
       montage /tmp/dn_*.jpg -tile 6x -geometry 192x108+0+0 $E/probe/f/${id}_dense.jpg
     fi
   fi
