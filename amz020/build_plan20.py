@@ -6,7 +6,7 @@ rows=lambda p:[l.rstrip('\n').split('\t') for l in open(p) if l.strip()] if os.p
 pr={};cand={};sl={}
 main=f'{E}/probe/probe_main.tsv'
 if not os.path.exists(main): os.rename(f'{E}/probe/probe.tsv',main); os.rename(f'{E}/candidates.txt',f'{E}/candidates_main.txt'); os.rename(f'{E}/slugs.tsv',f'{E}/slugs_main.tsv')
-for p in [main,'amz020r/probe/probe.tsv','amz020s/probe/probe.tsv','amz020t/probe/probe.tsv',f'{E}/pool.tsv',f'{E}/reuse.tsv']:
+for p in [main,'amz020r/probe/probe.tsv','amz020s/probe/probe.tsv','amz020t/probe/probe.tsv','amz020u/probe/probe.tsv',f'{E}/pool.tsv',f'{E}/reuse.tsv']:
     for a in rows(p):
         if len(a)<6 or not a[5].startswith('http'): continue
         m=re.search(r'/video-files/(\d+)/',a[5]); i=m[1] if m else a[0]

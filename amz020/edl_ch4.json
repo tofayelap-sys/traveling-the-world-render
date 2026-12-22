@@ -313,17 +313,17 @@
 "note": "Illustrative: a shark"
 },
 {
-"id": "34617332w104",
-"key": "34617332_104",
-"url": "https://videos.pexels.com/video-files/34617332/14671510_2160_3840_60fps.mp4",
-"start": 25.5,
+"id": "px277486w104",
+"key": "px277486_104",
+"url": "https://cdn.pixabay.com/video/2025/05/07/277486_large.mp4",
+"start": 3.0,
 "dur": 6.79,
-"move": "none",
-"fps": 60,
-"speed": 0.8,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
 "sec": "ONE",
 "t0": 667.329,
-"note": "Illustrative: a mudskipper-like fish"
+"note": "Illustrative: a salamander"
 },
 {
 "id": "7508624w105",

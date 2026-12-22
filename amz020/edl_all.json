@@ -42,17 +42,17 @@
 "note": "Discus, an Amazon species"
 },
 {
-"id": "34617332w4",
-"key": "34617332_4",
-"url": "https://videos.pexels.com/video-files/34617332/14671510_2160_3840_60fps.mp4",
-"start": 0.3,
+"id": "px308389w4",
+"key": "px308389_4",
+"url": "https://cdn.pixabay.com/video/2025/10/07/308389_large.mp4",
+"start": 5.0,
 "dur": 6.746,
-"move": "none",
-"fps": 60,
-"speed": 0.8,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
 "sec": "COLD OPEN",
 "t0": 20.238,
-"note": "Illustrative: a mudskipper-like fish"
+"note": "Illustrative: a goby, a fish that climbs rocks"
 },
 {
 "id": "35527397w5",
@@ -290,14 +290,14 @@
 "note": "Illustrative"
 },
 {
-"id": "34617332w22",
-"key": "34617332_22",
-"url": "https://videos.pexels.com/video-files/34617332/14671510_2160_3840_60fps.mp4",
-"start": 6.0,
+"id": "px303944w22",
+"key": "px303944_22",
+"url": "https://cdn.pixabay.com/video/2025/09/14/303944_large.mp4",
+"start": 0.3,
 "dur": 6.266,
-"move": "none",
-"fps": 60,
-"speed": 0.8,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
 "sec": "EIGHT",
 "t0": 132.513,
 "text": [
@@ -307,7 +307,7 @@
 "at": 0.5
 }
 ],
-"note": "Illustrative: a mudskipper-like fish"
+"note": "Illustrative: a muddy shore"
 },
 {
 "id": "px206783w23",
@@ -323,30 +323,30 @@
 "note": "Redtail catfish, an Amazon species"
 },
 {
-"id": "34617339w24",
-"key": "34617339_24",
-"url": "https://videos.pexels.com/video-files/34617339/14671458_2160_3840_60fps.mp4",
+"id": "px277181w24",
+"key": "px277181_24",
+"url": "https://cdn.pixabay.com/video/2025/05/06/277181_large.mp4",
 "start": 0.3,
 "dur": 6.266,
-"move": "none",
-"fps": 60,
+"move": "pan_l",
+"fps": 50,
 "speed": 0.8,
 "sec": "EIGHT",
 "t0": 145.045,
-"note": "Illustrative: another fish"
+"note": "Illustrative: a salamander"
 },
 {
-"id": "34617332w25",
-"key": "34617332_25",
-"url": "https://videos.pexels.com/video-files/34617332/14671510_2160_3840_60fps.mp4",
-"start": 18.0,
+"id": "px119631w25",
+"key": "px119631_25",
+"url": "https://cdn.pixabay.com/video/2022/06/08/119631-718539806_large.mp4",
+"start": 0.3,
 "dur": 6.266,
-"move": "none",
-"fps": 60,
-"speed": 0.8,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
 "sec": "EIGHT",
 "t0": 151.311,
-"note": "Illustrative: a mudskipper-like fish"
+"note": "Illustrative: a salamander"
 },
 {
 "id": "13065814w26",
@@ -529,7 +529,7 @@
 "speed": 0.8,
 "sec": "SIX",
 "t0": 237.373,
-"note": "Illustrative: another fish"
+"note": "Illustrative: a sea worm"
 },
 {
 "id": "8421304w39",
@@ -1402,17 +1402,17 @@
 "note": "Illustrative: a shark"
 },
 {
-"id": "34617332w104",
-"key": "34617332_104",
-"url": "https://videos.pexels.com/video-files/34617332/14671510_2160_3840_60fps.mp4",
-"start": 25.5,
+"id": "px277486w104",
+"key": "px277486_104",
+"url": "https://cdn.pixabay.com/video/2025/05/07/277486_large.mp4",
+"start": 3.0,
 "dur": 6.79,
-"move": "none",
-"fps": 60,
-"speed": 0.8,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
 "sec": "ONE",
 "t0": 667.329,
-"note": "Illustrative: a mudskipper-like fish"
+"note": "Illustrative: a salamander"
 },
 {
 "id": "7508624w105",
