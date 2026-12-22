@@ -88,10 +88,10 @@
 "t0": 524.395
 },
 {
-"id": "5116864w83",
-"key": "ltn14_83",
-"url": "https://videos.pexels.com/video-files/5116864/5116864-uhd_3840_2160_30fps.mp4",
-"start": 0.1,
+"id": "8504393",
+"key": "pls9",
+"url": "https://videos.pexels.com/video-files/8504393/8504393-hd_1920_1080_30fps.mp4",
+"start": 0.3,
 "dur": 6.382,
 "move": "none",
 "fps": 30,
@@ -279,7 +279,7 @@
 "dur": 6.319,
 "move": "none",
 "fps": 24,
-"speed": 1.0,
+"speed": 0.65,
 "sec": "THE PACK",
 "t0": 619.367
 },

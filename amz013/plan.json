@@ -248,7 +248,7 @@
     "fst9",
     "fst5",
     "hsp3",
-    "eel13"
+    "eel12"
    ],
    "card": [
     "CAN AN ELECTRIC EEL KILL A HUMAN?",
@@ -271,7 +271,7 @@
     "tet18",
     "36017391",
     "osc7",
-    "ltn14_83",
+    "pls9",
     "lak1"
    ],
    "card": [
@@ -287,9 +287,9 @@
    ],
    "sfx": [
     [
-     "thunder",
+     "zap",
      39.6,
-     0.6
+     0.4
     ]
    ]
   },
@@ -389,7 +389,6 @@
   "hrs9_53": 16.8,
   "pls8_61": 20.0,
   "yth2_68": 0.1,
-  "ltn14_83": 0.1,
   "35884275_85": 3.4,
   "ltn8_97": 31.0,
   "bat6_101": 0.1,
@@ -402,7 +401,7 @@
   "36017391",
   "eel10",
   "eel11",
-  "eel13",
+  "eel12",
   "eel5",
   "eel6",
   "eel8",
@@ -428,6 +427,7 @@
   "pls12",
   "pls3",
   "pls8_61",
+  "pls9",
   "rva25",
   "rva26",
   "sch5",
@@ -466,7 +466,7 @@
   "fst9": "Illustrative: another flooded street",
   "fst5": "Illustrative: another flooded street",
   "hsp3": "Illustrative",
-  "eel13": "Illustrative: moray eel, not an electric eel",
+  "eel12": "Illustrative: moray eel, not an electric eel",
   "lab6": "Illustrative",
   "rva25": "Amazon basin, Peru",
   "tet18": "Illustrative: other aquarium fish",
@@ -480,5 +480,8 @@
   "6392574": "Illustrative: koi",
   "lak5": "Illustrative: another lake",
   "hrs14": "Illustrative"
+ },
+ "speed": {
+  "ltn8_97": 0.65
  }
 }

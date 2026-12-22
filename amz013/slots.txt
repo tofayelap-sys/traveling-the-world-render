@@ -73,14 +73,14 @@
 73 fst9
 74 fst5
 75 hsp3
-76 eel13
+76 eel12
 77 hst1
 78 lab6
 79 rva25
 80 tet18
 81 36017391
 82 osc7
-83 ltn14 0.1
+83 pls9
 84 lak1
 85 35884275 3.4
 86 rva26

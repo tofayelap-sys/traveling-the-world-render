@@ -49,14 +49,14 @@ for s in secs:
         while got is None and tries<len(keys)+len(P['fallback']):
             k=(keys+P['fallback'])[ (ki+tries) % (len(keys)+len(P['fallback'])) ] if tries>=len(keys) else keys[(ki+tries)%len(keys)]
             if tries>=len(keys): k=P['fallback'][(ki+tries)%len(P['fallback'])]
-            pr=probe.get(key2id.get(k,''),{}); sp=0.8 if pr.get('fps',25)>=50 else 1.0
+            pr=probe.get(key2id.get(k,''),{}); sp=P.get('speed',{}).get(k,0.8 if pr.get('fps',25)>=50 else 1.0)
             got=take(k,d,sp); tries+=1
         if got is None: miss.append((s['sec'],j)); k=None
         ki+=1
         if got is None: continue
         i,st=got
         sh=dict(id=i,key=k,url=probe[i]['url'],start=round(st,2),dur=d,move=['none','pan_r','none','pan_l','rise'][len(shots)%5] if probe[i]['w']>=3840 else 'none',
-                fps=probe[i]['fps'],speed=0.8 if probe[i]['fps']>=50 else 1.0,sec=s['sec'],t0=round(t,3))
+                fps=probe[i]['fps'],speed=P.get('speed',{}).get(k,0.8 if probe[i]['fps']>=50 else 1.0),sec=s['sec'],t0=round(t,3))
         if j==0 and sp_.get('card'): sh['text']=[dict(t=sp_['card'][0],sub=sp_['card'][1],at=0.5)]
         if k in P.get('notes',{}): sh['note']=P['notes'][k]
         elif k in standin: sh['note']='Illustrative footage: related species'

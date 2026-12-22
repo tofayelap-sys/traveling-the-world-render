@@ -350,14 +350,14 @@
 "note": "Illustrative"
 },
 {
-"id": "34923337",
-"key": "eel13",
-"url": "https://videos.pexels.com/video-files/34923337/14793606_1920_1080_60fps.mp4",
+"id": "4073624",
+"key": "eel12",
+"url": "https://videos.pexels.com/video-files/4073624/4073624-hd_1920_1080_30fps.mp4",
 "start": 0.3,
 "dur": 6.503,
 "move": "none",
-"fps": 60,
-"speed": 0.8,
+"fps": 30,
+"speed": 1.0,
 "sec": "CAN AN ELECTRIC EEL KILL A HUMAN",
 "t0": 485.982,
 "note": "Illustrative: moray eel, not an electric eel"

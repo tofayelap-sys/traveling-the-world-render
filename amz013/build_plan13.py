@@ -71,6 +71,6 @@ for k in out:
     if v and v!='-': notes[k]=v
 S=[s['sec'] for s in secs]
 P=dict(name='AMAZON_EP013_ELECTRIC_EELS',sections={s:dict(keys=keys[s],card=CARD.get(s),music=MUS[s],amb=[['river',0.8]],sfx=SFX.get(s,[])) for s in S},
-  fallback=[list(out)[0]],chapters=[S[:3],S[3:6],S[6:9],S[9:]],stand_in=[],pad=0.1,starts=inv,hd_ok=sorted(hd),notes=notes)
+  fallback=[list(out)[0]],chapters=[S[:3],S[3:6],S[6:9],S[9:]],stand_in=[],pad=0.1,starts=inv,hd_ok=sorted(hd),notes=notes,speed={'ltn8_97':0.65})
 json.dump(P,open(f'{E}/plan.json','w'),indent=1)
 nh=sum(k in hd for v in keys.values() for k in v); print('total',round(total,1),'shots',N,'HD',nh)
