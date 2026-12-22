@@ -1,0 +1,370 @@
+{
+ "total": 611.663,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 10.795
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 14.045,
+   "dur": 6.165
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 20.96,
+   "dur": 13.739
+  },
+  {
+   "id": "P004",
+   "sec": "COLD OPEN",
+   "start": 35.449,
+   "dur": 10.645
+  },
+  {
+   "id": "P005",
+   "sec": "COLD OPEN",
+   "start": 46.844,
+   "dur": 9.067
+  },
+  {
+   "id": "P006",
+   "sec": "WHAT IS A CANDIRU",
+   "start": 57.611,
+   "dur": 10.965
+  },
+  {
+   "id": "P007",
+   "sec": "WHAT IS A CANDIRU",
+   "start": 69.326,
+   "dur": 11.733
+  },
+  {
+   "id": "P008",
+   "sec": "WHAT IS A CANDIRU",
+   "start": 81.809,
+   "dur": 12.523
+  },
+  {
+   "id": "P009",
+   "sec": "WHAT IS A CANDIRU",
+   "start": 95.082,
+   "dur": 3.499
+  },
+  {
+   "id": "P010",
+   "sec": "HOW DOES A CANDIRU FEED",
+   "start": 100.281,
+   "dur": 7.744
+  },
+  {
+   "id": "P011",
+   "sec": "HOW DOES A CANDIRU FEED",
+   "start": 108.775,
+   "dur": 13.568
+  },
+  {
+   "id": "P012",
+   "sec": "HOW DOES A CANDIRU FEED",
+   "start": 123.093,
+   "dur": 10.389
+  },
+  {
+   "id": "P013",
+   "sec": "HOW DOES A CANDIRU FEED",
+   "start": 134.232,
+   "dur": 10.283
+  },
+  {
+   "id": "P014",
+   "sec": "HOW DOES A CANDIRU FEED",
+   "start": 145.265,
+   "dur": 9.045
+  },
+  {
+   "id": "P015",
+   "sec": "HOW DOES A CANDIRU FEED",
+   "start": 155.06,
+   "dur": 7.979
+  },
+  {
+   "id": "P016",
+   "sec": "HOW DOES A CANDIRU FEED",
+   "start": 163.789,
+   "dur": 6.592
+  },
+  {
+   "id": "P017",
+   "sec": "HOW DOES A CANDIRU FEED",
+   "start": 171.131,
+   "dur": 6.997
+  },
+  {
+   "id": "P018",
+   "sec": "WHERE THE STORY BEGAN",
+   "start": 179.828,
+   "dur": 16.427
+  },
+  {
+   "id": "P019",
+   "sec": "WHERE THE STORY BEGAN",
+   "start": 197.005,
+   "dur": 4.181
+  },
+  {
+   "id": "P020",
+   "sec": "WHERE THE STORY BEGAN",
+   "start": 201.936,
+   "dur": 14.72
+  },
+  {
+   "id": "P021",
+   "sec": "WHERE THE STORY BEGAN",
+   "start": 217.406,
+   "dur": 4.075
+  },
+  {
+   "id": "P022",
+   "sec": "WHERE THE STORY BEGAN",
+   "start": 222.231,
+   "dur": 15.893
+  },
+  {
+   "id": "P023",
+   "sec": "WHERE THE STORY BEGAN",
+   "start": 238.874,
+   "dur": 8.043
+  },
+  {
+   "id": "P024",
+   "sec": "WHERE THE STORY BEGAN",
+   "start": 247.667,
+   "dur": 11.008
+  },
+  {
+   "id": "P025",
+   "sec": "THE ONLY CASE",
+   "start": 260.375,
+   "dur": 13.205
+  },
+  {
+   "id": "P026",
+   "sec": "THE ONLY CASE",
+   "start": 274.33,
+   "dur": 8.107
+  },
+  {
+   "id": "P027",
+   "sec": "THE ONLY CASE",
+   "start": 283.187,
+   "dur": 14.827
+  },
+  {
+   "id": "P028",
+   "sec": "THE ONLY CASE",
+   "start": 298.763,
+   "dur": 7.765
+  },
+  {
+   "id": "P029",
+   "sec": "THE ONLY CASE",
+   "start": 307.279,
+   "dur": 9.429
+  },
+  {
+   "id": "P030",
+   "sec": "THE ONLY CASE",
+   "start": 317.458,
+   "dur": 12.651
+  },
+  {
+   "id": "P031",
+   "sec": "THE ONLY CASE",
+   "start": 330.859,
+   "dur": 11.499
+  },
+  {
+   "id": "P032",
+   "sec": "THE ONLY CASE",
+   "start": 343.107,
+   "dur": 13.184
+  },
+  {
+   "id": "P033",
+   "sec": "CAN IT REALLY SWIM UP",
+   "start": 357.991,
+   "dur": 12.395
+  },
+  {
+   "id": "P034",
+   "sec": "CAN IT REALLY SWIM UP",
+   "start": 371.136,
+   "dur": 13.717
+  },
+  {
+   "id": "P035",
+   "sec": "CAN IT REALLY SWIM UP",
+   "start": 385.603,
+   "dur": 10.453
+  },
+  {
+   "id": "P036",
+   "sec": "CAN IT REALLY SWIM UP",
+   "start": 396.807,
+   "dur": 10.176
+  },
+  {
+   "id": "P037",
+   "sec": "CAN IT REALLY SWIM UP",
+   "start": 407.733,
+   "dur": 14.763
+  },
+  {
+   "id": "P038",
+   "sec": "CAN IT REALLY SWIM UP",
+   "start": 423.245,
+   "dur": 10.731
+  },
+  {
+   "id": "P039",
+   "sec": "THE ONES THAT REALLY BITE",
+   "start": 435.676,
+   "dur": 6.059
+  },
+  {
+   "id": "P040",
+   "sec": "THE ONES THAT REALLY BITE",
+   "start": 442.485,
+   "dur": 10.773
+  },
+  {
+   "id": "P041",
+   "sec": "THE ONES THAT REALLY BITE",
+   "start": 454.008,
+   "dur": 10.197
+  },
+  {
+   "id": "P042",
+   "sec": "THE ONES THAT REALLY BITE",
+   "start": 464.955,
+   "dur": 12.416
+  },
+  {
+   "id": "P043",
+   "sec": "THE ONES THAT REALLY BITE",
+   "start": 478.121,
+   "dur": 9.664
+  },
+  {
+   "id": "P044",
+   "sec": "THE ONES THAT REALLY BITE",
+   "start": 488.535,
+   "dur": 5.504
+  },
+  {
+   "id": "P045",
+   "sec": "THE ONES THAT REALLY BITE",
+   "start": 494.789,
+   "dur": 13.845
+  },
+  {
+   "id": "P046",
+   "sec": "THE ONES THAT REALLY BITE",
+   "start": 509.385,
+   "dur": 8.107
+  },
+  {
+   "id": "P047",
+   "sec": "WHY PEOPLE STILL BELIEVE IT",
+   "start": 519.191,
+   "dur": 12.331
+  },
+  {
+   "id": "P048",
+   "sec": "WHY PEOPLE STILL BELIEVE IT",
+   "start": 532.272,
+   "dur": 11.968
+  },
+  {
+   "id": "P049",
+   "sec": "WHY PEOPLE STILL BELIEVE IT",
+   "start": 544.99,
+   "dur": 8.235
+  },
+  {
+   "id": "P050",
+   "sec": "WHY PEOPLE STILL BELIEVE IT",
+   "start": 553.975,
+   "dur": 14.464
+  },
+  {
+   "id": "P051",
+   "sec": "ENDING",
+   "start": 570.139,
+   "dur": 8.128
+  },
+  {
+   "id": "P052",
+   "sec": "ENDING",
+   "start": 579.017,
+   "dur": 12.181
+  },
+  {
+   "id": "P053",
+   "sec": "ENDING",
+   "start": 591.948,
+   "dur": 12.715
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 57.011
+  },
+  {
+   "sec": "WHAT IS A CANDIRU",
+   "t0": 57.011,
+   "t1": 99.681
+  },
+  {
+   "sec": "HOW DOES A CANDIRU FEED",
+   "t0": 99.681,
+   "t1": 179.228
+  },
+  {
+   "sec": "WHERE THE STORY BEGAN",
+   "t0": 179.228,
+   "t1": 259.775
+  },
+  {
+   "sec": "THE ONLY CASE",
+   "t0": 259.775,
+   "t1": 357.391
+  },
+  {
+   "sec": "CAN IT REALLY SWIM UP",
+   "t0": 357.391,
+   "t1": 435.076
+  },
+  {
+   "sec": "THE ONES THAT REALLY BITE",
+   "t0": 435.076,
+   "t1": 518.591
+  },
+  {
+   "sec": "WHY PEOPLE STILL BELIEVE IT",
+   "t0": 518.591,
+   "t1": 569.539
+  },
+  {
+   "sec": "ENDING",
+   "t0": 569.539,
+   "t1": 611.663
+  }
+ ]
+}

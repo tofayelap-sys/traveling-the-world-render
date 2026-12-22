@@ -1,0 +1,94 @@
+1 swim10 0
+2 40719215 0.3
+3 umb7
+4 canoe3 0.5
+5 oproom7
+6 jar1
+7 ruler10
+8 blood5
+9 small14
+10 34509725
+11 11805485 0.5
+12 minnow10
+13 small16
+14 27117890
+15 px108366
+16 muddy7
+17 tank2 25
+18 gills7
+19 gills9
+20 18900075
+21 blood1
+22 blood6
+23 jar12 28
+24 heart1
+25 gills2
+26 34302389 0
+27 transp13
+28 swim13 0
+29 quill12
+30 village5
+31 quill16
+32 27960037
+33 20602284
+34 quill4
+35 surgery18
+36 magnify8
+37 map2
+38 book2
+39 canoe11
+40 manaus2
+41 village14
+42 swim17 9
+43 surgery8
+44 news4
+45 8823526
+46 manaus14
+47 vhs6 0.5
+48 ruler9 12
+49 8823141 8
+50 surgery4 20
+51 micro9
+52 30487402
+53 36329374 20
+54 tv3 4
+55 sci1
+56 pour4 3
+57 pour1
+58 sci2
+59 jar11
+60 gills6
+61 11402819 13
+62 blood4
+63 minnow2
+64 swim11 0
+65 swim6 0
+66 magnify2 10
+67 news5
+68 6290537
+69 micro8
+70 small11
+71 7042807
+72 minnow12 5
+73 transp5
+74 minnow1
+75 skull4
+76 skull7
+77 muddy9
+78 34945015 0
+79 34917977
+80 40142338
+81 campfire1
+82 tv4
+83 magnify10
+84 ship5 62
+85 campfire9
+86 sign3
+87 micro10
+88 muddy4 1
+89 swim4 0
+90 canoe8
+91 11805485 20
+92 6186015
+93 manaus10
+94 manaus9

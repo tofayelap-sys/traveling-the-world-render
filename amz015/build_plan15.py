@@ -14,7 +14,7 @@ for p in [main,'amz015r/probe/probe.tsv','amz015s/probe/probe.tsv',f'{E}/pool.ts
         cand[i]=i
         if p.endswith('pool.tsv'): sl.setdefault(i,a[6])
 for p in [f'{E}/candidates_main.txt','amz015r/candidates.txt']:
-    for l in open(p):
+    for l in (open(p) if os.path.exists(p) else []):
         a=l.split()
         if len(a)>=2: cand[a[1]]=a[0]
 for p in [f'{E}/slugs_main.tsv','amz015s/slugs.tsv']:

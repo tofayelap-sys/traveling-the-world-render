@@ -1,0 +1,464 @@
+{
+ "name": "AMAZON_EP015_CANDIRU",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "swim10_1",
+    "40719215_2",
+    "umb7",
+    "canoe3_4",
+    "oproom7",
+    "jar1",
+    "ruler10",
+    "blood5",
+    "small14"
+   ],
+   "card": null,
+   "music": "mountainking",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.6,
+     0.3
+    ],
+    [
+     "impact",
+     33.2,
+     0.25
+    ],
+    [
+     "heartbeat",
+     45.0,
+     0.3
+    ]
+   ]
+  },
+  "WHAT IS A CANDIRU": {
+   "keys": [
+    "34509725",
+    "11805485_11",
+    "minnow10",
+    "small16",
+    "27117890",
+    "px108366",
+    "muddy7"
+   ],
+   "card": [
+    "WHAT IS A CANDIRU?",
+    ""
+   ],
+   "music": "hebrides",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "HOW DOES A CANDIRU FEED": {
+   "keys": [
+    "tank2_17",
+    "gills7",
+    "gills9",
+    "18900075",
+    "blood1",
+    "blood6",
+    "jar12_23",
+    "heart1",
+    "gills2",
+    "34302389_26",
+    "transp13",
+    "swim13_28"
+   ],
+   "card": [
+    "HOW DOES A CANDIRU FEED?",
+    ""
+   ],
+   "music": "mountainking",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     19.9,
+     0.22
+    ],
+    [
+     "heartbeat",
+     34.0,
+     0.35
+    ],
+    [
+     "heartbeat",
+     47.0,
+     0.32
+    ]
+   ]
+  },
+  "WHERE THE STORY BEGAN": {
+   "keys": [
+    "quill12",
+    "village5",
+    "quill16",
+    "27960037",
+    "20602284",
+    "quill4",
+    "surgery18",
+    "magnify8",
+    "map2",
+    "book2",
+    "canoe11",
+    "manaus2"
+   ],
+   "card": [
+    "WHERE THE STORY BEGAN",
+    "1829"
+   ],
+   "music": "borodin_steppes",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     27.6,
+     0.45
+    ]
+   ]
+  },
+  "THE ONLY CASE": {
+   "keys": [
+    "village14",
+    "swim17_42",
+    "surgery8",
+    "news4",
+    "8823526",
+    "manaus14",
+    "vhs6_47",
+    "ruler9_48",
+    "8823141_49",
+    "surgery4_50",
+    "micro9",
+    "30487402",
+    "36329374_53",
+    "tv3_54",
+    "sci1"
+   ],
+   "card": [
+    "THE ONLY CASE",
+    "Manaus, Brazil, 1997"
+   ],
+   "music": "brahms1",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     8.0,
+     0.5
+    ],
+    [
+     "impact",
+     38.8,
+     0.22
+    ],
+    [
+     "thunder",
+     72.4,
+     0.6
+    ]
+   ]
+  },
+  "CAN IT REALLY SWIM UP": {
+   "keys": [
+    "pour4_56",
+    "pour1",
+    "sci2",
+    "jar11",
+    "gills6",
+    "11402819_61",
+    "blood4",
+    "minnow2",
+    "swim11_64",
+    "swim6_65",
+    "magnify2_66",
+    "news5"
+   ],
+   "card": [
+    "CAN IT SWIM UP A STREAM?",
+    ""
+   ],
+   "music": "hebrides",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     59.5,
+     0.5
+    ]
+   ]
+  },
+  "THE ONES THAT REALLY BITE": {
+   "keys": [
+    "6290537",
+    "micro8",
+    "small11",
+    "7042807",
+    "minnow12_72",
+    "transp5",
+    "minnow1",
+    "skull4",
+    "skull7",
+    "muddy9",
+    "34945015_78",
+    "34917977",
+    "40142338"
+   ],
+   "card": [
+    "THE ONES THAT REALLY BITE",
+    ""
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     0.8,
+     0.22
+    ]
+   ]
+  },
+  "WHY PEOPLE STILL BELIEVE IT": {
+   "keys": [
+    "campfire1",
+    "tv4",
+    "magnify10",
+    "ship5_84",
+    "campfire9",
+    "sign3",
+    "micro10",
+    "muddy4_88"
+   ],
+   "card": [
+    "WHY PEOPLE STILL BELIEVE IT",
+    ""
+   ],
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     32.2,
+     0.22
+    ]
+   ]
+  },
+  "ENDING": {
+   "keys": [
+    "swim4_89",
+    "canoe8",
+    "11805485_91",
+    "6186015",
+    "manaus10",
+    "manaus9"
+   ],
+   "card": null,
+   "music": "grieg_aase",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  }
+ },
+ "fallback": [
+  "swim10_1"
+ ],
+ "chapters": [
+  [
+   "COLD OPEN",
+   "WHAT IS A CANDIRU",
+   "HOW DOES A CANDIRU FEED"
+  ],
+  [
+   "WHERE THE STORY BEGAN",
+   "THE ONLY CASE"
+  ],
+  [
+   "CAN IT REALLY SWIM UP",
+   "THE ONES THAT REALLY BITE"
+  ],
+  [
+   "WHY PEOPLE STILL BELIEVE IT",
+   "ENDING"
+  ]
+ ],
+ "stand_in": [],
+ "pad": 0.1,
+ "starts": {
+  "swim10_1": 0.0,
+  "40719215_2": 0.3,
+  "canoe3_4": 0.5,
+  "11805485_11": 0.5,
+  "tank2_17": 25.0,
+  "jar12_23": 28.0,
+  "34302389_26": 0.0,
+  "swim13_28": 0.0,
+  "swim17_42": 9.0,
+  "vhs6_47": 0.5,
+  "ruler9_48": 12.0,
+  "8823141_49": 8.0,
+  "surgery4_50": 20.0,
+  "36329374_53": 20.0,
+  "tv3_54": 4.0,
+  "pour4_56": 3.0,
+  "11402819_61": 13.0,
+  "swim11_64": 0.0,
+  "swim6_65": 0.0,
+  "magnify2_66": 10.0,
+  "minnow12_72": 5.0,
+  "34945015_78": 0.0,
+  "ship5_84": 62.0,
+  "muddy4_88": 1.0,
+  "swim4_89": 0.0,
+  "11805485_91": 20.0
+ },
+ "hd_ok": [
+  "7042807",
+  "blood1",
+  "blood4",
+  "blood5",
+  "blood6",
+  "campfire1",
+  "gills9",
+  "jar11",
+  "minnow1",
+  "minnow12_72",
+  "small11",
+  "small16",
+  "transp5",
+  "umb7",
+  "village14"
+ ],
+ "notes": {
+  "swim10_1": "Illustrative: another river",
+  "40719215_2": "Illustrative: other small fish",
+  "canoe3_4": "Illustrative: another river",
+  "oproom7": "Illustrative: actors",
+  "jar1": "Illustrative",
+  "ruler10": "Illustrative",
+  "blood5": "Animation",
+  "small14": "Illustrative: other fish at a riverbank",
+  "34509725": "Illustrative: other small fish",
+  "11805485_11": "Illustrative: other small fish",
+  "minnow10": "Illustrative: another fish",
+  "small16": "Illustrative: fishermen elsewhere",
+  "27117890": "Illustrative: other fish",
+  "px108366": "Illustrative: other small fish",
+  "muddy7": "Illustrative: another river",
+  "tank2_17": "Illustrative: other fish",
+  "gills7": "Illustrative: another fish",
+  "gills9": "Illustrative: another fish",
+  "18900075": "Illustrative: another fish",
+  "blood1": "Animation",
+  "blood6": "Animation",
+  "jar12_23": "Illustrative",
+  "gills2": "Illustrative: other fish",
+  "34302389_26": "Illustrative: another fish",
+  "transp13": "Illustrative: other fish",
+  "swim13_28": "Illustrative: another river",
+  "quill12": "Illustrative",
+  "village5": "Illustrative: another village",
+  "quill16": "Illustrative: actors",
+  "27960037": "Illustrative: fishermen elsewhere",
+  "20602284": "Illustrative: another river",
+  "quill4": "Illustrative",
+  "surgery18": "Illustrative",
+  "magnify8": "Illustrative",
+  "map2": "Illustrative",
+  "book2": "Illustrative",
+  "canoe11": "Illustrative: another river",
+  "manaus2": "Manaus, Brazil",
+  "village14": "Illustrative: another village",
+  "swim17_42": "Illustrative: another river",
+  "surgery8": "Illustrative: actors",
+  "news4": "Illustrative",
+  "8823526": "Illustrative",
+  "manaus14": "Manaus, Brazil",
+  "vhs6_47": "Illustrative",
+  "ruler9_48": "Illustrative",
+  "surgery4_50": "Illustrative",
+  "micro9": "Illustrative",
+  "tv3_54": "Illustrative",
+  "sci1": "Illustrative",
+  "sci2": "Illustrative",
+  "jar11": "Illustrative",
+  "gills6": "Illustrative: other fish",
+  "11402819_61": "Illustrative: another fish",
+  "blood4": "Animation",
+  "minnow2": "Illustrative: other fish",
+  "swim11_64": "Illustrative: another river",
+  "swim6_65": "Illustrative: another river",
+  "magnify2_66": "Illustrative",
+  "news5": "Illustrative",
+  "6290537": "Illustrative",
+  "micro8": "Illustrative",
+  "small11": "Illustrative: doctor fish",
+  "minnow12_72": "Illustrative: other small fish",
+  "transp5": "Illustrative: other fish",
+  "minnow1": "Illustrative: other small fish",
+  "skull4": "Illustrative",
+  "skull7": "Illustrative",
+  "muddy9": "Illustrative: another river",
+  "34945015_78": "Illustrative: paddlefish",
+  "34917977": "Illustrative: paddlefish",
+  "40142338": "Illustrative: sharks and other fish",
+  "campfire1": "Illustrative: actors",
+  "magnify10": "Illustrative: actors",
+  "ship5_84": "Illustrative: another river",
+  "campfire9": "Illustrative",
+  "sign3": "Illustrative",
+  "micro10": "Illustrative",
+  "muddy4_88": "Illustrative: another river",
+  "swim4_89": "Illustrative: another river",
+  "canoe8": "Illustrative: another river",
+  "11805485_91": "Illustrative: other small fish",
+  "manaus10": "Manaus, Brazil",
+  "manaus9": "Illustrative: another river"
+ }
+}
