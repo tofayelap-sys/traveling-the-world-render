@@ -1,0 +1,56 @@
+P001|COLD OPEN|It's a party night on the Amazon River. A handsome stranger walks in. White suit. White hat. He dances with a girl from the village. And he won't take off the hat.
+P002|COLD OPEN|Because under it, they say, there's a blowhole. By sunrise, he's back in the river. And he was never a man at all. He's a pink dolphin.
+P003|COLD OPEN|People here have told that story for generations. But the real animal may be even stranger than the legend.
+P004|COLD OPEN|It hunts between the trees of a drowned forest. It finds its way with sound. And the males show up with something that looks a lot like a bouquet.
+P005|COLD OPEN|So why is it pink? Is it dangerous? And why, in the fall of 2023, did more than two hundred river dolphins die in a single lake? The answer may change the way you hear that legend.
+P006|WHAT IS A PINK RIVER DOLPHIN|First, are pink dolphins real? Yes. They live in the Amazon and the Orinoco, thousands of miles of fresh water. And here, people call them botos.
+P007|WHAT IS A PINK RIVER DOLPHIN|How big are they? The boto is the largest river dolphin in the world. A big male can be eight feet long, and weigh around four hundred pounds.
+P008|WHAT IS A PINK RIVER DOLPHIN|But it's not built like a dolphin from the sea. There's no tall fin on its back, just a low hump. Its flippers are wide, like paddles. And its snout is long and thin, with pointed teeth in front to grab, and flatter ones behind to crush.
+P009|WHAT IS A PINK RIVER DOLPHIN|What does it eat? More than fifty kinds of fish. Crabs. And even river turtles.
+P010|WHAT IS A PINK RIVER DOLPHIN|And it does all of that with tiny eyes, in water that can be as brown as coffee. We'll get to how. But first, the question everybody asks.
+P011|WHY ARE THEY PINK|Why are pink river dolphins pink? They aren't born that way. A calf is dark gray. It gets lighter as it grows up. And then, some of them turn pink.
+P012|WHY ARE THEY PINK|Scientists who've followed these animals for years think that a lot of it is scar tissue. Bites and scrapes heal, and they heal pink.
+P013|WHY ARE THEY PINK|And who does most of the fighting? The males. So the pinkest boto in the river is usually a male. He's wearing his fights on his skin.
+P014|WHY ARE THEY PINK|Only a few of them ever turn bright pink. And it seems that the females notice. The brighter he is, the more attractive he may be. On this river, scars are good looks.
+P015|WHY ARE THEY PINK|But color isn't everything. In a reserve in Brazil called Mamirauá, researchers began to see something odd. Dolphins that were carrying things.
+P016|A BOUQUET FROM A DOLPHIN|Sticks. Floating plants. Heavy lumps of clay from the riverbed. The dolphins held them in their mouths. And none of it was food.
+P017|A BOUQUET FROM A DOLPHIN|Were they just playing? The team spent three years finding out. They watched more than six thousand groups of dolphins. Carrying was rare. They saw it in fewer than four groups out of every hundred.
+P018|A BOUQUET FROM A DOLPHIN|And almost every carrier was male. The more adult females there were in a group, the more often it happened. And when the sticks came out, fights were about forty times more common.
+P019|A BOUQUET FROM A DOLPHIN|So it wasn't play. The researchers believe that it's a display, by males, for females. The legend says that the boto comes to charm women. Well, the real one does bring gifts.
+P020|A BOUQUET FROM A DOLPHIN|He also does something a lot less romantic. In 2025, another team reported males rolling onto their backs, and shooting a stream of urine more than three feet into the air.
+P021|A BOUQUET FROM A DOLPHIN|They saw it thirty-six times. And sometimes another male swam over, and put his snout right in the stream. Nobody's sure why. It may be a message, about who's strong, and who's in charge.
+P022|HOW DO THEY HUNT|But none of that matters if you can't find dinner. And every year, this river does something that no ocean dolphin has to deal with. It climbs into the forest.
+P023|HOW DO THEY HUNT|The water rises, until you can take a boat between the treetops. The fish swim in after fallen fruit. And the botos swim in after the fish.
+P024|HOW DO THEY HUNT|Most ocean dolphins have stiff necks. The boto doesn't. It can turn its head by up to ninety degrees. It can move each flipper on its own. It can even swim backward. It isn't fast. It's flexible.
+P025|HOW DO THEY HUNT|And in the dark water, it uses sound. It sends out about thirty clicks every second, and listens for the echoes.
+P026|HOW DO THEY HUNT|Scientists put underwater microphones in the river, and recorded about thirty-five thousand of those clicks. And they found out that the boto is whispering.
+P027|HOW DO THEY HUNT|Out at sea, a dolphin can afford to be loud. But in a flooded forest, a loud call would bounce back from every tree. So the boto keeps it soft, and points it at what's right in front of its face. Like a flashlight in a crowded room.
+P028|HOW DO THEY HUNT|The females go the deepest into the trees, probably to get away from those aggressive males. Each one raises a single calf at a time. So, picture that. A scarred, four hundred pound hunter, gliding under your canoe. Should you be scared?
+P029|ARE THEY DANGEROUS|Are pink river dolphins dangerous? They're wild, and strong, and they can bite. But in all our research, we didn't find one confirmed case of a boto killing a person.
+P030|ARE THEY DANGEROUS|In one Brazilian town, Novo Airão, people started feeding them by hand in the late nineties. Tourists came to swim with them. And scientists have warned that it's risky, for both sides.
+P031|ARE THEY DANGEROUS|A dolphin that expects food can get pushy. So don't feed one. And don't grab one. Just float, and watch. You're not on the menu.
+P032|ARE THEY DANGEROUS|But along this river, it was never the teeth that people whispered about. It was what the boto might do on land.
+P033|THE LEGEND OF THE ENCANTADO|They call him the encantado. The enchanted one. When there's music by the river, he comes ashore. He's elegant. He's charming. And he always keeps his hat on.
+P034|THE LEGEND OF THE ENCANTADO|He chooses a woman. They slip away. And before dawn, he's gone. Months later, there's a baby. And people have a name for a child like that. Filho do boto. Child of the dolphin.
+P035|THE LEGEND OF THE ENCANTADO|In some stories, he takes people home with him, to the Encante, a shining city under the river. But don't eat anything there. And don't drink. If you do, you may never come back.
+P036|THE LEGEND OF THE ENCANTADO|So where did a story like this come from? One anthropologist sees a memory inside it. A white stranger who comes by river, takes what he wants, and disappears. That sounds a lot like the colonial past.
+P037|THE LEGEND OF THE ENCANTADO|And others point to something that's even harder to hear. If the father was a dolphin, then nobody had to say what a man had done.
+P038|THE LEGEND OF THE ENCANTADO|But the legend did one good thing. It was bad luck to kill a boto. That fear helped to keep the dolphins alive. And then, around the year 2000, it stopped working.
+P039|THE HUNTED|The reason was a catfish. It's called the piracatinga, and it's a scavenger. It comes to the smell of rotting meat. Buyers wanted it. So fishermen needed bait.
+P040|THE HUNTED|Some of them used dolphins. One carcass, it's reported, could bring in more than a ton of catfish in a single night.
+P041|THE HUNTED|In Mamirauá, scientists had been counting since 1994. Every month, by boat, for twenty-two years. At first, the numbers held steady. Then they fell. And they kept on falling.
+P042|THE HUNTED|The boto population there was being cut in half every ten years. Some were killed for bait. Others drowned in fishing nets. Because a dolphin has to come up to breathe.
+P043|THE HUNTED|Brazil banned the catfish trade in 2015, and renewed that ban in July, 2023. It looked like a turning point. But less than three months later, something came that no law could stop.
+P044|THE LAKE THAT GOT TOO HOT|Lake Tefé, in the middle of the Brazilian Amazon. September, 2023. There was almost no rain, and almost no wind. The lake shrank, until three quarters of it was gone.
+P045|THE LAKE THAT GOT TOO HOT|Then the dolphins began to die. On September twenty-eighth, researchers found seventy of them dead.
+P046|THE LAKE THAT GOT TOO HOT|A scientist named Ayan Fleischmann measured the water. That day, it was a hundred and three degrees. And at its worst, the lake reached almost a hundred and six. That's hotter than a hot tub. He said that you couldn't put your finger in it.
+P047|THE LAKE THAT GOT TOO HOT|And it wasn't just the surface. It was that hot all the way down. Normally, the deep water stays cooler, and animals can hide there. This time, there was nowhere to hide.
+P048|THE LAKE THAT GOT TOO HOT|He watched one boto swim in circles, until it sank. It was like a trap, he said. They couldn't get out.
+P049|THE LAKE THAT GOT TOO HOT|In less than two months, at least two hundred and nine dolphins were dead. Most of the first ones counted were pink. The others were tucuxis, the small gray dolphins that share the river.
+P050|THE LAKE THAT GOT TOO HOT|What killed them? The study came out in 2025. Strong sun. Shallow, muddy water that soaked up the heat. And no wind to carry it away. And the lakes of the Amazon have been warming since 1990, by about one degree every ten years.
+P051|ARE THEY ENDANGERED|So, are pink river dolphins endangered? Yes. Officially, since 2018. How many are left? Nobody knows for sure. But with one calf at a time, years apart, they can't replace what they're losing.
+P052|ARE THEY ENDANGERED|They're not gone, though. And now, scientists are watching other lakes too, so that the next heat wave won't catch them by surprise.
+P053|ARE THEY ENDANGERED|And at night, by the river, the story is still told. A stranger comes out of the dark. He looks like one of you. He takes somebody away. And in the morning, he's gone.
+P054|ARE THEY ENDANGERED|But now, listen to it from under the water. Somebody comes, in the dark, by boat. And in the morning, one of the dolphins is missing.
+P055|ARE THEY ENDANGERED|Maybe the legend was right all along. There was something to be afraid of at the edge of this river. It just wasn't the dolphin.
+P056|ARE THEY ENDANGERED|Next time, we'll meet the hunter that people call the river wolf. It has a family, a scream, and a hundred reasons to stay out of its way.
