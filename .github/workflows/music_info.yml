@@ -1,0 +1,12 @@
+name: music_info
+# prints source, performer and licence details of the recordings listed in tools/music_info.txt (Commons titles or archive.org ids)
+on:
+  push:
+    paths: [tools/music_info.txt]
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/music_info.py
