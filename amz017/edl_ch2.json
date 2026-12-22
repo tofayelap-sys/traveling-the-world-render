@@ -1,0 +1,243 @@
+{
+"name": "AMAZON_EP017_GIANT_RIVER_OTTERS_ch2",
+"a0": 169.625,
+"a1": 281.73,
+"audio": "audio_ch2.m4a",
+"shots": [
+{
+"id": "24879047w27",
+"key": "cam4_27",
+"url": "https://videos.pexels.com/video-files/24879047/11898877_2160_3840_60fps.mp4",
+"start": 0.3,
+"dur": 6.817,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "OTTERS VS CAIMAN",
+"t0": 169.625,
+"text": [
+{
+"t": "OTTERS VS. CAIMAN",
+"sub": "Peru",
+"at": 0.5
+}
+],
+"note": "Illustrative"
+},
+{
+"id": "35356743w28",
+"key": "croc8_28",
+"url": "https://videos.pexels.com/video-files/35356743/14980217_2160_3840_30fps.mp4",
+"start": 9.9,
+"dur": 6.817,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "OTTERS VS CAIMAN",
+"t0": 176.442,
+"note": "Illustrative: crocodile"
+},
+{
+"id": "34614233w29",
+"key": "otter6_29",
+"url": "https://videos.pexels.com/video-files/34614233/14669609_2160_3840_24fps.mp4",
+"start": 0.3,
+"dur": 6.817,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "OTTERS VS CAIMAN",
+"t0": 183.259,
+"note": "Illustrative: another species"
+},
+{
+"id": "37905526w30",
+"key": "caiman8_30",
+"url": "https://videos.pexels.com/video-files/37905526/16084513_2160_3840_30fps.mp4",
+"start": 7.7,
+"dur": 6.817,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "OTTERS VS CAIMAN",
+"t0": 190.076,
+"note": "Illustrative: alligator"
+},
+{
+"id": "32267727w31",
+"key": "otter20_31",
+"url": "https://videos.pexels.com/video-files/32267727/13762161_2160_3840_30fps.mp4",
+"start": 0.0,
+"dur": 6.817,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "OTTERS VS CAIMAN",
+"t0": 196.893,
+"note": "Illustrative: another species"
+},
+{
+"id": "35356759w32",
+"key": "caiman10_32",
+"url": "https://videos.pexels.com/video-files/35356759/14980281_3840_2160_30fps.mp4",
+"start": 6.75,
+"dur": 6.817,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "OTTERS VS CAIMAN",
+"t0": 203.71,
+"note": "Illustrative: crocodiles in a zoo"
+},
+{
+"id": "18922150w33",
+"key": "jriver7_33",
+"url": "https://videos.pexels.com/video-files/18922150/18922150-uhd_3840_2160_25fps.mp4",
+"start": 2.0,
+"dur": 6.817,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "OTTERS VS CAIMAN",
+"t0": 210.527,
+"note": "Illustrative: another river"
+},
+{
+"id": "34945108w34",
+"key": "34945108_34",
+"url": "https://videos.pexels.com/video-files/34945108/14802708_3840_2160_25fps.mp4",
+"start": 6.73,
+"dur": 6.819,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "OTTERS VS CAIMAN",
+"t0": 217.344,
+"note": "Illustrative: smaller otter species"
+},
+{
+"id": "30747040w35",
+"key": "cat1_35",
+"url": "https://videos.pexels.com/video-files/30747040/13153063_2160_4096_30fps.mp4",
+"start": 0.3,
+"dur": 6.396,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "OTTERS VS JAGUAR",
+"t0": 224.163,
+"text": [
+{
+"t": "OTTERS VS. JAGUAR",
+"sub": "Pantanal, Brazil, 2017",
+"at": 0.5
+}
+],
+"note": "Illustrative: leopard"
+},
+{
+"id": "28766542w36",
+"key": "oxbowlake7_36",
+"url": "https://videos.pexels.com/video-files/28766542/12471513_3840_2160_60fps.mp4",
+"start": 3.0,
+"dur": 6.396,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "OTTERS VS JAGUAR",
+"t0": 230.559,
+"note": "Illustrative: another river"
+},
+{
+"id": "35903053w37",
+"key": "cat5_37",
+"url": "https://videos.pexels.com/video-files/35903053/15228978_1920_1080_50fps.mp4",
+"start": 0.3,
+"dur": 6.396,
+"move": "none",
+"fps": 50,
+"speed": 0.8,
+"sec": "OTTERS VS JAGUAR",
+"t0": 236.955,
+"note": "Illustrative: leopard"
+},
+{
+"id": "34614233w38",
+"key": "otter6_38",
+"url": "https://videos.pexels.com/video-files/34614233/14669609_2160_3840_24fps.mp4",
+"start": 8.0,
+"dur": 6.396,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "OTTERS VS JAGUAR",
+"t0": 243.351,
+"note": "Illustrative: another species"
+},
+{
+"id": "10431446w39",
+"key": "binocular19_39",
+"url": "https://videos.pexels.com/video-files/10431446/10431446-uhd_4096_2160_25fps.mp4",
+"start": 20.0,
+"dur": 6.396,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "OTTERS VS JAGUAR",
+"t0": 249.747,
+"note": "Illustrative: actors"
+},
+{
+"id": "px301139w40",
+"key": "px301139_40",
+"url": "https://cdn.pixabay.com/video/2025/09/01/301139_large.mp4",
+"start": 0.3,
+"dur": 6.396,
+"move": "rise",
+"fps": 50,
+"speed": 0.8,
+"sec": "OTTERS VS JAGUAR",
+"t0": 256.143,
+"note": "Illustrative: smaller otter species"
+},
+{
+"id": "27683634w41",
+"key": "cat3_41",
+"url": "https://videos.pexels.com/video-files/27683634/12204099_1920_1080_50fps.mp4",
+"start": 0.3,
+"dur": 6.396,
+"move": "none",
+"fps": 50,
+"speed": 0.8,
+"sec": "OTTERS VS JAGUAR",
+"t0": 262.539,
+"note": "Illustrative: leopard"
+},
+{
+"id": "2554522w42",
+"key": "2554522_42",
+"url": "https://videos.pexels.com/video-files/2554522/2554522-hd_1920_1080_25fps.mp4",
+"start": 8.0,
+"dur": 6.396,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "OTTERS VS JAGUAR",
+"t0": 268.935,
+"note": "Illustrative: sea otters"
+},
+{
+"id": "34945108w43",
+"key": "34945108_43",
+"url": "https://videos.pexels.com/video-files/34945108/14802708_3840_2160_25fps.mp4",
+"start": 13.55,
+"dur": 6.399,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "OTTERS VS JAGUAR",
+"t0": 275.331,
+"note": "Illustrative: smaller otter species"
+}
+]
+}

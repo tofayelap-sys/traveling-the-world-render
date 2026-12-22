@@ -10,7 +10,7 @@ for p in [main,'amz017r/probe/probe.tsv','amz017s/probe/probe.tsv',f'{E}/pool.ts
     for a in rows(p):
         if len(a)<6 or not a[5].startswith('http'): continue
         m=re.search(r'/video-files/(\d+)/',a[5]); i=m[1] if m else a[0]
-        if a[1].isdigit() and int(a[1])>0 and i not in pr: pr[i]=[i]+a[1:6]
+        if a[1].isdigit() and int(a[1])>0 and (i not in pr or float(pr[i][4] or 0)<=0): pr[i]=[i]+a[1:6]
         cand[i]=i
         if p.endswith('pool.tsv'): sl.setdefault(i,a[6])
 for p in [f'{E}/candidates_main.txt','amz017r/candidates.txt']:
@@ -21,8 +21,9 @@ for p in [f'{E}/slugs_main.tsv','amz017s/slugs.tsv']:
     for a in rows(p):
         if len(a)>1 and a[1]: sl[a[0]]=a[1]
 for a in rows(f'{E}/commons_windows.tsv'): cand[a[0]]=a[1]; pr[a[1]]=[a[1],a[3],a[4],a[5],a[6],a[2]]; sl[a[1]]=a[7]
+for i in [i for i in sl if '/' in sl[i]]: sl[i]=''
 USED=set(open(f'{E}/used_edl_ids.txt').read().split())
-REAL=set()
+REAL={"px251835","px306490","px65595","34945110","px156143"}
 LEAD,GAP,SECGAP,TAIL=2.5,0.75,1.7,7.0
 beats=[];t=LEAD;prev=None
 for l in open(f'{E}/script.txt'):

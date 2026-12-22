@@ -1,0 +1,585 @@
+{
+ "name": "AMAZON_EP017_GIANT_RIVER_OTTERS",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "caiman4_1",
+    "39018596_2",
+    "px251835_3",
+    "2554522_4",
+    "otter5_5",
+    "wolves11_6",
+    "cat1_7",
+    "oxbowlake4_8"
+   ],
+   "card": null,
+   "music": "scheherazade_festival",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.6,
+     0.3
+    ],
+    [
+     "impact",
+     20.7,
+     0.25
+    ],
+    [
+     "heartbeat",
+     44.0,
+     0.3
+    ]
+   ]
+  },
+  "WHAT IS A GIANT OTTER": {
+   "keys": [
+    "weasel7_9",
+    "34945109_10",
+    "34945108_11",
+    "27731504_12",
+    "jriver4_13",
+    "px306490_14",
+    "7787008_15",
+    "34945110_16"
+   ],
+   "card": [
+    "WHAT IS A GIANT RIVER OTTER?",
+    ""
+   ],
+   "music": "pastoral1",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "WHAT DO GIANT OTTERS EAT": {
+   "keys": [
+    "otter10_17",
+    "px3342_18",
+    "10354557_19",
+    "px156143_20",
+    "34945107_21",
+    "px3342_22",
+    "caiman2_23",
+    "caiman10_24",
+    "otter1_25",
+    "caiman8_26"
+   ],
+   "card": [
+    "WHAT DO GIANT OTTERS EAT?",
+    ""
+   ],
+   "music": "dvorak9_iii",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     47.5,
+     0.45
+    ],
+    [
+     "impact",
+     57.0,
+     0.2
+    ]
+   ]
+  },
+  "OTTERS VS CAIMAN": {
+   "keys": [
+    "cam4_27",
+    "croc8_28",
+    "otter6_29",
+    "caiman8_30",
+    "otter20_31",
+    "caiman10_32",
+    "jriver7_33",
+    "34945108_34"
+   ],
+   "card": [
+    "OTTERS VS. CAIMAN",
+    "Peru"
+   ],
+   "music": "dvorak9_i",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     12.0,
+     0.32
+    ],
+    [
+     "splash",
+     32.4,
+     0.55
+    ],
+    [
+     "splash",
+     35.2,
+     0.5
+    ],
+    [
+     "impact",
+     45.5,
+     0.25
+    ]
+   ]
+  },
+  "OTTERS VS JAGUAR": {
+   "keys": [
+    "cat1_35",
+    "oxbowlake7_36",
+    "cat5_37",
+    "otter6_38",
+    "binocular19_39",
+    "px301139_40",
+    "cat3_41",
+    "2554522_42",
+    "34945108_43"
+   ],
+   "card": [
+    "OTTERS VS. JAGUAR",
+    "Pantanal, Brazil, 2017"
+   ],
+   "music": "brahms_hd",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     21.0,
+     0.45
+    ],
+    [
+     "impact",
+     42.5,
+     0.2
+    ]
+   ]
+  },
+  "THE LOUDEST FAMILY ON THE RIVER": {
+   "keys": [
+    "soundreco12_44",
+    "34645273_45",
+    "px65595_46",
+    "otter5_47",
+    "4985367_48",
+    "29853742_49",
+    "riverbank9_50",
+    "otter6_51",
+    "2554522_52",
+    "32740676_53",
+    "px301139_54",
+    "animalfur4_55"
+   ],
+   "card": [
+    "THE LOUDEST FAMILY ON THE RIVER",
+    ""
+   ],
+   "music": "beethoven6",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "THE PRICE OF THE FUR": {
+   "keys": [
+    "mink1_56",
+    "furcoat7_57",
+    "9480802_58",
+    "px3342_59",
+    "hunter16_60",
+    "12355433_61",
+    "trap1_62",
+    "34945109_63",
+    "px3342_64",
+    "6981523_65",
+    "oldphotos2_66",
+    "mink1_67",
+    "7610863_68",
+    "jriver4_69"
+   ],
+   "card": [
+    "THE PRICE OF THE FUR",
+    ""
+   ],
+   "music": "nocturne",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     29.0,
+     0.25
+    ],
+    [
+     "impact",
+     72.0,
+     0.2
+    ]
+   ]
+  },
+  "ARE THEY DANGEROUS TO PEOPLE": {
+   "keys": [
+    "aboat11_70",
+    "canoerive4_71",
+    "7610854_72",
+    "bras1_73",
+    "zoo2_74",
+    "31320313_75",
+    "otter1_76"
+   ],
+   "card": [
+    "ARE THEY DANGEROUS TO PEOPLE?",
+    ""
+   ],
+   "music": "scheherazade_prince",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     37.0,
+     0.22
+    ]
+   ]
+  },
+  "ARE THEY COMING BACK": {
+   "keys": [
+    "cargoship5_77",
+    "canoerive14_78",
+    "binocular4_79",
+    "otter6_80",
+    "goldminin1_81",
+    "wildfire14_82",
+    "30081634_83",
+    "gate5_84",
+    "34945110_85",
+    "otter6_86",
+    "px3342_87"
+   ],
+   "card": [
+    "ARE THEY COMING BACK?",
+    ""
+   ],
+   "music": "williamtell",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "ENDING": {
+   "keys": [
+    "cat1_88",
+    "croc8_89",
+    "canoerive5_90",
+    "canoerive13_91",
+    "30560885_92",
+    "px156143_93",
+    "jriver4_94"
+   ],
+   "card": null,
+   "music": "dvorak9_ii",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  }
+ },
+ "fallback": [
+  "caiman4_1"
+ ],
+ "chapters": [
+  [
+   "COLD OPEN",
+   "WHAT IS A GIANT OTTER",
+   "WHAT DO GIANT OTTERS EAT"
+  ],
+  [
+   "OTTERS VS CAIMAN",
+   "OTTERS VS JAGUAR"
+  ],
+  [
+   "THE LOUDEST FAMILY ON THE RIVER",
+   "THE PRICE OF THE FUR"
+  ],
+  [
+   "ARE THEY DANGEROUS TO PEOPLE",
+   "ARE THEY COMING BACK",
+   "ENDING"
+  ]
+ ],
+ "stand_in": [],
+ "pad": 0.1,
+ "starts": {
+  "caiman4_1": 0.3,
+  "39018596_2": 0.05,
+  "px251835_3": 5.4,
+  "2554522_4": 0.3,
+  "otter5_5": 0.3,
+  "wolves11_6": 2.0,
+  "cat1_7": 20.0,
+  "oxbowlake4_8": 5.0,
+  "weasel7_9": 0.3,
+  "34945109_10": 0.3,
+  "34945108_11": 0.0,
+  "27731504_12": 0.3,
+  "jriver4_13": 0.3,
+  "px306490_14": 8.9,
+  "7787008_15": 0.3,
+  "34945110_16": 12.9,
+  "otter10_17": 0.3,
+  "px3342_18": 2.0,
+  "10354557_19": 0.3,
+  "px156143_20": 10.0,
+  "34945107_21": 0.3,
+  "px3342_22": 35.0,
+  "caiman2_23": 0.3,
+  "caiman10_24": 0.05,
+  "otter1_25": 0.3,
+  "caiman8_26": 0.3,
+  "cam4_27": 0.3,
+  "croc8_28": 9.9,
+  "otter6_29": 0.3,
+  "caiman8_30": 7.7,
+  "otter20_31": 0.0,
+  "caiman10_32": 6.75,
+  "jriver7_33": 2.0,
+  "34945108_34": 6.73,
+  "cat1_35": 0.3,
+  "oxbowlake7_36": 3.0,
+  "cat5_37": 0.3,
+  "otter6_38": 8.0,
+  "binocular19_39": 20.0,
+  "px301139_40": 0.3,
+  "cat3_41": 0.3,
+  "2554522_42": 8.0,
+  "34945108_43": 13.55,
+  "soundreco12_44": 3.0,
+  "34645273_45": 2.0,
+  "px65595_46": 12.6,
+  "otter5_47": 7.8,
+  "4985367_48": 1.0,
+  "29853742_49": 0.5,
+  "riverbank9_50": 0.3,
+  "otter6_51": 19.0,
+  "2554522_52": 15.0,
+  "32740676_53": 3.0,
+  "px301139_54": 5.7,
+  "animalfur4_55": 0.3,
+  "mink1_56": 0.3,
+  "furcoat7_57": 0.5,
+  "9480802_58": 55.0,
+  "px3342_59": 10.0,
+  "hunter16_60": 3.0,
+  "12355433_61": 10.0,
+  "trap1_62": 14.0,
+  "34945109_63": 7.1,
+  "px3342_64": 18.0,
+  "6981523_65": 0.3,
+  "oldphotos2_66": 2.0,
+  "mink1_67": 9.0,
+  "7610863_68": 1.0,
+  "jriver4_69": 30.0,
+  "aboat11_70": 0.3,
+  "canoerive4_71": 1.0,
+  "7610854_72": 2.0,
+  "bras1_73": 1.0,
+  "zoo2_74": 0.5,
+  "31320313_75": 1.0,
+  "otter1_76": 7.6,
+  "cargoship5_77": 3.0,
+  "canoerive14_78": 2.0,
+  "binocular4_79": 2.0,
+  "otter6_80": 33.0,
+  "goldminin1_81": 2.0,
+  "wildfire14_82": 1.0,
+  "30081634_83": 3.0,
+  "gate5_84": 2.0,
+  "34945110_85": 6.4,
+  "otter6_86": 26.0,
+  "px3342_87": 27.0,
+  "cat1_88": 13.0,
+  "croc8_89": 2.5,
+  "canoerive5_90": 5.0,
+  "canoerive13_91": 2.0,
+  "30560885_92": 1.0,
+  "px156143_93": 30.5,
+  "jriver4_94": 45.0
+ },
+ "hd_ok": [
+  "2554522_4",
+  "2554522_42",
+  "2554522_52",
+  "27731504_12",
+  "39018596_2",
+  "aboat11_70",
+  "animalfur4_55",
+  "caiman2_23",
+  "caiman4_1",
+  "caiman8_26",
+  "caiman8_30",
+  "cam4_27",
+  "cat1_35",
+  "cat1_7",
+  "cat1_88",
+  "cat3_41",
+  "cat5_37",
+  "croc8_28",
+  "croc8_89",
+  "gate5_84",
+  "otter10_17",
+  "otter1_25",
+  "otter1_76",
+  "otter20_31",
+  "otter5_47",
+  "otter5_5",
+  "otter6_29",
+  "otter6_38",
+  "otter6_51",
+  "otter6_80",
+  "otter6_86",
+  "px3342_18",
+  "px3342_22",
+  "px3342_59",
+  "px3342_64",
+  "px3342_87",
+  "px65595_46"
+ ],
+ "notes": {
+  "caiman4_1": "Illustrative: crocodile",
+  "39018596_2": "Illustrative: crocodile",
+  "px251835_3": "Giant otters (filmed in a zoo)",
+  "2554522_4": "Illustrative: sea otters",
+  "otter5_5": "Illustrative: sea otters",
+  "wolves11_6": "Illustrative: gray wolf",
+  "cat1_7": "Illustrative: leopard",
+  "oxbowlake4_8": "Illustrative: another river",
+  "weasel7_9": "Illustrative: ferret, same family",
+  "34945109_10": "Illustrative: smaller otter species",
+  "34945108_11": "Illustrative: smaller otter species",
+  "27731504_12": "River in Brazil",
+  "jriver4_13": "Illustrative: another river",
+  "px306490_14": "Illustrative: smaller otter species",
+  "7787008_15": "Illustrative: actors",
+  "34945110_16": "Illustrative: smaller otter species",
+  "otter10_17": "Illustrative: sea otters",
+  "px3342_18": "Illustrative: sea otters",
+  "10354557_19": "Illustrative",
+  "px156143_20": "Piranhas",
+  "34945107_21": "Illustrative: smaller otter species",
+  "px3342_22": "Illustrative: sea otters",
+  "caiman2_23": "Illustrative: young alligator",
+  "caiman10_24": "Illustrative: crocodiles in a zoo",
+  "otter1_25": "Illustrative: sea otters",
+  "caiman8_26": "Illustrative: alligator",
+  "cam4_27": "Illustrative",
+  "croc8_28": "Illustrative: crocodile",
+  "otter6_29": "Illustrative: another species",
+  "caiman8_30": "Illustrative: alligator",
+  "otter20_31": "Illustrative: another species",
+  "caiman10_32": "Illustrative: crocodiles in a zoo",
+  "jriver7_33": "Illustrative: another river",
+  "34945108_34": "Illustrative: smaller otter species",
+  "cat1_35": "Illustrative: leopard",
+  "oxbowlake7_36": "Illustrative: another river",
+  "cat5_37": "Illustrative: leopard",
+  "otter6_38": "Illustrative: another species",
+  "binocular19_39": "Illustrative: actors",
+  "px301139_40": "Illustrative: smaller otter species",
+  "cat3_41": "Illustrative: leopard",
+  "2554522_42": "Illustrative: sea otters",
+  "34945108_43": "Illustrative: smaller otter species",
+  "soundreco12_44": "Illustrative",
+  "34645273_45": "Illustrative",
+  "px65595_46": "Illustrative: another species",
+  "otter5_47": "Illustrative: sea otters",
+  "4985367_48": "Illustrative",
+  "29853742_49": "Illustrative",
+  "riverbank9_50": "Illustrative: another river",
+  "otter6_51": "Illustrative: another species",
+  "2554522_52": "Illustrative: sea otters",
+  "32740676_53": "Illustrative: another river",
+  "px301139_54": "Illustrative: smaller otter species",
+  "animalfur4_55": "Illustrative",
+  "mink1_56": "Illustrative",
+  "furcoat7_57": "Illustrative",
+  "9480802_58": "Illustrative: another river",
+  "px3342_59": "Illustrative: sea otters",
+  "hunter16_60": "Illustrative: actors",
+  "12355433_61": "Illustrative: another river",
+  "trap1_62": "Illustrative",
+  "34945109_63": "Illustrative: smaller otter species",
+  "px3342_64": "Illustrative: sea otters",
+  "6981523_65": "Illustrative",
+  "oldphotos2_66": "Illustrative",
+  "mink1_67": "Illustrative",
+  "7610863_68": "Illustrative",
+  "jriver4_69": "Illustrative: another river",
+  "aboat11_70": "Illustrative: actors",
+  "canoerive4_71": "Illustrative: another river",
+  "7610854_72": "Illustrative",
+  "bras1_73": "Bras\u00edlia",
+  "zoo2_74": "Illustrative",
+  "31320313_75": "Illustrative: another river",
+  "otter1_76": "Illustrative: sea otters",
+  "cargoship5_77": "Illustrative",
+  "canoerive14_78": "Illustrative: another river",
+  "binocular4_79": "Illustrative: actors",
+  "otter6_80": "Illustrative: another species",
+  "goldminin1_81": "Illustrative",
+  "wildfire14_82": "Illustrative",
+  "30081634_83": "Illustrative",
+  "gate5_84": "Illustrative",
+  "34945110_85": "Illustrative: smaller otter species",
+  "otter6_86": "Illustrative: another species",
+  "px3342_87": "Illustrative: sea otters",
+  "cat1_88": "Illustrative: leopard",
+  "croc8_89": "Illustrative: crocodile",
+  "canoerive5_90": "Illustrative: another river",
+  "canoerive13_91": "Illustrative: another river",
+  "30560885_92": "Illustrative: another river",
+  "px156143_93": "Piranhas",
+  "jriver4_94": "Illustrative: another river"
+ }
+}
