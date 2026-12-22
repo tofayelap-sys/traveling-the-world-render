@@ -223,17 +223,17 @@
 "t0": 560.146
 },
 {
-"id": "26861298w89",
-"key": "p26861298_89",
-"url": "https://videos.pexels.com/video-files/26861298/12023215_1920_1440_60fps.mp4",
-"start": 0.3,
+"id": "33179659w89",
+"key": "33179659_89",
+"url": "https://videos.pexels.com/video-files/33179659/14140389_3840_2160_30fps.mp4",
+"start": 2.0,
 "dur": 6.523,
-"move": "none",
-"fps": 60,
-"speed": 0.8,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
 "sec": "THE LAKE THAT GOT TOO HOT",
 "t0": 566.669,
-"note": "Illustrative: another river"
+"note": "Illustrative: ocean fish"
 },
 {
 "id": "37533932w90",
