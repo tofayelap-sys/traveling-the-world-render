@@ -1,0 +1,405 @@
+{
+ "total": 714.197,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 13.013
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 16.263,
+   "dur": 10.56
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 27.573,
+   "dur": 14.485
+  },
+  {
+   "id": "P004",
+   "sec": "COLD OPEN",
+   "start": 42.809,
+   "dur": 13.675
+  },
+  {
+   "id": "P005",
+   "sec": "HOW DEEP IS IT",
+   "start": 58.183,
+   "dur": 12.16
+  },
+  {
+   "id": "P006",
+   "sec": "HOW DEEP IS IT",
+   "start": 71.093,
+   "dur": 6.741
+  },
+  {
+   "id": "P007",
+   "sec": "HOW DEEP IS IT",
+   "start": 78.585,
+   "dur": 11.947
+  },
+  {
+   "id": "P008",
+   "sec": "HOW DEEP IS IT",
+   "start": 91.281,
+   "dur": 13.333
+  },
+  {
+   "id": "P009",
+   "sec": "HOW DEEP IS IT",
+   "start": 105.365,
+   "dur": 11.627
+  },
+  {
+   "id": "P010",
+   "sec": "THE DROWNED FOREST",
+   "start": 118.691,
+   "dur": 11.093
+  },
+  {
+   "id": "P011",
+   "sec": "THE DROWNED FOREST",
+   "start": 130.535,
+   "dur": 9.408
+  },
+  {
+   "id": "P012",
+   "sec": "THE DROWNED FOREST",
+   "start": 140.693,
+   "dur": 9.813
+  },
+  {
+   "id": "P013",
+   "sec": "THE DROWNED FOREST",
+   "start": 151.256,
+   "dur": 12.821
+  },
+  {
+   "id": "P014",
+   "sec": "THE DROWNED FOREST",
+   "start": 164.827,
+   "dur": 10.432
+  },
+  {
+   "id": "P015",
+   "sec": "THE DROWNED FOREST",
+   "start": 176.009,
+   "dur": 11.392
+  },
+  {
+   "id": "P016",
+   "sec": "THE DROWNED FOREST",
+   "start": 188.151,
+   "dur": 16.64
+  },
+  {
+   "id": "P017",
+   "sec": "VOICES IN THE WATER",
+   "start": 206.491,
+   "dur": 8.235
+  },
+  {
+   "id": "P018",
+   "sec": "VOICES IN THE WATER",
+   "start": 215.476,
+   "dur": 12.075
+  },
+  {
+   "id": "P019",
+   "sec": "VOICES IN THE WATER",
+   "start": 228.301,
+   "dur": 8.213
+  },
+  {
+   "id": "P020",
+   "sec": "VOICES IN THE WATER",
+   "start": 237.264,
+   "dur": 10.603
+  },
+  {
+   "id": "P021",
+   "sec": "VOICES IN THE WATER",
+   "start": 248.617,
+   "dur": 9.237
+  },
+  {
+   "id": "P022",
+   "sec": "VOICES IN THE WATER",
+   "start": 258.604,
+   "dur": 8.107
+  },
+  {
+   "id": "P023",
+   "sec": "VOICES IN THE WATER",
+   "start": 267.461,
+   "dur": 14.699
+  },
+  {
+   "id": "P024",
+   "sec": "WHAT LIVES AT THE BOTTOM",
+   "start": 283.859,
+   "dur": 14.955
+  },
+  {
+   "id": "P025",
+   "sec": "WHAT LIVES AT THE BOTTOM",
+   "start": 299.564,
+   "dur": 15.339
+  },
+  {
+   "id": "P026",
+   "sec": "WHAT LIVES AT THE BOTTOM",
+   "start": 315.653,
+   "dur": 9.877
+  },
+  {
+   "id": "P027",
+   "sec": "WHAT LIVES AT THE BOTTOM",
+   "start": 326.28,
+   "dur": 13.696
+  },
+  {
+   "id": "P028",
+   "sec": "WHAT LIVES AT THE BOTTOM",
+   "start": 340.726,
+   "dur": 9.067
+  },
+  {
+   "id": "P029",
+   "sec": "WHAT LIVES AT THE BOTTOM",
+   "start": 350.543,
+   "dur": 9.237
+  },
+  {
+   "id": "P030",
+   "sec": "WHAT LIVES AT THE BOTTOM",
+   "start": 360.53,
+   "dur": 8.96
+  },
+  {
+   "id": "P031",
+   "sec": "WHAT LIVES AT THE BOTTOM",
+   "start": 370.24,
+   "dur": 13.781
+  },
+  {
+   "id": "P032",
+   "sec": "WHAT IS ON THE RIVERBED",
+   "start": 385.721,
+   "dur": 5.227
+  },
+  {
+   "id": "P033",
+   "sec": "WHAT IS ON THE RIVERBED",
+   "start": 391.698,
+   "dur": 13.845
+  },
+  {
+   "id": "P034",
+   "sec": "WHAT IS ON THE RIVERBED",
+   "start": 406.293,
+   "dur": 9.131
+  },
+  {
+   "id": "P035",
+   "sec": "WHAT IS ON THE RIVERBED",
+   "start": 416.174,
+   "dur": 14.016
+  },
+  {
+   "id": "P036",
+   "sec": "WHAT IS ON THE RIVERBED",
+   "start": 430.94,
+   "dur": 10.837
+  },
+  {
+   "id": "P037",
+   "sec": "WHAT IS ON THE RIVERBED",
+   "start": 442.527,
+   "dur": 13.077
+  },
+  {
+   "id": "P038",
+   "sec": "THE RIVER UNDER THE RIVER",
+   "start": 457.305,
+   "dur": 5.248
+  },
+  {
+   "id": "P039",
+   "sec": "THE RIVER UNDER THE RIVER",
+   "start": 463.303,
+   "dur": 17.707
+  },
+  {
+   "id": "P040",
+   "sec": "THE RIVER UNDER THE RIVER",
+   "start": 481.759,
+   "dur": 8.277
+  },
+  {
+   "id": "P041",
+   "sec": "THE RIVER UNDER THE RIVER",
+   "start": 490.787,
+   "dur": 12.672
+  },
+  {
+   "id": "P042",
+   "sec": "THE RIVER UNDER THE RIVER",
+   "start": 504.209,
+   "dur": 9.621
+  },
+  {
+   "id": "P043",
+   "sec": "THE RIVER UNDER THE RIVER",
+   "start": 514.58,
+   "dur": 9.813
+  },
+  {
+   "id": "P044",
+   "sec": "THE RIVER UNDER THE RIVER",
+   "start": 525.143,
+   "dur": 6.784
+  },
+  {
+   "id": "P045",
+   "sec": "WHEN THE AMAZON RAN BACKWARD",
+   "start": 533.627,
+   "dur": 10.368
+  },
+  {
+   "id": "P046",
+   "sec": "WHEN THE AMAZON RAN BACKWARD",
+   "start": 544.745,
+   "dur": 11.989
+  },
+  {
+   "id": "P047",
+   "sec": "WHEN THE AMAZON RAN BACKWARD",
+   "start": 557.485,
+   "dur": 14.443
+  },
+  {
+   "id": "P048",
+   "sec": "WHEN THE AMAZON RAN BACKWARD",
+   "start": 572.677,
+   "dur": 9.344
+  },
+  {
+   "id": "P049",
+   "sec": "THE REEF NOBODY EXPECTED",
+   "start": 583.721,
+   "dur": 12.032
+  },
+  {
+   "id": "P050",
+   "sec": "THE REEF NOBODY EXPECTED",
+   "start": 596.503,
+   "dur": 11.029
+  },
+  {
+   "id": "P051",
+   "sec": "THE REEF NOBODY EXPECTED",
+   "start": 608.283,
+   "dur": 13.461
+  },
+  {
+   "id": "P052",
+   "sec": "THE REEF NOBODY EXPECTED",
+   "start": 622.494,
+   "dur": 10.667
+  },
+  {
+   "id": "P053",
+   "sec": "THE REEF NOBODY EXPECTED",
+   "start": 633.911,
+   "dur": 13.504
+  },
+  {
+   "id": "P054",
+   "sec": "ENDING",
+   "start": 649.115,
+   "dur": 13.781
+  },
+  {
+   "id": "P055",
+   "sec": "ENDING",
+   "start": 663.646,
+   "dur": 14.336
+  },
+  {
+   "id": "P056",
+   "sec": "ENDING",
+   "start": 678.732,
+   "dur": 9.493
+  },
+  {
+   "id": "P057",
+   "sec": "ENDING",
+   "start": 688.975,
+   "dur": 10.688
+  },
+  {
+   "id": "P058",
+   "sec": "ENDING",
+   "start": 700.413,
+   "dur": 6.784
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 57.583
+  },
+  {
+   "sec": "HOW DEEP IS IT",
+   "t0": 57.583,
+   "t1": 118.091
+  },
+  {
+   "sec": "THE DROWNED FOREST",
+   "t0": 118.091,
+   "t1": 205.891
+  },
+  {
+   "sec": "VOICES IN THE WATER",
+   "t0": 205.891,
+   "t1": 283.259
+  },
+  {
+   "sec": "WHAT LIVES AT THE BOTTOM",
+   "t0": 283.259,
+   "t1": 385.121
+  },
+  {
+   "sec": "WHAT IS ON THE RIVERBED",
+   "t0": 385.121,
+   "t1": 456.705
+  },
+  {
+   "sec": "THE RIVER UNDER THE RIVER",
+   "t0": 456.705,
+   "t1": 533.027
+  },
+  {
+   "sec": "WHEN THE AMAZON RAN BACKWARD",
+   "t0": 533.027,
+   "t1": 583.121
+  },
+  {
+   "sec": "THE REEF NOBODY EXPECTED",
+   "t0": 583.121,
+   "t1": 648.515
+  },
+  {
+   "sec": "ENDING",
+   "t0": 648.515,
+   "t1": 714.197
+  }
+ ]
+}

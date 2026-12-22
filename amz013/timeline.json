@@ -1,0 +1,403 @@
+{
+ "total": 685.307,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 10.901
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 14.151,
+   "dur": 8.235
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 23.136,
+   "dur": 11.84
+  },
+  {
+   "id": "P004",
+   "sec": "COLD OPEN",
+   "start": 35.726,
+   "dur": 8.939
+  },
+  {
+   "id": "P005",
+   "sec": "WHAT IS AN ELECTRIC EEL",
+   "start": 46.365,
+   "dur": 14.059
+  },
+  {
+   "id": "P006",
+   "sec": "WHAT IS AN ELECTRIC EEL",
+   "start": 61.173,
+   "dur": 11.648
+  },
+  {
+   "id": "P007",
+   "sec": "WHAT IS AN ELECTRIC EEL",
+   "start": 73.571,
+   "dur": 11.477
+  },
+  {
+   "id": "P008",
+   "sec": "WHAT IS AN ELECTRIC EEL",
+   "start": 85.799,
+   "dur": 11.093
+  },
+  {
+   "id": "P009",
+   "sec": "HOW DO ELECTRIC EELS MAKE ELECTRICITY",
+   "start": 98.592,
+   "dur": 11.84
+  },
+  {
+   "id": "P010",
+   "sec": "HOW DO ELECTRIC EELS MAKE ELECTRICITY",
+   "start": 111.182,
+   "dur": 10.709
+  },
+  {
+   "id": "P011",
+   "sec": "HOW DO ELECTRIC EELS MAKE ELECTRICITY",
+   "start": 122.641,
+   "dur": 12.032
+  },
+  {
+   "id": "P012",
+   "sec": "HOW DO ELECTRIC EELS MAKE ELECTRICITY",
+   "start": 135.423,
+   "dur": 9.664
+  },
+  {
+   "id": "P013",
+   "sec": "HOW DO ELECTRIC EELS MAKE ELECTRICITY",
+   "start": 145.837,
+   "dur": 13.013
+  },
+  {
+   "id": "P014",
+   "sec": "HOW DO ELECTRIC EELS HUNT",
+   "start": 160.551,
+   "dur": 12.907
+  },
+  {
+   "id": "P015",
+   "sec": "HOW DO ELECTRIC EELS HUNT",
+   "start": 174.207,
+   "dur": 9.259
+  },
+  {
+   "id": "P016",
+   "sec": "HOW DO ELECTRIC EELS HUNT",
+   "start": 184.216,
+   "dur": 11.541
+  },
+  {
+   "id": "P017",
+   "sec": "HOW DO ELECTRIC EELS HUNT",
+   "start": 196.507,
+   "dur": 10.155
+  },
+  {
+   "id": "P018",
+   "sec": "HOW DO ELECTRIC EELS HUNT",
+   "start": 207.412,
+   "dur": 7.488
+  },
+  {
+   "id": "P019",
+   "sec": "THE REMOTE CONTROL",
+   "start": 216.6,
+   "dur": 7.509
+  },
+  {
+   "id": "P020",
+   "sec": "THE REMOTE CONTROL",
+   "start": 224.859,
+   "dur": 10.325
+  },
+  {
+   "id": "P021",
+   "sec": "THE REMOTE CONTROL",
+   "start": 235.935,
+   "dur": 7.808
+  },
+  {
+   "id": "P022",
+   "sec": "THE REMOTE CONTROL",
+   "start": 244.493,
+   "dur": 12.48
+  },
+  {
+   "id": "P023",
+   "sec": "THE REMOTE CONTROL",
+   "start": 257.723,
+   "dur": 11.84
+  },
+  {
+   "id": "P024",
+   "sec": "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES",
+   "start": 271.263,
+   "dur": 7.787
+  },
+  {
+   "id": "P025",
+   "sec": "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES",
+   "start": 279.799,
+   "dur": 11.563
+  },
+  {
+   "id": "P026",
+   "sec": "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES",
+   "start": 292.112,
+   "dur": 13.184
+  },
+  {
+   "id": "P027",
+   "sec": "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES",
+   "start": 306.046,
+   "dur": 9.493
+  },
+  {
+   "id": "P028",
+   "sec": "THE BATTLE OF THE HORSES",
+   "start": 317.239,
+   "dur": 13.611
+  },
+  {
+   "id": "P029",
+   "sec": "THE BATTLE OF THE HORSES",
+   "start": 331.6,
+   "dur": 15.019
+  },
+  {
+   "id": "P030",
+   "sec": "THE BATTLE OF THE HORSES",
+   "start": 347.369,
+   "dur": 9.344
+  },
+  {
+   "id": "P031",
+   "sec": "THE BATTLE OF THE HORSES",
+   "start": 357.463,
+   "dur": 9.749
+  },
+  {
+   "id": "P032",
+   "sec": "THE LEAPING SHOCK",
+   "start": 368.912,
+   "dur": 12.16
+  },
+  {
+   "id": "P033",
+   "sec": "THE LEAPING SHOCK",
+   "start": 381.822,
+   "dur": 9.792
+  },
+  {
+   "id": "P034",
+   "sec": "THE LEAPING SHOCK",
+   "start": 392.364,
+   "dur": 8.555
+  },
+  {
+   "id": "P035",
+   "sec": "THE LEAPING SHOCK",
+   "start": 401.669,
+   "dur": 12.309
+  },
+  {
+   "id": "P036",
+   "sec": "THE LEAPING SHOCK",
+   "start": 414.728,
+   "dur": 11.627
+  },
+  {
+   "id": "P037",
+   "sec": "CAN AN ELECTRIC EEL KILL A HUMAN",
+   "start": 428.055,
+   "dur": 7.915
+  },
+  {
+   "id": "P038",
+   "sec": "CAN AN ELECTRIC EEL KILL A HUMAN",
+   "start": 436.719,
+   "dur": 12.928
+  },
+  {
+   "id": "P039",
+   "sec": "CAN AN ELECTRIC EEL KILL A HUMAN",
+   "start": 450.397,
+   "dur": 12.032
+  },
+  {
+   "id": "P040",
+   "sec": "CAN AN ELECTRIC EEL KILL A HUMAN",
+   "start": 463.179,
+   "dur": 14.613
+  },
+  {
+   "id": "P041",
+   "sec": "CAN AN ELECTRIC EEL KILL A HUMAN",
+   "start": 478.543,
+   "dur": 12.843
+  },
+  {
+   "id": "P042",
+   "sec": "860 VOLTS",
+   "start": 493.085,
+   "dur": 13.12
+  },
+  {
+   "id": "P043",
+   "sec": "860 VOLTS",
+   "start": 506.955,
+   "dur": 12.608
+  },
+  {
+   "id": "P044",
+   "sec": "860 VOLTS",
+   "start": 520.313,
+   "dur": 11.819
+  },
+  {
+   "id": "P045",
+   "sec": "860 VOLTS",
+   "start": 532.882,
+   "dur": 9.557
+  },
+  {
+   "id": "P046",
+   "sec": "THE PACK",
+   "start": 544.139,
+   "dur": 14.869
+  },
+  {
+   "id": "P047",
+   "sec": "THE PACK",
+   "start": 559.759,
+   "dur": 9.984
+  },
+  {
+   "id": "P048",
+   "sec": "THE PACK",
+   "start": 570.493,
+   "dur": 11.264
+  },
+  {
+   "id": "P049",
+   "sec": "THE PACK",
+   "start": 582.507,
+   "dur": 7.189
+  },
+  {
+   "id": "P050",
+   "sec": "THE PACK",
+   "start": 590.446,
+   "dur": 8.0
+  },
+  {
+   "id": "P051",
+   "sec": "THE PACK",
+   "start": 599.196,
+   "dur": 14.464
+  },
+  {
+   "id": "P052",
+   "sec": "THE PACK",
+   "start": 614.41,
+   "dur": 10.176
+  },
+  {
+   "id": "P053",
+   "sec": "ENDING",
+   "start": 626.286,
+   "dur": 16.085
+  },
+  {
+   "id": "P054",
+   "sec": "ENDING",
+   "start": 643.121,
+   "dur": 10.709
+  },
+  {
+   "id": "P055",
+   "sec": "ENDING",
+   "start": 654.581,
+   "dur": 9.579
+  },
+  {
+   "id": "P056",
+   "sec": "ENDING",
+   "start": 664.909,
+   "dur": 13.397
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 45.765
+  },
+  {
+   "sec": "WHAT IS AN ELECTRIC EEL",
+   "t0": 45.765,
+   "t1": 97.992
+  },
+  {
+   "sec": "HOW DO ELECTRIC EELS MAKE ELECTRICITY",
+   "t0": 97.992,
+   "t1": 159.951
+  },
+  {
+   "sec": "HOW DO ELECTRIC EELS HUNT",
+   "t0": 159.951,
+   "t1": 216.0
+  },
+  {
+   "sec": "THE REMOTE CONTROL",
+   "t0": 216.0,
+   "t1": 270.663
+  },
+  {
+   "sec": "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES",
+   "t0": 270.663,
+   "t1": 316.639
+  },
+  {
+   "sec": "THE BATTLE OF THE HORSES",
+   "t0": 316.639,
+   "t1": 368.312
+  },
+  {
+   "sec": "THE LEAPING SHOCK",
+   "t0": 368.312,
+   "t1": 427.455
+  },
+  {
+   "sec": "CAN AN ELECTRIC EEL KILL A HUMAN",
+   "t0": 427.455,
+   "t1": 492.485
+  },
+  {
+   "sec": "860 VOLTS",
+   "t0": 492.485,
+   "t1": 543.539
+  },
+  {
+   "sec": "THE PACK",
+   "t0": 543.539,
+   "t1": 625.686
+  },
+  {
+   "sec": "ENDING",
+   "t0": 625.686,
+   "t1": 685.307
+  }
+ ]
+}

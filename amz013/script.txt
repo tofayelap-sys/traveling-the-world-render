@@ -1,0 +1,56 @@
+P001|COLD OPEN|Something in this water can stop you from moving in three thousandths of a second. It doesn't bite. It doesn't sting. It switches off your control of your own muscles.
+P002|COLD OPEN|One hundred and seven of these animals led scientists to a world record. Eight hundred and sixty volts. From a fish.
+P003|COLD OPEN|How does an animal become a living battery? Why doesn't it shock itself? Can an electric eel kill a human? And what were more than a hundred of them doing together in one small lake?
+P004|COLD OPEN|That last answer surprised even the people who study them. But first, you need to know that almost everything in its name is wrong.
+P005|WHAT IS AN ELECTRIC EEL|An electric eel is not an eel. It's a knifefish, a relative of small, harmless river fish. True eels go to sea. This one spends its whole life in the fresh waters of South America.
+P006|WHAT IS AN ELECTRIC EEL|It can grow to eight feet long, and weigh more than forty pounds. It has tiny eyes, and very poor sight. It lives in dark, muddy water, and it's mostly active at night.
+P007|WHAT IS AN ELECTRIC EEL|And here is something few people expect from a fish. It breathes air. About every two minutes, it has to come to the surface and take a gulp. If it can't, it will drown.
+P008|WHAT IS AN ELECTRIC EEL|So picture it. Slow, nearly blind, and forced to show itself again and again. It should be easy prey. Instead, almost nothing dares to touch it. Why?
+P009|HOW DO ELECTRIC EELS MAKE ELECTRICITY|Because most of this animal is a battery. Its heart, stomach and other vital organs are packed into the front fifth of its body. Behind them come three electric organs.
+P010|HOW DO ELECTRIC EELS MAKE ELECTRICITY|They're built from about six thousand special cells in a row. Think of coins in a roll. Each cell makes less than a tenth of a volt. That's almost nothing.
+P011|HOW DO ELECTRIC EELS MAKE ELECTRICITY|But when the brain gives the order, they all fire together. Thousands of tiny voltages add up. And the result can be five times the voltage of an American wall outlet.
+P012|HOW DO ELECTRIC EELS MAKE ELECTRICITY|Each pulse lasts only about two thousandths of a second. But the eel can fire hundreds of them, one after another, in a single second.
+P013|HOW DO ELECTRIC EELS MAKE ELECTRICITY|It also has a quiet setting. Weak pulses, under ten volts, that work like radar. They let the eel feel its way through black water. But the strong ones do something far stranger.
+P014|HOW DO ELECTRIC EELS HUNT|For a long time, people thought the eel simply stunned its food. Then a biologist named Kenneth Catania filmed the attack in slow motion. He published what he saw in 2014.
+P015|HOW DO ELECTRIC EELS HUNT|It looked impossible. Three milliseconds after the shock began, the fish froze. Not dead. Just frozen in place, like a statue.
+P016|HOW DO ELECTRIC EELS HUNT|The shock doesn't attack the muscles. It takes over the nerves that control them. A police Taser fires nineteen pulses a second. The eel fires about four hundred.
+P017|HOW DO ELECTRIC EELS HUNT|Then it lunges. Strike, and swallow, in about a tenth of a second. And if the eel misses? The shock stops, the fish wakes up, and swims for its life.
+P018|HOW DO ELECTRIC EELS HUNT|So the only safe choice is to hide, and stay perfectly still. Except the eel has an answer for that, too.
+P019|THE REMOTE CONTROL|As it hunts, it stops, and sends out just two strong pulses. A question, in electricity. Are you alive?
+P020|THE REMOTE CONTROL|And the hidden fish answers. It can't help it. Those two pulses make its whole body twitch. The twitch moves the water. The eel feels it, and attacks.
+P021|THE REMOTE CONTROL|Think about that. It doesn't look for its prey. It makes the prey give itself away. From a distance. With its own muscles.
+P022|THE REMOTE CONTROL|And if the victim is big enough to fight back, the eel has one more trick. It bites, holds on, and curls its tail around, until the animal is caught between the two ends of the battery.
+P023|THE REMOTE CONTROL|The electric field inside that loop more than doubles. Shock after shock, the prey's muscles are worked until they have nothing left. In a few seconds, the fight is over.
+P024|WHY DON'T ELECTRIC EELS SHOCK THEMSELVES|Which brings us to the question everyone asks. If the whole animal is wired like this, why doesn't it shock itself?
+P025|WHY DON'T ELECTRIC EELS SHOCK THEMSELVES|The honest answer? Scientists still aren't completely sure. But they have good clues. The pulse is extremely short. And much of the current leaks out into the water.
+P026|WHY DON'T ELECTRIC EELS SHOCK THEMSELVES|Layers of fat help insulate the electric organs. And then there's size. A big eel is a giant next to the little fish it hunts. The same jolt is spread through a much bigger body.
+P027|WHY DON'T ELECTRIC EELS SHOCK THEMSELVES|And the protection isn't perfect. Out of the water, eels do sometimes stun themselves. So why would one ever leave the water on purpose?
+P028|THE BATTLE OF THE HORSES|March, 1800. The explorer Alexander von Humboldt is in Venezuela, and he wants live electric eels. The local fishermen know a way. They call it fishing with horses.
+P029|THE BATTLE OF THE HORSES|They drive about thirty horses and mules into a muddy pool, full of eels. And the eels don't flee. They attack. Humboldt described them pressing their bodies against the horses, firing again and again.
+P030|THE BATTLE OF THE HORSES|Two horses drown within minutes. Others stagger out, and collapse. In the end, the eels are exhausted, and the men collect five of them.
+P031|THE BATTLE OF THE HORSES|For two hundred years, people doubted that story. No one else ever saw eels do it. A hunter in the water doesn't charge at horses. Does it?
+P032|THE LEAPING SHOCK|Then, in his lab in Tennessee, Catania put a net into an eel's tank. And the eel came straight at him. It jumped out of the water, pressed its chin to the metal handle, and fired.
+P033|THE LEAPING SHOCK|The higher it climbed, the stronger the shock. Because in water, most of the current escapes. In the air, it has only one way to go. Through you.
+P034|THE LEAPING SHOCK|So how much of it reaches a person? To find out, he did something most of us would never do. He put his own arm in the tank.
+P035|THE LEAPING SHOCK|The eel was only about a foot long. It leapt, and up to fifty milliamps shot through his arm. He compared it to an electric fence. His arm pulled back before he could think.
+P036|THE LEAPING SHOCK|Humboldt was right after all. The eels were trapped in a shrinking pool, with nowhere to run. So they went on the attack. Now imagine meeting one that is eight feet long.
+P037|CAN AN ELECTRIC EEL KILL A HUMAN|Can an electric eel kill a human? Yes. But it is extremely rare. And it usually doesn't happen the way you'd think.
+P038|CAN AN ELECTRIC EEL KILL A HUMAN|In September 1997, a young man was bathing with friends in a shallow stream in northern Brazil. Suddenly, they saw his body shaking at the surface. Then he was gone.
+P039|CAN AN ELECTRIC EEL KILL A HUMAN|They found him about half an hour later. The doctors who reported the case, in 2025, believe that he drowned. The shock had locked his muscles. In shallow water.
+P040|CAN AN ELECTRIC EEL KILL A HUMAN|That is the real danger. Not the electricity alone. The water. And it isn't only in wild rivers. In the same report, an eighteen-year-old was shocked on the street outside his own house, during a flood.
+P041|CAN AN ELECTRIC EEL KILL A HUMAN|He survived. One touch was enough to put him in the hospital. But these are accidents. A person is far too big to swallow. The eel just wants to be left alone. Or so we thought.
+P042|860 VOLTS|Because for two and a half centuries, science believed that there was just one kind of electric eel. In 2019, a Brazilian scientist, David de Santana, and his team checked.
+P043|860 VOLTS|They studied one hundred and seven eels from across the Amazon. And in their DNA, they found not one species, but three. They had been living separate lives for millions of years.
+P044|860 VOLTS|One of the new ones came from the highlands of Brazil. The old record for an electric eel was six hundred and fifty volts. They measured this one. Eight hundred and sixty.
+P045|860 VOLTS|It's the strongest electric shock ever recorded from a living animal. But it wasn't this eel's biggest secret. That one was waiting in a lake.
+P046|THE PACK|August, 2012. A small lake beside the Iriri River, in Brazil. A researcher on de Santana's team sees something no one has ever described. More than a hundred electric eels, in one place.
+P047|THE PACK|Everyone knew that these animals hunt alone. All day, they lie still at the bottom. But as the sun goes down, they begin to move. Together.
+P048|THE PACK|They circle the schools of small fish. Slowly, they squeeze them into a ball, and push that ball from deep water into the shallows. The way wolves drive a herd.
+P049|THE PACK|Then a few eels break away. Two. Five. Up to ten. They move in. And they fire at the same moment.
+P050|THE PACK|Small fish fly out of the water. They fall back, stunned, floating at the surface. And the whole group begins to eat.
+P051|THE PACK|When the team went back in 2014, they watched for seventy-two hours. The eels did it again. And again. At dusk, and at dawn. Among fish, only nine other species were known to hunt this way.
+P052|THE PACK|Nobody has measured a group strike. But do the math. Ten of these eels, firing together, could in theory reach eight thousand six hundred volts.
+P053|ENDING|There's one last thing. In 1800, the same year that Humboldt watched the horses, an Italian named Alessandro Volta stacked up metal disks, one on top of another, inspired in part by the organ of an electric fish.
+P054|ENDING|At first, he called it an artificial electric organ. We call it the battery. That record-breaking eel is named after him. Electrophorus voltai.
+P055|ENDING|So the phone in your hand, and the hunter in that dark water, share one very old idea. The river had it first. By millions of years.
+P056|ENDING|Would you put your arm in that tank? Tell us in the comments. And next, we follow a giant in the same river. A fish that also breathes air, and can grow longer than a man is tall. The arapaima.

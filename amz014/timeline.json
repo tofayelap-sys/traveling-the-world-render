@@ -1,0 +1,414 @@
+{
+ "total": 727.156,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 10.176
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 13.426,
+   "dur": 9.6
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 23.776,
+   "dur": 8.896
+  },
+  {
+   "id": "P004",
+   "sec": "COLD OPEN",
+   "start": 33.422,
+   "dur": 9.877
+  },
+  {
+   "id": "P005",
+   "sec": "WHAT IS AN ARAPAIMA",
+   "start": 44.999,
+   "dur": 11.435
+  },
+  {
+   "id": "P006",
+   "sec": "WHAT IS AN ARAPAIMA",
+   "start": 57.184,
+   "dur": 15.424
+  },
+  {
+   "id": "P007",
+   "sec": "WHAT IS AN ARAPAIMA",
+   "start": 73.358,
+   "dur": 7.915
+  },
+  {
+   "id": "P008",
+   "sec": "HOW BIG DO ARAPAIMA GET",
+   "start": 82.973,
+   "dur": 11.968
+  },
+  {
+   "id": "P009",
+   "sec": "HOW BIG DO ARAPAIMA GET",
+   "start": 95.691,
+   "dur": 12.309
+  },
+  {
+   "id": "P010",
+   "sec": "HOW BIG DO ARAPAIMA GET",
+   "start": 108.75,
+   "dur": 9.877
+  },
+  {
+   "id": "P011",
+   "sec": "HOW BIG DO ARAPAIMA GET",
+   "start": 119.377,
+   "dur": 16.661
+  },
+  {
+   "id": "P012",
+   "sec": "WHY DOES IT BREATHE AIR",
+   "start": 137.739,
+   "dur": 9.536
+  },
+  {
+   "id": "P013",
+   "sec": "WHY DOES IT BREATHE AIR",
+   "start": 148.025,
+   "dur": 11.349
+  },
+  {
+   "id": "P014",
+   "sec": "WHY DOES IT BREATHE AIR",
+   "start": 160.124,
+   "dur": 9.984
+  },
+  {
+   "id": "P015",
+   "sec": "WHY DOES IT BREATHE AIR",
+   "start": 170.858,
+   "dur": 11.584
+  },
+  {
+   "id": "P016",
+   "sec": "HOW DO ARAPAIMA HUNT",
+   "start": 184.142,
+   "dur": 11.285
+  },
+  {
+   "id": "P017",
+   "sec": "HOW DO ARAPAIMA HUNT",
+   "start": 196.177,
+   "dur": 7.083
+  },
+  {
+   "id": "P018",
+   "sec": "HOW DO ARAPAIMA HUNT",
+   "start": 204.01,
+   "dur": 9.813
+  },
+  {
+   "id": "P019",
+   "sec": "HOW DO ARAPAIMA HUNT",
+   "start": 214.573,
+   "dur": 11.904
+  },
+  {
+   "id": "P020",
+   "sec": "HOW DO ARAPAIMA HUNT",
+   "start": 227.227,
+   "dur": 15.253
+  },
+  {
+   "id": "P021",
+   "sec": "PIRANHA-PROOF",
+   "start": 244.181,
+   "dur": 9.984
+  },
+  {
+   "id": "P022",
+   "sec": "PIRANHA-PROOF",
+   "start": 254.915,
+   "dur": 12.16
+  },
+  {
+   "id": "P023",
+   "sec": "PIRANHA-PROOF",
+   "start": 267.825,
+   "dur": 9.621
+  },
+  {
+   "id": "P024",
+   "sec": "PIRANHA-PROOF",
+   "start": 278.196,
+   "dur": 12.864
+  },
+  {
+   "id": "P025",
+   "sec": "PIRANHA-PROOF",
+   "start": 291.81,
+   "dur": 10.709
+  },
+  {
+   "id": "P026",
+   "sec": "THE FATHER",
+   "start": 304.219,
+   "dur": 9.237
+  },
+  {
+   "id": "P027",
+   "sec": "THE FATHER",
+   "start": 314.207,
+   "dur": 11.307
+  },
+  {
+   "id": "P028",
+   "sec": "THE FATHER",
+   "start": 326.263,
+   "dur": 12.267
+  },
+  {
+   "id": "P029",
+   "sec": "THE FATHER",
+   "start": 339.28,
+   "dur": 17.323
+  },
+  {
+   "id": "P030",
+   "sec": "THE FATHER",
+   "start": 357.353,
+   "dur": 10.368
+  },
+  {
+   "id": "P031",
+   "sec": "IS THE ARAPAIMA DANGEROUS",
+   "start": 369.421,
+   "dur": 9.877
+  },
+  {
+   "id": "P032",
+   "sec": "IS THE ARAPAIMA DANGEROUS",
+   "start": 380.048,
+   "dur": 9.067
+  },
+  {
+   "id": "P033",
+   "sec": "IS THE ARAPAIMA DANGEROUS",
+   "start": 389.865,
+   "dur": 14.528
+  },
+  {
+   "id": "P034",
+   "sec": "IS THE ARAPAIMA DANGEROUS",
+   "start": 405.143,
+   "dur": 8.256
+  },
+  {
+   "id": "P035",
+   "sec": "THE BREATH THAT BETRAYED IT",
+   "start": 415.099,
+   "dur": 10.859
+  },
+  {
+   "id": "P036",
+   "sec": "THE BREATH THAT BETRAYED IT",
+   "start": 426.707,
+   "dur": 7.979
+  },
+  {
+   "id": "P037",
+   "sec": "THE BREATH THAT BETRAYED IT",
+   "start": 435.436,
+   "dur": 13.632
+  },
+  {
+   "id": "P038",
+   "sec": "THE BREATH THAT BETRAYED IT",
+   "start": 449.818,
+   "dur": 12.992
+  },
+  {
+   "id": "P039",
+   "sec": "THE BREATH THAT BETRAYED IT",
+   "start": 463.56,
+   "dur": 12.48
+  },
+  {
+   "id": "P040",
+   "sec": "THE MEN WHO COUNT BREATHS",
+   "start": 477.74,
+   "dur": 11.328
+  },
+  {
+   "id": "P041",
+   "sec": "THE MEN WHO COUNT BREATHS",
+   "start": 489.818,
+   "dur": 11.819
+  },
+  {
+   "id": "P042",
+   "sec": "THE MEN WHO COUNT BREATHS",
+   "start": 502.387,
+   "dur": 12.864
+  },
+  {
+   "id": "P043",
+   "sec": "THE MEN WHO COUNT BREATHS",
+   "start": 516.001,
+   "dur": 10.645
+  },
+  {
+   "id": "P044",
+   "sec": "THE MEN WHO COUNT BREATHS",
+   "start": 527.396,
+   "dur": 10.859
+  },
+  {
+   "id": "P045",
+   "sec": "THE MEN WHO COUNT BREATHS",
+   "start": 539.005,
+   "dur": 12.181
+  },
+  {
+   "id": "P046",
+   "sec": "THE MEN WHO COUNT BREATHS",
+   "start": 551.936,
+   "dur": 12.053
+  },
+  {
+   "id": "P047",
+   "sec": "THE MEN WHO COUNT BREATHS",
+   "start": 564.739,
+   "dur": 21.419
+  },
+  {
+   "id": "P048",
+   "sec": "LISTENING TO GIANTS",
+   "start": 587.858,
+   "dur": 12.757
+  },
+  {
+   "id": "P049",
+   "sec": "LISTENING TO GIANTS",
+   "start": 601.365,
+   "dur": 12.779
+  },
+  {
+   "id": "P050",
+   "sec": "LISTENING TO GIANTS",
+   "start": 614.894,
+   "dur": 11.669
+  },
+  {
+   "id": "P051",
+   "sec": "LISTENING TO GIANTS",
+   "start": 627.313,
+   "dur": 9.792
+  },
+  {
+   "id": "P052",
+   "sec": "THE WRONG RIVER",
+   "start": 638.805,
+   "dur": 16.576
+  },
+  {
+   "id": "P053",
+   "sec": "THE WRONG RIVER",
+   "start": 656.131,
+   "dur": 11.947
+  },
+  {
+   "id": "P054",
+   "sec": "THE WRONG RIVER",
+   "start": 668.828,
+   "dur": 17.365
+  },
+  {
+   "id": "P055",
+   "sec": "ENDING",
+   "start": 687.893,
+   "dur": 8.192
+  },
+  {
+   "id": "P056",
+   "sec": "ENDING",
+   "start": 696.835,
+   "dur": 10.24
+  },
+  {
+   "id": "P057",
+   "sec": "ENDING",
+   "start": 707.825,
+   "dur": 12.331
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 44.399
+  },
+  {
+   "sec": "WHAT IS AN ARAPAIMA",
+   "t0": 44.399,
+   "t1": 82.373
+  },
+  {
+   "sec": "HOW BIG DO ARAPAIMA GET",
+   "t0": 82.373,
+   "t1": 137.139
+  },
+  {
+   "sec": "WHY DOES IT BREATHE AIR",
+   "t0": 137.139,
+   "t1": 183.542
+  },
+  {
+   "sec": "HOW DO ARAPAIMA HUNT",
+   "t0": 183.542,
+   "t1": 243.581
+  },
+  {
+   "sec": "PIRANHA-PROOF",
+   "t0": 243.581,
+   "t1": 303.619
+  },
+  {
+   "sec": "THE FATHER",
+   "t0": 303.619,
+   "t1": 368.821
+  },
+  {
+   "sec": "IS THE ARAPAIMA DANGEROUS",
+   "t0": 368.821,
+   "t1": 414.499
+  },
+  {
+   "sec": "THE BREATH THAT BETRAYED IT",
+   "t0": 414.499,
+   "t1": 477.14
+  },
+  {
+   "sec": "THE MEN WHO COUNT BREATHS",
+   "t0": 477.14,
+   "t1": 587.258
+  },
+  {
+   "sec": "LISTENING TO GIANTS",
+   "t0": 587.258,
+   "t1": 638.205
+  },
+  {
+   "sec": "THE WRONG RIVER",
+   "t0": 638.205,
+   "t1": 687.293
+  },
+  {
+   "sec": "ENDING",
+   "t0": 687.293,
+   "t1": 727.156
+  }
+ ]
+}

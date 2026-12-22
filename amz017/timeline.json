@@ -1,0 +1,399 @@
+{
+ "total": 612.626,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 9.728
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 12.978,
+   "dur": 7.68
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 21.408,
+   "dur": 5.525
+  },
+  {
+   "id": "P004",
+   "sec": "COLD OPEN",
+   "start": 27.683,
+   "dur": 8.896
+  },
+  {
+   "id": "P005",
+   "sec": "COLD OPEN",
+   "start": 37.329,
+   "dur": 11.051
+  },
+  {
+   "id": "P006",
+   "sec": "WHAT IS A GIANT OTTER",
+   "start": 50.08,
+   "dur": 12.245
+  },
+  {
+   "id": "P007",
+   "sec": "WHAT IS A GIANT OTTER",
+   "start": 63.075,
+   "dur": 10.56
+  },
+  {
+   "id": "P008",
+   "sec": "WHAT IS A GIANT OTTER",
+   "start": 74.385,
+   "dur": 8.427
+  },
+  {
+   "id": "P009",
+   "sec": "WHAT IS A GIANT OTTER",
+   "start": 83.562,
+   "dur": 10.539
+  },
+  {
+   "id": "P010",
+   "sec": "WHAT IS A GIANT OTTER",
+   "start": 94.851,
+   "dur": 7.403
+  },
+  {
+   "id": "P011",
+   "sec": "WHAT DO GIANT OTTERS EAT",
+   "start": 103.953,
+   "dur": 10.709
+  },
+  {
+   "id": "P012",
+   "sec": "WHAT DO GIANT OTTERS EAT",
+   "start": 115.413,
+   "dur": 7.723
+  },
+  {
+   "id": "P013",
+   "sec": "WHAT DO GIANT OTTERS EAT",
+   "start": 123.885,
+   "dur": 9.963
+  },
+  {
+   "id": "P014",
+   "sec": "WHAT DO GIANT OTTERS EAT",
+   "start": 134.598,
+   "dur": 10.837
+  },
+  {
+   "id": "P015",
+   "sec": "WHAT DO GIANT OTTERS EAT",
+   "start": 146.185,
+   "dur": 13.269
+  },
+  {
+   "id": "P016",
+   "sec": "WHAT DO GIANT OTTERS EAT",
+   "start": 160.205,
+   "dur": 8.32
+  },
+  {
+   "id": "P017",
+   "sec": "OTTERS VS CAIMAN",
+   "start": 170.225,
+   "dur": 10.752
+  },
+  {
+   "id": "P018",
+   "sec": "OTTERS VS CAIMAN",
+   "start": 181.727,
+   "dur": 7.701
+  },
+  {
+   "id": "P019",
+   "sec": "OTTERS VS CAIMAN",
+   "start": 190.178,
+   "dur": 8.704
+  },
+  {
+   "id": "P020",
+   "sec": "OTTERS VS CAIMAN",
+   "start": 199.632,
+   "dur": 11.541
+  },
+  {
+   "id": "P021",
+   "sec": "OTTERS VS CAIMAN",
+   "start": 211.923,
+   "dur": 4.907
+  },
+  {
+   "id": "P022",
+   "sec": "OTTERS VS CAIMAN",
+   "start": 217.58,
+   "dur": 5.483
+  },
+  {
+   "id": "P023",
+   "sec": "OTTERS VS JAGUAR",
+   "start": 224.763,
+   "dur": 4.8
+  },
+  {
+   "id": "P024",
+   "sec": "OTTERS VS JAGUAR",
+   "start": 230.313,
+   "dur": 12.053
+  },
+  {
+   "id": "P025",
+   "sec": "OTTERS VS JAGUAR",
+   "start": 243.116,
+   "dur": 7.595
+  },
+  {
+   "id": "P026",
+   "sec": "OTTERS VS JAGUAR",
+   "start": 251.461,
+   "dur": 5.589
+  },
+  {
+   "id": "P027",
+   "sec": "OTTERS VS JAGUAR",
+   "start": 257.8,
+   "dur": 12.501
+  },
+  {
+   "id": "P028",
+   "sec": "OTTERS VS JAGUAR",
+   "start": 271.051,
+   "dur": 9.579
+  },
+  {
+   "id": "P029",
+   "sec": "THE LOUDEST FAMILY ON THE RIVER",
+   "start": 282.33,
+   "dur": 10.944
+  },
+  {
+   "id": "P030",
+   "sec": "THE LOUDEST FAMILY ON THE RIVER",
+   "start": 294.024,
+   "dur": 10.069
+  },
+  {
+   "id": "P031",
+   "sec": "THE LOUDEST FAMILY ON THE RIVER",
+   "start": 304.843,
+   "dur": 11.051
+  },
+  {
+   "id": "P032",
+   "sec": "THE LOUDEST FAMILY ON THE RIVER",
+   "start": 316.644,
+   "dur": 11.819
+  },
+  {
+   "id": "P033",
+   "sec": "THE LOUDEST FAMILY ON THE RIVER",
+   "start": 329.213,
+   "dur": 2.005
+  },
+  {
+   "id": "P034",
+   "sec": "THE LOUDEST FAMILY ON THE RIVER",
+   "start": 331.968,
+   "dur": 12.288
+  },
+  {
+   "id": "P035",
+   "sec": "THE LOUDEST FAMILY ON THE RIVER",
+   "start": 345.006,
+   "dur": 11.541
+  },
+  {
+   "id": "P036",
+   "sec": "THE PRICE OF THE FUR",
+   "start": 358.247,
+   "dur": 8.149
+  },
+  {
+   "id": "P037",
+   "sec": "THE PRICE OF THE FUR",
+   "start": 367.147,
+   "dur": 6.464
+  },
+  {
+   "id": "P038",
+   "sec": "THE PRICE OF THE FUR",
+   "start": 374.361,
+   "dur": 13.717
+  },
+  {
+   "id": "P039",
+   "sec": "THE PRICE OF THE FUR",
+   "start": 388.828,
+   "dur": 8.725
+  },
+  {
+   "id": "P040",
+   "sec": "THE PRICE OF THE FUR",
+   "start": 398.303,
+   "dur": 9.579
+  },
+  {
+   "id": "P041",
+   "sec": "THE PRICE OF THE FUR",
+   "start": 408.632,
+   "dur": 9.856
+  },
+  {
+   "id": "P042",
+   "sec": "THE PRICE OF THE FUR",
+   "start": 419.238,
+   "dur": 12.096
+  },
+  {
+   "id": "P043",
+   "sec": "THE PRICE OF THE FUR",
+   "start": 432.084,
+   "dur": 14.528
+  },
+  {
+   "id": "P044",
+   "sec": "ARE THEY DANGEROUS TO PEOPLE",
+   "start": 448.312,
+   "dur": 8.021
+  },
+  {
+   "id": "P045",
+   "sec": "ARE THEY DANGEROUS TO PEOPLE",
+   "start": 457.083,
+   "dur": 11.541
+  },
+  {
+   "id": "P046",
+   "sec": "ARE THEY DANGEROUS TO PEOPLE",
+   "start": 469.375,
+   "dur": 16.0
+  },
+  {
+   "id": "P047",
+   "sec": "ARE THEY DANGEROUS TO PEOPLE",
+   "start": 486.125,
+   "dur": 7.253
+  },
+  {
+   "id": "P048",
+   "sec": "ARE THEY COMING BACK",
+   "start": 495.078,
+   "dur": 12.331
+  },
+  {
+   "id": "P049",
+   "sec": "ARE THEY COMING BACK",
+   "start": 508.159,
+   "dur": 7.488
+  },
+  {
+   "id": "P050",
+   "sec": "ARE THEY COMING BACK",
+   "start": 516.397,
+   "dur": 13.589
+  },
+  {
+   "id": "P051",
+   "sec": "ARE THEY COMING BACK",
+   "start": 530.736,
+   "dur": 13.205
+  },
+  {
+   "id": "P052",
+   "sec": "ARE THEY COMING BACK",
+   "start": 544.691,
+   "dur": 8.171
+  },
+  {
+   "id": "P053",
+   "sec": "ARE THEY COMING BACK",
+   "start": 553.612,
+   "dur": 11.157
+  },
+  {
+   "id": "P054",
+   "sec": "ENDING",
+   "start": 566.469,
+   "dur": 11.157
+  },
+  {
+   "id": "P055",
+   "sec": "ENDING",
+   "start": 578.377,
+   "dur": 9.429
+  },
+  {
+   "id": "P056",
+   "sec": "ENDING",
+   "start": 588.556,
+   "dur": 9.536
+  },
+  {
+   "id": "P057",
+   "sec": "ENDING",
+   "start": 598.842,
+   "dur": 6.784
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 49.48
+  },
+  {
+   "sec": "WHAT IS A GIANT OTTER",
+   "t0": 49.48,
+   "t1": 103.353
+  },
+  {
+   "sec": "WHAT DO GIANT OTTERS EAT",
+   "t0": 103.353,
+   "t1": 169.625
+  },
+  {
+   "sec": "OTTERS VS CAIMAN",
+   "t0": 169.625,
+   "t1": 224.163
+  },
+  {
+   "sec": "OTTERS VS JAGUAR",
+   "t0": 224.163,
+   "t1": 281.73
+  },
+  {
+   "sec": "THE LOUDEST FAMILY ON THE RIVER",
+   "t0": 281.73,
+   "t1": 357.647
+  },
+  {
+   "sec": "THE PRICE OF THE FUR",
+   "t0": 357.647,
+   "t1": 447.712
+  },
+  {
+   "sec": "ARE THEY DANGEROUS TO PEOPLE",
+   "t0": 447.712,
+   "t1": 494.478
+  },
+  {
+   "sec": "ARE THEY COMING BACK",
+   "t0": 494.478,
+   "t1": 565.869
+  },
+  {
+   "sec": "ENDING",
+   "t0": 565.869,
+   "t1": 612.626
+  }
+ ]
+}

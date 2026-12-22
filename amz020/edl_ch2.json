@@ -1,0 +1,311 @@
+{
+"name": "AMAZON_EP020_STRANGEST_FISH_ch2",
+"a0": 176.377,
+"a1": 324.807,
+"audio": "audio_ch2.m4a",
+"shots": [
+{
+"id": "5596918w29",
+"key": "5596918_29",
+"url": "https://videos.pexels.com/video-files/5596918/5596918-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.867,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "SEVEN",
+"t0": 176.377,
+"text": [
+{
+"t": "NUMBER 7",
+"sub": "The leaf that bites",
+"at": 0.5
+}
+],
+"note": "Illustrative: a floating leaf"
+},
+{
+"id": "34641205w30",
+"key": "34641205_30",
+"url": "https://videos.pexels.com/video-files/34641205/14682328_2160_3840_30fps.mp4",
+"start": 0.3,
+"dur": 6.867,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "SEVEN",
+"t0": 183.244,
+"note": "Illustrative: aquarium fish"
+},
+{
+"id": "29568894w31",
+"key": "29568894_31",
+"url": "https://videos.pexels.com/video-files/29568894/12727518_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.867,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "SEVEN",
+"t0": 190.111,
+"note": "Illustrative: a floating leaf"
+},
+{
+"id": "27895933w32",
+"key": "27895933_32",
+"url": "https://videos.pexels.com/video-files/27895933/12255653_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.867,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "SEVEN",
+"t0": 196.978,
+"note": "Illustrative: a floating leaf"
+},
+{
+"id": "19012696w33",
+"key": "19012696_33",
+"url": "https://videos.pexels.com/video-files/19012696/19012696-uhd_3840_2160_30fps.mp4",
+"start": 5.0,
+"dur": 6.867,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "SEVEN",
+"t0": 203.845,
+"note": "Illustrative: a floating leaf"
+},
+{
+"id": "34660133w34",
+"key": "34660133_34",
+"url": "https://videos.pexels.com/video-files/34660133/14691472_2160_3840_30fps.mp4",
+"start": 0.3,
+"dur": 6.867,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "SEVEN",
+"t0": 210.712,
+"note": "Illustrative: another fish"
+},
+{
+"id": "5596918w35",
+"key": "5596918_35",
+"url": "https://videos.pexels.com/video-files/5596918/5596918-uhd_3840_2160_24fps.mp4",
+"start": 15.0,
+"dur": 6.866,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "SEVEN",
+"t0": 217.579,
+"note": "Illustrative: a floating leaf"
+},
+{
+"id": "px206772w36",
+"key": "px206772_36",
+"url": "https://cdn.pixabay.com/video/2024/04/03/206772_large.mp4",
+"start": 0.3,
+"dur": 6.464,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "SIX",
+"t0": 224.445,
+"text": [
+{
+"t": "NUMBER 6",
+"sub": "The face full of worms",
+"at": 0.5
+}
+],
+"note": "Illustrative: giant gourami"
+},
+{
+"id": "px353790w37",
+"key": "px353790_37",
+"url": "https://cdn.pixabay.com/video/2026/05/20/353790_large.mp4",
+"start": 6.0,
+"dur": 6.464,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "SIX",
+"t0": 230.909,
+"note": "Bristlenose catfish"
+},
+{
+"id": "34617339w38",
+"key": "34617339_38",
+"url": "https://videos.pexels.com/video-files/34617339/14671458_2160_3840_60fps.mp4",
+"start": 6.0,
+"dur": 6.464,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "SIX",
+"t0": 237.373,
+"note": "Illustrative: a sea worm"
+},
+{
+"id": "8421304w39",
+"key": "8421304_39",
+"url": "https://videos.pexels.com/video-files/8421304/8421304-uhd_2160_3840_24fps.mp4",
+"start": 0.3,
+"dur": 6.464,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "SIX",
+"t0": 243.837
+},
+{
+"id": "7508624w40",
+"key": "7508624_40",
+"url": "https://videos.pexels.com/video-files/7508624/7508624-uhd_2160_4096_25fps.mp4",
+"start": 0.3,
+"dur": 6.464,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "SIX",
+"t0": 250.301
+},
+{
+"id": "7339419w41",
+"key": "7339419_41",
+"url": "https://videos.pexels.com/video-files/7339419/7339419-uhd_4096_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.464,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "SIX",
+"t0": 256.765,
+"note": "Illustrative"
+},
+{
+"id": "6623648w42",
+"key": "6623648_42",
+"url": "https://videos.pexels.com/video-files/6623648/6623648-uhd_2160_3840_24fps.mp4",
+"start": 3.2,
+"dur": 6.467,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "SIX",
+"t0": 263.229
+},
+{
+"id": "11334950w43",
+"key": "11334950_43",
+"url": "https://videos.pexels.com/video-files/11334950/11334950-uhd_3840_2160_30fps.mp4",
+"start": 7.0,
+"dur": 6.889,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "FIVE",
+"t0": 269.696,
+"text": [
+{
+"t": "NUMBER 5",
+"sub": "The water monkey",
+"at": 0.5
+}
+],
+"note": "Illustrative: monkeys"
+},
+{
+"id": "px155123w44",
+"key": "px155123_44",
+"url": "https://cdn.pixabay.com/video/2023/03/17/155123-809859923_large.mp4",
+"start": 25.0,
+"dur": 6.889,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "FIVE",
+"t0": 276.585,
+"note": "Aquarium: arowana and other fish"
+},
+{
+"id": "11354912w45",
+"key": "11354912_45",
+"url": "https://videos.pexels.com/video-files/11354912/11354912-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.889,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "FIVE",
+"t0": 283.474,
+"note": "Illustrative: a leaping salmon"
+},
+{
+"id": "33806176w46",
+"key": "33806176_46",
+"url": "https://videos.pexels.com/video-files/33806176/14349396_3840_2160_25fps.mp4",
+"start": 30.0,
+"dur": 6.889,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "FIVE",
+"t0": 290.363,
+"note": "Illustrative: a spider"
+},
+{
+"id": "35023240w47",
+"key": "35023240_47",
+"url": "https://videos.pexels.com/video-files/35023240/14837259_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.889,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "FIVE",
+"t0": 297.252,
+"note": "Illustrative: monkeys"
+},
+{
+"id": "px155123w48",
+"key": "px155123_48",
+"url": "https://cdn.pixabay.com/video/2023/03/17/155123-809859923_large.mp4",
+"start": 40.0,
+"dur": 6.889,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "FIVE",
+"t0": 304.141,
+"note": "Aquarium: arowana and other fish"
+},
+{
+"id": "7953444w49",
+"key": "7953444_49",
+"url": "https://videos.pexels.com/video-files/7953444/7953444-uhd_2160_4096_24fps.mp4",
+"start": 0.3,
+"dur": 6.889,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "FIVE",
+"t0": 311.03
+},
+{
+"id": "27379211w50",
+"key": "27379211_50",
+"url": "https://videos.pexels.com/video-files/27379211/12129653_2160_3840_24fps.mp4",
+"start": 7.5,
+"dur": 6.888,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "FIVE",
+"t0": 317.919,
+"note": "Arapaima, another Amazon air breather"
+}
+]
+}

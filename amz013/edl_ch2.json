@@ -1,0 +1,329 @@
+{
+"name": "AMAZON_EP013_ELECTRIC_EELS_ch2",
+"a0": 159.951,
+"a1": 316.639,
+"audio": "audio_ch2.m4a",
+"shots": [
+{
+"id": "35082729",
+"key": "tet12",
+"url": "https://videos.pexels.com/video-files/35082729/14862264_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.228,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "HOW DO ELECTRIC EELS HUNT",
+"t0": 159.951,
+"text": [
+{
+"t": "HOW DO ELECTRIC EELS HUNT?",
+"sub": "",
+"at": 0.5
+}
+],
+"note": "Illustrative: other aquarium fish"
+},
+{
+"id": "11218535",
+"key": "lab5",
+"url": "https://videos.pexels.com/video-files/11218535/11218535-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.228,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "HOW DO ELECTRIC EELS HUNT",
+"t0": 166.179,
+"note": "Illustrative"
+},
+{
+"id": "37279513",
+"key": "cat2",
+"url": "https://videos.pexels.com/video-files/37279513/15792658_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.228,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "HOW DO ELECTRIC EELS HUNT",
+"t0": 172.407,
+"note": "Illustrative: other fish"
+},
+{
+"id": "6719225",
+"key": "sta5",
+"url": "https://videos.pexels.com/video-files/6719225/6719225-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.228,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "HOW DO ELECTRIC EELS HUNT",
+"t0": 178.635
+},
+{
+"id": "6130552",
+"key": "msc1",
+"url": "https://videos.pexels.com/video-files/6130552/6130552-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.228,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "HOW DO ELECTRIC EELS HUNT",
+"t0": 184.863
+},
+{
+"id": "854411",
+"key": "pls11",
+"url": "https://videos.pexels.com/video-files/854411/854411-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.228,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "HOW DO ELECTRIC EELS HUNT",
+"t0": 191.091
+},
+{
+"id": "18488250",
+"key": "18488250",
+"url": "https://videos.pexels.com/video-files/18488250/18488250-uhd_3840_1620_30fps.mp4",
+"start": 0.3,
+"dur": 6.228,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "HOW DO ELECTRIC EELS HUNT",
+"t0": 197.319,
+"note": "Illustrative: pike"
+},
+{
+"id": "39140766",
+"key": "sch11",
+"url": "https://videos.pexels.com/video-files/39140766/16655586_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.228,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "HOW DO ELECTRIC EELS HUNT",
+"t0": 203.547,
+"note": "Illustrative: trout"
+},
+{
+"id": "31763457",
+"key": "tet13",
+"url": "https://videos.pexels.com/video-files/31763457/13532066_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.225,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "HOW DO ELECTRIC EELS HUNT",
+"t0": 209.775,
+"note": "Illustrative: other aquarium fish"
+},
+{
+"id": "32999267",
+"key": "eel11",
+"url": "https://videos.pexels.com/video-files/32999267/14065229_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.833,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE REMOTE CONTROL",
+"t0": 216.0,
+"text": [
+{
+"t": "THE REMOTE CONTROL",
+"sub": "",
+"at": 0.5
+}
+],
+"note": "Illustrative: moray eel, not an electric eel"
+},
+{
+"id": "9244522",
+"key": "cat11",
+"url": "https://videos.pexels.com/video-files/9244522/9244522-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.833,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE REMOTE CONTROL",
+"t0": 222.833,
+"note": "Illustrative: other freshwater fish"
+},
+{
+"id": "40434663",
+"key": "mud2",
+"url": "https://videos.pexels.com/video-files/40434663/17277122_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.833,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "THE REMOTE CONTROL",
+"t0": 229.666
+},
+{
+"id": "px199307",
+"key": "px199307",
+"url": "https://cdn.pixabay.com/video/2024/02/05/199307-909903219_large.mp4",
+"start": 0.3,
+"dur": 6.833,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "THE REMOTE CONTROL",
+"t0": 236.499,
+"note": "Illustrative: other freshwater fish"
+},
+{
+"id": "11284186",
+"key": "cat12",
+"url": "https://videos.pexels.com/video-files/11284186/11284186-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.833,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "THE REMOTE CONTROL",
+"t0": 243.332,
+"note": "Illustrative: sturgeon"
+},
+{
+"id": "2558631",
+"key": "eel6",
+"url": "https://videos.pexels.com/video-files/2558631/2558631-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.833,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE REMOTE CONTROL",
+"t0": 250.165,
+"note": "Illustrative: moray eel, not an electric eel"
+},
+{
+"id": "10186939",
+"key": "pls3",
+"url": "https://videos.pexels.com/video-files/10186939/10186939-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.833,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE REMOTE CONTROL",
+"t0": 256.998
+},
+{
+"id": "30161535",
+"key": "30161535",
+"url": "https://videos.pexels.com/video-files/30161535/12933930_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.832,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "THE REMOTE CONTROL",
+"t0": 263.831
+},
+{
+"id": "2386935",
+"key": "aqu6",
+"url": "https://videos.pexels.com/video-files/2386935/2386935-uhd_4096_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.568,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES",
+"t0": 270.663,
+"text": [
+{
+"t": "WHY DON'T THEY SHOCK THEMSELVES?",
+"sub": "",
+"at": 0.5
+}
+]
+},
+{
+"id": "31997065",
+"key": "pls12",
+"url": "https://videos.pexels.com/video-files/31997065/13636161_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.568,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES",
+"t0": 277.231
+},
+{
+"id": "18543035",
+"key": "ltn15",
+"url": "https://videos.pexels.com/video-files/18543035/18543035-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.568,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES",
+"t0": 283.799
+},
+{
+"id": "8823625",
+"key": "bub2",
+"url": "https://videos.pexels.com/video-files/8823625/8823625-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.568,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES",
+"t0": 290.367
+},
+{
+"id": "34660136",
+"key": "tet11",
+"url": "https://videos.pexels.com/video-files/34660136/14691494_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.568,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES",
+"t0": 296.935,
+"note": "Illustrative: other aquarium fish"
+},
+{
+"id": "36081008",
+"key": "mud9",
+"url": "https://videos.pexels.com/video-files/36081008/15301794_4096_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.568,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES",
+"t0": 303.503
+},
+{
+"id": "37415701",
+"key": "mud1",
+"url": "https://videos.pexels.com/video-files/37415701/15846388_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.568,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "WHY DON'T ELECTRIC EELS SHOCK THEMSELVES",
+"t0": 310.071
+}
+]
+}

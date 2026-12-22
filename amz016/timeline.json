@@ -1,0 +1,393 @@
+{
+ "total": 690.916,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "COLD OPEN",
+   "start": 2.5,
+   "dur": 11.989
+  },
+  {
+   "id": "P002",
+   "sec": "COLD OPEN",
+   "start": 15.239,
+   "dur": 8.96
+  },
+  {
+   "id": "P003",
+   "sec": "COLD OPEN",
+   "start": 24.949,
+   "dur": 7.189
+  },
+  {
+   "id": "P004",
+   "sec": "COLD OPEN",
+   "start": 32.889,
+   "dur": 9.707
+  },
+  {
+   "id": "P005",
+   "sec": "COLD OPEN",
+   "start": 43.345,
+   "dur": 13.589
+  },
+  {
+   "id": "P006",
+   "sec": "WHAT IS A PINK RIVER DOLPHIN",
+   "start": 58.635,
+   "dur": 11.307
+  },
+  {
+   "id": "P007",
+   "sec": "WHAT IS A PINK RIVER DOLPHIN",
+   "start": 70.691,
+   "dur": 10.347
+  },
+  {
+   "id": "P008",
+   "sec": "WHAT IS A PINK RIVER DOLPHIN",
+   "start": 81.788,
+   "dur": 16.427
+  },
+  {
+   "id": "P009",
+   "sec": "WHAT IS A PINK RIVER DOLPHIN",
+   "start": 98.965,
+   "dur": 5.333
+  },
+  {
+   "id": "P010",
+   "sec": "WHAT IS A PINK RIVER DOLPHIN",
+   "start": 105.048,
+   "dur": 9.792
+  },
+  {
+   "id": "P011",
+   "sec": "WHY ARE THEY PINK",
+   "start": 116.54,
+   "dur": 10.539
+  },
+  {
+   "id": "P012",
+   "sec": "WHY ARE THEY PINK",
+   "start": 127.829,
+   "dur": 9.045
+  },
+  {
+   "id": "P013",
+   "sec": "WHY ARE THEY PINK",
+   "start": 137.624,
+   "dur": 9.237
+  },
+  {
+   "id": "P014",
+   "sec": "WHY ARE THEY PINK",
+   "start": 147.611,
+   "dur": 11.797
+  },
+  {
+   "id": "P015",
+   "sec": "WHY ARE THEY PINK",
+   "start": 160.159,
+   "dur": 10.411
+  },
+  {
+   "id": "P016",
+   "sec": "A BOUQUET FROM A DOLPHIN",
+   "start": 172.269,
+   "dur": 8.491
+  },
+  {
+   "id": "P017",
+   "sec": "A BOUQUET FROM A DOLPHIN",
+   "start": 181.51,
+   "dur": 13.12
+  },
+  {
+   "id": "P018",
+   "sec": "A BOUQUET FROM A DOLPHIN",
+   "start": 195.38,
+   "dur": 11.925
+  },
+  {
+   "id": "P019",
+   "sec": "A BOUQUET FROM A DOLPHIN",
+   "start": 208.055,
+   "dur": 12.608
+  },
+  {
+   "id": "P020",
+   "sec": "A BOUQUET FROM A DOLPHIN",
+   "start": 221.413,
+   "dur": 13.035
+  },
+  {
+   "id": "P021",
+   "sec": "A BOUQUET FROM A DOLPHIN",
+   "start": 235.198,
+   "dur": 13.12
+  },
+  {
+   "id": "P022",
+   "sec": "HOW DO THEY HUNT",
+   "start": 250.018,
+   "dur": 10.411
+  },
+  {
+   "id": "P023",
+   "sec": "HOW DO THEY HUNT",
+   "start": 261.179,
+   "dur": 10.112
+  },
+  {
+   "id": "P024",
+   "sec": "HOW DO THEY HUNT",
+   "start": 272.041,
+   "dur": 14.528
+  },
+  {
+   "id": "P025",
+   "sec": "HOW DO THEY HUNT",
+   "start": 287.319,
+   "dur": 7.808
+  },
+  {
+   "id": "P026",
+   "sec": "HOW DO THEY HUNT",
+   "start": 295.877,
+   "dur": 10.709
+  },
+  {
+   "id": "P027",
+   "sec": "HOW DO THEY HUNT",
+   "start": 307.336,
+   "dur": 16.683
+  },
+  {
+   "id": "P028",
+   "sec": "HOW DO THEY HUNT",
+   "start": 324.769,
+   "dur": 16.832
+  },
+  {
+   "id": "P029",
+   "sec": "ARE THEY DANGEROUS",
+   "start": 343.301,
+   "dur": 11.861
+  },
+  {
+   "id": "P030",
+   "sec": "ARE THEY DANGEROUS",
+   "start": 355.912,
+   "dur": 13.76
+  },
+  {
+   "id": "P031",
+   "sec": "ARE THEY DANGEROUS",
+   "start": 370.422,
+   "dur": 9.088
+  },
+  {
+   "id": "P032",
+   "sec": "ARE THEY DANGEROUS",
+   "start": 380.26,
+   "dur": 7.211
+  },
+  {
+   "id": "P033",
+   "sec": "THE LEGEND OF THE ENCANTADO",
+   "start": 389.171,
+   "dur": 11.093
+  },
+  {
+   "id": "P034",
+   "sec": "THE LEGEND OF THE ENCANTADO",
+   "start": 401.014,
+   "dur": 12.672
+  },
+  {
+   "id": "P035",
+   "sec": "THE LEGEND OF THE ENCANTADO",
+   "start": 414.436,
+   "dur": 12.032
+  },
+  {
+   "id": "P036",
+   "sec": "THE LEGEND OF THE ENCANTADO",
+   "start": 427.218,
+   "dur": 14.549
+  },
+  {
+   "id": "P037",
+   "sec": "THE LEGEND OF THE ENCANTADO",
+   "start": 442.517,
+   "dur": 8.64
+  },
+  {
+   "id": "P038",
+   "sec": "THE LEGEND OF THE ENCANTADO",
+   "start": 451.907,
+   "dur": 11.648
+  },
+  {
+   "id": "P039",
+   "sec": "THE HUNTED",
+   "start": 465.255,
+   "dur": 11.307
+  },
+  {
+   "id": "P040",
+   "sec": "THE HUNTED",
+   "start": 477.312,
+   "dur": 7.893
+  },
+  {
+   "id": "P041",
+   "sec": "THE HUNTED",
+   "start": 485.955,
+   "dur": 13.589
+  },
+  {
+   "id": "P042",
+   "sec": "THE HUNTED",
+   "start": 500.295,
+   "dur": 11.669
+  },
+  {
+   "id": "P043",
+   "sec": "THE HUNTED",
+   "start": 512.714,
+   "dur": 13.717
+  },
+  {
+   "id": "P044",
+   "sec": "THE LAKE THAT GOT TOO HOT",
+   "start": 528.131,
+   "dur": 12.715
+  },
+  {
+   "id": "P045",
+   "sec": "THE LAKE THAT GOT TOO HOT",
+   "start": 541.596,
+   "dur": 6.763
+  },
+  {
+   "id": "P046",
+   "sec": "THE LAKE THAT GOT TOO HOT",
+   "start": 549.109,
+   "dur": 16.064
+  },
+  {
+   "id": "P047",
+   "sec": "THE LAKE THAT GOT TOO HOT",
+   "start": 565.923,
+   "dur": 11.669
+  },
+  {
+   "id": "P048",
+   "sec": "THE LAKE THAT GOT TOO HOT",
+   "start": 578.342,
+   "dur": 7.189
+  },
+  {
+   "id": "P049",
+   "sec": "THE LAKE THAT GOT TOO HOT",
+   "start": 586.281,
+   "dur": 12.8
+  },
+  {
+   "id": "P050",
+   "sec": "THE LAKE THAT GOT TOO HOT",
+   "start": 599.831,
+   "dur": 17.92
+  },
+  {
+   "id": "P051",
+   "sec": "ARE THEY ENDANGERED",
+   "start": 619.451,
+   "dur": 14.315
+  },
+  {
+   "id": "P052",
+   "sec": "ARE THEY ENDANGERED",
+   "start": 634.516,
+   "dur": 8.789
+  },
+  {
+   "id": "P053",
+   "sec": "ARE THEY ENDANGERED",
+   "start": 644.055,
+   "dur": 11.349
+  },
+  {
+   "id": "P054",
+   "sec": "ARE THEY ENDANGERED",
+   "start": 656.155,
+   "dur": 8.747
+  },
+  {
+   "id": "P055",
+   "sec": "ARE THEY ENDANGERED",
+   "start": 665.651,
+   "dur": 8.021
+  },
+  {
+   "id": "P056",
+   "sec": "ARE THEY ENDANGERED",
+   "start": 674.423,
+   "dur": 9.493
+  }
+ ],
+ "sections": [
+  {
+   "sec": "COLD OPEN",
+   "t0": 0,
+   "t1": 58.035
+  },
+  {
+   "sec": "WHAT IS A PINK RIVER DOLPHIN",
+   "t0": 58.035,
+   "t1": 115.94
+  },
+  {
+   "sec": "WHY ARE THEY PINK",
+   "t0": 115.94,
+   "t1": 171.669
+  },
+  {
+   "sec": "A BOUQUET FROM A DOLPHIN",
+   "t0": 171.669,
+   "t1": 249.418
+  },
+  {
+   "sec": "HOW DO THEY HUNT",
+   "t0": 249.418,
+   "t1": 342.701
+  },
+  {
+   "sec": "ARE THEY DANGEROUS",
+   "t0": 342.701,
+   "t1": 388.571
+  },
+  {
+   "sec": "THE LEGEND OF THE ENCANTADO",
+   "t0": 388.571,
+   "t1": 464.655
+  },
+  {
+   "sec": "THE HUNTED",
+   "t0": 464.655,
+   "t1": 527.531
+  },
+  {
+   "sec": "THE LAKE THAT GOT TOO HOT",
+   "t0": 527.531,
+   "t1": 618.851
+  },
+  {
+   "sec": "ARE THEY ENDANGERED",
+   "t0": 618.851,
+   "t1": 690.916
+  }
+ ]
+}
