@@ -11,8 +11,8 @@ px356818w10	aerial_water
 32227007w11	aerial_water
 5607988w12	underwater
 5607986w13	underwater
-17036684w14	water
-17036749w15	water
+17036684w14	calm
+17036749w15	calm
 38651108w16	water
 8339698w17	water
 4457501w18	water
@@ -33,8 +33,8 @@ px356818w10	aerial_water
 5607988w33	underwater
 8428486w34	quiet
 40448228w35	forest
-17036682w36	water
-19231694w37	water
+17036682w36	calm
+19231694w37	calm
 12659675w38	aerial_water
 12659678w39	aerial_water
 9477519w40	water
@@ -55,7 +55,7 @@ px149766w44	underwater
 6951825w55	water
 34723065w56	aerial_water
 31244920w57	aerial_water
-17036749w58	water
+17036749w58	calm
 17259124w59	calm
 39293076w60	night
 37996025w61	market
@@ -65,14 +65,14 @@ px149766w44	underwater
 13195054w65	underwater
 11042832w66	underwater
 9185693w67	night
-33733229w68	water
+33733229w68	aerial_water
 12428587w69	aerial_water
 5853203w70	quiet
 15546560w71	underwater
 31947087w72	aerial_water
 8351865w73	market
 39343767w74	forest
-39598565w75	water
+39598565w75	calm
 20748401w76	market
 11405754w77	aerial_water
 15546561w78	underwater
@@ -85,7 +85,7 @@ px44927w81	aerial_water
 33049936w85	aerial_water
 18266937w86	aerial_water
 6173756w87	wind
-8844945w88	water
+8844945w88	calm
 26861298w89	underwater
 37533932w90	aerial
 12659678w91	aerial_water
@@ -101,7 +101,7 @@ px73767w100	aerial_water
 29067796w101	fire
 8428289w102	quiet
 12945070w103	underwater
-39598563w104	water
+39598563w104	calm
 18167510w105	aerial_water
 29716414w106	aerial_water
 32329775w107	aerial_water
