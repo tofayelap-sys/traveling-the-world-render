@@ -12,7 +12,7 @@ HDOK={key2id[k] for k in P.get('hd_ok',[]) if k in key2id}
 probe={}
 for l in open(f'{E}/probe/probe.tsv'):
     a=l.rstrip('\n').split('\t')
-    if len(a)>=6 and int(a[1])>=3840 and int(a[2])>=2160 and float(a[4] or 0)>=5.5: probe[a[0]]=dict(w=int(a[1]),fps=int(a[3]),dur=float(a[4]),url=a[5])
+    if len(a)>=6 and int(a[1])>=3840 and int(a[2])>=2160 and float(a[4] or 0)>=(4 if any(key2id.get(k)==a[0] for k in P.get('speed',{})) else 5.5): probe[a[0]]=dict(w=int(a[1]),fps=int(a[3]),dur=float(a[4]),url=a[5])
     elif len(a)>=6 and a[0] in HDOK and int(a[1])>=1920 and a[5].startswith('http'): probe[a[0]]=dict(w=int(a[1]),fps=int(a[3]) or 25,dur=float(a[4] or 0) or 9.0,url=a[5],hd=1)
 LEAD,GAP,SECGAP,TAIL=2.5,0.75,1.7,7.0
 beats=[];t=LEAD;prev=None
@@ -49,14 +49,14 @@ for s in secs:
         while got is None and tries<len(keys)+len(P['fallback']):
             k=(keys+P['fallback'])[ (ki+tries) % (len(keys)+len(P['fallback'])) ] if tries>=len(keys) else keys[(ki+tries)%len(keys)]
             if tries>=len(keys): k=P['fallback'][(ki+tries)%len(P['fallback'])]
-            pr=probe.get(key2id.get(k,''),{}); sp=0.8 if pr.get('fps',25)>=50 else 1.0
+            pr=probe.get(key2id.get(k,''),{}); sp=P.get('speed',{}).get(k) or (0.8 if pr.get('fps',25)>=50 else 1.0)
             got=take(k,d,sp); tries+=1
         if got is None: miss.append((s['sec'],j)); k=None
         ki+=1
         if got is None: continue
         i,st=got
         sh=dict(id=i,key=k,url=probe[i]['url'],start=round(st,2),dur=d,move=['none','pan_r','none','pan_l','rise'][len(shots)%5] if probe[i]['w']>=3840 else 'none',
-                fps=probe[i]['fps'],speed=0.8 if probe[i]['fps']>=50 else 1.0,sec=s['sec'],t0=round(t,3))
+                fps=probe[i]['fps'],speed=sp,sec=s['sec'],t0=round(t,3))
         if j==0 and sp_.get('card'): sh['text']=[dict(t=sp_['card'][0],sub=sp_['card'][1],at=0.5)]
         if k in P.get('notes',{}): sh['note']=P['notes'][k]
         elif k in standin: sh['note']='Illustrative footage: related species'

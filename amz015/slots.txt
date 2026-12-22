@@ -8,7 +8,7 @@
 8 blood5
 9 small14
 10 34509725
-11 11805485 0.5
+11 minnow13 0
 12 minnow10
 13 small16
 14 27117890
@@ -53,8 +53,8 @@
 53 36329374 20
 54 tv3 4
 55 sci1
-56 pour4 3
-57 pour1
+56 pour1
+57 pour4 3
 58 sci2
 59 jar11
 60 gills6
@@ -88,7 +88,7 @@
 88 muddy4 1
 89 swim4 0
 90 canoe8
-91 11805485 20
+91 40719215 9
 92 6186015
 93 manaus10
 94 manaus9

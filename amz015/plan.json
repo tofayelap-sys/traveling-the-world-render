@@ -1,4 +1,7 @@
 {
+ "speed": {
+  "minnow13_11": 0.6
+ },
  "name": "AMAZON_EP015_CANDIRU",
  "sections": {
   "COLD OPEN": {
@@ -42,7 +45,7 @@
   "WHAT IS A CANDIRU": {
    "keys": [
     "34509725",
-    "11805485_11",
+    "minnow13_11",
     "minnow10",
     "small16",
     "27117890",
@@ -189,8 +192,8 @@
   },
   "CAN IT REALLY SWIM UP": {
    "keys": [
-    "pour4_56",
     "pour1",
+    "pour4_57",
     "sci2",
     "jar11",
     "gills6",
@@ -290,7 +293,7 @@
    "keys": [
     "swim4_89",
     "canoe8",
-    "11805485_91",
+    "40719215_91",
     "6186015",
     "manaus10",
     "manaus9"
@@ -334,7 +337,7 @@
   "swim10_1": 0.0,
   "40719215_2": 0.3,
   "canoe3_4": 0.5,
-  "11805485_11": 0.5,
+  "minnow13_11": 0.0,
   "tank2_17": 25.0,
   "jar12_23": 28.0,
   "34302389_26": 0.0,
@@ -346,7 +349,7 @@
   "surgery4_50": 20.0,
   "36329374_53": 20.0,
   "tv3_54": 4.0,
-  "pour4_56": 3.0,
+  "pour4_57": 3.0,
   "11402819_61": 13.0,
   "swim11_64": 0.0,
   "swim6_65": 0.0,
@@ -356,7 +359,7 @@
   "ship5_84": 62.0,
   "muddy4_88": 1.0,
   "swim4_89": 0.0,
-  "11805485_91": 20.0
+  "40719215_91": 9.0
  },
  "hd_ok": [
   "7042807",
@@ -385,7 +388,7 @@
   "blood5": "Animation",
   "small14": "Illustrative: other fish at a riverbank",
   "34509725": "Illustrative: other small fish",
-  "11805485_11": "Illustrative: other small fish",
+  "minnow13_11": "Illustrative: other small fish",
   "minnow10": "Illustrative: another fish",
   "small16": "Illustrative: fishermen elsewhere",
   "27117890": "Illustrative: other fish",
@@ -457,7 +460,7 @@
   "muddy4_88": "Illustrative: another river",
   "swim4_89": "Illustrative: another river",
   "canoe8": "Illustrative: another river",
-  "11805485_91": "Illustrative: other small fish",
+  "40719215_91": "Illustrative: other small fish",
   "manaus10": "Manaus, Brazil",
   "manaus9": "Illustrative: another river"
  }

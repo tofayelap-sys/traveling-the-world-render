@@ -5,14 +5,14 @@
 "audio": "audio_ch3.m4a",
 "shots": [
 {
-"id": "34187528w56",
-"key": "pour4_56",
-"url": "https://videos.pexels.com/video-files/34187528/14491364_3840_2160_25fps.mp4",
-"start": 3.0,
+"id": "34743483",
+"key": "pour1",
+"url": "https://videos.pexels.com/video-files/34743483/14728805_3840_2160_60fps.mp4",
+"start": 0.3,
 "dur": 6.474,
 "move": "none",
-"fps": 25,
-"speed": 1.0,
+"fps": 60,
+"speed": 0.8,
 "sec": "CAN IT REALLY SWIM UP",
 "t0": 357.391,
 "text": [
@@ -24,14 +24,14 @@
 ]
 },
 {
-"id": "34743483",
-"key": "pour1",
-"url": "https://videos.pexels.com/video-files/34743483/14728805_3840_2160_60fps.mp4",
-"start": 0.3,
+"id": "34187528w57",
+"key": "pour4_57",
+"url": "https://videos.pexels.com/video-files/34187528/14491364_3840_2160_25fps.mp4",
+"start": 3.0,
 "dur": 6.474,
 "move": "pan_r",
-"fps": 60,
-"speed": 0.8,
+"fps": 25,
+"speed": 1.0,
 "sec": "CAN IT REALLY SWIM UP",
 "t0": 363.865
 },

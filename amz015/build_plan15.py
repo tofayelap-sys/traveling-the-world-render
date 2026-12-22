@@ -53,7 +53,7 @@ for s in secs:
         if k not in cand or cand[k] not in pr: err.append((N,k,'missing')); continue
         i=cand[k]; a=pr[i]; w,h,fps,d=int(a[1]),int(a[2]),int(a[3]),float(a[4])
         if i in USED and i not in REAL: err.append((N,k,'used earlier'))
-        need=base*(0.8 if fps>=50 else 1)
+        need=base*(0.6 if k=='minnow13' else 0.8 if fps>=50 else 1)
         if N in ST:                                  # own window: private id so the planner starts exactly here
             i2=f'{i}w{N}'; k2=f'{k}_{N}'; out[k2]=(i2,[i2]+a[1:]); sl[i2]=sl.get(i,''); st=ST[N]; inv[k2]=st
         else: k2=k; out[k2]=(i,a); st=bud.get(i,0.3); bud[i]=st+need+0.1
@@ -72,7 +72,7 @@ for k in out:
     v=LBL.get(b) or LBL.get(c+'*' if c else '#')
     if v and v!='-': notes[k]=v
 S=[s['sec'] for s in secs]
-P=dict(name='AMAZON_EP015_CANDIRU',sections={s:dict(keys=keys[s],card=CARD.get(s),music=MUS[s],amb=[['river',0.8]],sfx=SFX.get(s,[])) for s in S},
+P=dict(speed={k:0.6 for k in out if k.startswith('minnow13')},name='AMAZON_EP015_CANDIRU',sections={s:dict(keys=keys[s],card=CARD.get(s),music=MUS[s],amb=[['river',0.8]],sfx=SFX.get(s,[])) for s in S},
   fallback=[list(out)[0]],chapters=[S[:3],S[3:5],S[5:7],S[7:]],stand_in=[],pad=0.1,starts=inv,hd_ok=sorted(hd),notes=notes)
 json.dump(P,open(f'{E}/plan.json','w'),indent=1)
 nh=sum(k in hd for v in keys.values() for k in v); print('total',round(total,1),'shots',N,'HD',nh)
