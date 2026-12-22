@@ -17,7 +17,7 @@ for p in [f'{E}/candidates_main.txt','amz016r/candidates.txt']:
     for l in (open(p) if os.path.exists(p) else []):
         a=l.split()
         if len(a)>=2: cand[a[1]]=a[0]
-for p in [f'{E}/slugs_main.tsv','amz016s/slugs.tsv']:
+for p in [f'{E}/slugs_main.tsv','amz016r/slugs.tsv']:
     for a in rows(p):
         if len(a)>1 and a[1]: sl[a[0]]=a[1]
 for a in rows(f'{E}/commons_windows.tsv'): cand[a[0]]=a[1]; pr[a[1]]=[a[1],a[3],a[4],a[5],a[6],a[2]]; sl[a[1]]=a[7]

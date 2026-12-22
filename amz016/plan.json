@@ -1,0 +1,587 @@
+{
+ "name": "AMAZON_EP016_PINK_RIVER_DOLPHINS",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "dance12_1",
+    "hat1_2",
+    "hat6_3",
+    "dol21_4",
+    "dance20_5",
+    "flood6_6",
+    "plant1_7",
+    "dol43_8",
+    "dry1_9"
+   ],
+   "card": null,
+   "music": "swanlake",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     19.4,
+     0.25
+    ],
+    [
+     "heartbeat",
+     45.3,
+     0.3
+    ]
+   ]
+  },
+  "WHAT IS A PINK RIVER DOLPHIN": {
+   "keys": [
+    "ppx356818_10",
+    "muddy1_11",
+    "dol39_12",
+    "dol42_13",
+    "dol12_14",
+    "dol30_15",
+    "crab5_16",
+    "turtle7_17",
+    "flood11_18"
+   ],
+   "card": [
+    "ARE PINK DOLPHINS REAL?",
+    ""
+   ],
+   "music": "vltava",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "WHY ARE THEY PINK": {
+   "keys": [
+    "dol35_19",
+    "dol40_20",
+    "scar2_21",
+    "scar1_22",
+    "dol41_23",
+    "dol6_24",
+    "dol17_25",
+    "sunrise8_26",
+    "p32312879_27"
+   ],
+   "card": [
+    "WHY ARE THEY PINK?",
+    ""
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "A BOUQUET FROM A DOLPHIN": {
+   "keys": [
+    "stick2_28",
+    "dol41_29",
+    "dol37_30",
+    "plant3_31",
+    "dol36_32",
+    "dol39_33",
+    "hat1_34",
+    "plant2_35",
+    "dol26_36",
+    "dol8_37",
+    "dol9_38",
+    "dol6_39"
+   ],
+   "card": [
+    "A BOUQUET FROM A DOLPHIN",
+    "Mamirau\u00e1 Reserve, Brazil"
+   ],
+   "music": "mend_italian",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     59.6,
+     0.4
+    ]
+   ]
+  },
+  "HOW DO THEY HUNT": {
+   "keys": [
+    "flood14_40",
+    "flood6_41",
+    "flood11_42",
+    "dol34_43",
+    "dolpx2_44",
+    "dol36_45",
+    "wave5_46",
+    "wave2_47",
+    "dol23_48",
+    "p8710938_49",
+    "torch1_50",
+    "p27645926_51",
+    "dol9_52",
+    "under1_53"
+   ],
+   "card": [
+    "HOW DO THEY HUNT?",
+    ""
+   ],
+   "music": "scheherazade_kalender",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     86.8,
+     0.32
+    ]
+   ]
+  },
+  "ARE THEY DANGEROUS": {
+   "keys": [
+    "dol39_54",
+    "flood9_55",
+    "village2_56",
+    "float3_57",
+    "dol30_58",
+    "float2_59",
+    "moon6_60"
+   ],
+   "card": [
+    "ARE THEY DANGEROUS?",
+    ""
+   ],
+   "music": "dvorak9_iv",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "THE LEGEND OF THE ENCANTADO": {
+   "keys": [
+    "dance16_61",
+    "hat4_62",
+    "dance3_63",
+    "baby2_64",
+    "city3_65",
+    "dol27_66",
+    "hat11_67",
+    "ship6_68",
+    "sunrise4_69",
+    "preg3_70",
+    "dol17_71",
+    "sunrise11_72"
+   ],
+   "card": [
+    "THE LEGEND OF THE ENCANTADO",
+    ""
+   ],
+   "music": "swanlake",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     57.4,
+     0.2
+    ]
+   ]
+  },
+  "THE HUNTED": {
+   "keys": [
+    "cat4_73",
+    "dead2_74",
+    "nfish7_75",
+    "nfish3_76",
+    "p11405754_77",
+    "dol23_78",
+    "p35085523_79",
+    "dol32_80",
+    "ppx44927_81",
+    "sun5_82"
+   ],
+   "card": [
+    "THE HUNTED",
+    ""
+   ],
+   "music": "funebre",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "splash",
+     46.0,
+     0.3
+    ],
+    [
+     "impact",
+     56.8,
+     0.22
+    ]
+   ]
+  },
+  "THE LAKE THAT GOT TOO HOT": {
+   "keys": [
+    "village3_83",
+    "p33598090_84",
+    "dry8_85",
+    "p18266937_86",
+    "sun3_87",
+    "tub4_88",
+    "p26861298_89",
+    "dry7_90",
+    "dol6_91",
+    "p18266937_92",
+    "dol32_93",
+    "sun4_94",
+    "muddy3_95",
+    "sunrise1_96"
+   ],
+   "card": [
+    "THE LAKE THAT GOT TOO HOT",
+    "Lake Tef\u00e9, Brazil, 2023"
+   ],
+   "music": "eroica",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "impact",
+     13.2,
+     0.22
+    ],
+    [
+     "heartbeat",
+     52.4,
+     0.32
+    ]
+   ]
+  },
+  "ARE THEY ENDANGERED": {
+   "keys": [
+    "dol37_97",
+    "dol9_98",
+    "p20413922_99",
+    "ppx73767_100",
+    "dance20_101",
+    "hat5_102",
+    "under1_103",
+    "nfish8_104",
+    "sunrise10_105",
+    "sunrise6_106",
+    "sunrise2_107"
+   ],
+   "card": [
+    "ARE THEY ENDANGERED?",
+    ""
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     39.6,
+     0.3
+    ],
+    [
+     "impact",
+     52.6,
+     0.22
+    ]
+   ]
+  }
+ },
+ "fallback": [
+  "dance12_1"
+ ],
+ "chapters": [
+  [
+   "COLD OPEN",
+   "WHAT IS A PINK RIVER DOLPHIN",
+   "WHY ARE THEY PINK"
+  ],
+  [
+   "A BOUQUET FROM A DOLPHIN",
+   "HOW DO THEY HUNT"
+  ],
+  [
+   "ARE THEY DANGEROUS",
+   "THE LEGEND OF THE ENCANTADO"
+  ],
+  [
+   "THE HUNTED",
+   "THE LAKE THAT GOT TOO HOT",
+   "ARE THEY ENDANGERED"
+  ]
+ ],
+ "stand_in": [],
+ "pad": 0.1,
+ "starts": {
+  "dance12_1": 2.0,
+  "hat1_2": 8.0,
+  "hat6_3": 46.0,
+  "dol21_4": 0.4,
+  "dance20_5": 5.0,
+  "flood6_6": 28.0,
+  "plant1_7": 2.0,
+  "dol43_8": 3.0,
+  "dry1_9": 0.5,
+  "ppx356818_10": 8.0,
+  "muddy1_11": 1.0,
+  "dol39_12": 10.0,
+  "dol42_13": 0.3,
+  "dol12_14": 0.3,
+  "dol30_15": 0.2,
+  "crab5_16": 1.0,
+  "turtle7_17": 2.0,
+  "flood11_18": 5.0,
+  "dol35_19": 0.6,
+  "dol40_20": 0.2,
+  "scar2_21": 4.0,
+  "scar1_22": 3.0,
+  "dol41_23": 1.0,
+  "dol6_24": 0.3,
+  "dol17_25": 0.5,
+  "sunrise8_26": 20.0,
+  "p32312879_27": 3.0,
+  "stick2_28": 2.0,
+  "dol41_29": 9.2,
+  "dol37_30": 3.0,
+  "plant3_31": 1.0,
+  "dol36_32": 0.3,
+  "dol39_33": 23.0,
+  "hat1_34": 16.0,
+  "plant2_35": 5.0,
+  "dol26_36": 4.2,
+  "dol8_37": 3.0,
+  "dol9_38": 8.0,
+  "dol6_39": 14.0,
+  "flood14_40": 3.0,
+  "flood6_41": 3.0,
+  "flood11_42": 30.0,
+  "dol34_43": 6.0,
+  "dolpx2_44": 0.3,
+  "dol36_45": 9.0,
+  "wave5_46": 0.5,
+  "wave2_47": 4.0,
+  "dol23_48": 5.0,
+  "p8710938_49": 72.0,
+  "torch1_50": 0.5,
+  "p27645926_51": 1.0,
+  "dol9_52": 20.5,
+  "under1_53": 2.0,
+  "dol39_54": 16.4,
+  "flood9_55": 2.0,
+  "village2_56": 1.0,
+  "float3_57": 2.0,
+  "dol30_58": 5.4,
+  "float2_59": 0.2,
+  "moon6_60": 1.0,
+  "dance16_61": 3.0,
+  "hat4_62": 8.0,
+  "dance3_63": 4.0,
+  "baby2_64": 1.0,
+  "city3_65": 0.5,
+  "dol27_66": 4.0,
+  "hat11_67": 1.0,
+  "ship6_68": 2.0,
+  "sunrise4_69": 10.0,
+  "preg3_70": 10.0,
+  "dol17_71": 10.0,
+  "sunrise11_72": 5.0,
+  "cat4_73": 0.3,
+  "dead2_74": 5.0,
+  "nfish7_75": 3.0,
+  "nfish3_76": 2.0,
+  "p11405754_77": 1.0,
+  "dol23_78": 20.0,
+  "p35085523_79": 1.0,
+  "dol32_80": 4.0,
+  "ppx44927_81": 10.0,
+  "sun5_82": 1.0,
+  "village3_83": 3.0,
+  "p33598090_84": 10.0,
+  "dry8_85": 5.0,
+  "p18266937_86": 3.0,
+  "sun3_87": 1.0,
+  "tub4_88": 0.5,
+  "p26861298_89": 0.3,
+  "dry7_90": 3.0,
+  "dol6_91": 22.0,
+  "p18266937_92": 90.0,
+  "dol32_93": 12.0,
+  "sun4_94": 30.0,
+  "muddy3_95": 9.0,
+  "sunrise1_96": 10.0,
+  "dol37_97": 12.0,
+  "dol9_98": 1.0,
+  "p20413922_99": 20.0,
+  "ppx73767_100": 3.0,
+  "dance20_101": 16.0,
+  "hat5_102": 5.0,
+  "under1_103": 14.0,
+  "nfish8_104": 3.0,
+  "sunrise10_105": 5.0,
+  "sunrise6_106": 3.0,
+  "sunrise2_107": 8.0
+ },
+ "hd_ok": [
+  "dance3_63",
+  "dol21_4",
+  "dol34_43",
+  "dol37_30",
+  "dol37_97",
+  "dol39_12",
+  "dol39_33",
+  "dol39_54",
+  "dol40_20",
+  "dol6_24",
+  "dol6_39",
+  "dol6_91",
+  "dol9_38",
+  "dol9_52",
+  "dol9_98",
+  "dolpx2_44",
+  "float3_57",
+  "moon6_60",
+  "muddy1_11",
+  "muddy3_95",
+  "nfish3_76",
+  "p11405754_77",
+  "p20413922_99",
+  "p26861298_89",
+  "p27645926_51",
+  "p32312879_27",
+  "p35085523_79",
+  "p8710938_49",
+  "ppx356818_10",
+  "ship6_68",
+  "stick2_28",
+  "sun4_94"
+ ],
+ "notes": {
+  "dance12_1": "Festa junina dance, Brazil",
+  "hat1_2": "Illustrative",
+  "hat6_3": "Illustrative",
+  "dol21_4": "Illustrative: ocean dolphins",
+  "dance20_5": "Illustrative",
+  "flood6_6": "Illustrative: another flooded forest",
+  "dol43_8": "Illustrative: ocean dolphins",
+  "dry1_9": "Illustrative: another lake",
+  "ppx356818_10": "Putumayo, Colombian Amazon",
+  "dol39_12": "Illustrative: ocean dolphins",
+  "dol42_13": "Illustrative: ocean dolphins",
+  "dol12_14": "An ocean dolphin, for comparison",
+  "dol30_15": "An ocean dolphin, for comparison",
+  "crab5_16": "Illustrative: another crab",
+  "turtle7_17": "Illustrative: another river turtle",
+  "flood11_18": "Illustrative: another river",
+  "dol35_19": "Illustrative: ocean dolphins",
+  "dol40_20": "Illustrative: ocean dolphins",
+  "scar2_21": "Illustrative",
+  "scar1_22": "Illustrative",
+  "dol41_23": "Illustrative: ocean dolphins",
+  "dol6_24": "Illustrative: ocean dolphins",
+  "dol17_25": "Illustrative: ocean dolphins",
+  "dol41_29": "Illustrative: ocean dolphins",
+  "dol37_30": "Illustrative: ocean dolphins",
+  "dol36_32": "Illustrative: ocean dolphins",
+  "dol39_33": "Illustrative: ocean dolphins",
+  "hat1_34": "Illustrative",
+  "dol26_36": "Illustrative: ocean dolphins",
+  "dol8_37": "Illustrative: ocean dolphins",
+  "dol9_38": "Illustrative: ocean dolphins",
+  "dol6_39": "Illustrative: ocean dolphins",
+  "flood14_40": "Illustrative: another river",
+  "flood6_41": "Illustrative: another flooded forest",
+  "flood11_42": "Illustrative: another river",
+  "dol34_43": "Illustrative: ocean dolphins",
+  "dolpx2_44": "Illustrative: ocean dolphins",
+  "dol36_45": "Illustrative: ocean dolphins",
+  "wave5_46": "Illustrative",
+  "wave2_47": "Illustrative",
+  "dol23_48": "Illustrative: ocean dolphins",
+  "p8710938_49": "Illustrative: another flooded forest",
+  "torch1_50": "Illustrative",
+  "p27645926_51": "Illustrative: another flooded forest",
+  "dol9_52": "Illustrative: ocean dolphins",
+  "under1_53": "Illustrative",
+  "dol39_54": "Illustrative: ocean dolphins",
+  "village2_56": "Illustrative: another river town",
+  "float3_57": "Illustrative",
+  "dol30_58": "An ocean dolphin, for comparison",
+  "float2_59": "Illustrative",
+  "dance16_61": "Festa junina dance",
+  "hat4_62": "Illustrative",
+  "dance3_63": "Illustrative",
+  "baby2_64": "Illustrative",
+  "city3_65": "Illustrative",
+  "dol27_66": "Illustrative: ocean dolphins",
+  "hat11_67": "Illustrative",
+  "ship6_68": "Illustrative",
+  "preg3_70": "Illustrative",
+  "dol17_71": "Illustrative: ocean dolphins",
+  "cat4_73": "Illustrative: other fish",
+  "dead2_74": "Illustrative: another dead fish",
+  "nfish7_75": "Illustrative",
+  "nfish3_76": "Illustrative",
+  "dol23_78": "Illustrative: ocean dolphins",
+  "p35085523_79": "Illustrative: fishing nets",
+  "dol32_80": "Illustrative: ocean dolphins",
+  "ppx44927_81": "Illustrative: another river market",
+  "village3_83": "Illustrative: another river town",
+  "p33598090_84": "Illustrative: another lake",
+  "dry8_85": "Illustrative: another dry river",
+  "p18266937_86": "Illustrative: another shoreline",
+  "p26861298_89": "Illustrative: another river",
+  "dry7_90": "Illustrative: another lake",
+  "dol6_91": "Illustrative: ocean dolphins",
+  "p18266937_92": "Illustrative: another shoreline",
+  "dol32_93": "Illustrative: ocean dolphins",
+  "dol37_97": "Illustrative: ocean dolphins",
+  "dol9_98": "Illustrative: ocean dolphins",
+  "p20413922_99": "Illustrative: another lake",
+  "ppx73767_100": "Illustrative: another lake",
+  "dance20_101": "Illustrative",
+  "hat5_102": "Illustrative",
+  "under1_103": "Illustrative",
+  "nfish8_104": "Illustrative"
+ }
+}
