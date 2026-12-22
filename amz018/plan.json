@@ -21,7 +21,23 @@
      0.8
     ]
    ],
-   "sfx": []
+   "sfx": [
+    [
+     "impact",
+     12.8,
+     0.25
+    ],
+    [
+     "heartbeat",
+     39.5,
+     0.3
+    ],
+    [
+     "impact",
+     51.8,
+     0.2
+    ]
+   ]
   },
   "HOW DEEP IS IT": {
    "keys": [
@@ -46,7 +62,13 @@
      0.8
     ]
    ],
-   "sfx": []
+   "sfx": [
+    [
+     "impact",
+     47.5,
+     0.22
+    ]
+   ]
   },
   "THE DROWNED FOREST": {
    "keys": [
@@ -104,7 +126,13 @@
      0.8
     ]
    ],
-   "sfx": []
+   "sfx": [
+    [
+     "zap",
+     74.2,
+     0.3
+    ]
+   ]
   },
   "WHAT LIVES AT THE BOTTOM": {
    "keys": [
@@ -136,7 +164,18 @@
      0.8
     ]
    ],
-   "sfx": []
+   "sfx": [
+    [
+     "heartbeat",
+     76.6,
+     0.32
+    ],
+    [
+     "impact",
+     84.3,
+     0.22
+    ]
+   ]
   },
   "WHAT IS ON THE RIVERBED": {
    "keys": [
@@ -163,7 +202,13 @@
      0.8
     ]
    ],
-   "sfx": []
+   "sfx": [
+    [
+     "impact",
+     45.7,
+     0.22
+    ]
+   ]
   },
   "THE RIVER UNDER THE RIVER": {
    "keys": [
@@ -191,7 +236,13 @@
      0.8
     ]
    ],
-   "sfx": []
+   "sfx": [
+    [
+     "impact",
+     41.5,
+     0.22
+    ]
+   ]
   },
   "WHEN THE AMAZON RAN BACKWARD": {
    "keys": [
@@ -241,7 +292,13 @@
      0.8
     ]
    ],
-   "sfx": []
+   "sfx": [
+    [
+     "impact",
+     26.4,
+     0.2
+    ]
+   ]
   },
   "ENDING": {
    "keys": [
@@ -264,7 +321,13 @@
      0.8
     ]
    ],
-   "sfx": []
+   "sfx": [
+    [
+     "heartbeat",
+     46.2,
+     0.28
+    ]
+   ]
   }
  },
  "fallback": [
@@ -293,10 +356,10 @@
  "stand_in": [],
  "pad": 0.1,
  "starts": {
-  "statueofliberty3_12": 9.0,
+  "statueofliberty3_12": 13.9,
   "floodedforest7_21": 25.0,
   "seasponge1_31": 1.0,
-  "rivermouth15_92": 60.0,
+  "rivermouth15_92": 45.0,
   "seasponge5_96": 1.0
  },
  "hd_ok": [
@@ -317,5 +380,107 @@
   "turtlehatchling2",
   "turtlehatchling4"
  ],
- "notes": {}
+ "notes": {
+  "darkwater2": "Illustrative",
+  "daq3": "Illustrative",
+  "darkwater17": "Illustrative",
+  "39324533": "Illustrative: another river",
+  "32596605": "Illustrative: another river",
+  "sanddunes13": "Illustrative",
+  "daq5": "Illustrative",
+  "caveriver17": "Illustrative",
+  "seasponge13": "Illustrative",
+  "3149008": "Illustrative: another river",
+  "darkwater8": "Illustrative",
+  "20256983": "Manaus, Brazil",
+  "muddyriver1": "Not the Amazon: another river",
+  "8803473": "Illustrative: another river",
+  "murkywater2": "Illustrative",
+  "underwaterplants1": "Illustrative",
+  "catfish6": "Illustrative: other fish",
+  "17117204": "Illustrative: another river",
+  "floodedforest3": "Illustrative: another river",
+  "floodedforest7_21": "Illustrative: another river",
+  "underwaterplants5": "Illustrative",
+  "submarine8": "Illustrative",
+  "gfish1": "Illustrative: other fish",
+  "seeds7": "Illustrative",
+  "fishfeeding10": "Illustrative",
+  "seasponge1_31": "Illustrative: a sea sponge",
+  "11888677": "Illustrative: another river",
+  "underwaterplants19": "Illustrative",
+  "riverturtle4": "Illustrative: another turtle species",
+  "sonar2": "Illustrative: another boat",
+  "hphone1": "Illustrative",
+  "turtlehatchling2": "Illustrative: sea turtle hatchlings",
+  "turtlehatchling4": "Illustrative: sea turtle hatchlings",
+  "riverturtle12": "Illustrative: another turtle species",
+  "riverturtle14": "Illustrative: another turtle species",
+  "dolphinunderwater8": "Illustrative: sea dolphins",
+  "dolphinunderwater11": "Illustrative: sea dolphins",
+  "6738879": "Illustrative",
+  "underwatersand11": "Illustrative",
+  "fishingtrawler4": "Illustrative",
+  "fishingnet15": "Illustrative",
+  "fishingtrawler7": "Illustrative",
+  "darkwater10": "Illustrative",
+  "freshwaterfish1": "Illustrative: other fish",
+  "8325997": "Illustrative",
+  "daq4": "Illustrative: other fish",
+  "soundwave2": "Illustrative",
+  "5548130": "Illustrative",
+  "sonar1": "Illustrative",
+  "4121354": "Illustrative",
+  "gfish3": "Illustrative",
+  "freshwaterfish5": "Illustrative: other fish",
+  "fishingnet14": "Illustrative: other fish",
+  "39598564": "Illustrative",
+  "underwatersand22": "Illustrative",
+  "sonar3": "Illustrative",
+  "sanddunes17": "Illustrative: desert dunes",
+  "sanddunes12": "Illustrative: desert dunes",
+  "underwaterriver4": "Illustrative",
+  "36034914": "Illustrative",
+  "20256986": "Manaus, Brazil",
+  "carve1": "Illustrative: Maori carving, New Zealand",
+  "petroglyphs2": "Illustrative: ancient rock art",
+  "petroglyphs9": "Illustrative",
+  "waterrock5": "Illustrative",
+  "caveriver24": "Illustrative",
+  "29906414": "Illustrative",
+  "34037578": "Illustrative: another river",
+  "7009786": "Illustrative",
+  "caveriver12": "Illustrative",
+  "caveriver5": "Illustrative",
+  "34476904": "Illustrative",
+  "6979933": "Illustrative",
+  "32585517": "Illustrative: another river",
+  "stoneface15": "Illustrative",
+  "32596167": "Illustrative: another river",
+  "17960880": "Illustrative: another river",
+  "crocodile5": "Illustrative: crocodile",
+  "stoneface12": "Illustrative",
+  "39896199": "Illustrative: another river",
+  "rivermouth16": "Illustrative: another river",
+  "rivermouth15_92": "Illustrative: another river",
+  "fishingtrawler1": "Illustrative: another river",
+  "underwatersand14": "Illustrative",
+  "reeffish2": "Illustrative",
+  "seasponge5_96": "Illustrative",
+  "35588053": "Illustrative",
+  "seasponge4": "Illustrative",
+  "fishingnet9": "Illustrative",
+  "lobster7": "Illustrative",
+  "murkywater1": "Illustrative",
+  "18410915": "Illustrative: another river",
+  "sanddunes8": "Illustrative: desert dunes",
+  "20256980": "Manaus, Brazil",
+  "17909139": "Illustrative: another river",
+  "oldman2": "Illustrative: actor",
+  "sonar7": "Illustrative: another boat",
+  "34207296": "Illustrative: another river",
+  "bnight4": "Illustrative: another boat",
+  "rivermouth14": "Illustrative: another river",
+  "18165099": "Illustrative: another river"
+ }
 }

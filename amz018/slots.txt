@@ -9,7 +9,7 @@
 9 seasponge13
 10 3149008
 11 darkwater8
-12 statueofliberty3 9
+12 statueofliberty3 13.9
 13 20256983
 14 muddyriver1
 15 8803473
@@ -89,7 +89,7 @@
 89 stoneface12
 90 39896199
 91 rivermouth16
-92 rivermouth15 60
+92 rivermouth15 45
 93 fishingtrawler1
 94 underwatersand14
 95 reeffish2
