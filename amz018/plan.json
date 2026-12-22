@@ -1,0 +1,321 @@
+{
+ "name": "AMAZON_EP018_HIDDEN_WORLD_BENEATH_THE_RIVER",
+ "sections": {
+  "COLD OPEN": {
+   "keys": [
+    "darkwater2",
+    "daq3",
+    "darkwater17",
+    "39324533",
+    "32596605",
+    "sanddunes13",
+    "daq5",
+    "caveriver17",
+    "seasponge13"
+   ],
+   "card": null,
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "HOW DEEP IS IT": {
+   "keys": [
+    "3149008",
+    "darkwater8",
+    "statueofliberty3_12",
+    "20256983",
+    "muddyriver1",
+    "8803473",
+    "murkywater2",
+    "underwaterplants1",
+    "catfish6"
+   ],
+   "card": [
+    "HOW DEEP IS THE AMAZON RIVER?",
+    ""
+   ],
+   "music": "hebrides",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "THE DROWNED FOREST": {
+   "keys": [
+    "17117204",
+    "floodedforest3",
+    "floodedforest7_21",
+    "37496907",
+    "underwaterplants5",
+    "submarine8",
+    "gfish1",
+    "fruittree13",
+    "seeds7",
+    "fishfeeding10",
+    "10485734",
+    "7829850",
+    "seasponge1_31",
+    "11888677"
+   ],
+   "card": [
+    "THE DROWNED FOREST",
+    "Level 1"
+   ],
+   "music": "grieg_morning",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "VOICES IN THE WATER": {
+   "keys": [
+    "underwaterplants19",
+    "riverturtle4",
+    "sonar2",
+    "hphone1",
+    "soundwave6",
+    "turtlehatchling2",
+    "turtlehatchling4",
+    "riverturtle12",
+    "riverturtle14",
+    "dolphinunderwater8",
+    "dolphinunderwater11",
+    "6738879"
+   ],
+   "card": [
+    "VOICES IN THE WATER",
+    "Level 2"
+   ],
+   "music": "dvorak_largo",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "WHAT LIVES AT THE BOTTOM": {
+   "keys": [
+    "underwatersand11",
+    "fishingtrawler4",
+    "fishingnet15",
+    "fishingtrawler7",
+    "darkwater10",
+    "freshwaterfish1",
+    "8325997",
+    "daq4",
+    "soundwave2",
+    "5548130",
+    "sonar1",
+    "4121354",
+    "gfish3",
+    "freshwaterfish5",
+    "fishingnet14",
+    "39598564"
+   ],
+   "card": [
+    "WHAT LIVES AT THE BOTTOM?",
+    "Level 3"
+   ],
+   "music": "brahms1",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "WHAT IS ON THE RIVERBED": {
+   "keys": [
+    "underwatersand22",
+    "sonar3",
+    "sanddunes17",
+    "sanddunes12",
+    "underwaterriver4",
+    "36034914",
+    "20256986",
+    "carve1",
+    "petroglyphs2",
+    "petroglyphs9",
+    "waterrock5"
+   ],
+   "card": [
+    "WHAT IS ON THE RIVERBED?",
+    "Level 4"
+   ],
+   "music": "borodin_steppes",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "THE RIVER UNDER THE RIVER": {
+   "keys": [
+    "caveriver24",
+    "29906414",
+    "oilwell8",
+    "34037578",
+    "7009786",
+    "caveriver12",
+    "caveriver5",
+    "34476904",
+    "snail8",
+    "6979933",
+    "32585517",
+    "stoneface15"
+   ],
+   "card": [
+    "A RIVER UNDER THE RIVER?",
+    "Level 5"
+   ],
+   "music": "saintsaens_bacchanale",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "WHEN THE AMAZON RAN BACKWARD": {
+   "keys": [
+    "32596167",
+    "17960880",
+    "andes1",
+    "crocodile5",
+    "rivermouth7",
+    "stoneface12",
+    "39896199",
+    "rivermouth16"
+   ],
+   "card": [
+    "WHEN THE AMAZON RAN BACKWARD",
+    ""
+   ],
+   "music": "eroica",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "THE REEF NOBODY EXPECTED": {
+   "keys": [
+    "rivermouth15_92",
+    "fishingtrawler1",
+    "underwatersand14",
+    "reeffish2",
+    "seasponge5_96",
+    "35588053",
+    "seasponge4",
+    "fishingnet9",
+    "lobster7",
+    "murkywater1"
+   ],
+   "card": [
+    "THE REEF NOBODY EXPECTED",
+    "The last level"
+   ],
+   "music": "vltava",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  },
+  "ENDING": {
+   "keys": [
+    "18410915",
+    "sanddunes8",
+    "20256980",
+    "17909139",
+    "oldman2",
+    "sonar7",
+    "34207296",
+    "bnight4",
+    "rivermouth14",
+    "18165099"
+   ],
+   "card": null,
+   "music": "scheherazade_sea",
+   "amb": [
+    [
+     "river",
+     0.8
+    ]
+   ],
+   "sfx": []
+  }
+ },
+ "fallback": [
+  "darkwater2"
+ ],
+ "chapters": [
+  [
+   "COLD OPEN",
+   "HOW DEEP IS IT",
+   "THE DROWNED FOREST"
+  ],
+  [
+   "VOICES IN THE WATER",
+   "WHAT LIVES AT THE BOTTOM"
+  ],
+  [
+   "WHAT IS ON THE RIVERBED",
+   "THE RIVER UNDER THE RIVER"
+  ],
+  [
+   "WHEN THE AMAZON RAN BACKWARD",
+   "THE REEF NOBODY EXPECTED",
+   "ENDING"
+  ]
+ ],
+ "stand_in": [],
+ "pad": 0.1,
+ "starts": {
+  "statueofliberty3_12": 9.0,
+  "floodedforest7_21": 25.0,
+  "seasponge1_31": 1.0,
+  "rivermouth15_92": 60.0,
+  "seasponge5_96": 1.0
+ },
+ "hd_ok": [
+  "crocodile5",
+  "daq4",
+  "dolphinunderwater11",
+  "floodedforest7_21",
+  "freshwaterfish1",
+  "fruittree13",
+  "gfish1",
+  "murkywater2",
+  "riverturtle12",
+  "seasponge4",
+  "sonar1",
+  "soundwave2",
+  "statueofliberty3_12",
+  "submarine8",
+  "turtlehatchling2",
+  "turtlehatchling4"
+ ],
+ "notes": {}
+}
