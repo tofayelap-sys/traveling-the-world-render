@@ -1,5 +1,5 @@
 L={
-"Illustrative":"darkwater2 daq3 sanddunes13 daq5 darkwater17 darkwater8 seasponge13 caveriver17 underwaterplants1 underwaterplants5 underwaterplants19 fishfeeding10 seeds7 hphone1 soundwave2 sonar1 sonar3 darkwater10 6738879 gfish3 5548130 underwatersand11 underwatersand14 underwatersand22 underwaterriver4 36034914 petroglyphs9 waterrock5 caveriver24 caveriver12 caveriver5 29906414 7009786 6979933 34476904 4121354 8325997 32145270 39598564 seasponge5 reeffish2 seasponge4 35588053 fishingnet9 lobster7 murkywater1 submarine8 murkywater2 fishingnet15 fishingtrawler4 fishingtrawler7 stoneface15 stoneface12",
+"Illustrative":"darkwater2 daq3 sanddunes13 daq5 fishingtrawler16 darkwater8 seasponge13 caveriver17 underwaterplants1 underwaterplants5 underwaterplants19 fishfeeding10 seeds7 hphone1 soundwave2 sonar1 sonar3 darkwater10 6738879 gfish3 5548130 underwatersand11 underwatersand14 underwatersand22 underwaterriver4 36034914 petroglyphs9 waterrock5 caveriver24 caveriver12 caveriver5 29906414 7009786 6979933 34476904 4121354 8325997 32145270 39598564 seasponge5 reeffish2 seasponge4 35588053 fishingnet9 lobster7 murkywater1 submarine8 murkywater2 fishingnet15 fishingtrawler4 fishingtrawler7 stoneface15 stoneface12",
 "Illustrative: other fish":"gfish1 daq4 freshwaterfish1 freshwaterfish5 catfish6 fishingnet14",
 "Illustrative: another river":"18410915 17909139 39324533 32596605 3149008 8803473 17117204 floodedforest3 floodedforest7 11888677 32596167 17960880 39896199 rivermouth16 rivermouth15 34207296 rivermouth14 18165099 fishingtrawler1 34037578 32585517",
 "Not the Amazon: another river":"muddyriver1",
@@ -19,7 +19,7 @@ L["-"]=L["-"].replace('7830 ','')
 B={
 "underwater":"seasponge13 underwaterplants5 underwaterplants19 fishfeeding10 submarine8 seasponge1 dolphinunderwater8 dolphinunderwater11 underwatersand11 underwatersand14 underwatersand22 35588053 reeffish2 seasponge4 seasponge5 daq3 daq5 gfish1 catfish6 gfish3 5548130 daq4 freshwaterfish5 lobster7 riverturtle12 underwaterplants1",
 "water":"8803473 17117204 floodedforest3 11888677 34776 17909139 riverturtle14 riverturtle4 34207296 murkywater2",
-"calm":"darkwater2 darkwater17 darkwater8 darkwater10 39598564 bnight4 rivermouth14 18165099 caveriver17 underwaterriver4 waterrock5 fishingtrawler4 fishingtrawler7 fishingtrawler1 sonar7 39896199 murkywater1 fishingnet15",
+"calm":"darkwater2 fishingtrawler16 darkwater8 darkwater10 39598564 bnight4 rivermouth14 18165099 caveriver17 underwaterriver4 waterrock5 fishingtrawler4 fishingtrawler7 fishingtrawler1 sonar7 39896199 murkywater1 fishingnet15",
 "aerial_water":"39324533 32596605 3149008 20256983 20256986 20256980 18410915 muddyriver1 floodedforest7 sonar2 32596167 17960880 rivermouth16 rivermouth15 fishingnet9 34037578 32585517",
 "beach":"fishingnet14 rivermouth7 turtlehatchling4 turtlehatchling2",
 "wind":"statueofliberty3 sanddunes13 sanddunes17 sanddunes12 sanddunes8 36034914 stoneface12 stoneface15 petroglyphs9 andes1 oilwell8",
