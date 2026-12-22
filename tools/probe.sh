@@ -17,9 +17,12 @@ while read -u3 id url; do
   if [[ "$loc" =~ _([0-9]+)_([0-9]+)_([0-9]+)fps ]]; then W=${BASH_REMATCH[1]}; H=${BASH_REMATCH[2]}; F=${BASH_REMATCH[3]}; else W=0;H=0;F=0; fi
   fi
   d=0
-  if [ "$W" -ge 1920 ] && [ "$H" -ge 1080 ] && [ "$W" -gt "$H" ]; then
+  vf=scale=384:-2; ok=0
+  if [ "$W" -ge 1920 ] && [ "$H" -ge 1080 ] && [ "$W" -gt "$H" ]; then ok=1; fi
+  if [ "$H" -gt "$W" ] && [ "$W" -ge 2160 ]; then ok=1; vf="crop=iw:iw*9/16,scale=384:-2"; fi   # vertical 4K: show the centre 16:9 band the renderer keeps
+  if [ $ok = 1 ]; then
     d=$(timeout 60 ffprobe -v error -show_entries format=duration -of csv=p=0 "$loc")
-    for p in 0.1 0.5 0.9; do t=$(python3 -c "print(round(float('$d')*$p,2))"); timeout 90 ffmpeg -v error -ss $t -i "$loc" -frames:v 1 -vf scale=384:-2 -y /tmp/f_$p.jpg; done
+    for p in 0.1 0.5 0.9; do t=$(python3 -c "print(round(float('$d')*$p,2))"); timeout 90 ffmpeg -v error -ss $t -i "$loc" -frames:v 1 -vf "$vf" -y /tmp/f_$p.jpg; done
     convert /tmp/f_0.1.jpg /tmp/f_0.5.jpg /tmp/f_0.9.jpg +append -gravity NorthWest -fill yellow -undercolor black -pointsize 22 -annotate +4+4 "$id  ${d%.*}s ${F}fps" $E/probe/f/$id.jpg
     if grep -q "^$id .*dense" $E/candidates.txt; then   # "id key dense": one frame every 2.5 s, 6 per row
       n=0; rm -f /tmp/dn_*.jpg
