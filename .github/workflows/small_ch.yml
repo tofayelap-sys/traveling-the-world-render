@@ -5,10 +5,11 @@ on:
   workflow_dispatch:
     inputs:
       ep: {description: "full-film dir", required: true}
-      vbr: {description: "unused", required: false, default: ""}
+      vbr: {description: "earlier run id whose finished segments to reuse", required: false, default: ""}
       only: {description: "optional JSON list of segment indexes", required: false, default: ""}
 permissions:
   contents: write
+  actions: read
 jobs:
   prep:
     runs-on: ubuntu-latest
@@ -35,8 +36,9 @@ jobs:
           import json;F=json.load(open('$E/full.json'));s=F['segs'][$K]
           print(f\"FILE={s['file']} A={s['f0']} B={s['f1']} TAG={F['tag']} BR={int(2.02e9*8/F['total']/1000-200)}k\")")
           gh release download "$TAG" -p "$FILE" -D dl
+          ffprobe -v error -select_streams v:0 -show_entries packet=pts_time -of csv=p=0 "dl/$FILE" | tr -d , | sort -n | awk 'NR>1{d=$1-p; if(d<0.03||d>0.05){c++; if(c<20)print "pts step",NR,p,d}}{p=$1}END{print "packets",NR,"bad steps",c+0}'
           echo "$FILE $A $B $BR"; nproc
-          time ffmpeg -nostdin -v error -stats_period 60 -stats -y -i "dl/$FILE" -an -vf "trim=start_frame=$A:end_frame=$B,setpts=PTS-STARTPTS" -r 25 -c:v libsvtav1 -preset 7 -b:v $BR -g 125 -svtav1-params tune=0:rc=1 -pix_fmt yuv420p seg_$K.mkv
+          time ffmpeg -nostdin -v error -stats_period 60 -stats -y -i "dl/$FILE" -an -vf "trim=start_frame=$A:end_frame=$B,setpts=N/25/TB,fps=25" -c:v libsvtav1 -preset 7 -b:v $BR -g 125 -svtav1-params tune=0:rc=1 -pix_fmt yuv420p seg_$K.mkv
           N=$(ffprobe -v error -count_packets -select_streams v:0 -show_entries stream=nb_read_packets -of csv=p=0 seg_$K.mkv); echo "frames $N want $((B-A))"; ls -l seg_$K.mkv
           [ $((B-A-N)) -le 4 ]
       - uses: actions/upload-artifact@v4
@@ -52,6 +54,11 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - uses: actions/download-artifact@v4
         with: {pattern: "seg*", path: segs, merge-multiple: true}
+      - if: inputs.vbr != ''
+        uses: actions/download-artifact@v4
+        with: {pattern: "seg*", path: old, merge-multiple: true, run-id: "${{ inputs.vbr }}", github-token: "${{ github.token }}"}
+      - if: inputs.vbr != ''
+        run: cp -n old/seg_*.mkv segs/; ls -l segs; [ $(ls segs/seg_*.mkv | wc -l) = $(python3 -c "import json;print(len(json.load(open('${{ inputs.ep }}/full.json'))['segs']))") ]
       - env: {GH_TOKEN: "${{ github.token }}", E: "${{ inputs.ep }}"}
         run: |
           NAME=$(python3 -c "import json;print(json.load(open('$E/full.json'))['name'])"); TAG=$(python3 -c "import json;print(json.load(open('$E/full.json'))['tag'])")
