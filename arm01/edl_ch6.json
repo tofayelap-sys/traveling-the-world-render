@@ -1,0 +1,1167 @@
+{
+"name": "ARMENIA_OLDEST_CHRISTIAN_COUNTRY_4K_ch6",
+"a0": 2748.829,
+"a1": 3327.613,
+"audio": "audio_ch6.m4a",
+"shots": [
+{
+"id": "17373872",
+"key": "yer5",
+"url": "https://videos.pexels.com/video-files/17373872/17373872-uhd_3840_2160_60fps.mp4",
+"start": 20.42,
+"dur": 6.9,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 COLD OPEN",
+"t0": 2748.829
+},
+{
+"id": "17373871",
+"key": "yer6",
+"url": "https://videos.pexels.com/video-files/17373871/17373871-uhd_3840_2160_60fps.mp4",
+"start": 14.27,
+"dur": 6.9,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 COLD OPEN",
+"t0": 2755.729
+},
+{
+"id": "7949448",
+"key": "protest_aerial",
+"url": "https://videos.pexels.com/video-files/7949448/7949448-uhd_2560_1440_30fps.mp4",
+"start": 11.03,
+"dur": 6.9,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 COLD OPEN",
+"t0": 2762.629
+},
+{
+"id": "17373872",
+"key": "yer5",
+"url": "https://videos.pexels.com/video-files/17373872/17373872-uhd_3840_2160_60fps.mp4",
+"start": 12.37,
+"dur": 6.9,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 COLD OPEN",
+"t0": 2769.529
+},
+{
+"id": "17373871",
+"key": "yer6",
+"url": "https://videos.pexels.com/video-files/17373871/17373871-uhd_3840_2160_60fps.mp4",
+"start": 8.67,
+"dur": 6.9,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 COLD OPEN",
+"t0": 2776.429
+},
+{
+"id": "px275731",
+"key": "armmt12",
+"url": "https://cdn.pixabay.com/video/2025/04/29/275731_large.mp4",
+"start": 0.3,
+"dur": 6.9,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 COLD OPEN",
+"t0": 2783.329
+},
+{
+"id": "px275027",
+"key": "armmt13",
+"url": "https://cdn.pixabay.com/video/2025/04/27/275027_large.mp4",
+"start": 0.3,
+"dur": 6.899,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 COLD OPEN",
+"t0": 2790.229
+},
+{
+"id": "px51976",
+"key": "flag2",
+"url": "https://cdn.pixabay.com/video/2020/10/10/51976-467145071_large.mp4",
+"start": 0.3,
+"dur": 7.137,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 INDEPENDENCE",
+"t0": 2797.128,
+"text": [
+{
+"t": "1991",
+"sub": "Independence",
+"at": 0.5
+}
+]
+},
+{
+"id": "36684081",
+"key": "yer3",
+"url": "https://videos.pexels.com/video-files/36684081/15552131_3840_2160_30fps.mp4",
+"start": 0.79,
+"dur": 7.137,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 INDEPENDENCE",
+"t0": 2804.265
+},
+{
+"id": "px51976",
+"key": "flag2",
+"url": "https://cdn.pixabay.com/video/2020/10/10/51976-467145071_large.mp4",
+"start": 1.15,
+"dur": 7.137,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 INDEPENDENCE",
+"t0": 2811.402
+},
+{
+"id": "33653053",
+"key": "cath3",
+"url": "https://videos.pexels.com/video-files/33653053/14300157_3840_2160_24fps.mp4",
+"start": 2.71,
+"dur": 7.137,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 INDEPENDENCE",
+"t0": 2818.539
+},
+{
+"id": "px51976",
+"key": "flag2",
+"url": "https://cdn.pixabay.com/video/2020/10/10/51976-467145071_large.mp4",
+"start": 2.71,
+"dur": 7.139,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 INDEPENDENCE",
+"t0": 2825.676
+},
+{
+"id": "px276281",
+"key": "armmt20",
+"url": "https://cdn.pixabay.com/video/2025/05/02/276281_large.mp4",
+"start": 0.3,
+"dur": 7.052,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 KARABAKH",
+"t0": 2832.815,
+"text": [
+{
+"t": "NAGORNO-KARABAKH",
+"sub": "Artsakh",
+"at": 0.5
+}
+]
+},
+{
+"id": "30925760",
+"key": "drm6",
+"url": "https://videos.pexels.com/video-files/30925760/13223651_3840_2160_60fps.mp4",
+"start": 11.55,
+"dur": 7.052,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 KARABAKH",
+"t0": 2839.867
+},
+{
+"id": "14460995",
+"key": "drv4",
+"url": "https://videos.pexels.com/video-files/14460995/14460995-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 7.052,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 KARABAKH",
+"t0": 2846.919
+},
+{
+"id": "14460995",
+"key": "drv4",
+"url": "https://videos.pexels.com/video-files/14460995/14460995-uhd_3840_2160_30fps.mp4",
+"start": 7.85,
+"dur": 7.052,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 KARABAKH",
+"t0": 2853.971
+},
+{
+"id": "px276281",
+"key": "armmt20",
+"url": "https://cdn.pixabay.com/video/2025/05/02/276281_large.mp4",
+"start": 3.03,
+"dur": 7.053,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 KARABAKH",
+"t0": 2861.023
+},
+{
+"id": "px268964",
+"key": "armstorm2",
+"url": "https://cdn.pixabay.com/video/2025/03/31/268964_large.mp4",
+"start": 0.3,
+"dur": 6.266,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 2020 AND 2023",
+"t0": 2868.076,
+"text": [
+{
+"t": "2020 & 2023",
+"sub": "War and exodus",
+"at": 0.5
+}
+]
+},
+{
+"id": "39054613",
+"key": "cld2",
+"url": "https://videos.pexels.com/video-files/39054613/16618678_3840_2160_60fps.mp4",
+"start": 9.13,
+"dur": 6.266,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 2020 AND 2023",
+"t0": 2874.342
+},
+{
+"id": "px268964",
+"key": "armstorm2",
+"url": "https://cdn.pixabay.com/video/2025/03/31/268964_large.mp4",
+"start": 0.86,
+"dur": 6.266,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 2020 AND 2023",
+"t0": 2880.608
+},
+{
+"id": "12858363",
+"key": "cld4",
+"url": "https://videos.pexels.com/video-files/12858363/12858363-uhd_3840_2160_30fps.mp4",
+"start": 33.71,
+"dur": 6.266,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 2020 AND 2023",
+"t0": 2886.874
+},
+{
+"id": "29443420",
+"key": "cld7",
+"url": "https://videos.pexels.com/video-files/29443420/12674859_3840_2160_30fps.mp4",
+"start": 1.47,
+"dur": 6.266,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 2020 AND 2023",
+"t0": 2893.14
+},
+{
+"id": "35284323",
+"key": "cld9",
+"url": "https://videos.pexels.com/video-files/35284323/14948037_3840_2160_30fps.mp4",
+"start": 3.33,
+"dur": 6.266,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 2020 AND 2023",
+"t0": 2899.406
+},
+{
+"id": "39506682",
+"key": "cld10",
+"url": "https://videos.pexels.com/video-files/39506682/16830711_3840_2160_30fps.mp4",
+"start": 1.47,
+"dur": 6.265,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 2020 AND 2023",
+"t0": 2905.672
+},
+{
+"id": "px313876",
+"key": "flag5",
+"url": "https://cdn.pixabay.com/video/2025/11/04/313876_large.mp4",
+"start": 0.3,
+"dur": 7.004,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 PEACE",
+"t0": 2911.937,
+"text": [
+{
+"t": "PEACE?",
+"sub": "The 2025 deal and the TRIPP route",
+"at": 0.5
+}
+]
+},
+{
+"id": "29188235",
+"key": "dc_capitol",
+"url": "https://videos.pexels.com/video-files/29188235/12603641_3840_2160_30fps.mp4",
+"start": 5.03,
+"dur": 7.004,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 PEACE",
+"t0": 2918.941
+},
+{
+"id": "px313876",
+"key": "flag5",
+"url": "https://cdn.pixabay.com/video/2025/11/04/313876_large.mp4",
+"start": 0.58,
+"dur": 7.004,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 PEACE",
+"t0": 2925.945
+},
+{
+"id": "29188235",
+"key": "dc_capitol",
+"url": "https://videos.pexels.com/video-files/29188235/12603641_3840_2160_30fps.mp4",
+"start": 13.0,
+"dur": 7.004,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 PEACE",
+"t0": 2932.949
+},
+{
+"id": "32225676",
+"key": "dc_flags",
+"url": "https://videos.pexels.com/video-files/32225676/13744008_3840_2160_50fps.mp4",
+"start": 16.58,
+"dur": 7.004,
+"move": "none",
+"fps": 50,
+"speed": 0.8,
+"sec": "P6 PEACE",
+"t0": 2939.953
+},
+{
+"id": "px313876",
+"key": "flag5",
+"url": "https://cdn.pixabay.com/video/2025/11/04/313876_large.mp4",
+"start": 1.22,
+"dur": 7.004,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 PEACE",
+"t0": 2946.957
+},
+{
+"id": "35431918",
+"key": "fountain_night",
+"url": "https://videos.pexels.com/video-files/35431918/15011655_3840_2160_30fps.mp4",
+"start": 1.78,
+"dur": 6.531,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 SAFE",
+"t0": 2953.961,
+"text": [
+{
+"t": "IS ARMENIA SAFE?",
+"sub": "Check the State Dept. advisory",
+"at": 0.5
+}
+]
+},
+{
+"id": "16209386",
+"key": "casc1",
+"url": "https://videos.pexels.com/video-files/16209386/16209386-uhd_3840_2160_30fps.mp4",
+"start": 18.91,
+"dur": 6.531,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 SAFE",
+"t0": 2960.492
+},
+{
+"id": "36684081",
+"key": "yer3",
+"url": "https://videos.pexels.com/video-files/36684081/15552131_3840_2160_30fps.mp4",
+"start": 2.37,
+"dur": 6.531,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 SAFE",
+"t0": 2967.023
+},
+{
+"id": "35431918",
+"key": "fountain_night",
+"url": "https://videos.pexels.com/video-files/35431918/15011655_3840_2160_30fps.mp4",
+"start": 4.39,
+"dur": 6.531,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 SAFE",
+"t0": 2973.554
+},
+{
+"id": "16209386",
+"key": "casc1",
+"url": "https://videos.pexels.com/video-files/16209386/16209386-uhd_3840_2160_30fps.mp4",
+"start": 49.74,
+"dur": 6.531,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 SAFE",
+"t0": 2980.085
+},
+{
+"id": "36684081",
+"key": "yer3",
+"url": "https://videos.pexels.com/video-files/36684081/15552131_3840_2160_30fps.mp4",
+"start": 1.5,
+"dur": 6.531,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 SAFE",
+"t0": 2986.616
+},
+{
+"id": "35431918",
+"key": "fountain_night",
+"url": "https://videos.pexels.com/video-files/35431918/15011655_3840_2160_30fps.mp4",
+"start": 2.73,
+"dur": 6.531,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 SAFE",
+"t0": 2993.147
+},
+{
+"id": "40305039",
+"key": "fountain_night2",
+"url": "https://videos.pexels.com/video-files/40305039/17217604_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.905,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 VISITING",
+"t0": 2999.678,
+"text": [
+{
+"t": "VISITING",
+"sub": "U.S. citizens: no visa, up to 180 days",
+"at": 0.5
+}
+]
+},
+{
+"id": "40305039",
+"key": "fountain_night2",
+"url": "https://videos.pexels.com/video-files/40305039/17217604_1920_1080_60fps.mp4",
+"start": 6.32,
+"dur": 6.905,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 VISITING",
+"t0": 3006.583
+},
+{
+"id": "40305039",
+"key": "fountain_night2",
+"url": "https://videos.pexels.com/video-files/40305039/17217604_1920_1080_60fps.mp4",
+"start": 12.35,
+"dur": 6.905,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 VISITING",
+"t0": 3013.488
+},
+{
+"id": "40305039",
+"key": "fountain_night2",
+"url": "https://videos.pexels.com/video-files/40305039/17217604_1920_1080_60fps.mp4",
+"start": 18.37,
+"dur": 6.905,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 VISITING",
+"t0": 3020.393
+},
+{
+"id": "39557362",
+"key": "flea_shoppers",
+"url": "https://videos.pexels.com/video-files/39557362/16857085_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.523,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 VERNISSAGE",
+"t0": 3027.298,
+"text": [
+{
+"t": "VERNISSAGE",
+"sub": "Yerevan's open-air market",
+"at": 0.5
+}
+]
+},
+{
+"id": "5835634",
+"key": "backgammon",
+"url": "https://videos.pexels.com/video-files/5835634/5835634-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.523,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 VERNISSAGE",
+"t0": 3033.821
+},
+{
+"id": "40106505",
+"key": "elders_park_games",
+"url": "https://videos.pexels.com/video-files/40106505/17121972_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.523,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 VERNISSAGE",
+"t0": 3040.344
+},
+{
+"id": "6830739",
+"key": "backgammon_couple",
+"url": "https://videos.pexels.com/video-files/6830739/6830739-uhd_2560_1440_25fps.mp4",
+"start": 0.3,
+"dur": 6.523,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 VERNISSAGE",
+"t0": 3046.867
+},
+{
+"id": "6830727",
+"key": "backgammon_people",
+"url": "https://videos.pexels.com/video-files/6830727/6830727-uhd_2560_1440_25fps.mp4",
+"start": 0.3,
+"dur": 6.523,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 VERNISSAGE",
+"t0": 3053.39
+},
+{
+"id": "31030225",
+"key": "mouflon_young",
+"url": "https://videos.pexels.com/video-files/31030225/13262424_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.218,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 WILD ARMENIA",
+"t0": 3059.913,
+"text": [
+{
+"t": "WILD ARMENIA",
+"sub": "Mouflon and the Persian leopard",
+"at": 0.5
+}
+]
+},
+{
+"id": "30738357",
+"key": "mouflon_winter",
+"url": "https://videos.pexels.com/video-files/30738357/13148963_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.218,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 WILD ARMENIA",
+"t0": 3066.131
+},
+{
+"id": "37154554",
+"key": "leopard_rest",
+"url": "https://videos.pexels.com/video-files/37154554/15739996_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.218,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 WILD ARMENIA",
+"t0": 3072.349
+},
+{
+"id": "20463982",
+"key": "sheep4",
+"url": "https://videos.pexels.com/video-files/20463982/20463982-uhd_3840_2160_50fps.mp4",
+"start": 6.4,
+"dur": 6.218,
+"move": "pan_l",
+"fps": 50,
+"speed": 0.8,
+"sec": "P6 WILD ARMENIA",
+"t0": 3078.567
+},
+{
+"id": "31030225",
+"key": "mouflon_young",
+"url": "https://videos.pexels.com/video-files/31030225/13262424_3840_2160_25fps.mp4",
+"start": 7.02,
+"dur": 6.218,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 WILD ARMENIA",
+"t0": 3084.785
+},
+{
+"id": "31030225",
+"key": "mouflon_young",
+"url": "https://videos.pexels.com/video-files/31030225/13262424_3840_2160_25fps.mp4",
+"start": 13.74,
+"dur": 6.219,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 WILD ARMENIA",
+"t0": 3091.003
+},
+{
+"id": "px275968",
+"key": "armmt21",
+"url": "https://cdn.pixabay.com/video/2025/05/01/275968_large.mp4",
+"start": 0.3,
+"dur": 6.662,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 ARAGATS",
+"t0": 3097.222,
+"text": [
+{
+"t": "MOUNT ARAGATS",
+"sub": "4,090 m (13,420 ft)",
+"at": 0.5
+}
+]
+},
+{
+"id": "px280495",
+"key": "armmt1",
+"url": "https://cdn.pixabay.com/video/2025/05/21/280495_large.mp4",
+"start": 0.71,
+"dur": 6.662,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 ARAGATS",
+"t0": 3103.884
+},
+{
+"id": "px275968",
+"key": "armmt21",
+"url": "https://cdn.pixabay.com/video/2025/05/01/275968_large.mp4",
+"start": 0.71,
+"dur": 6.662,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 ARAGATS",
+"t0": 3110.546
+},
+{
+"id": "31115054",
+"key": "drm3",
+"url": "https://videos.pexels.com/video-files/31115054/13294749_3840_2160_60fps.mp4",
+"start": 7.72,
+"dur": 6.662,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 ARAGATS",
+"t0": 3117.208
+},
+{
+"id": "36715106",
+"key": "drm5",
+"url": "https://videos.pexels.com/video-files/36715106/15561518_3840_2160_30fps.mp4",
+"start": 3.25,
+"dur": 6.662,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 ARAGATS",
+"t0": 3123.87
+},
+{
+"id": "30925760",
+"key": "drm6",
+"url": "https://videos.pexels.com/video-files/30925760/13223651_3840_2160_60fps.mp4",
+"start": 5.68,
+"dur": 6.662,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 ARAGATS",
+"t0": 3130.532
+},
+{
+"id": "px275968",
+"key": "armmt21",
+"url": "https://cdn.pixabay.com/video/2025/05/01/275968_large.mp4",
+"start": 1.56,
+"dur": 6.659,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 ARAGATS",
+"t0": 3137.194
+},
+{
+"id": "40305039",
+"key": "fountain_night2",
+"url": "https://videos.pexels.com/video-files/40305039/17217604_1920_1080_60fps.mp4",
+"start": 24.4,
+"dur": 5.966,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 YEREVAN NIGHTS",
+"t0": 3143.853,
+"text": [
+{
+"t": "YEREVAN BY NIGHT",
+"sub": "A city that stays up late",
+"at": 0.5
+}
+]
+},
+{
+"id": "35906990",
+"key": "drm18",
+"url": "https://videos.pexels.com/video-files/35906990/15230929_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 5.966,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 YEREVAN NIGHTS",
+"t0": 3149.819
+},
+{
+"id": "40305039",
+"key": "fountain_night2",
+"url": "https://videos.pexels.com/video-files/40305039/17217604_1920_1080_60fps.mp4",
+"start": 9.38,
+"dur": 5.966,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 YEREVAN NIGHTS",
+"t0": 3155.785
+},
+{
+"id": "px273621",
+"key": "armmt15",
+"url": "https://cdn.pixabay.com/video/2025/04/22/273621_large.mp4",
+"start": 0.3,
+"dur": 5.966,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 YEREVAN NIGHTS",
+"t0": 3161.751
+},
+{
+"id": "40305039",
+"key": "fountain_night2",
+"url": "https://videos.pexels.com/video-files/40305039/17217604_1920_1080_60fps.mp4",
+"start": 24.53,
+"dur": 5.966,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 YEREVAN NIGHTS",
+"t0": 3167.717
+},
+{
+"id": "px276243",
+"key": "armmt16",
+"url": "https://cdn.pixabay.com/video/2025/05/02/276243_large.mp4",
+"start": 0.3,
+"dur": 5.964,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 YEREVAN NIGHTS",
+"t0": 3173.683
+},
+{
+"id": "32920452",
+"key": "vine3",
+"url": "https://videos.pexels.com/video-files/32920452/14030762_3840_2160_60fps.mp4",
+"start": 10.88,
+"dur": 6.244,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 WINE REVIVAL",
+"t0": 3179.647,
+"text": [
+{
+"t": "THE WINE REVIVAL",
+"sub": "A 6,100-year-old tradition, reborn",
+"at": 0.5
+}
+]
+},
+{
+"id": "9101576",
+"key": "vine7",
+"url": "https://videos.pexels.com/video-files/9101576/9101576-uhd_3840_2160_30fps.mp4",
+"start": 1.12,
+"dur": 6.244,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 WINE REVIVAL",
+"t0": 3185.891
+},
+{
+"id": "5537827",
+"key": "winebar4",
+"url": "https://videos.pexels.com/video-files/5537827/5537827-uhd_4096_2160_25fps.mp4",
+"start": 2.54,
+"dur": 6.244,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 WINE REVIVAL",
+"t0": 3192.135
+},
+{
+"id": "37296000",
+"key": "vine1",
+"url": "https://videos.pexels.com/video-files/37296000/15798506_3840_2160_24fps.mp4",
+"start": 3.2,
+"dur": 6.244,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 WINE REVIVAL",
+"t0": 3198.379
+},
+{
+"id": "32920452",
+"key": "vine3",
+"url": "https://videos.pexels.com/video-files/32920452/14030762_3840_2160_60fps.mp4",
+"start": 28.48,
+"dur": 6.244,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 WINE REVIVAL",
+"t0": 3204.623
+},
+{
+"id": "9101576",
+"key": "vine7",
+"url": "https://videos.pexels.com/video-files/9101576/9101576-uhd_3840_2160_30fps.mp4",
+"start": 2.65,
+"dur": 6.244,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 WINE REVIVAL",
+"t0": 3210.867
+},
+{
+"id": "5537827",
+"key": "winebar4",
+"url": "https://videos.pexels.com/video-files/5537827/5537827-uhd_4096_2160_25fps.mp4",
+"start": 6.41,
+"dur": 6.245,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 WINE REVIVAL",
+"t0": 3217.111
+},
+{
+"id": "39006644",
+"key": "code_typing",
+"url": "https://videos.pexels.com/video-files/39006644/16598110_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.218,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 TECH",
+"t0": 3223.356,
+"text": [
+{
+"t": "ARMENIA'S TECH BOOM",
+"sub": "TUMO \u00b7 Picsart",
+"at": 0.5
+}
+]
+},
+{
+"id": "39006644",
+"key": "code_typing",
+"url": "https://videos.pexels.com/video-files/39006644/16598110_1920_1080_25fps.mp4",
+"start": 7.02,
+"dur": 6.218,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 TECH",
+"t0": 3229.574
+},
+{
+"id": "px273471",
+"key": "armmt19",
+"url": "https://cdn.pixabay.com/video/2025/04/22/273471_large.mp4",
+"start": 0.3,
+"dur": 6.218,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 TECH",
+"t0": 3235.792
+},
+{
+"id": "39006644",
+"key": "code_typing",
+"url": "https://videos.pexels.com/video-files/39006644/16598110_1920_1080_25fps.mp4",
+"start": 3.01,
+"dur": 6.218,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 TECH",
+"t0": 3242.01
+},
+{
+"id": "px276281",
+"key": "armmt20",
+"url": "https://cdn.pixabay.com/video/2025/05/02/276281_large.mp4",
+"start": 7.85,
+"dur": 6.218,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 TECH",
+"t0": 3248.228
+},
+{
+"id": "39006644",
+"key": "code_typing",
+"url": "https://videos.pexels.com/video-files/39006644/16598110_1920_1080_25fps.mp4",
+"start": 7.65,
+"dur": 6.219,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 TECH",
+"t0": 3254.446
+},
+{
+"id": "16209386",
+"key": "casc1",
+"url": "https://videos.pexels.com/video-files/16209386/16209386-uhd_3840_2160_30fps.mp4",
+"start": 30.28,
+"dur": 6.105,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 NEW ARRIVALS",
+"t0": 3260.665
+},
+{
+"id": "px101098",
+"key": "mtroad3",
+"url": "https://cdn.pixabay.com/video/2021/12/15/101098-658819910_large.mp4",
+"start": 0.3,
+"dur": 6.105,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 NEW ARRIVALS",
+"t0": 3266.77
+},
+{
+"id": "px101098",
+"key": "mtroad3",
+"url": "https://cdn.pixabay.com/video/2021/12/15/101098-658819910_large.mp4",
+"start": 6.91,
+"dur": 6.105,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 NEW ARRIVALS",
+"t0": 3272.875
+},
+{
+"id": "px101098",
+"key": "mtroad3",
+"url": "https://cdn.pixabay.com/video/2021/12/15/101098-658819910_large.mp4",
+"start": 13.51,
+"dur": 6.105,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 NEW ARRIVALS",
+"t0": 3278.98
+},
+{
+"id": "32890912",
+"key": "drm7",
+"url": "https://videos.pexels.com/video-files/32890912/14017398_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.005,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 FUTURE",
+"t0": 3285.085
+},
+{
+"id": "37984252",
+"key": "drm9",
+"url": "https://videos.pexels.com/video-files/37984252/16118820_3840_2160_30fps.mp4",
+"start": 4.5,
+"dur": 6.005,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 FUTURE",
+"t0": 3291.09
+},
+{
+"id": "32890912",
+"key": "drm7",
+"url": "https://videos.pexels.com/video-files/32890912/14017398_3840_2160_30fps.mp4",
+"start": 0.35,
+"dur": 6.005,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 FUTURE",
+"t0": 3297.095
+},
+{
+"id": "26765315",
+"key": "drm11",
+"url": "https://videos.pexels.com/video-files/26765315/12003359_3840_2160_25fps.mp4",
+"start": 3.42,
+"dur": 6.003,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 FUTURE",
+"t0": 3303.1
+},
+{
+"id": "36099621",
+"key": "bread9",
+"url": "https://videos.pexels.com/video-files/36099621/15309553_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.17,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 END",
+"t0": 3309.103,
+"text": [
+{
+"t": "NEXT: PART 7",
+"sub": "Chess, food and the Armenians of America",
+"at": 0.5
+}
+]
+},
+{
+"id": "6058369",
+"key": "chess5",
+"url": "https://videos.pexels.com/video-files/6058369/6058369-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.17,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 END",
+"t0": 3315.273
+},
+{
+"id": "36099621",
+"key": "bread9",
+"url": "https://videos.pexels.com/video-files/36099621/15309553_3840_2160_25fps.mp4",
+"start": 6.97,
+"dur": 6.17,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 END",
+"t0": 3321.443
+}
+]
+}

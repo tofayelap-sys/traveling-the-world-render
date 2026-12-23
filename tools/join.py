@@ -6,6 +6,7 @@ import json,glob,os,subprocess,sys
 E,MODE=sys.argv[1],sys.argv[2]; LIM=1.95*2**30
 chs=sorted(glob.glob(f'{E}/edl_ch*.json'),key=lambda p:int(p.split('_ch')[-1][:-5]))
 J=[json.load(open(p)) for p in chs]; base=J[0]['name'].rsplit('_ch',1)[0]
+SUF=os.environ.get('SUFFIX',''); base+='_'+SUF if SUF else ''   # corrected versions get their own file name
 def dur(f): return float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout)
 def join(files,js,out):
     # audio: each chapter's own slice of audio_full, trimmed to that chapter's real video length (keeps sync at every join)
@@ -17,7 +18,7 @@ def join(files,js,out):
         '-map','0:v','-map','[aout]','-c:v','copy','-c:a','aac','-b:a','256k','-movflags','+faststart',out],check=True)
     sz=os.path.getsize(out); print(out,round(sz/2**30,3),'GiB',flush=True)
     if sz>=2**31-2**20: print('too big for a release asset, skipped'); os.remove(out); return
-    subprocess.run(['gh','release','upload',f'{E}-4k',out,'--clobber'],check=True); os.remove(out)
+    subprocess.run(['gh','release','upload',f'{E}-4k',out]+([] if SUF else ['--clobber']),check=True); os.remove(out)
 os.makedirs('out',exist_ok=True)
 if MODE=='single':
     join([f"dl/{j['name']}_lite.mp4" for j in J],J,f'out/{base}.mp4')

@@ -1,0 +1,1132 @@
+{
+"name": "ARMENIA_OLDEST_CHRISTIAN_COUNTRY_4K_ch7",
+"a0": 3327.613,
+"a1": 3881.002,
+"audio": "audio_ch7.m4a",
+"shots": [
+{
+"id": "26585279",
+"key": "drm12",
+"url": "https://videos.pexels.com/video-files/26585279/11965349_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.468,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 COLD OPEN",
+"t0": 3327.613
+},
+{
+"id": "7964962",
+"key": "chesskid3",
+"url": "https://videos.pexels.com/video-files/7964962/7964962-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.468,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 COLD OPEN",
+"t0": 3334.081
+},
+{
+"id": "6058829",
+"key": "chesskid1",
+"url": "https://videos.pexels.com/video-files/6058829/6058829-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.468,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 COLD OPEN",
+"t0": 3340.549
+},
+{
+"id": "6058820",
+"key": "chesskid2",
+"url": "https://videos.pexels.com/video-files/6058820/6058820-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.468,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 COLD OPEN",
+"t0": 3347.017
+},
+{
+"id": "26585279",
+"key": "drm12",
+"url": "https://videos.pexels.com/video-files/26585279/11965349_3840_2160_60fps.mp4",
+"start": 5.97,
+"dur": 6.468,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 COLD OPEN",
+"t0": 3353.485
+},
+{
+"id": "26585279",
+"key": "drm12",
+"url": "https://videos.pexels.com/video-files/26585279/11965349_3840_2160_60fps.mp4",
+"start": 11.65,
+"dur": 6.466,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 COLD OPEN",
+"t0": 3359.953
+},
+{
+"id": "6599643",
+"key": "chess6",
+"url": "https://videos.pexels.com/video-files/6599643/6599643-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.136,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 CHESS STARS",
+"t0": 3366.419,
+"text": [
+{
+"t": "CHESS SUPERPOWER",
+"sub": "Olympiad gold 2006 \u00b7 2008 \u00b7 2012",
+"at": 0.5
+}
+]
+},
+{
+"id": "6599643",
+"key": "chess6",
+"url": "https://videos.pexels.com/video-files/6599643/6599643-uhd_3840_2160_25fps.mp4",
+"start": 6.94,
+"dur": 6.136,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 CHESS STARS",
+"t0": 3372.555
+},
+{
+"id": "6599643",
+"key": "chess6",
+"url": "https://videos.pexels.com/video-files/6599643/6599643-uhd_3840_2160_25fps.mp4",
+"start": 13.57,
+"dur": 6.136,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 CHESS STARS",
+"t0": 3378.691
+},
+{
+"id": "6058369",
+"key": "chess5",
+"url": "https://videos.pexels.com/video-files/6058369/6058369-hd_1920_1080_25fps.mp4",
+"start": 1.91,
+"dur": 6.136,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 CHESS STARS",
+"t0": 3384.827
+},
+{
+"id": "6599643",
+"key": "chess6",
+"url": "https://videos.pexels.com/video-files/6599643/6599643-uhd_3840_2160_25fps.mp4",
+"start": 5.54,
+"dur": 6.136,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 CHESS STARS",
+"t0": 3390.963
+},
+{
+"id": "7964962",
+"key": "chesskid3",
+"url": "https://videos.pexels.com/video-files/7964962/7964962-uhd_3840_2160_25fps.mp4",
+"start": 2.26,
+"dur": 6.138,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 CHESS STARS",
+"t0": 3397.099
+},
+{
+"id": "36099621",
+"key": "bread9",
+"url": "https://videos.pexels.com/video-files/36099621/15309553_3840_2160_25fps.mp4",
+"start": 13.64,
+"dur": 6.969,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 LAVASH",
+"t0": 3403.237,
+"text": [
+{
+"t": "LAVASH",
+"sub": "UNESCO heritage \u00b7 2014",
+"at": 0.5
+}
+]
+},
+{
+"id": "36100217",
+"key": "bread7",
+"url": "https://videos.pexels.com/video-files/36100217/15309653_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.969,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 LAVASH",
+"t0": 3410.206
+},
+{
+"id": "36100217",
+"key": "bread7",
+"url": "https://videos.pexels.com/video-files/36100217/15309653_3840_2160_25fps.mp4",
+"start": 7.77,
+"dur": 6.969,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 LAVASH",
+"t0": 3417.175
+},
+{
+"id": "36099607",
+"key": "bread10",
+"url": "https://videos.pexels.com/video-files/36099607/15309745_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.969,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 LAVASH",
+"t0": 3424.144
+},
+{
+"id": "36099607",
+"key": "bread10",
+"url": "https://videos.pexels.com/video-files/36099607/15309745_3840_2160_25fps.mp4",
+"start": 7.77,
+"dur": 6.969,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 LAVASH",
+"t0": 3431.113
+},
+{
+"id": "36099604",
+"key": "bread5",
+"url": "https://videos.pexels.com/video-files/36099604/15309679_3840_2160_25fps.mp4",
+"start": 7.28,
+"dur": 6.968,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 LAVASH",
+"t0": 3438.082
+},
+{
+"id": "4155508",
+"key": "bbq1",
+"url": "https://videos.pexels.com/video-files/4155508/4155508-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.644,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 KHOROVATS",
+"t0": 3445.05,
+"text": [
+{
+"t": "KHOROVATS",
+"sub": "Armenian barbecue",
+"at": 0.5
+}
+]
+},
+{
+"id": "4155508",
+"key": "bbq1",
+"url": "https://videos.pexels.com/video-files/4155508/4155508-uhd_3840_2160_30fps.mp4",
+"start": 7.44,
+"dur": 6.644,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 KHOROVATS",
+"t0": 3451.694
+},
+{
+"id": "4155508",
+"key": "bbq1",
+"url": "https://videos.pexels.com/video-files/4155508/4155508-uhd_3840_2160_30fps.mp4",
+"start": 14.59,
+"dur": 6.644,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 KHOROVATS",
+"t0": 3458.338
+},
+{
+"id": "5221128",
+"key": "bbq3",
+"url": "https://videos.pexels.com/video-files/5221128/5221128-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.646,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 KHOROVATS",
+"t0": 3464.982
+},
+{
+"id": "38552421",
+"key": "apri1",
+"url": "https://videos.pexels.com/video-files/38552421/16375492_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.702,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 APRICOT",
+"t0": 3471.628,
+"text": [
+{
+"t": "THE APRICOT",
+"sub": "Prunus armeniaca",
+"at": 0.5
+}
+]
+},
+{
+"id": "35011782",
+"key": "apri2",
+"url": "https://videos.pexels.com/video-files/35011782/14832089_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.702,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 APRICOT",
+"t0": 3478.33
+},
+{
+"id": "8798150",
+"key": "apri5",
+"url": "https://videos.pexels.com/video-files/8798150/8798150-uhd_4096_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.702,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 APRICOT",
+"t0": 3485.032
+},
+{
+"id": "38552421",
+"key": "apri1",
+"url": "https://videos.pexels.com/video-files/38552421/16375492_1920_1080_60fps.mp4",
+"start": 1.85,
+"dur": 6.702,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 APRICOT",
+"t0": 3491.734
+},
+{
+"id": "35011782",
+"key": "apri2",
+"url": "https://videos.pexels.com/video-files/35011782/14832089_3840_2160_30fps.mp4",
+"start": 0.44,
+"dur": 6.703,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 APRICOT",
+"t0": 3498.436
+},
+{
+"id": "7033913",
+"key": "pome1",
+"url": "https://videos.pexels.com/video-files/7033913/7033913-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.591,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 POMEGRANATE",
+"t0": 3505.139,
+"text": [
+{
+"t": "THE POMEGRANATE",
+"sub": "Symbol of life",
+"at": 0.5
+}
+]
+},
+{
+"id": "9101576",
+"key": "vine7",
+"url": "https://videos.pexels.com/video-files/9101576/9101576-uhd_3840_2160_30fps.mp4",
+"start": 1.47,
+"dur": 6.591,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 POMEGRANATE",
+"t0": 3511.73
+},
+{
+"id": "7033913",
+"key": "pome1",
+"url": "https://videos.pexels.com/video-files/7033913/7033913-uhd_3840_2160_25fps.mp4",
+"start": 1.17,
+"dur": 6.591,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 POMEGRANATE",
+"t0": 3518.321
+},
+{
+"id": "px118818",
+"key": "foothill1",
+"url": "https://cdn.pixabay.com/video/2022/05/31/118818-715736335_large.mp4",
+"start": 6.4,
+"dur": 6.591,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 POMEGRANATE",
+"t0": 3524.912
+},
+{
+"id": "7033913",
+"key": "pome1",
+"url": "https://videos.pexels.com/video-files/7033913/7033913-uhd_3840_2160_25fps.mp4",
+"start": 2.78,
+"dur": 6.591,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 POMEGRANATE",
+"t0": 3531.503
+},
+{
+"id": "6569017",
+"key": "drm14",
+"url": "https://videos.pexels.com/video-files/6569017/6569017-uhd_3840_2160_30fps.mp4",
+"start": 1.43,
+"dur": 6.591,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 POMEGRANATE",
+"t0": 3538.094
+},
+{
+"id": "7033913",
+"key": "pome1",
+"url": "https://videos.pexels.com/video-files/7033913/7033913-uhd_3840_2160_25fps.mp4",
+"start": 1.75,
+"dur": 6.591,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 POMEGRANATE",
+"t0": 3544.685
+},
+{
+"id": "37971926",
+"key": "valley1",
+"url": "https://videos.pexels.com/video-files/37971926/16113625_3840_2160_30fps.mp4",
+"start": 0.77,
+"dur": 6.59,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 POMEGRANATE",
+"t0": 3551.276
+},
+{
+"id": "px279069",
+"key": "armmt3",
+"url": "https://cdn.pixabay.com/video/2025/05/14/279069_large.mp4",
+"start": 0.7,
+"dur": 6.695,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 DUDUK",
+"t0": 3557.866,
+"text": [
+{
+"t": "THE DUDUK",
+"sub": "UNESCO heritage \u00b7 2005",
+"at": 0.5
+}
+]
+},
+{
+"id": "5768301",
+"key": "sheep2",
+"url": "https://videos.pexels.com/video-files/5768301/5768301-hd_1920_1080_25fps.mp4",
+"start": 1.9,
+"dur": 6.695,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 DUDUK",
+"t0": 3564.561
+},
+{
+"id": "px279069",
+"key": "armmt3",
+"url": "https://cdn.pixabay.com/video/2025/05/14/279069_large.mp4",
+"start": 1.52,
+"dur": 6.695,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 DUDUK",
+"t0": 3571.256
+},
+{
+"id": "5768301",
+"key": "sheep2",
+"url": "https://videos.pexels.com/video-files/5768301/5768301-hd_1920_1080_25fps.mp4",
+"start": 4.71,
+"dur": 6.695,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 DUDUK",
+"t0": 3577.951
+},
+{
+"id": "31115054",
+"key": "drm3",
+"url": "https://videos.pexels.com/video-files/31115054/13294749_3840_2160_60fps.mp4",
+"start": 20.08,
+"dur": 6.695,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 DUDUK",
+"t0": 3584.646
+},
+{
+"id": "36715106",
+"key": "drm5",
+"url": "https://videos.pexels.com/video-files/36715106/15561518_3840_2160_30fps.mp4",
+"start": 8.25,
+"dur": 6.696,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 DUDUK",
+"t0": 3591.341
+},
+{
+"id": "37705857",
+"key": "coffee_prep",
+"url": "https://videos.pexels.com/video-files/37705857/15988973_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.067,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "P7 COFFEE AND GATA",
+"t0": 3598.037,
+"text": [
+{
+"t": "COFFEE & GATA",
+"sub": "Armenian hospitality",
+"at": 0.5
+}
+]
+},
+{
+"id": "6062966",
+"key": "coffee_cezve",
+"url": "https://videos.pexels.com/video-files/6062966/6062966-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.067,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 COFFEE AND GATA",
+"t0": 3604.104
+},
+{
+"id": "36100217",
+"key": "bread7",
+"url": "https://videos.pexels.com/video-files/36100217/15309653_3840_2160_25fps.mp4",
+"start": 15.24,
+"dur": 6.067,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 COFFEE AND GATA",
+"t0": 3610.171
+},
+{
+"id": "37705857",
+"key": "coffee_prep",
+"url": "https://videos.pexels.com/video-files/37705857/15988973_3840_2160_24fps.mp4",
+"start": 6.87,
+"dur": 6.069,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P7 COFFEE AND GATA",
+"t0": 3616.238
+},
+{
+"id": "8873280",
+"key": "waterfight_kids",
+"url": "https://videos.pexels.com/video-files/8873280/8873280-uhd_2560_1440_25fps.mp4",
+"start": 0.3,
+"dur": 6.055,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 VARDAVAR",
+"t0": 3622.307,
+"text": [
+{
+"t": "VARDAVAR",
+"sub": "The summer water festival",
+"at": 0.5
+}
+]
+},
+{
+"id": "8873128",
+"key": "waterfight_boy",
+"url": "https://videos.pexels.com/video-files/8873128/8873128-uhd_2560_1440_25fps.mp4",
+"start": 0.3,
+"dur": 6.055,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 VARDAVAR",
+"t0": 3628.362
+},
+{
+"id": "8887185",
+"key": "waterfight_hose",
+"url": "https://videos.pexels.com/video-files/8887185/8887185-uhd_2560_1440_25fps.mp4",
+"start": 0.3,
+"dur": 6.055,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 VARDAVAR",
+"t0": 3634.417
+},
+{
+"id": "8873128",
+"key": "waterfight_boy",
+"url": "https://videos.pexels.com/video-files/8873128/8873128-uhd_2560_1440_25fps.mp4",
+"start": 6.85,
+"dur": 6.055,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 VARDAVAR",
+"t0": 3640.472
+},
+{
+"id": "8873128",
+"key": "waterfight_boy",
+"url": "https://videos.pexels.com/video-files/8873128/8873128-uhd_2560_1440_25fps.mp4",
+"start": 13.41,
+"dur": 6.055,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 VARDAVAR",
+"t0": 3646.527
+},
+{
+"id": "8887185",
+"key": "waterfight_hose",
+"url": "https://videos.pexels.com/video-files/8887185/8887185-uhd_2560_1440_25fps.mp4",
+"start": 6.85,
+"dur": 6.053,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 VARDAVAR",
+"t0": 3652.582
+},
+{
+"id": "10508368",
+"key": "wineglass2",
+"url": "https://videos.pexels.com/video-files/10508368/10508368-uhd_4096_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.369,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 BRANDY",
+"t0": 3658.635,
+"text": [
+{
+"t": "ARMENIAN BRANDY",
+"sub": "The Churchill legend",
+"at": 0.5
+}
+]
+},
+{
+"id": "37296000",
+"key": "vine1",
+"url": "https://videos.pexels.com/video-files/37296000/15798506_3840_2160_24fps.mp4",
+"start": 8.01,
+"dur": 6.369,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P7 BRANDY",
+"t0": 3665.004
+},
+{
+"id": "10508368",
+"key": "wineglass2",
+"url": "https://videos.pexels.com/video-files/10508368/10508368-uhd_4096_2160_25fps.mp4",
+"start": 1.8,
+"dur": 6.369,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 BRANDY",
+"t0": 3671.373
+},
+{
+"id": "5537827",
+"key": "winebar4",
+"url": "https://videos.pexels.com/video-files/5537827/5537827-uhd_4096_2160_25fps.mp4",
+"start": 3.86,
+"dur": 6.369,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 BRANDY",
+"t0": 3677.742
+},
+{
+"id": "10508368",
+"key": "wineglass2",
+"url": "https://videos.pexels.com/video-files/10508368/10508368-uhd_4096_2160_25fps.mp4",
+"start": 4.44,
+"dur": 6.371,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 BRANDY",
+"t0": 3684.111
+},
+{
+"id": "33421806",
+"key": "la_dawn",
+"url": "https://videos.pexels.com/video-files/33421806/14225303_3840_2160_60fps.mp4",
+"start": 11.85,
+"dur": 6.524,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 DIASPORA",
+"t0": 3690.482,
+"text": [
+{
+"t": "THE DIASPORA",
+"sub": "Millions abroad \u00b7 Glendale, California",
+"at": 0.5
+}
+]
+},
+{
+"id": "10082445",
+"key": "la_palms",
+"url": "https://videos.pexels.com/video-files/10082445/10082445-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.524,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 DIASPORA",
+"t0": 3697.006
+},
+{
+"id": "30670671",
+"key": "la_downtown",
+"url": "https://videos.pexels.com/video-files/30670671/13125430_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.524,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 DIASPORA",
+"t0": 3703.53
+},
+{
+"id": "33421806",
+"key": "la_dawn",
+"url": "https://videos.pexels.com/video-files/33421806/14225303_3840_2160_60fps.mp4",
+"start": 17.57,
+"dur": 6.524,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 DIASPORA",
+"t0": 3710.054
+},
+{
+"id": "33421806",
+"key": "la_dawn",
+"url": "https://videos.pexels.com/video-files/33421806/14225303_3840_2160_60fps.mp4",
+"start": 23.29,
+"dur": 6.524,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 DIASPORA",
+"t0": 3716.578
+},
+{
+"id": "10082445",
+"key": "la_palms",
+"url": "https://videos.pexels.com/video-files/10082445/10082445-uhd_3840_2160_30fps.mp4",
+"start": 7.32,
+"dur": 6.527,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 DIASPORA",
+"t0": 3723.102
+},
+{
+"id": "10082445",
+"key": "la_palms",
+"url": "https://videos.pexels.com/video-files/10082445/10082445-uhd_3840_2160_30fps.mp4",
+"start": 14.35,
+"dur": 6.574,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 FAMOUS",
+"t0": 3729.629,
+"text": [
+{
+"t": "FAMOUS ARMENIAN-AMERICANS",
+"sub": "Kardashian \u00b7 Cher \u00b7 System of a Down",
+"at": 0.5
+}
+]
+},
+{
+"id": "33421806",
+"key": "la_dawn",
+"url": "https://videos.pexels.com/video-files/33421806/14225303_3840_2160_60fps.mp4",
+"start": 29.01,
+"dur": 6.574,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 FAMOUS",
+"t0": 3736.203
+},
+{
+"id": "30670671",
+"key": "la_downtown",
+"url": "https://videos.pexels.com/video-files/30670671/13125430_1920_1080_30fps.mp4",
+"start": 7.32,
+"dur": 6.574,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 FAMOUS",
+"t0": 3742.777
+},
+{
+"id": "10082445",
+"key": "la_palms",
+"url": "https://videos.pexels.com/video-files/10082445/10082445-uhd_3840_2160_30fps.mp4",
+"start": 21.42,
+"dur": 6.574,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 FAMOUS",
+"t0": 3749.351
+},
+{
+"id": "33421806",
+"key": "la_dawn",
+"url": "https://videos.pexels.com/video-files/33421806/14225303_3840_2160_60fps.mp4",
+"start": 34.77,
+"dur": 6.575,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 FAMOUS",
+"t0": 3755.925
+},
+{
+"id": "30670671",
+"key": "la_downtown",
+"url": "https://videos.pexels.com/video-files/30670671/13125430_1920_1080_30fps.mp4",
+"start": 14.4,
+"dur": 6.186,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 INVENTIONS",
+"t0": 3762.5,
+"text": [
+{
+"t": "ARMENIAN INVENTORS",
+"sub": "The ATM ancestor \u00b7 MRI",
+"at": 0.5
+}
+]
+},
+{
+"id": "39006644",
+"key": "code_typing",
+"url": "https://videos.pexels.com/video-files/39006644/16598110_1920_1080_25fps.mp4",
+"start": 4.7,
+"dur": 6.186,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P7 INVENTIONS",
+"t0": 3768.686
+},
+{
+"id": "30670671",
+"key": "la_downtown",
+"url": "https://videos.pexels.com/video-files/30670671/13125430_1920_1080_30fps.mp4",
+"start": 7.32,
+"dur": 6.186,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 INVENTIONS",
+"t0": 3774.872
+},
+{
+"id": "13126809",
+"key": "road8",
+"url": "https://videos.pexels.com/video-files/13126809/13126809-uhd_3840_2160_30fps.mp4",
+"start": 2.0,
+"dur": 6.186,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 INVENTIONS",
+"t0": 3781.058
+},
+{
+"id": "30670671",
+"key": "la_downtown",
+"url": "https://videos.pexels.com/video-files/30670671/13125430_1920_1080_30fps.mp4",
+"start": 19.06,
+"dur": 6.186,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 INVENTIONS",
+"t0": 3787.244
+},
+{
+"id": "28650445",
+"key": "road6",
+"url": "https://videos.pexels.com/video-files/28650445/12442922_3840_2160_24fps.mp4",
+"start": 6.18,
+"dur": 6.186,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P7 INVENTIONS",
+"t0": 3793.43
+},
+{
+"id": "30670671",
+"key": "la_downtown",
+"url": "https://videos.pexels.com/video-files/30670671/13125430_1920_1080_30fps.mp4",
+"start": 11.56,
+"dur": 6.187,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 INVENTIONS",
+"t0": 3799.616
+},
+{
+"id": "31898231",
+"key": "akd4",
+"url": "https://videos.pexels.com/video-files/31898231/13587404_3840_2160_30fps.mp4",
+"start": 27.17,
+"dur": 6.544,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 RETURN TO ARARAT",
+"t0": 3805.803
+},
+{
+"id": "39054613",
+"key": "cld2",
+"url": "https://videos.pexels.com/video-files/39054613/16618678_3840_2160_60fps.mp4",
+"start": 23.63,
+"dur": 6.544,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 RETURN TO ARARAT",
+"t0": 3812.347
+},
+{
+"id": "31898231",
+"key": "akd4",
+"url": "https://videos.pexels.com/video-files/31898231/13587404_3840_2160_30fps.mp4",
+"start": 11.61,
+"dur": 6.544,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 RETURN TO ARARAT",
+"t0": 3818.891
+},
+{
+"id": "12858363",
+"key": "cld4",
+"url": "https://videos.pexels.com/video-files/12858363/12858363-uhd_3840_2160_30fps.mp4",
+"start": 88.68,
+"dur": 6.544,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 RETURN TO ARARAT",
+"t0": 3825.435
+},
+{
+"id": "31898231",
+"key": "akd4",
+"url": "https://videos.pexels.com/video-files/31898231/13587404_3840_2160_30fps.mp4",
+"start": 30.41,
+"dur": 6.546,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 RETURN TO ARARAT",
+"t0": 3831.979
+},
+{
+"id": "35906990",
+"key": "drm18",
+"url": "https://videos.pexels.com/video-files/35906990/15230929_3840_2160_24fps.mp4",
+"start": 0.35,
+"dur": 5.839,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P7 FINALE",
+"t0": 3838.525
+},
+{
+"id": "px280495",
+"key": "armmt1",
+"url": "https://cdn.pixabay.com/video/2025/05/21/280495_large.mp4",
+"start": 2.36,
+"dur": 5.839,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 FINALE",
+"t0": 3844.364
+},
+{
+"id": "30925760",
+"key": "drm6",
+"url": "https://videos.pexels.com/video-files/30925760/13223651_3840_2160_60fps.mp4",
+"start": 15.36,
+"dur": 5.839,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P7 FINALE",
+"t0": 3850.203
+},
+{
+"id": "32890912",
+"key": "drm7",
+"url": "https://videos.pexels.com/video-files/32890912/14017398_3840_2160_30fps.mp4",
+"start": 0.76,
+"dur": 5.84,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 FINALE",
+"t0": 3856.042
+},
+{
+"id": "px241802",
+"key": "mtroad1",
+"url": "https://cdn.pixabay.com/video/2024/11/17/241802_large.mp4",
+"start": 4.48,
+"dur": 6.373,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 END",
+"t0": 3861.882,
+"text": [
+{
+"t": "THANKS FOR WATCHING",
+"sub": "Subscribe \u00b7 Which country should we visit next?",
+"at": 0.5
+}
+]
+},
+{
+"id": "px57993",
+"key": "mtroad2",
+"url": "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_large.mp4",
+"start": 2.5,
+"dur": 6.373,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 END",
+"t0": 3868.255
+},
+{
+"id": "px77942",
+"key": "slopes1",
+"url": "https://cdn.pixabay.com/video/2021/06/16/77942-563956081_large.mp4",
+"start": 6.61,
+"dur": 6.374,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P7 END",
+"t0": 3874.628,
+"fade_out": 2.5
+}
+]
+}
