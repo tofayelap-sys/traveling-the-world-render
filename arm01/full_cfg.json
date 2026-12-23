@@ -1,0 +1,67 @@
+{
+ "name": "ARMENIA_FULL_4K",
+ "tag": "arm01-4k",
+ "order": [
+  [
+   2,
+   "P2 COLD OPEN",
+   "P2 COLD OPEN"
+  ],
+  [
+   1,
+   "P1 COLD OPEN",
+   "P1 CROSSROADS"
+  ],
+  [
+   2,
+   "P2 KHOR VIRAP",
+   "P2 SAGHMOSAVANK"
+  ],
+  [
+   3,
+   "P3 COLD OPEN",
+   "P3 ZORATS KARER"
+  ],
+  [
+   4,
+   "P4 COLD OPEN",
+   "P4 AKHTALA"
+  ],
+  [
+   5,
+   "P5 COLD OPEN",
+   "P5 GYUMRI"
+  ],
+  [
+   6,
+   "P6 COLD OPEN",
+   "P6 FUTURE"
+  ],
+  [
+   7,
+   "P7 COLD OPEN",
+   "P7 END"
+  ]
+ ],
+ "block": 170,
+ "music": [
+  "lib/music/borodin_steppes.ogg",
+  "lib/music/grieg_morning.ogg",
+  "lib/music/dvorak_largo.ogg",
+  "lib/music/moldau.ogg",
+  "lib/music/grieg_aase.ogg",
+  "lib/music/hebrides.ogg",
+  "lib/music/saintsaens_bacchanale.ogg"
+ ],
+ "music_map": {
+  "P2 COLD OPEN": "lib/music/grieg_aase.ogg",
+  "P1 COLD OPEN": "lib/music/borodin_steppes.ogg",
+  "P5 COLD OPEN": "lib/music/grieg_aase.ogg",
+  "P5 AMERICA": "lib/music/dvorak_largo.ogg",
+  "P7 COLD OPEN": "lib/music/mozart_turca.ogg",
+  "P7 LAVASH": "lib/music/grieg_morning.ogg",
+  "P7 RETURN TO ARARAT": "lib/music/dvorak_largo.ogg",
+  "P5 1988": "lib/music/dvorak_largo.ogg",
+  "P5 SARDARAPAT": "lib/music/borodin_steppes.ogg"
+ }
+}

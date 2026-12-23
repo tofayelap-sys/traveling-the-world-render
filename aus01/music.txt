@@ -1,0 +1,8 @@
+clair|Clair de lune Debussy piano Musopen
+gymno|Satie Gymnopedie No. 1
+pastoral1|Beethoven Symphony No. 6 first movement Musopen
+schubert8|Schubert Symphony 8 unfinished Musopen
+nocturne|Chopin Nocturne Musopen
+brahms3|Brahms Symphony No. 3 Musopen
+aquarium|Saint-Saens Carnival of the Animals Aquarium
+arabesque|Debussy Arabesque No. 1

@@ -1,36 +1,64 @@
 name: small_ch
-# Playable 4K chapter parts with audio, small enough for YouTube upload tools (~3.5 Mbit/s video).
+# One continuous 4K film (AV1, under 2 GiB for upload tools) from the chapter files on a release.
+# Input ep = directory with full.json (tools/full_film.py) and audio_full.m4a.
 on:
   workflow_dispatch:
     inputs:
-      ep: {description: "episode dir", required: true}
-      vbr: {description: "video max bitrate", required: false, default: "3500k"}
-      only: {description: "optional JSON list of chapters", required: false, default: ""}
+      ep: {description: "full-film dir", required: true}
+      vbr: {description: "unused", required: false, default: ""}
+      only: {description: "optional JSON list of segment indexes", required: false, default: ""}
 permissions:
   contents: write
 jobs:
   prep:
     runs-on: ubuntu-latest
     outputs:
-      chs: ${{ steps.c.outputs.chs }}
+      segs: ${{ steps.c.outputs.segs }}
     steps:
       - uses: actions/checkout@v4
       - id: c
-        run: if [ -n "${{ inputs.only }}" ]; then echo "chs=${{ inputs.only }}" >> $GITHUB_OUTPUT; exit 0; fi; echo "chs=$(ls ${{ inputs.ep }}/edl_ch*.json | sed 's/.*edl_ch\([0-9]*\).json/\1/' | sort -n | python3 -c 'import sys,json;print(json.dumps([int(x) for x in sys.stdin.read().split()]))')" >> $GITHUB_OUTPUT
-  small:
+        run: if [ -n "${{ inputs.only }}" ]; then echo "segs=${{ inputs.only }}" >> $GITHUB_OUTPUT; else python3 -c "import json;print('segs='+json.dumps(list(range(len(json.load(open('${{ inputs.ep }}/full.json'))['segs'])))))" >> $GITHUB_OUTPUT; fi
+  enc:
     needs: prep
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 340
     strategy:
       fail-fast: false
       matrix:
-        ch: ${{ fromJSON(needs.prep.outputs.chs) }}
+        k: ${{ fromJSON(needs.prep.outputs.segs) }}
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-      - env: {GH_TOKEN: "${{ github.token }}", E: "${{ inputs.ep }}", C: "${{ matrix.ch }}", VBR: "${{ inputs.vbr }}"}
+      - env: {GH_TOKEN: "${{ github.token }}", E: "${{ inputs.ep }}", K: "${{ matrix.k }}"}
         run: |
-          N=$(python3 -c "import json;print(json.load(open('$E/edl_ch$C.json'))['name'])")
-          gh release download "$E-4k" -p "${N}_lite.mp4" -D dl
-          ffmpeg -v error -y -i dl/${N}_lite.mp4 -i $E/audio_ch$C.m4a -map 0:v -map 1:a -c:v libx264 -preset medium -crf 23 -maxrate $VBR -bufsize 7000k -pix_fmt yuv420p -profile:v high -level 5.1 -x264-params keyint=50:min-keyint=25 -c:a aac -b:a 192k -shortest -movflags +faststart out_${N}_small.mp4
-          ls -l out_*; gh release upload "$E-4k" "out_${N}_small.mp4" --clobber
+          eval $(python3 -c "
+          import json;F=json.load(open('$E/full.json'));s=F['segs'][$K]
+          print(f\"FILE={s['file']} A={s['f0']} B={s['f1']} TAG={F['tag']} BR={int(2.02e9*8/F['total']/1000-200)}k\")")
+          gh release download "$TAG" -p "$FILE" -D dl
+          echo "$FILE $A $B $BR"; nproc
+          time ffmpeg -nostdin -v error -stats_period 60 -stats -y -i "dl/$FILE" -an -vf "trim=start_frame=$A:end_frame=$B,setpts=PTS-STARTPTS" -r 25 -c:v libsvtav1 -preset 7 -b:v $BR -g 125 -svtav1-params tune=0:rc=1 -pix_fmt yuv420p seg_$K.mkv
+          N=$(ffprobe -v error -count_packets -select_streams v:0 -show_entries stream=nb_read_packets -of csv=p=0 seg_$K.mkv); echo "frames $N want $((B-A))"; ls -l seg_$K.mkv
+          [ $((B-A-N)) -le 4 ]
+      - uses: actions/upload-artifact@v4
+        with: {name: "seg${{ matrix.k }}", path: "seg_*.mkv", retention-days: 5, compression-level: 0, overwrite: true}
+  join:
+    needs: enc
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
+      - run: for i in $(seq 90); do [ -f ${{ inputs.ep }}/audio_full.m4a ] && break; sleep 60; git pull -q; done; ls -l ${{ inputs.ep }}/audio_full.m4a
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - uses: actions/download-artifact@v4
+        with: {pattern: "seg*", path: segs, merge-multiple: true}
+      - env: {GH_TOKEN: "${{ github.token }}", E: "${{ inputs.ep }}"}
+        run: |
+          NAME=$(python3 -c "import json;print(json.load(open('$E/full.json'))['name'])"); TAG=$(python3 -c "import json;print(json.load(open('$E/full.json'))['tag'])")
+          for f in $(ls segs/seg_*.mkv | sort -V); do echo "file '$PWD/$f'"; done > list.txt; cat list.txt
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -i $E/audio_full.m4a -map 0:v -map 1:a -c copy -movflags +faststart $NAME.mp4
+          ls -l $NAME.mp4; ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,duration:format=duration,size,bit_rate -of default=nw=1 $NAME.mp4
+          [ $(stat -c %s $NAME.mp4) -lt 2147483648 ]
+          gh release upload "$TAG" $NAME.mp4 --clobber
+          mkdir -p $E/qc; ffmpeg -v error -y -skip_frame nokey -i $NAME.mp4 -vf "fps=1/30,scale=320:-2,tile=8x16" -frames:v 1 -q:v 4 $E/qc/full.jpg
+          git config user.name render-bot; git config user.email render-bot@users.noreply.github.com; git add $E/qc; git commit -qm "qc full $E"; for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

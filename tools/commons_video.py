@@ -2,7 +2,7 @@
 # keep files >= 3840 wide with CC0/PD/CC BY/CC BY-SA; write EPDIR/probe/commons.tsv and frame strips EPDIR/probe/c/<n>.jpg
 import sys,os,json,urllib.request,urllib.parse,time,re,subprocess
 E=sys.argv[1]; os.makedirs(f'{E}/probe/c',exist_ok=True)
-UA={'User-Agent':'TravelingTheWorldRender/1.0 (documentary production; github.com/tofayelap-sys)'}
+UA={'User-Agent':'StockMediaFetcher/1.0'}
 def api(**p):
     p.update(format='json')
     for i in range(12):

@@ -36,21 +36,43 @@ def take(k,d,sp):
     s=used.get(i,0.3); need=d*sp
     if s+need>probe[i]['dur']-0.2: return None
     used[i]=s+need+0.5; return i,s
-shots=[]; standin=set(P.get('stand_in',[])); miss=[]
+RESV=P.get('reserve',{}); RES=set(RESV.values()); reuses={}; shots=[]; standin=set(P.get('stand_in',[])); miss=[]
 for s in secs:
     sp_=P['sections'][s['sec']]; keys=sp_['keys']; span=s['t1']-s['t0']
     n=max(1,round(span/6.5))
     while span/n>8: n+=1
     while n>1 and span/n<5: n-=1
     base=span/n; t=s['t0']; ki=0
+    if s['sec'] in RESV: keys=[RESV[s['sec']]]+[x for x in keys if x!=RESV[s['sec']]]
     for j in range(n):
         d=round(base,3) if j<n-1 else round(s['t1']-t,3)
-        got=None; tries=0
-        while got is None and tries<len(keys)+len(P['fallback']):
-            k=(keys+P['fallback'])[ (ki+tries) % (len(keys)+len(P['fallback'])) ] if tries>=len(keys) else keys[(ki+tries)%len(keys)]
-            if tries>=len(keys): k=P['fallback'][(ki+tries)%len(P['fallback'])]
-            pr=probe.get(key2id.get(k,''),{}); sp=0.8 if pr.get('fps',25)>=50 else 1.0
-            got=take(k,d,sp); tries+=1
+        prev_id=shots[-1]['id'] if shots else None
+        def fresh(pool,off):
+            for q in range(len(pool)):
+                kk=pool[(off+q)%len(pool)]
+                if kk in RES and RESV.get(s['sec'])!=kk: continue
+                pr=probe.get(key2id.get(kk,''),{}); spd=0.8 if pr.get('fps',25)>=50 else 1.0
+                g=take(kk,d,spd)
+                if g: return kk,g
+            return None,None
+        def reuse(pool):
+            best=None
+            for kk in pool:
+                ii=key2id.get(kk)
+                if not ii or ii not in probe or ii==prev_id or (kk in RES and RESV.get(s['sec'])!=kk): continue
+                pr=probe[ii]; need=d*(0.8 if pr.get('fps',25)>=50 else 1.0)
+                if pr['dur']-0.5<need: continue
+                sc=reuses.get(ii,0)
+                if best is None or sc<best[0]: best=(sc,kk,ii,need)
+            if not best: return None,None
+            _,kk,ii,need=best; c=reuses.get(ii,0)
+            if c>=P.get('max_reuse',3): return None,None
+            reuses[ii]=c+1
+            return kk,(ii,round(((0.37+0.61*c)%1.0)*max(0,probe[ii]['dur']-0.3-need)+0.2,2))
+        k,got=fresh(keys,ki)
+        if got is None and P.get('reuse'): k,got=reuse(keys)
+        if got is None: k,got=fresh(P['fallback'],ki*7)
+        if got is None and P.get('reuse'): k,got=reuse(P['fallback'])
         if got is None: miss.append((s['sec'],j)); k=None
         ki+=1
         if got is None: continue
@@ -58,8 +80,8 @@ for s in secs:
         sh=dict(id=i,key=k,url=probe[i]['url'],start=round(st,2),dur=d,move=['none','pan_r','none','pan_l','rise'][len(shots)%5] if probe[i]['w']>=3840 else 'none',
                 fps=probe[i]['fps'],speed=0.8 if probe[i]['fps']>=50 else 1.0,sec=s['sec'],t0=round(t,3))
         if j==0 and sp_.get('card'): sh['text']=[dict(t=sp_['card'][0],sub=sp_['card'][1],at=0.5)]
-        if k in P.get('notes',{}): sh['note']=P['notes'][k]
-        elif k in standin: sh['note']='Illustrative footage: related species'
+        if k in standin: sh['note']=P.get('stand_in_note','Illustrative footage: related species')
+        if sp_.get('illus') and k not in sp_.get('exact',[]): sh['note']=sp_.get('note_text','Illustrative footage')
         shots.append(sh); t+=d
 if shots: shots[0]['fade_in']=1.5; shots[-1]['fade_out']=2.5
 # chapters

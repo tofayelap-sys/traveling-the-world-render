@@ -29,7 +29,8 @@ def one(i,s):
     for a in range(6):
         r=subprocess.run(cmd)
         if r.returncode==0:
-            got=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',out+'.tmp.mp4'],capture_output=True,text=True).stdout or 0)
+            try: got=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',out+'.tmp.mp4'],capture_output=True,text=True).stdout.strip())
+            except ValueError: got=0
             if got<d-0.08: print('SHORT',i,s['id'],round(got,2),'of',d,'retry',flush=True); import time; time.sleep(5+10*a); continue
             os.rename(out+'.tmp.mp4',out); print('ok',i,s['id'],d,round(got,2),flush=True); return out
     raise SystemExit(f'segment {i} failed {s}')
@@ -40,12 +41,29 @@ for u in sorted({x['url'] for x in J['shots'] if 'wikimedia.org' in x['url']}):
     f='cache/'+hashlib.md5(u.encode()).hexdigest()+os.path.splitext(u.split('?')[0])[1]
     for a in range(10):
         if os.path.exists(f) and os.path.getsize(f)>100000: break
-        r=subprocess.run(['curl','-sSfL','--retry','3','-A','TravelingTheWorldRender/1.0 (documentary production; github.com/tofayelap-sys)','-o',f,u])
+        r=subprocess.run(['curl','-sSfL','--retry','3','-A','StockMediaFetcher/1.0','-o',f,u])
         if r.returncode==0: break
         time.sleep(30*(a+1))
     for x in J['shots']:
         if x['url']==u: x['url']=os.path.abspath(f)
     print('cached',u[:90],os.path.getsize(f) if os.path.exists(f) else 0,flush=True)
+# fetch every remote clip whole and verify it decodes, so a dropped stream can't cut a shot short
+def dur(f):
+    try: return float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip())
+    except ValueError: return 0
+def fetch(u):
+    f='cache/'+hashlib.md5(u.encode()).hexdigest()+'.mp4'
+    for a in range(6):
+        if os.path.exists(f+'.ok') and dur(f)>1: return u,f
+        r=subprocess.run(['curl','-sSfL','--retry','5','--retry-all-errors','-A','Mozilla/5.0 (X11; Linux x86_64)','-o',f,u])
+        if r.returncode==0 and dur(f)>1: open(f+'.ok','w').close(); return u,f
+        print('fetch retry',a,r.returncode,u,flush=True); time.sleep(5+5*a)
+    print('FETCH FAILED',u,flush=True); return u,u
+rem=sorted({x['url'] for x in J['shots'] if x['url'].startswith('http')})
+with cf.ThreadPoolExecutor(6) as ex: got=dict(ex.map(fetch,rem))
+for x in J['shots']:
+    if x['url'] in got: x['url']=os.path.abspath(got[x['url']])
+print('fetched',len(rem),flush=True)
 with cf.ThreadPoolExecutor(int(os.environ.get('JOBS','2'))) as ex: segs=list(ex.map(lambda a:one(*a),enumerate(J['shots'])))
 open('seg/list.txt','w').write(''.join(f"file '{os.path.abspath(x)}'\n" for x in segs))
 name=J['name']
