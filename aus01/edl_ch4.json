@@ -1,0 +1,1004 @@
+{
+"name": "AUSTRALIA_4K_ch4",
+"a0": 1513.66,
+"a1": 1999.525,
+"audio": "audio_ch4.m4a",
+"shots": [
+{
+"id": "31864707",
+"key": "fraser_island1",
+"url": "https://videos.pexels.com/video-files/31864707/13573725_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.178,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 COLD OPEN",
+"t0": 1513.66
+},
+{
+"id": "32954420",
+"key": "great_barrier_reef23",
+"url": "https://videos.pexels.com/video-files/32954420/14044830_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.178,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 COLD OPEN",
+"t0": 1519.838
+},
+{
+"id": "33860684",
+"key": "great_barrier_reef18",
+"url": "https://videos.pexels.com/video-files/33860684/14369007_3840_2160_60fps.mp4",
+"start": 6.18,
+"dur": 6.178,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 COLD OPEN",
+"t0": 1526.016
+},
+{
+"id": "16398940",
+"key": "magnetic_island3",
+"url": "https://videos.pexels.com/video-files/16398940/16398940-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.178,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "P4 COLD OPEN",
+"t0": 1532.194
+},
+{
+"id": "35763100",
+"key": "great_barrier_reef5",
+"url": "https://videos.pexels.com/video-files/35763100/15162251_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.179,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 COLD OPEN",
+"t0": 1538.372
+},
+{
+"id": "15810309",
+"key": "great_barrier_reef11",
+"url": "https://videos.pexels.com/video-files/15810309/15810309-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.463,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 THE BUILDERS",
+"t0": 1544.551,
+"text": [
+{
+"t": "THE GREAT BARRIER REEF",
+"sub": "1,400 miles long",
+"at": 0.5
+}
+]
+},
+{
+"id": "33665347",
+"key": "great_barrier_reef8",
+"url": "https://videos.pexels.com/video-files/33665347/14302968_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.463,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 THE BUILDERS",
+"t0": 1551.014
+},
+{
+"id": "35362891",
+"key": "seat15",
+"url": "https://videos.pexels.com/video-files/35362891/14982969_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.463,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 THE BUILDERS",
+"t0": 1557.477
+},
+{
+"id": "34347992",
+"key": "manta8",
+"url": "https://videos.pexels.com/video-files/34347992/14552067_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.463,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 THE BUILDERS",
+"t0": 1563.94
+},
+{
+"id": "36628334",
+"key": "shark_bay4",
+"url": "https://videos.pexels.com/video-files/36628334/15529151_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.464,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 THE BUILDERS",
+"t0": 1570.403
+},
+{
+"id": "30868944",
+"key": "clownfish1",
+"url": "https://videos.pexels.com/video-files/30868944/13200241_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.981,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 NEMO",
+"t0": 1576.867,
+"text": [
+{
+"t": "CLOWNFISH",
+"sub": "The part the movie left out",
+"at": 0.5
+}
+]
+},
+{
+"id": "32468606",
+"key": "great_barrier_reef3",
+"url": "https://videos.pexels.com/video-files/32468606/13847008_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.981,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P4 NEMO",
+"t0": 1583.848
+},
+{
+"id": "19011903",
+"key": "clownfish20",
+"url": "https://videos.pexels.com/video-files/19011903/19011903-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.981,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P4 NEMO",
+"t0": 1590.829
+},
+{
+"id": "5548247",
+"key": "clownfish9",
+"url": "https://videos.pexels.com/video-files/5548247/5548247-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.979,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "P4 NEMO",
+"t0": 1597.81
+},
+{
+"id": "12495590",
+"key": "moon5",
+"url": "https://videos.pexels.com/video-files/12495590/12495590-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.003,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 SPAWNING",
+"t0": 1604.789,
+"text": [
+{
+"t": "THE NIGHT THE REEF EXPLODES",
+"sub": "Once a year",
+"at": 0.5
+}
+]
+},
+{
+"id": "11342020",
+"key": "reef10",
+"url": "https://videos.pexels.com/video-files/11342020/11342020-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.003,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 SPAWNING",
+"t0": 1610.792
+},
+{
+"id": "31991098",
+"key": "reef11",
+"url": "https://videos.pexels.com/video-files/31991098/13633416_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.003,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P4 SPAWNING",
+"t0": 1616.795
+},
+{
+"id": "10268210",
+"key": "great_barrier_reef19",
+"url": "https://videos.pexels.com/video-files/10268210/10268210-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.003,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P4 SPAWNING",
+"t0": 1622.798
+},
+{
+"id": "8745668",
+"key": "reef14",
+"url": "https://videos.pexels.com/video-files/8745668/8745668-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.001,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 SPAWNING",
+"t0": 1628.801
+},
+{
+"id": "32056909",
+"key": "seat16",
+"url": "https://videos.pexels.com/video-files/32056909/13664045_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.869,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 TURTLES",
+"t0": 1634.802,
+"text": [
+{
+"t": "RAINE ISLAND",
+"sub": "Green turtle capital of the world",
+"at": 0.5
+}
+]
+},
+{
+"id": "855905",
+"key": "hatch2",
+"url": "https://videos.pexels.com/video-files/855905/855905-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.869,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 TURTLES",
+"t0": 1641.671
+},
+{
+"id": "10041546",
+"key": "hatch7",
+"url": "https://videos.pexels.com/video-files/10041546/10041546-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.869,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P4 TURTLES",
+"t0": 1648.54
+},
+{
+"id": "10041553",
+"key": "hatch8",
+"url": "https://videos.pexels.com/video-files/10041553/10041553-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.869,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P4 TURTLES",
+"t0": 1655.409
+},
+{
+"id": "34139432",
+"key": "seat1",
+"url": "https://videos.pexels.com/video-files/34139432/14474688_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.867,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 TURTLES",
+"t0": 1662.278
+},
+{
+"id": "31676829",
+"key": "great_barrier_reef15",
+"url": "https://videos.pexels.com/video-files/31676829/13495498_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.144,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 BLEACHING",
+"t0": 1669.145,
+"text": [
+{
+"t": "CORAL BLEACHING",
+"sub": "The reef under pressure",
+"at": 0.5
+}
+]
+},
+{
+"id": "33860684",
+"key": "great_barrier_reef18",
+"url": "https://videos.pexels.com/video-files/33860684/14369007_3840_2160_60fps.mp4",
+"start": 11.63,
+"dur": 6.144,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 BLEACHING",
+"t0": 1675.289
+},
+{
+"id": "39059239",
+"key": "reef6",
+"url": "https://videos.pexels.com/video-files/39059239/16621482_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.144,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 BLEACHING",
+"t0": 1681.433
+},
+{
+"id": "9245490",
+"key": "great_barrier_reef22",
+"url": "https://videos.pexels.com/video-files/9245490/9245490-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.144,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 BLEACHING",
+"t0": 1687.577
+},
+{
+"id": "34413489",
+"key": "great_barrier_reef12",
+"url": "https://videos.pexels.com/video-files/34413489/14578463_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.144,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 BLEACHING",
+"t0": 1693.721
+},
+{
+"id": "33860435",
+"key": "manta3",
+"url": "https://videos.pexels.com/video-files/33860435/14368738_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.141,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 BLEACHING",
+"t0": 1699.865
+},
+{
+"id": "36590435",
+"key": "tship4",
+"url": "https://videos.pexels.com/video-files/36590435/15513526_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.323,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 COOK",
+"t0": 1706.006,
+"text": [
+{
+"t": "THE ENDEAVOUR",
+"sub": "June 1770",
+"at": 0.5
+}
+]
+},
+{
+"id": "39364480",
+"key": "tship2",
+"url": "https://videos.pexels.com/video-files/39364480/16757276_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.323,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P4 COOK",
+"t0": 1712.329
+},
+{
+"id": "7615706",
+"key": "moon3",
+"url": "https://videos.pexels.com/video-files/7615706/7615706-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.323,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 COOK",
+"t0": 1718.652
+},
+{
+"id": "37091302",
+"key": "byron_bay13",
+"url": "https://videos.pexels.com/video-files/37091302/15713033_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.323,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 COOK",
+"t0": 1724.975
+},
+{
+"id": "33733229",
+"key": "tship8",
+"url": "https://videos.pexels.com/video-files/33733229/14322890_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.323,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 COOK",
+"t0": 1731.298
+},
+{
+"id": "31889997",
+"key": "darwin_australia17",
+"url": "https://videos.pexels.com/video-files/31889997/13583420_3840_2160_50fps.mp4",
+"start": 0.3,
+"dur": 6.323,
+"move": "pan_l",
+"fps": 50,
+"speed": 0.8,
+"sec": "P4 COOK",
+"t0": 1737.621
+},
+{
+"id": "34293519",
+"key": "great_barrier_reef10",
+"url": "https://videos.pexels.com/video-files/34293519/14528743_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.323,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 COOK",
+"t0": 1743.944
+},
+{
+"id": "39364480",
+"key": "tship2",
+"url": "https://videos.pexels.com/video-files/39364480/16757276_3840_2160_25fps.mp4",
+"start": 7.12,
+"dur": 6.32,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P4 COOK",
+"t0": 1750.267
+},
+{
+"id": "11766370",
+"key": "whitsundays8",
+"url": "https://videos.pexels.com/video-files/11766370/11766370-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.101,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 WHITSUNDAYS",
+"t0": 1756.587,
+"text": [
+{
+"t": "WHITSUNDAYS",
+"sub": "98 percent pure silica",
+"at": 0.5
+}
+]
+},
+{
+"id": "16866207",
+"key": "western_australia14",
+"url": "https://videos.pexels.com/video-files/16866207/16866207-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.101,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 WHITSUNDAYS",
+"t0": 1762.688
+},
+{
+"id": "5708080",
+"key": "byron_bay24",
+"url": "https://videos.pexels.com/video-files/5708080/5708080-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.101,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "P4 WHITSUNDAYS",
+"t0": 1768.789
+},
+{
+"id": "5708079",
+"key": "byron_bay19",
+"url": "https://videos.pexels.com/video-files/5708079/5708079-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.101,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "P4 WHITSUNDAYS",
+"t0": 1774.89
+},
+{
+"id": "11766370",
+"key": "whitsundays8",
+"url": "https://videos.pexels.com/video-files/11766370/11766370-uhd_3840_2160_30fps.mp4",
+"start": 6.9,
+"dur": 6.1,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 WHITSUNDAYS",
+"t0": 1780.991
+},
+{
+"id": "31912141",
+"key": "fraser_island14",
+"url": "https://videos.pexels.com/video-files/31912141/13594163_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.704,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 KGARI",
+"t0": 1787.091,
+"text": [
+{
+"t": "K'GARI",
+"sub": "The largest sand island on Earth",
+"at": 0.5
+}
+]
+},
+{
+"id": "31864565",
+"key": "fraser_island4",
+"url": "https://videos.pexels.com/video-files/31864565/13573532_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.704,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 KGARI",
+"t0": 1793.795
+},
+{
+"id": "31865030",
+"key": "fraser_island6",
+"url": "https://videos.pexels.com/video-files/31865030/13573715_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.704,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 KGARI",
+"t0": 1800.499
+},
+{
+"id": "31846814",
+"key": "fraser_island9",
+"url": "https://videos.pexels.com/video-files/31846814/13567178_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.704,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 KGARI",
+"t0": 1807.203
+},
+{
+"id": "31880481",
+"key": "fraser_island18",
+"url": "https://videos.pexels.com/video-files/31880481/13580603_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.704,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 KGARI",
+"t0": 1813.907
+},
+{
+"id": "31865016",
+"key": "fraser_island8",
+"url": "https://videos.pexels.com/video-files/31865016/13573699_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.704,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 KGARI",
+"t0": 1820.611
+},
+{
+"id": "31880479",
+"key": "fraser_island23",
+"url": "https://videos.pexels.com/video-files/31880479/13580629_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.704,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 KGARI",
+"t0": 1827.315
+},
+{
+"id": "31846418",
+"key": "fraser_island2",
+"url": "https://videos.pexels.com/video-files/31846418/13567024_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.704,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 KGARI",
+"t0": 1834.019
+},
+{
+"id": "40479030",
+"key": "daintree_rainforest7",
+"url": "https://videos.pexels.com/video-files/40479030/17297131_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.523,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 DAINTREE",
+"t0": 1840.723,
+"text": [
+{
+"t": "DAINTREE RAINFOREST",
+"sub": "Older than the Amazon",
+"at": 0.5
+}
+]
+},
+{
+"id": "12999511",
+"key": "daintree_rainforest1",
+"url": "https://videos.pexels.com/video-files/12999511/12999511-uhd_3840_2160_24fps.mp4",
+"start": 14.55,
+"dur": 6.523,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P4 DAINTREE",
+"t0": 1847.246
+},
+{
+"id": "5915633",
+"key": "daintree_rainforest5",
+"url": "https://videos.pexels.com/video-files/5915633/5915633-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.523,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 DAINTREE",
+"t0": 1853.769
+},
+{
+"id": "5962624",
+"key": "daintree_rainforest6",
+"url": "https://videos.pexels.com/video-files/5962624/5962624-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.523,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P4 DAINTREE",
+"t0": 1860.292
+},
+{
+"id": "27645415",
+"key": "daintree_rainforest9",
+"url": "https://videos.pexels.com/video-files/27645415/12193649_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.523,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 DAINTREE",
+"t0": 1866.815
+},
+{
+"id": "28097887",
+"key": "humpback_whale4",
+"url": "https://videos.pexels.com/video-files/28097887/12298712_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.762,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 WHALES",
+"t0": 1873.338,
+"text": [
+{
+"t": "HUMPBACK WHALES",
+"sub": "A comeback story",
+"at": 0.5
+}
+]
+},
+{
+"id": "14146687",
+"key": "humpback_whale13",
+"url": "https://videos.pexels.com/video-files/14146687/14146687-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.762,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 WHALES",
+"t0": 1880.1
+},
+{
+"id": "15546563",
+"key": "humpback_whale5",
+"url": "https://videos.pexels.com/video-files/15546563/15546563-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.762,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "P4 WHALES",
+"t0": 1886.862
+},
+{
+"id": "6625561",
+"key": "humpback_whale6",
+"url": "https://videos.pexels.com/video-files/6625561/6625561-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.761,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P4 WHALES",
+"t0": 1893.624
+},
+{
+"id": "5986345",
+"key": "great_ocean_road10",
+"url": "https://videos.pexels.com/video-files/5986345/5986345-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.334,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P4 PRIME MINISTER",
+"t0": 1900.385,
+"text": [
+{
+"t": "THE PRIME MINISTER WHO VANISHED",
+"sub": "December 17th, 1967",
+"at": 0.5
+}
+]
+},
+{
+"id": "19955848",
+"key": "big_wave_surfing1",
+"url": "https://videos.pexels.com/video-files/19955848/19955848-uhd_4096_2160_50fps.mp4",
+"start": 0.3,
+"dur": 6.334,
+"move": "rise",
+"fps": 50,
+"speed": 0.8,
+"sec": "P4 PRIME MINISTER",
+"t0": 1906.719
+},
+{
+"id": "4328586",
+"key": "big_wave_surfing12",
+"url": "https://videos.pexels.com/video-files/4328586/4328586-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.334,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 PRIME MINISTER",
+"t0": 1913.053
+},
+{
+"id": "37091302",
+"key": "byron_bay13",
+"url": "https://videos.pexels.com/video-files/37091302/15713033_3840_2160_60fps.mp4",
+"start": 5.86,
+"dur": 6.334,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P4 PRIME MINISTER",
+"t0": 1919.387
+},
+{
+"id": "41574159",
+"key": "great_ocean_road22",
+"url": "https://videos.pexels.com/video-files/41574159/17828646_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.334,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 PRIME MINISTER",
+"t0": 1925.721
+},
+{
+"id": "30346347",
+"key": "big_wave_surfing16",
+"url": "https://videos.pexels.com/video-files/30346347/13007365_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.334,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "P4 PRIME MINISTER",
+"t0": 1932.055
+},
+{
+"id": "15405514",
+"key": "great_ocean_road11",
+"url": "https://videos.pexels.com/video-files/15405514/15405514-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.334,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 PRIME MINISTER",
+"t0": 1938.389
+},
+{
+"id": "4927724",
+"key": "big_wave_surfing20",
+"url": "https://videos.pexels.com/video-files/4927724/4927724-uhd_4096_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.334,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 PRIME MINISTER",
+"t0": 1944.723
+},
+{
+"id": "31668608",
+"key": "bondi_beach21",
+"url": "https://videos.pexels.com/video-files/31668608/13493007_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.334,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 PRIME MINISTER",
+"t0": 1951.057
+},
+{
+"id": "39634355",
+"key": "melbourne12",
+"url": "https://videos.pexels.com/video-files/39634355/16896066_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.334,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 PRIME MINISTER",
+"t0": 1957.391
+},
+{
+"id": "31845102",
+"key": "bondi_beach11",
+"url": "https://videos.pexels.com/video-files/31845102/13566488_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.334,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 PRIME MINISTER",
+"t0": 1963.725
+},
+{
+"id": "4328587",
+"key": "big_wave_surfing22",
+"url": "https://videos.pexels.com/video-files/4328587/4328587-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.334,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 PRIME MINISTER",
+"t0": 1970.059
+},
+{
+"id": "31845107",
+"key": "bondi_beach17",
+"url": "https://videos.pexels.com/video-files/31845107/13566758_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.334,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 PRIME MINISTER",
+"t0": 1976.393
+},
+{
+"id": "31833893",
+"key": "fraser_island21",
+"url": "https://videos.pexels.com/video-files/31833893/13561765_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.33,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "P4 PRIME MINISTER",
+"t0": 1982.727
+},
+{
+"id": "27047973",
+"key": "kalbarri13",
+"url": "https://videos.pexels.com/video-files/27047973/12056466_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 5.234,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 END",
+"t0": 1989.057,
+"text": [
+{
+"t": "NEXT: THE OLDEST CULTURE ON EARTH",
+"sub": "Part 5 of 7",
+"at": 0.5
+}
+]
+},
+{
+"id": "27047976",
+"key": "kalbarri10",
+"url": "https://videos.pexels.com/video-files/27047976/12056478_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 5.234,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P4 END",
+"t0": 1994.291
+}
+]
+}

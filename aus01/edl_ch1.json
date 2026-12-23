@@ -1,0 +1,1022 @@
+{
+"name": "AUSTRALIA_4K_ch1",
+"a0": 0,
+"a1": 515.216,
+"audio": "audio_ch1.m4a",
+"shots": [
+{
+"id": "40652017",
+"key": "australian_outback1",
+"url": "https://videos.pexels.com/video-files/40652017/17367378_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.866,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 COLD OPEN",
+"t0": 0,
+"fade_in": 1.5
+},
+{
+"id": "40688559",
+"key": "australian_outback12",
+"url": "https://videos.pexels.com/video-files/40688559/17382800_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.866,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 COLD OPEN",
+"t0": 6.866
+},
+{
+"id": "5795267",
+"key": "emu7",
+"url": "https://videos.pexels.com/video-files/5795267/5795267-uhd_4096_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.866,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P1 COLD OPEN",
+"t0": 13.732
+},
+{
+"id": "13521000",
+"key": "emu13",
+"url": "https://videos.pexels.com/video-files/13521000/13521000-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.866,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "P1 COLD OPEN",
+"t0": 20.598
+},
+{
+"id": "40688832",
+"key": "australian_outback4",
+"url": "https://videos.pexels.com/video-files/40688832/17383099_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.866,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 COLD OPEN",
+"t0": 27.464
+},
+{
+"id": "37094592",
+"key": "byron_bay9",
+"url": "https://videos.pexels.com/video-files/37094592/15714668_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.731,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 PROMISE",
+"t0": 34.33
+},
+{
+"id": "34779262",
+"key": "redback_spider3",
+"url": "https://videos.pexels.com/video-files/34779262/14744471_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.731,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "P1 PROMISE",
+"t0": 41.061
+},
+{
+"id": "27979947",
+"key": "brumby11",
+"url": "https://videos.pexels.com/video-files/27979947/12280417_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.731,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P1 PROMISE",
+"t0": 47.792
+},
+{
+"id": "33860684",
+"key": "great_barrier_reef18",
+"url": "https://videos.pexels.com/video-files/33860684/14369007_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.731,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 PROMISE",
+"t0": 54.523
+},
+{
+"id": "12999511",
+"key": "daintree_rainforest1",
+"url": "https://videos.pexels.com/video-files/12999511/12999511-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.731,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "P1 PROMISE",
+"t0": 61.254
+},
+{
+"id": "40352988",
+"key": "great_ocean_road6",
+"url": "https://videos.pexels.com/video-files/40352988/17241156_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.729,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 PROMISE",
+"t0": 67.985
+},
+{
+"id": "30820445",
+"key": "australian_outback11",
+"url": "https://videos.pexels.com/video-files/30820445/13181563_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.259,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 HOW EMPTY",
+"t0": 74.714,
+"text": [
+{
+"t": "THE EMPTY CONTINENT",
+"sub": "Australia, from the air",
+"at": 0.5
+}
+]
+},
+{
+"id": "35584023",
+"key": "bush_road13",
+"url": "https://videos.pexels.com/video-files/35584023/15078530_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.259,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 HOW EMPTY",
+"t0": 80.973
+},
+{
+"id": "40701376",
+"key": "australian_outback3",
+"url": "https://videos.pexels.com/video-files/40701376/17386194_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.259,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 HOW EMPTY",
+"t0": 87.232
+},
+{
+"id": "32773467",
+"key": "northern_territory_australia15",
+"url": "https://videos.pexels.com/video-files/32773467/13971105_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.259,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 HOW EMPTY",
+"t0": 93.491
+},
+{
+"id": "8600333",
+"key": "australia19",
+"url": "https://videos.pexels.com/video-files/8600333/8600333-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.259,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 HOW EMPTY",
+"t0": 99.75
+},
+{
+"id": "40154048",
+"key": "bondi_beach13",
+"url": "https://videos.pexels.com/video-files/40154048/17150423_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.259,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 HOW EMPTY",
+"t0": 106.009
+},
+{
+"id": "31004525",
+"key": "gold_coast9",
+"url": "https://videos.pexels.com/video-files/31004525/13252541_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.259,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 HOW EMPTY",
+"t0": 112.268
+},
+{
+"id": "16690353",
+"key": "western_australia1",
+"url": "https://videos.pexels.com/video-files/16690353/16690353-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.26,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 HOW EMPTY",
+"t0": 118.527
+},
+{
+"id": "40409432",
+"key": "australian_outback18",
+"url": "https://videos.pexels.com/video-files/40409432/17265696_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.688,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 WHY EMPTY",
+"t0": 124.787,
+"text": [
+{
+"t": "WHY IS IT RED?",
+"sub": "Hundreds of millions of years of rust",
+"at": 0.5
+}
+]
+},
+{
+"id": "38062567",
+"key": "salt_lake3",
+"url": "https://videos.pexels.com/video-files/38062567/16158518_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.688,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 WHY EMPTY",
+"t0": 131.475
+},
+{
+"id": "17283587",
+"key": "northern_territory_australia16",
+"url": "https://videos.pexels.com/video-files/17283587/17283587-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.688,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 WHY EMPTY",
+"t0": 138.163
+},
+{
+"id": "7490014",
+"key": "dust_storm15",
+"url": "https://videos.pexels.com/video-files/7490014/7490014-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.688,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 WHY EMPTY",
+"t0": 144.851
+},
+{
+"id": "8854665",
+"key": "australian_outback6",
+"url": "https://videos.pexels.com/video-files/8854665/8854665-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.688,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 WHY EMPTY",
+"t0": 151.539
+},
+{
+"id": "40688683",
+"key": "australian_outback21",
+"url": "https://videos.pexels.com/video-files/40688683/17382868_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.688,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 WHY EMPTY",
+"t0": 158.227
+},
+{
+"id": "5664168",
+"key": "cattle5",
+"url": "https://videos.pexels.com/video-files/5664168/5664168-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.003,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 CATTLE STATION",
+"t0": 164.915,
+"text": [
+{
+"t": "ANNA CREEK STATION",
+"sub": "South Australia",
+"at": 0.5
+}
+]
+},
+{
+"id": "39401824",
+"key": "windmill3",
+"url": "https://videos.pexels.com/video-files/39401824/16776574_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.003,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "P1 CATTLE STATION",
+"t0": 170.918
+},
+{
+"id": "35584023",
+"key": "bush_road13",
+"url": "https://videos.pexels.com/video-files/35584023/15078530_3840_2160_30fps.mp4",
+"start": 7.06,
+"dur": 6.003,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 CATTLE STATION",
+"t0": 176.921
+},
+{
+"id": "40490979",
+"key": "australian_outback9",
+"url": "https://videos.pexels.com/video-files/40490979/17304443_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.003,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 CATTLE STATION",
+"t0": 182.924
+},
+{
+"id": "31902538",
+"key": "windmill7",
+"url": "https://videos.pexels.com/video-files/31902538/13589141_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.004,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 CATTLE STATION",
+"t0": 188.927
+},
+{
+"id": "35583997",
+"key": "bush_road8",
+"url": "https://videos.pexels.com/video-files/35583997/15078566_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.659,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 FLYING DOCTOR",
+"t0": 194.931,
+"text": [
+{
+"t": "THE FLYING DOCTOR",
+"sub": "Since 1928",
+"at": 0.5
+}
+]
+},
+{
+"id": "17118523",
+"key": "plane3",
+"url": "https://videos.pexels.com/video-files/17118523/17118523-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.659,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P1 FLYING DOCTOR",
+"t0": 201.59
+},
+{
+"id": "17118520",
+"key": "plane13",
+"url": "https://videos.pexels.com/video-files/17118520/17118520-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.659,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P1 FLYING DOCTOR",
+"t0": 208.249
+},
+{
+"id": "40608128",
+"key": "australian_outback15",
+"url": "https://videos.pexels.com/video-files/40608128/17347509_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.659,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 FLYING DOCTOR",
+"t0": 214.908
+},
+{
+"id": "17461505",
+"key": "plane5",
+"url": "https://videos.pexels.com/video-files/17461505/17461505-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.659,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 FLYING DOCTOR",
+"t0": 221.567
+},
+{
+"id": "35583997",
+"key": "bush_road8",
+"url": "https://videos.pexels.com/video-files/35583997/15078566_3840_2160_30fps.mp4",
+"start": 7.46,
+"dur": 6.662,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 FLYING DOCTOR",
+"t0": 228.226
+},
+{
+"id": "40409471",
+"key": "australian_outback20",
+"url": "https://videos.pexels.com/video-files/40409471/17265714_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.538,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 SCHOOL",
+"t0": 234.888,
+"text": [
+{
+"t": "SCHOOL OF THE AIR",
+"sub": "Since 1951",
+"at": 0.5
+}
+]
+},
+{
+"id": "27960896",
+"key": "dish5",
+"url": "https://videos.pexels.com/video-files/27960896/12273816_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.538,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 SCHOOL",
+"t0": 241.426
+},
+{
+"id": "39025985",
+"key": "sat5",
+"url": "https://videos.pexels.com/video-files/39025985/16606083_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.538,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "P1 SCHOOL",
+"t0": 247.964
+},
+{
+"id": "40886248",
+"key": "australian_outback5",
+"url": "https://videos.pexels.com/video-files/40886248/17476741_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.537,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 SCHOOL",
+"t0": 254.502
+},
+{
+"id": "40409432",
+"key": "australian_outback18",
+"url": "https://videos.pexels.com/video-files/40409432/17265696_1920_1080_30fps.mp4",
+"start": 7.49,
+"dur": 6.793,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 STRAIGHT ROAD",
+"t0": 261.039,
+"text": [
+{
+"t": "THE STRAIGHTEST ROAD",
+"sub": "Nullarbor Plain",
+"at": 0.5
+}
+]
+},
+{
+"id": "40688559",
+"key": "australian_outback12",
+"url": "https://videos.pexels.com/video-files/40688559/17382800_1920_1080_30fps.mp4",
+"start": 7.67,
+"dur": 6.793,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 STRAIGHT ROAD",
+"t0": 267.832
+},
+{
+"id": "17336280",
+"key": "road_train13",
+"url": "https://videos.pexels.com/video-files/17336280/17336280-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.793,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P1 STRAIGHT ROAD",
+"t0": 274.625
+},
+{
+"id": "40701440",
+"key": "australian_outback8",
+"url": "https://videos.pexels.com/video-files/40701440/17386229_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.793,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 STRAIGHT ROAD",
+"t0": 281.418
+},
+{
+"id": "17336280",
+"key": "road_train13",
+"url": "https://videos.pexels.com/video-files/17336280/17336280-uhd_3840_2160_24fps.mp4",
+"start": 7.59,
+"dur": 6.791,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "P1 STRAIGHT ROAD",
+"t0": 288.211
+},
+{
+"id": "31206652",
+"key": "sat3",
+"url": "https://videos.pexels.com/video-files/31206652/13329393_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.616,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P1 SKYLAB",
+"t0": 295.002,
+"text": [
+{
+"t": "THE NIGHT SKYLAB FELL",
+"sub": "Esperance, 1979",
+"at": 0.5
+}
+]
+},
+{
+"id": "8644889",
+"key": "milky_way4",
+"url": "https://videos.pexels.com/video-files/8644889/8644889-uhd_4096_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.616,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "P1 SKYLAB",
+"t0": 301.618
+},
+{
+"id": "34333825",
+"key": "sat4",
+"url": "https://videos.pexels.com/video-files/34333825/14544851_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.616,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P1 SKYLAB",
+"t0": 308.234
+},
+{
+"id": "16690353",
+"key": "western_australia1",
+"url": "https://videos.pexels.com/video-files/16690353/16690353-uhd_3840_2160_30fps.mp4",
+"start": 7.06,
+"dur": 6.616,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 SKYLAB",
+"t0": 314.85
+},
+{
+"id": "31664745",
+"key": "western_australia9",
+"url": "https://videos.pexels.com/video-files/31664745/13491330_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.616,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 SKYLAB",
+"t0": 321.466
+},
+{
+"id": "16866205",
+"key": "western_australia7",
+"url": "https://videos.pexels.com/video-files/16866205/16866205-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.616,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 SKYLAB",
+"t0": 328.082
+},
+{
+"id": "41574158",
+"key": "western_australia12",
+"url": "https://videos.pexels.com/video-files/41574158/17828657_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.616,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 SKYLAB",
+"t0": 334.698
+},
+{
+"id": "34783319",
+"key": "western_australia13",
+"url": "https://videos.pexels.com/video-files/34783319/14746854_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.616,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 SKYLAB",
+"t0": 341.314
+},
+{
+"id": "40886669",
+"key": "australian_outback14",
+"url": "https://videos.pexels.com/video-files/40886669/17476890_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.938,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 ROAD TRAINS",
+"t0": 347.93,
+"text": [
+{
+"t": "ROAD TRAINS",
+"sub": "170 feet long",
+"at": 0.5
+}
+]
+},
+{
+"id": "40607911",
+"key": "australian_outback22",
+"url": "https://videos.pexels.com/video-files/40607911/17347051_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.938,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 ROAD TRAINS",
+"t0": 354.868
+},
+{
+"id": "8732485",
+"key": "roo6",
+"url": "https://videos.pexels.com/video-files/8732485/8732485-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.938,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 ROAD TRAINS",
+"t0": 361.806
+},
+{
+"id": "40886669",
+"key": "australian_outback14",
+"url": "https://videos.pexels.com/video-files/40886669/17476890_1920_1080_30fps.mp4",
+"start": 7.74,
+"dur": 6.937,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 ROAD TRAINS",
+"t0": 368.744
+},
+{
+"id": "40352988",
+"key": "great_ocean_road6",
+"url": "https://videos.pexels.com/video-files/40352988/17241156_1920_1080_30fps.mp4",
+"start": 7.53,
+"dur": 6.869,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 THE FENCE",
+"t0": 375.681,
+"text": [
+{
+"t": "THE DINGO FENCE",
+"sub": "Nearly 3,500 miles",
+"at": 0.5
+}
+]
+},
+{
+"id": "5504925",
+"key": "bush_road12",
+"url": "https://videos.pexels.com/video-files/5504925/5504925-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.869,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 THE FENCE",
+"t0": 382.55
+},
+{
+"id": "35076660",
+"key": "dingo10",
+"url": "https://videos.pexels.com/video-files/35076660/14858923_3840_2160_50fps.mp4",
+"start": 0.3,
+"dur": 6.869,
+"move": "rise",
+"fps": 50,
+"speed": 0.8,
+"sec": "P1 THE FENCE",
+"t0": 389.419
+},
+{
+"id": "37225676",
+"key": "sheep_farm4",
+"url": "https://videos.pexels.com/video-files/37225676/15770176_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.869,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 THE FENCE",
+"t0": 396.288
+},
+{
+"id": "29711042",
+"key": "sheep_farm6",
+"url": "https://videos.pexels.com/video-files/29711042/12775404_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.869,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "P1 THE FENCE",
+"t0": 403.157
+},
+{
+"id": "27058882",
+"key": "kalbarri1",
+"url": "https://videos.pexels.com/video-files/27058882/12059736_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.869,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 THE FENCE",
+"t0": 410.026
+},
+{
+"id": "17283592",
+"key": "northern_territory_australia7",
+"url": "https://videos.pexels.com/video-files/17283592/17283592-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.872,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 THE FENCE",
+"t0": 416.895
+},
+{
+"id": "35930149",
+"key": "galloping_horse15",
+"url": "https://videos.pexels.com/video-files/35930149/15243504_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.737,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 DIG TREE",
+"t0": 423.767,
+"text": [
+{
+"t": "THE DIG TREE",
+"sub": "Cooper Creek, 1861",
+"at": 0.5
+}
+]
+},
+{
+"id": "5977848",
+"key": "camel9",
+"url": "https://videos.pexels.com/video-files/5977848/5977848-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.737,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P1 DIG TREE",
+"t0": 430.504
+},
+{
+"id": "7490014",
+"key": "dust_storm15",
+"url": "https://videos.pexels.com/video-files/7490014/7490014-uhd_3840_2160_30fps.mp4",
+"start": 7.49,
+"dur": 6.737,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 DIG TREE",
+"t0": 437.241
+},
+{
+"id": "20614252",
+"key": "northern_territory_australia14",
+"url": "https://videos.pexels.com/video-files/20614252/20614252-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.737,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 DIG TREE",
+"t0": 443.978
+},
+{
+"id": "20208900",
+"key": "australian_outback7",
+"url": "https://videos.pexels.com/video-files/20208900/20208900-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.737,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 DIG TREE",
+"t0": 450.715
+},
+{
+"id": "20210189",
+"key": "northern_territory_australia17",
+"url": "https://videos.pexels.com/video-files/20210189/20210189-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.737,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 DIG TREE",
+"t0": 457.452
+},
+{
+"id": "20316283",
+"key": "bush_road2",
+"url": "https://videos.pexels.com/video-files/20316283/20316283-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.737,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P1 DIG TREE",
+"t0": 464.189
+},
+{
+"id": "26052515",
+"key": "northern_territory_australia13",
+"url": "https://videos.pexels.com/video-files/26052515/11928233_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.737,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 DIG TREE",
+"t0": 470.926
+},
+{
+"id": "8192513",
+"key": "campfire_night4",
+"url": "https://videos.pexels.com/video-files/8192513/8192513-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.736,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P1 DIG TREE",
+"t0": 477.663
+},
+{
+"id": "32773467",
+"key": "northern_territory_australia15",
+"url": "https://videos.pexels.com/video-files/32773467/13971105_3840_2160_60fps.mp4",
+"start": 5.81,
+"dur": 6.954,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 WRONG TURN",
+"t0": 484.399
+},
+{
+"id": "40688832",
+"key": "australian_outback4",
+"url": "https://videos.pexels.com/video-files/40688832/17383099_1920_1080_30fps.mp4",
+"start": 7.67,
+"dur": 6.954,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 WRONG TURN",
+"t0": 491.353
+},
+{
+"id": "40452575",
+"key": "uluru1",
+"url": "https://videos.pexels.com/video-files/40452575/17286046_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.953,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 WRONG TURN",
+"t0": 498.307
+},
+{
+"id": "30820445",
+"key": "australian_outback11",
+"url": "https://videos.pexels.com/video-files/30820445/13181563_3840_2160_60fps.mp4",
+"start": 5.81,
+"dur": 4.978,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P1 END",
+"t0": 505.26,
+"text": [
+{
+"t": "NEXT: THE RED HEART",
+"sub": "Part 2 of 7",
+"at": 0.5
+}
+]
+},
+{
+"id": "40452575",
+"key": "uluru1",
+"url": "https://videos.pexels.com/video-files/40452575/17286046_1920_1080_30fps.mp4",
+"start": 7.75,
+"dur": 4.978,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P1 END",
+"t0": 510.238
+}
+]
+}

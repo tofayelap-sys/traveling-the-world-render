@@ -1,0 +1,62 @@
+P1 COLD OPEN|emu7|machinegun|0.5|5
+P1 COLD OPEN|emu13|emu|0.9|4
+P1 PROMISE|0.5|splash|0.7|3
+P1 PROMISE|5|heartbeat|0.6|4
+P1 CATTLE STATION|0.5|cattle|0.5|5
+P1 CATTLE STATION|13|helicopter|0.5|6
+P1 FLYING DOCTOR|7|propplane|0.6|7
+P1 SCHOOL|1|radio|0.35|4
+P1 SKYLAB|7|impact|0.9|4
+P1 ROAD TRAINS|0.3|truck|0.6|7
+P1 THE FENCE|sheep_farm4|sheep|0.6|5
+P1 DIG TREE|galloping_horse15|gallop|0.6|5
+P1 DIG TREE|32|shovel|0.6|4
+P1 WRONG TURN|2|didgeridoo|0.6|9
+P2 COLD OPEN|0.5|didgeridoo|0.7|12
+P2 ULURU RAIN|1|thunder|0.8|5
+P2 ULURU RAIN|3|rain|0.6|14
+P2 ANANGU|2|didgeridoo|0.6|12
+P2 AZARIA|8|heartbeat|0.6|5
+P2 CAMELS|2|camel|0.5|4
+P2 UNDERGROUND TOWN|20|shovel|0.6|4
+P2 STARS|10|cicadas|0.4|10
+P3 COLD OPEN|7|splash|1.1|3
+P3 COLD OPEN|7.5|impact|0.9|4
+P3 CROCODILES|3|crocodile|0.7|4
+P3 THE LIST|4|heartbeat|0.6|5
+P3 IN THE WATER|20|zap|0.5|2
+P3 THE REAL KILLER|12|gallop|0.7|5
+P3 KOALA|3|koala|0.6|4
+P3 MAGPIE|1|magpie|0.7|5
+P3 MAGPIE|0.2|kookaburra|0.5|5
+P3 DROP BEAR|6|impact|0.8|3
+P3 DROP BEAR|33|kookaburra|0.7|6
+P4 COOK|14|impact|1.0|4
+P4 COOK|21|splash|0.8|3
+P4 KGARI|30|propplane|0.5|5
+P4 WHALES|2|whale|0.7|8
+P4 PRIME MINISTER|45|helicopter|0.5|7
+P4 PRIME MINISTER|18|heartbeat|0.6|5
+P5 FIRST PEOPLE|1|didgeridoo|0.6|12
+P5 CONVICTS|1|ship_horn|0.0|2
+P5 GOLD|10|shovel|0.6|4
+P5 NED KELLY|20|machinegun|0.4|3
+P5 RABBITS|14|raven|0.4|4
+P5 EMU WAR|emu7|emu|0.8|5
+P5 EMU WAR|30|machinegun|0.7|5
+P5 EMU WAR|50|machinegun|0.7|4
+P5 EMU WAR|66|truck|0.5|5
+P5 EMU WAR|80|machinegun|0.6|4
+P5 EMU WAR|95|emu|0.8|5
+P6 HARBOUR BRIDGE|bridge13|ship_horn|0.4|4
+P6 HARBOUR BRIDGE|12|gallop|0.6|4
+P6 HARBOUR BRIDGE|fw1|fireworks|0.8|10
+P6 BONDI|10|splash|0.9|3
+P6 MELBOURNE|mtram1|tram|0.6|5
+P6 TWELVE APOSTLES|22|impact|1.0|4
+P6 TASMANIA|18|devil|0.7|4
+P7 ROBOT TRAINS|0.5|train|0.6|10
+P7 FIRE|1|fire|0.8|12
+P7 IN YOUR POCKET|1|radio|0.3|3
+P7 DAILY LIFE|1|kookaburra|0.6|5
+P7 FINALE|24|emu|0.9|4

@@ -1,0 +1,1143 @@
+{
+"name": "AUSTRALIA_4K_ch6",
+"a0": 2536.171,
+"a1": 3094.345,
+"audio": "audio_ch6.m4a",
+"shots": [
+{
+"id": "36924504",
+"key": "opera18",
+"url": "https://videos.pexels.com/video-files/36924504/15642563_3840_2160_50fps.mp4",
+"start": 0.3,
+"dur": 5.892,
+"move": "pan_l",
+"fps": 50,
+"speed": 0.8,
+"sec": "P6 COLD OPEN",
+"t0": 2536.171
+},
+{
+"id": "26580902",
+"key": "australia9",
+"url": "https://videos.pexels.com/video-files/26580902/11964223_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 5.892,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 COLD OPEN",
+"t0": 2542.063
+},
+{
+"id": "26776484",
+"key": "opera15",
+"url": "https://videos.pexels.com/video-files/26776484/12005461_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 5.892,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 COLD OPEN",
+"t0": 2547.955
+},
+{
+"id": "10741255",
+"key": "australia15",
+"url": "https://videos.pexels.com/video-files/10741255/10741255-hd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 5.892,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 COLD OPEN",
+"t0": 2553.847
+},
+{
+"id": "26970446",
+"key": "opera12",
+"url": "https://videos.pexels.com/video-files/26970446/12039348_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 5.894,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 COLD OPEN",
+"t0": 2559.739
+},
+{
+"id": "36924513",
+"key": "opera29",
+"url": "https://videos.pexels.com/video-files/36924513/15642569_3840_2160_50fps.mp4",
+"start": 5.64,
+"dur": 6.541,
+"move": "pan_l",
+"fps": 50,
+"speed": 0.8,
+"sec": "P6 OPERA HOUSE",
+"t0": 2565.633,
+"text": [
+{
+"t": "SYDNEY OPERA HOUSE",
+"sub": "Opened in 1973",
+"at": 0.5
+}
+]
+},
+{
+"id": "31946319",
+"key": "opera23",
+"url": "https://videos.pexels.com/video-files/31946319/13609565_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.541,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 OPERA HOUSE",
+"t0": 2572.174
+},
+{
+"id": "40685382",
+"key": "opera8",
+"url": "https://videos.pexels.com/video-files/40685382/17381780_2560_1440_30fps.mp4",
+"start": 0.3,
+"dur": 6.541,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 OPERA HOUSE",
+"t0": 2578.715
+},
+{
+"id": "34735603",
+"key": "sydney3",
+"url": "https://videos.pexels.com/video-files/34735603/14724856_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.541,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 OPERA HOUSE",
+"t0": 2585.256
+},
+{
+"id": "32236429",
+"key": "opera19",
+"url": "https://videos.pexels.com/video-files/32236429/13748141_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.541,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 OPERA HOUSE",
+"t0": 2591.797
+},
+{
+"id": "26970447",
+"key": "australia6",
+"url": "https://videos.pexels.com/video-files/26970447/12039364_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.541,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 OPERA HOUSE",
+"t0": 2598.338
+},
+{
+"id": "29955812",
+"key": "opera16",
+"url": "https://videos.pexels.com/video-files/29955812/12855614_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.541,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 OPERA HOUSE",
+"t0": 2604.879
+},
+{
+"id": "20186336",
+"key": "australia2",
+"url": "https://videos.pexels.com/video-files/20186336/20186336-hd_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.543,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 OPERA HOUSE",
+"t0": 2611.42
+},
+{
+"id": "10240072",
+"key": "hbridge14",
+"url": "https://videos.pexels.com/video-files/10240072/10240072-hd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.294,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 HARBOUR BRIDGE",
+"t0": 2617.963,
+"text": [
+{
+"t": "SYDNEY HARBOUR BRIDGE",
+"sub": "The Coathanger",
+"at": 0.5
+}
+]
+},
+{
+"id": "37217205",
+"key": "australia23",
+"url": "https://videos.pexels.com/video-files/37217205/15766311_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.294,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 HARBOUR BRIDGE",
+"t0": 2624.257
+},
+{
+"id": "37217200",
+"key": "bridge13",
+"url": "https://videos.pexels.com/video-files/37217200/15766335_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.294,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 HARBOUR BRIDGE",
+"t0": 2630.551
+},
+{
+"id": "36991190",
+"key": "sydney2",
+"url": "https://videos.pexels.com/video-files/36991190/15670205_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.294,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 HARBOUR BRIDGE",
+"t0": 2636.845
+},
+{
+"id": "34600008",
+"key": "australia17",
+"url": "https://videos.pexels.com/video-files/34600008/14663161_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.294,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 HARBOUR BRIDGE",
+"t0": 2643.139
+},
+{
+"id": "20734694",
+"key": "bridge3",
+"url": "https://videos.pexels.com/video-files/20734694/20734694-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.294,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 HARBOUR BRIDGE",
+"t0": 2649.433
+},
+{
+"id": "18092659",
+"key": "australia1",
+"url": "https://videos.pexels.com/video-files/18092659/18092659-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.294,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 HARBOUR BRIDGE",
+"t0": 2655.727
+},
+{
+"id": "10240072",
+"key": "hbridge14",
+"url": "https://videos.pexels.com/video-files/10240072/10240072-hd_3840_2160_30fps.mp4",
+"start": 7.09,
+"dur": 6.292,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 HARBOUR BRIDGE",
+"t0": 2662.021
+},
+{
+"id": "31845094",
+"key": "bondi_beach4",
+"url": "https://videos.pexels.com/video-files/31845094/13566530_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.696,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 BONDI",
+"t0": 2668.313,
+"text": [
+{
+"t": "BONDI BEACH",
+"sub": "Black Sunday, 1938",
+"at": 0.5
+}
+]
+},
+{
+"id": "26776389",
+"key": "bondi_beach12",
+"url": "https://videos.pexels.com/video-files/26776389/12005455_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.696,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 BONDI",
+"t0": 2675.009
+},
+{
+"id": "31845100",
+"key": "bondi_beach10",
+"url": "https://videos.pexels.com/video-files/31845100/13566500_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.696,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 BONDI",
+"t0": 2681.705
+},
+{
+"id": "31845095",
+"key": "bondi_beach8",
+"url": "https://videos.pexels.com/video-files/31845095/13566516_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.696,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 BONDI",
+"t0": 2688.401
+},
+{
+"id": "20497215",
+"key": "bondi_beach18",
+"url": "https://videos.pexels.com/video-files/20497215/20497215-hd_1920_1080_50fps.mp4",
+"start": 0.3,
+"dur": 6.696,
+"move": "none",
+"fps": 50,
+"speed": 0.8,
+"sec": "P6 BONDI",
+"t0": 2695.097
+},
+{
+"id": "40154051",
+"key": "bondi_beach5",
+"url": "https://videos.pexels.com/video-files/40154051/17150489_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.696,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 BONDI",
+"t0": 2701.793
+},
+{
+"id": "31845094",
+"key": "bondi_beach4",
+"url": "https://videos.pexels.com/video-files/31845094/13566530_3840_2160_30fps.mp4",
+"start": 7.5,
+"dur": 6.694,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 BONDI",
+"t0": 2708.489
+},
+{
+"id": "31004525",
+"key": "gold_coast9",
+"url": "https://videos.pexels.com/video-files/31004525/13252541_3840_2160_30fps.mp4",
+"start": 7.06,
+"dur": 6.232,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 GOLD COAST",
+"t0": 2715.183,
+"text": [
+{
+"t": "GOLD COAST",
+"sub": "Queensland",
+"at": 0.5
+}
+]
+},
+{
+"id": "17369638",
+"key": "goldc6",
+"url": "https://videos.pexels.com/video-files/17369638/17369638-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.232,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 GOLD COAST",
+"t0": 2721.415
+},
+{
+"id": "37401475",
+"key": "gold_coast22",
+"url": "https://videos.pexels.com/video-files/37401475/15840639_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.232,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 GOLD COAST",
+"t0": 2727.647
+},
+{
+"id": "20735387",
+"key": "great_ocean_road9",
+"url": "https://videos.pexels.com/video-files/20735387/20735387-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.232,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 GOLD COAST",
+"t0": 2733.879
+},
+{
+"id": "8574769",
+"key": "great_white_shark7",
+"url": "https://videos.pexels.com/video-files/8574769/8574769-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.232,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 GOLD COAST",
+"t0": 2740.111
+},
+{
+"id": "36162205",
+"key": "gold_coast11",
+"url": "https://videos.pexels.com/video-files/36162205/15336238_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.232,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 GOLD COAST",
+"t0": 2746.343
+},
+{
+"id": "20735387",
+"key": "great_ocean_road9",
+"url": "https://videos.pexels.com/video-files/20735387/20735387-uhd_3840_2160_30fps.mp4",
+"start": 7.03,
+"dur": 6.234,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 GOLD COAST",
+"t0": 2752.575
+},
+{
+"id": "15243526",
+"key": "blue_mountains_australia2",
+"url": "https://videos.pexels.com/video-files/15243526/15243526-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.272,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 BLUE MOUNTAINS",
+"t0": 2758.809,
+"text": [
+{
+"t": "BLUE MOUNTAINS",
+"sub": "Why are they blue?",
+"at": 0.5
+}
+]
+},
+{
+"id": "32285734",
+"key": "blue_mountains_australia4",
+"url": "https://videos.pexels.com/video-files/32285734/13768885_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.272,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 BLUE MOUNTAINS",
+"t0": 2765.081
+},
+{
+"id": "8314146",
+"key": "blue_mountains_australia9",
+"url": "https://videos.pexels.com/video-files/8314146/8314146-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.272,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 BLUE MOUNTAINS",
+"t0": 2771.353
+},
+{
+"id": "31797137",
+"key": "blue_mountains_australia10",
+"url": "https://videos.pexels.com/video-files/31797137/13546251_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.272,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 BLUE MOUNTAINS",
+"t0": 2777.625
+},
+{
+"id": "35400153",
+"key": "blue_mountains_australia12",
+"url": "https://videos.pexels.com/video-files/35400153/14999002_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.272,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 BLUE MOUNTAINS",
+"t0": 2783.897
+},
+{
+"id": "10797154",
+"key": "blue_mountains_australia21",
+"url": "https://videos.pexels.com/video-files/10797154/10797154-hd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.272,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 BLUE MOUNTAINS",
+"t0": 2790.169
+},
+{
+"id": "31795794",
+"key": "blue_mountains_australia7",
+"url": "https://videos.pexels.com/video-files/31795794/13545994_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.272,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 BLUE MOUNTAINS",
+"t0": 2796.441
+},
+{
+"id": "39602364",
+"key": "blue_mountains_australia17",
+"url": "https://videos.pexels.com/video-files/39602364/16880808_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.272,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 BLUE MOUNTAINS",
+"t0": 2802.713
+},
+{
+"id": "10006427",
+"key": "melbourne1",
+"url": "https://videos.pexels.com/video-files/10006427/10006427-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.731,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 MELBOURNE",
+"t0": 2808.985,
+"text": [
+{
+"t": "MELBOURNE",
+"sub": "Almost called Batmania",
+"at": 0.5
+}
+]
+},
+{
+"id": "5052609",
+"key": "melbourne7",
+"url": "https://videos.pexels.com/video-files/5052609/5052609-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.731,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 MELBOURNE",
+"t0": 2815.716
+},
+{
+"id": "38095220",
+"key": "mtram21",
+"url": "https://videos.pexels.com/video-files/38095220/16174396_3840_2160_50fps.mp4",
+"start": 0.3,
+"dur": 6.731,
+"move": "pan_l",
+"fps": 50,
+"speed": 0.8,
+"sec": "P6 MELBOURNE",
+"t0": 2822.447
+},
+{
+"id": "35377743",
+"key": "mtram6",
+"url": "https://videos.pexels.com/video-files/35377743/14989526_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.731,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 MELBOURNE",
+"t0": 2829.178
+},
+{
+"id": "40370788",
+"key": "mtram2",
+"url": "https://videos.pexels.com/video-files/40370788/17250451_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.731,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 MELBOURNE",
+"t0": 2835.909
+},
+{
+"id": "6769788",
+"key": "coffee11",
+"url": "https://videos.pexels.com/video-files/6769788/6769788-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.731,
+"move": "pan_r",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 MELBOURNE",
+"t0": 2842.64
+},
+{
+"id": "38390642",
+"key": "mtram14",
+"url": "https://videos.pexels.com/video-files/38390642/16302044_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.731,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 MELBOURNE",
+"t0": 2849.371
+},
+{
+"id": "8949506",
+"key": "melbourne18",
+"url": "https://videos.pexels.com/video-files/8949506/8949506-uhd_3840_2160_25fps.mp4",
+"start": 6.95,
+"dur": 6.732,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 MELBOURNE",
+"t0": 2856.102
+},
+{
+"id": "38800885",
+"key": "australia22",
+"url": "https://videos.pexels.com/video-files/38800885/16491601_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.483,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 CAPITAL",
+"t0": 2862.834,
+"text": [
+{
+"t": "CANBERRA",
+"sub": "A capital born from an argument",
+"at": 0.5
+}
+]
+},
+{
+"id": "39144770",
+"key": "melbourne2",
+"url": "https://videos.pexels.com/video-files/39144770/16657350_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.483,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 CAPITAL",
+"t0": 2869.317
+},
+{
+"id": "20800269",
+"key": "adelaide22",
+"url": "https://videos.pexels.com/video-files/20800269/20800269-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.483,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 CAPITAL",
+"t0": 2875.8
+},
+{
+"id": "11851642",
+"key": "cliff5",
+"url": "https://videos.pexels.com/video-files/11851642/11851642-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 5.994,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 GREAT OCEAN ROAD",
+"t0": 2882.283,
+"text": [
+{
+"t": "THE GREAT OCEAN ROAD",
+"sub": "The longest war memorial",
+"at": 0.5
+}
+]
+},
+{
+"id": "5738609",
+"key": "twelve_apostles15",
+"url": "https://videos.pexels.com/video-files/5738609/5738609-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 5.994,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 GREAT OCEAN ROAD",
+"t0": 2888.277
+},
+{
+"id": "11851641",
+"key": "cliff13",
+"url": "https://videos.pexels.com/video-files/11851641/11851641-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 5.994,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 GREAT OCEAN ROAD",
+"t0": 2894.271
+},
+{
+"id": "19821145",
+"key": "great_ocean_road3",
+"url": "https://videos.pexels.com/video-files/19821145/19821145-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 5.994,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 GREAT OCEAN ROAD",
+"t0": 2900.265
+},
+{
+"id": "28122931",
+"key": "melbourne8",
+"url": "https://videos.pexels.com/video-files/28122931/12305449_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 5.994,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 GREAT OCEAN ROAD",
+"t0": 2906.259
+},
+{
+"id": "28195610",
+"key": "great_ocean_road1",
+"url": "https://videos.pexels.com/video-files/28195610/12324325_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.538,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 TWELVE APOSTLES",
+"t0": 2912.253,
+"text": [
+{
+"t": "THE TWELVE APOSTLES",
+"sub": "There were never twelve",
+"at": 0.5
+}
+]
+},
+{
+"id": "5738619",
+"key": "twelve_apostles13",
+"url": "https://videos.pexels.com/video-files/5738619/5738619-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.538,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 TWELVE APOSTLES",
+"t0": 2918.791
+},
+{
+"id": "40352988",
+"key": "great_ocean_road6",
+"url": "https://videos.pexels.com/video-files/40352988/17241156_1920_1080_30fps.mp4",
+"start": 14.9,
+"dur": 6.538,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 TWELVE APOSTLES",
+"t0": 2925.329
+},
+{
+"id": "11837504",
+"key": "cliff7",
+"url": "https://videos.pexels.com/video-files/11837504/11837504-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.538,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 TWELVE APOSTLES",
+"t0": 2931.867
+},
+{
+"id": "5738619",
+"key": "twelve_apostles13",
+"url": "https://videos.pexels.com/video-files/5738619/5738619-hd_1920_1080_24fps.mp4",
+"start": 7.34,
+"dur": 6.538,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 TWELVE APOSTLES",
+"t0": 2938.405
+},
+{
+"id": "31225775",
+"key": "tasmania19",
+"url": "https://videos.pexels.com/video-files/31225775/13337438_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.538,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 TWELVE APOSTLES",
+"t0": 2944.943
+},
+{
+"id": "40352988",
+"key": "great_ocean_road6",
+"url": "https://videos.pexels.com/video-files/40352988/17241156_1920_1080_30fps.mp4",
+"start": 21.94,
+"dur": 6.538,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 TWELVE APOSTLES",
+"t0": 2951.481
+},
+{
+"id": "11837504",
+"key": "cliff7",
+"url": "https://videos.pexels.com/video-files/11837504/11837504-uhd_3840_2160_60fps.mp4",
+"start": 6.03,
+"dur": 6.538,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 TWELVE APOSTLES",
+"t0": 2958.019
+},
+{
+"id": "40352988",
+"key": "great_ocean_road6",
+"url": "https://videos.pexels.com/video-files/40352988/17241156_1920_1080_30fps.mp4",
+"start": 28.97,
+"dur": 6.537,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 TWELVE APOSTLES",
+"t0": 2964.557
+},
+{
+"id": "19938104",
+"key": "tasmania2",
+"url": "https://videos.pexels.com/video-files/19938104/19938104-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.827,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 TASMANIA",
+"t0": 2971.094,
+"text": [
+{
+"t": "TASMANIA",
+"sub": "The island at the bottom of the map",
+"at": 0.5
+}
+]
+},
+{
+"id": "15220582",
+"key": "tasmania9",
+"url": "https://videos.pexels.com/video-files/15220582/15220582-hd_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.827,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 TASMANIA",
+"t0": 2977.921
+},
+{
+"id": "31225775",
+"key": "tasmania19",
+"url": "https://videos.pexels.com/video-files/31225775/13337438_3840_2160_60fps.mp4",
+"start": 6.03,
+"dur": 6.827,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 TASMANIA",
+"t0": 2984.748
+},
+{
+"id": "26596219",
+"key": "tasmania17",
+"url": "https://videos.pexels.com/video-files/26596219/11969025_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.827,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 TASMANIA",
+"t0": 2991.575
+},
+{
+"id": "4168991",
+"key": "devil4",
+"url": "https://videos.pexels.com/video-files/4168991/4168991-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.827,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 TASMANIA",
+"t0": 2998.402
+},
+{
+"id": "35175987",
+"key": "tasmania11",
+"url": "https://videos.pexels.com/video-files/35175987/14902818_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.827,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 TASMANIA",
+"t0": 3005.229
+},
+{
+"id": "19938104",
+"key": "tasmania2",
+"url": "https://videos.pexels.com/video-files/19938104/19938104-uhd_3840_2160_60fps.mp4",
+"start": 6.26,
+"dur": 6.825,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 TASMANIA",
+"t0": 3012.056
+},
+{
+"id": "31938164",
+"key": "australian_forest14",
+"url": "https://videos.pexels.com/video-files/31938164/13606252_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.105,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 TIGER",
+"t0": 3018.881,
+"text": [
+{
+"t": "THE TASMANIAN TIGER",
+"sub": "Last seen in 1936",
+"at": 0.5
+}
+]
+},
+{
+"id": "20698184",
+"key": "australian_forest4",
+"url": "https://videos.pexels.com/video-files/20698184/20698184-uhd_3840_2160_60fps.mp4",
+"start": 11.26,
+"dur": 6.105,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 TIGER",
+"t0": 3024.986
+},
+{
+"id": "40930028",
+"key": "tasmania4",
+"url": "https://videos.pexels.com/video-files/40930028/17499638_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.105,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 TIGER",
+"t0": 3031.091
+},
+{
+"id": "11854218",
+"key": "eucalyptus6",
+"url": "https://videos.pexels.com/video-files/11854218/11854218-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.105,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 TIGER",
+"t0": 3037.196
+},
+{
+"id": "31938164",
+"key": "australian_forest14",
+"url": "https://videos.pexels.com/video-files/31938164/13606252_3840_2160_30fps.mp4",
+"start": 6.91,
+"dur": 6.104,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 TIGER",
+"t0": 3043.301
+},
+{
+"id": "9973296",
+"key": "australian_forest3",
+"url": "https://videos.pexels.com/video-files/9973296/9973296-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.672,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 WOMBAT",
+"t0": 3049.405,
+"text": [
+{
+"t": "WOMBAT",
+"sub": "The cube mystery",
+"at": 0.5
+}
+]
+},
+{
+"id": "40506443",
+"key": "bush_road5",
+"url": "https://videos.pexels.com/video-files/40506443/17310620_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.672,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 WOMBAT",
+"t0": 3056.077
+},
+{
+"id": "9973297",
+"key": "australian_forest7",
+"url": "https://videos.pexels.com/video-files/9973297/9973297-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.672,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P6 WOMBAT",
+"t0": 3062.749
+},
+{
+"id": "31332743",
+"key": "blue_mountains_australia23",
+"url": "https://videos.pexels.com/video-files/31332743/13373730_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.672,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P6 WOMBAT",
+"t0": 3069.421
+},
+{
+"id": "29365606",
+"key": "western_australia3",
+"url": "https://videos.pexels.com/video-files/29365606/12652241_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.674,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 WOMBAT",
+"t0": 3076.093
+},
+{
+"id": "8415423",
+"key": "pink_lake8",
+"url": "https://videos.pexels.com/video-files/8415423/8415423-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 5.789,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 END",
+"t0": 3082.767,
+"text": [
+{
+"t": "NEXT: THE OLDEST PLACE ON EARTH",
+"sub": "Part 7 of 7",
+"at": 0.5
+}
+]
+},
+{
+"id": "5270405",
+"key": "pink_lake14",
+"url": "https://videos.pexels.com/video-files/5270405/5270405-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 5.789,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 END",
+"t0": 3088.556
+}
+]
+}

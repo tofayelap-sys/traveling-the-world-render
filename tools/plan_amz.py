@@ -41,15 +41,16 @@ for s in secs:
     sp_=P['sections'][s['sec']]; keys=sp_['keys']; span=s['t1']-s['t0']
     n=max(1,round(span/6.5))
     while span/n>8: n+=1
-    while n>1 and span/n<5: n-=1
+    while n>1 and span/n<4.5: n-=1
     base=span/n; t=s['t0']; ki=0
     if s['sec'] in RESV: keys=[RESV[s['sec']]]+[x for x in keys if x!=RESV[s['sec']]]
     for j in range(n):
         d=round(base,3) if j<n-1 else round(s['t1']-t,3)
         prev_id=shots[-1]['id'] if shots else None
-        def fresh(pool,off):
+        def fresh(pool,off,again=False):
             for q in range(len(pool)):
                 kk=pool[(off+q)%len(pool)]
+                if (key2id.get(kk)==prev_id)!=again: continue
                 if kk in RES and RESV.get(s['sec'])!=kk: continue
                 pr=probe.get(key2id.get(kk,''),{}); spd=0.8 if pr.get('fps',25)>=50 else 1.0
                 g=take(kk,d,spd)
@@ -70,6 +71,7 @@ for s in secs:
             reuses[ii]=c+1
             return kk,(ii,round(((0.37+0.61*c)%1.0)*max(0,probe[ii]['dur']-0.3-need)+0.2,2))
         k,got=fresh(keys,ki)
+        if got is None and P.get('again',1): k,got=fresh(keys,ki,True)
         if got is None and P.get('reuse'): k,got=reuse(keys)
         if got is None: k,got=fresh(P['fallback'],ki*7)
         if got is None and P.get('reuse'): k,got=reuse(P['fallback'])

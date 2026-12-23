@@ -1,0 +1,992 @@
+{
+"name": "AUSTRALIA_4K_ch3",
+"a0": 1024.244,
+"a1": 1513.66,
+"audio": "audio_ch3.m4a",
+"shots": [
+{
+"id": "9074953",
+"key": "northern_territory_australia2",
+"url": "https://videos.pexels.com/video-files/9074953/9074953-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.816,
+"move": "pan_l",
+"fps": 24,
+"speed": 1.0,
+"sec": "P3 COLD OPEN",
+"t0": 1024.244
+},
+{
+"id": "27064128",
+"key": "croc2",
+"url": "https://videos.pexels.com/video-files/27064128/12061643_3840_2160_60fps.mp4",
+"start": 4.65,
+"dur": 6.816,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 COLD OPEN",
+"t0": 1031.06
+},
+{
+"id": "27588718",
+"key": "croc14",
+"url": "https://videos.pexels.com/video-files/27588718/12176797_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.816,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P3 COLD OPEN",
+"t0": 1037.876
+},
+{
+"id": "39018582",
+"key": "croc7",
+"url": "https://videos.pexels.com/video-files/39018582/16603785_2880_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.816,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 COLD OPEN",
+"t0": 1044.692
+},
+{
+"id": "39018603",
+"key": "croc6",
+"url": "https://videos.pexels.com/video-files/39018603/16603849_2880_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.613,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 CROCODILES",
+"t0": 1051.508,
+"text": [
+{
+"t": "SALTWATER CROCODILE",
+"sub": "The largest living reptile",
+"at": 0.5
+}
+]
+},
+{
+"id": "30288431",
+"key": "croc10",
+"url": "https://videos.pexels.com/video-files/30288431/12983751_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.613,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 CROCODILES",
+"t0": 1058.121
+},
+{
+"id": "26052515",
+"key": "northern_territory_australia13",
+"url": "https://videos.pexels.com/video-files/26052515/11928233_3840_2160_60fps.mp4",
+"start": 6.19,
+"dur": 6.613,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 CROCODILES",
+"t0": 1064.734
+},
+{
+"id": "26347901",
+"key": "croc3",
+"url": "https://videos.pexels.com/video-files/26347901/11949430_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.613,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 CROCODILES",
+"t0": 1071.347
+},
+{
+"id": "20798092",
+"key": "croc4",
+"url": "https://videos.pexels.com/video-files/20798092/20798092-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.613,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 CROCODILES",
+"t0": 1077.96
+},
+{
+"id": "17095869",
+"key": "croc23",
+"url": "https://videos.pexels.com/video-files/17095869/17095869-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.615,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 CROCODILES",
+"t0": 1084.573
+},
+{
+"id": "29216619",
+"key": "snakeb2",
+"url": "https://videos.pexels.com/video-files/29216619/12612544_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.916,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 THE LIST",
+"t0": 1091.188,
+"text": [
+{
+"t": "INLAND TAIPAN",
+"sub": "The world's most venomous snake",
+"at": 0.5
+}
+]
+},
+{
+"id": "6423035",
+"key": "snakeb7",
+"url": "https://videos.pexels.com/video-files/6423035/6423035-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.916,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 THE LIST",
+"t0": 1098.104
+},
+{
+"id": "9973514",
+"key": "snakeb3",
+"url": "https://videos.pexels.com/video-files/9973514/9973514-hd_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.916,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P3 THE LIST",
+"t0": 1105.02
+},
+{
+"id": "40499525",
+"key": "australian_outback10",
+"url": "https://videos.pexels.com/video-files/40499525/17306705_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.918,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 THE LIST",
+"t0": 1111.936
+},
+{
+"id": "8201238",
+"key": "web1",
+"url": "https://videos.pexels.com/video-files/8201238/8201238-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.347,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 SPIDERS",
+"t0": 1118.854,
+"text": [
+{
+"t": "FUNNEL-WEB SPIDER",
+"sub": "Sydney",
+"at": 0.5
+}
+]
+},
+{
+"id": "5018910",
+"key": "web11",
+"url": "https://videos.pexels.com/video-files/5018910/5018910-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.347,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 SPIDERS",
+"t0": 1125.201
+},
+{
+"id": "28786781",
+"key": "web6",
+"url": "https://videos.pexels.com/video-files/28786781/12477978_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.347,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 SPIDERS",
+"t0": 1131.548
+},
+{
+"id": "33806178",
+"key": "web3",
+"url": "https://videos.pexels.com/video-files/33806178/14349414_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.347,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 SPIDERS",
+"t0": 1137.895
+},
+{
+"id": "40154048",
+"key": "bondi_beach13",
+"url": "https://videos.pexels.com/video-files/40154048/17150423_3840_2160_60fps.mp4",
+"start": 5.81,
+"dur": 6.347,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 SPIDERS",
+"t0": 1144.242
+},
+{
+"id": "33806166",
+"key": "web4",
+"url": "https://videos.pexels.com/video-files/33806166/14349366_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.345,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 SPIDERS",
+"t0": 1150.589
+},
+{
+"id": "5158731",
+"key": "jellyfish12",
+"url": "https://videos.pexels.com/video-files/5158731/5158731-hd_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.825,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 IN THE WATER",
+"t0": 1156.934,
+"text": [
+{
+"t": "BOX JELLYFISH",
+"sub": "Northern waters",
+"at": 0.5
+}
+]
+},
+{
+"id": "2863432",
+"key": "jellyfish9",
+"url": "https://videos.pexels.com/video-files/2863432/2863432-uhd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.825,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "P3 IN THE WATER",
+"t0": 1163.759
+},
+{
+"id": "27303010",
+"key": "jellyfish16",
+"url": "https://videos.pexels.com/video-files/27303010/12115930_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.825,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P3 IN THE WATER",
+"t0": 1170.584
+},
+{
+"id": "7997370",
+"key": "great_white_shark2",
+"url": "https://videos.pexels.com/video-files/7997370/7997370-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.825,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 IN THE WATER",
+"t0": 1177.409
+},
+{
+"id": "10797155",
+"key": "magnetic_island2",
+"url": "https://videos.pexels.com/video-files/10797155/10797155-hd_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.825,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P3 IN THE WATER",
+"t0": 1184.234
+},
+{
+"id": "16526944",
+"key": "jellyfish11",
+"url": "https://videos.pexels.com/video-files/16526944/16526944-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.825,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 IN THE WATER",
+"t0": 1191.059
+},
+{
+"id": "2851009",
+"key": "byron_bay18",
+"url": "https://videos.pexels.com/video-files/2851009/2851009-uhd_4096_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.825,
+"move": "rise",
+"fps": 24,
+"speed": 1.0,
+"sec": "P3 IN THE WATER",
+"t0": 1197.884
+},
+{
+"id": "37446511",
+"key": "cairns8",
+"url": "https://videos.pexels.com/video-files/37446511/15860027_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.825,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 IN THE WATER",
+"t0": 1204.709
+},
+{
+"id": "5756264",
+"key": "byron_bay14",
+"url": "https://videos.pexels.com/video-files/5756264/5756264-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.825,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 IN THE WATER",
+"t0": 1211.534
+},
+{
+"id": "18678666",
+"key": "darwin_australia2",
+"url": "https://videos.pexels.com/video-files/18678666/18678666-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.824,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 IN THE WATER",
+"t0": 1218.359
+},
+{
+"id": "29356265",
+"key": "croc12",
+"url": "https://videos.pexels.com/video-files/29356265/12650924_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.959,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 THE REAL KILLER",
+"t0": 1225.183,
+"text": [
+{
+"t": "THE REAL KILLER",
+"sub": "It is not what you think",
+"at": 0.5
+}
+]
+},
+{
+"id": "36329347",
+"key": "great_white_shark4",
+"url": "https://videos.pexels.com/video-files/36329347/15407608_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.959,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 THE REAL KILLER",
+"t0": 1232.142
+},
+{
+"id": "27979947",
+"key": "brumby11",
+"url": "https://videos.pexels.com/video-files/27979947/12280417_3840_2160_25fps.mp4",
+"start": 7.53,
+"dur": 6.959,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 THE REAL KILLER",
+"t0": 1239.101
+},
+{
+"id": "7030396",
+"key": "galloping_horse3",
+"url": "https://videos.pexels.com/video-files/7030396/7030396-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.959,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 THE REAL KILLER",
+"t0": 1246.06
+},
+{
+"id": "27979831",
+"key": "brumby7",
+"url": "https://videos.pexels.com/video-files/27979831/12280401_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.958,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 THE REAL KILLER",
+"t0": 1253.019
+},
+{
+"id": "38532666",
+"key": "roo2",
+"url": "https://videos.pexels.com/video-files/38532666/16365913_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.381,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 KANGAROO",
+"t0": 1259.977,
+"text": [
+{
+"t": "KANGAROO",
+"sub": "25 feet in one leap",
+"at": 0.5
+}
+]
+},
+{
+"id": "36247533",
+"key": "australian_outback2",
+"url": "https://videos.pexels.com/video-files/36247533/15371971_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.381,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 KANGAROO",
+"t0": 1266.358
+},
+{
+"id": "5795121",
+"key": "kangaroo12",
+"url": "https://videos.pexels.com/video-files/5795121/5795121-uhd_4096_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.381,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 KANGAROO",
+"t0": 1272.739
+},
+{
+"id": "5795120",
+"key": "kangaroo20",
+"url": "https://videos.pexels.com/video-files/5795120/5795120-uhd_4096_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.381,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 KANGAROO",
+"t0": 1279.12
+},
+{
+"id": "37954592",
+"key": "kangaroo15",
+"url": "https://videos.pexels.com/video-files/37954592/16104711_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.381,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 KANGAROO",
+"t0": 1285.501
+},
+{
+"id": "27048745",
+"key": "kangaroo5",
+"url": "https://videos.pexels.com/video-files/27048745/12056676_1920_1080_24fps.mp4",
+"start": 0.3,
+"dur": 6.381,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P3 KANGAROO",
+"t0": 1291.882
+},
+{
+"id": "20603553",
+"key": "kangaroo3",
+"url": "https://videos.pexels.com/video-files/20603553/20603553-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.381,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 KANGAROO",
+"t0": 1298.263
+},
+{
+"id": "5795267",
+"key": "emu7",
+"url": "https://videos.pexels.com/video-files/5795267/5795267-uhd_4096_2160_25fps.mp4",
+"start": 7.67,
+"dur": 6.381,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 KANGAROO",
+"t0": 1304.644
+},
+{
+"id": "26571960",
+"key": "kangaroo11",
+"url": "https://videos.pexels.com/video-files/26571960/11962004_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.381,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 KANGAROO",
+"t0": 1311.025
+},
+{
+"id": "38532666",
+"key": "roo2",
+"url": "https://videos.pexels.com/video-files/38532666/16365913_3840_2160_30fps.mp4",
+"start": 7.18,
+"dur": 6.383,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 KANGAROO",
+"t0": 1317.406
+},
+{
+"id": "36133170",
+"key": "koala16",
+"url": "https://videos.pexels.com/video-files/36133170/15323102_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.056,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 KOALA",
+"t0": 1323.789,
+"text": [
+{
+"t": "KOALA",
+"sub": "Not a bear",
+"at": 0.5
+}
+]
+},
+{
+"id": "35885956",
+"key": "koalaeat1",
+"url": "https://videos.pexels.com/video-files/35885956/15220509_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.056,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 KOALA",
+"t0": 1329.845
+},
+{
+"id": "28896733",
+"key": "koala10",
+"url": "https://videos.pexels.com/video-files/28896733/12508010_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.056,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 KOALA",
+"t0": 1335.901
+},
+{
+"id": "14915376",
+"key": "koalaeat7",
+"url": "https://videos.pexels.com/video-files/14915376/14915376-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.056,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 KOALA",
+"t0": 1341.957
+},
+{
+"id": "32430673",
+"key": "koala15",
+"url": "https://videos.pexels.com/video-files/32430673/13832349_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.056,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 KOALA",
+"t0": 1348.013
+},
+{
+"id": "28893464",
+"key": "koala14",
+"url": "https://videos.pexels.com/video-files/28893464/12506850_1920_1080_60fps.mp4",
+"start": 0.3,
+"dur": 6.056,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 KOALA",
+"t0": 1354.069
+},
+{
+"id": "35779376",
+"key": "wombat4",
+"url": "https://videos.pexels.com/video-files/35779376/15169492_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.053,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 KOALA",
+"t0": 1360.125
+},
+{
+"id": "35813646",
+"key": "water2",
+"url": "https://videos.pexels.com/video-files/35813646/15184837_1920_1080_50fps.mp4",
+"start": 0.3,
+"dur": 6.963,
+"move": "none",
+"fps": 50,
+"speed": 0.8,
+"sec": "P3 PLATYPUS",
+"t0": 1366.178,
+"text": [
+{
+"t": "PLATYPUS",
+"sub": "The animal nobody believed",
+"at": 0.5
+}
+]
+},
+{
+"id": "34525878",
+"key": "kakadu3",
+"url": "https://videos.pexels.com/video-files/34525878/14628177_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.963,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 PLATYPUS",
+"t0": 1373.141
+},
+{
+"id": "29874204",
+"key": "australian_forest16",
+"url": "https://videos.pexels.com/video-files/29874204/12826563_1920_1080_30fps.mp4",
+"start": 0.3,
+"dur": 6.963,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 PLATYPUS",
+"t0": 1380.104
+},
+{
+"id": "20636121",
+"key": "australian_forest2",
+"url": "https://videos.pexels.com/video-files/20636121/20636121-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.963,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 PLATYPUS",
+"t0": 1387.067
+},
+{
+"id": "35813646",
+"key": "water2",
+"url": "https://videos.pexels.com/video-files/35813646/15184837_1920_1080_50fps.mp4",
+"start": 6.37,
+"dur": 6.961,
+"move": "none",
+"fps": 50,
+"speed": 0.8,
+"sec": "P3 PLATYPUS",
+"t0": 1394.03
+},
+{
+"id": "38107189",
+"key": "cassowary7",
+"url": "https://videos.pexels.com/video-files/38107189/16180193_3840_2160_24fps.mp4",
+"start": 0.3,
+"dur": 6.517,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P3 CASSOWARY",
+"t0": 1400.991,
+"text": [
+{
+"t": "CASSOWARY",
+"sub": "A living dinosaur",
+"at": 0.5
+}
+]
+},
+{
+"id": "7723100",
+"key": "cassowary1",
+"url": "https://videos.pexels.com/video-files/7723100/7723100-hd_1920_1080_25fps.mp4",
+"start": 0.3,
+"dur": 6.517,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 CASSOWARY",
+"t0": 1407.508
+},
+{
+"id": "12999511",
+"key": "daintree_rainforest1",
+"url": "https://videos.pexels.com/video-files/12999511/12999511-uhd_3840_2160_24fps.mp4",
+"start": 7.53,
+"dur": 6.517,
+"move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P3 CASSOWARY",
+"t0": 1414.025
+},
+{
+"id": "38556973",
+"key": "cassowary3",
+"url": "https://videos.pexels.com/video-files/38556973/16376977_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.515,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 CASSOWARY",
+"t0": 1420.542
+},
+{
+"id": "33191829",
+"key": "kookaburra8",
+"url": "https://videos.pexels.com/video-files/33191829/14146308_4096_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.532,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 MAGPIE",
+"t0": 1427.057,
+"text": [
+{
+"t": "SWOOPING SEASON",
+"sub": "Every spring",
+"at": 0.5
+}
+]
+},
+{
+"id": "13780153",
+"key": "magpie9",
+"url": "https://videos.pexels.com/video-files/13780153/13780153-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.532,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 MAGPIE",
+"t0": 1433.589
+},
+{
+"id": "40154054",
+"key": "bondi_beach22",
+"url": "https://videos.pexels.com/video-files/40154054/17150477_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.532,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 MAGPIE",
+"t0": 1440.121
+},
+{
+"id": "39575836",
+"key": "magpie16",
+"url": "https://videos.pexels.com/video-files/39575836/16867729_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.532,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 MAGPIE",
+"t0": 1446.653
+},
+{
+"id": "39575832",
+"key": "magpie13",
+"url": "https://videos.pexels.com/video-files/39575832/16867699_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.53,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "P3 MAGPIE",
+"t0": 1453.185
+},
+{
+"id": "29721496",
+"key": "eucalyptus9",
+"url": "https://videos.pexels.com/video-files/29721496/12779068_3840_2160_50fps.mp4",
+"start": 5.91,
+"dur": 6.299,
+"move": "rise",
+"fps": 50,
+"speed": 0.8,
+"sec": "P3 DROP BEAR",
+"t0": 1459.715,
+"text": [
+{
+"t": "DROP BEAR",
+"sub": "Beware of the gum trees",
+"at": 0.5
+}
+]
+},
+{
+"id": "28893464",
+"key": "koala14",
+"url": "https://videos.pexels.com/video-files/28893464/12506850_1920_1080_60fps.mp4",
+"start": 5.64,
+"dur": 6.299,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 DROP BEAR",
+"t0": 1466.014
+},
+{
+"id": "5354588",
+"key": "eucalyptus10",
+"url": "https://videos.pexels.com/video-files/5354588/5354588-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.299,
+"move": "pan_r",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 DROP BEAR",
+"t0": 1472.313
+},
+{
+"id": "14915376",
+"key": "koalaeat7",
+"url": "https://videos.pexels.com/video-files/14915376/14915376-uhd_3840_2160_30fps.mp4",
+"start": 6.86,
+"dur": 6.299,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 DROP BEAR",
+"t0": 1478.612
+},
+{
+"id": "20698184",
+"key": "australian_forest4",
+"url": "https://videos.pexels.com/video-files/20698184/20698184-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.299,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 DROP BEAR",
+"t0": 1484.911
+},
+{
+"id": "37400821",
+"key": "kookaburra6",
+"url": "https://videos.pexels.com/video-files/37400821/15840444_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.299,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P3 DROP BEAR",
+"t0": 1491.21
+},
+{
+"id": "29721496",
+"key": "eucalyptus9",
+"url": "https://videos.pexels.com/video-files/29721496/12779068_3840_2160_50fps.mp4",
+"start": 11.45,
+"dur": 6.302,
+"move": "none",
+"fps": 50,
+"speed": 0.8,
+"sec": "P3 DROP BEAR",
+"t0": 1497.509
+},
+{
+"id": "34347759",
+"key": "manta10",
+"url": "https://videos.pexels.com/video-files/34347759/14551956_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 4.925,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 END",
+"t0": 1503.811,
+"text": [
+{
+"t": "NEXT: THE GREAT BARRIER REEF",
+"sub": "Part 4 of 7",
+"at": 0.5
+}
+]
+},
+{
+"id": "35569887",
+"key": "seat2",
+"url": "https://videos.pexels.com/video-files/35569887/15071948_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 4.924,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P3 END",
+"t0": 1508.736
+}
+]
+}
