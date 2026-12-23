@@ -1,0 +1,30 @@
+sfx|kookaburra|Kookaburra;Dacelo novaeguineae;Dacelo;Laughing kookaburra
+sfx|magpie|Australian magpie;Gymnorhina tibicen;Cracticus tibicen
+sfx|didgeridoo|Didgeridoo;Didjeridu;Yidaki
+sfx|raven|Corvus coronoides;Australian raven
+sfx|devil|Tasmanian devil;Sarcophilus
+sfx|koala|Koala;Phascolarctos
+sfx|cockatoo|Cacatua galerita;Sulphur-crested;Cockatoo;Cacatua
+sfx|whale|Humpback whale;Humpback;Megaptera;Whale song
+sfx|emu|Dromaius;Emu
+sfx|gallop|Horse gallop;Gallop;Horses gallop;Horse
+sfx|sheep|Sheep;Bleating;Ovis aries
+sfx|truck|Truck;Lorry;Diesel truck
+sfx|train|Freight train;Train passing;Train
+sfx|propplane|Propeller;Cessna;Airplane;Aircraft
+sfx|machinegun|Machine gun;Maschinengewehr;Gunfire;Gunshot
+sfx|radio|Radio static;Shortwave;Static;White noise
+sfx|tram|Tram bell;Tram;Streetcar
+sfx|fireworks|Fireworks;Feuerwerk
+sfx|cicadas|Cicada;Cicadas
+sfx|lyrebird|Menura;Lyrebird;Superb lyrebird
+sfx|crocodile|Crocodile;Crocodylus;Alligator
+sfx|camel|Camel;Camelus
+music|clair|Clair de lune (Claude Debussy);Clair de lune;Claude Debussy - Clair;Debussy - Clair;Claude Debussy
+music|gymno|Gymnopedie No. 1;Gymnopédie No. 1;Erik Satie - gymno;Erik Satie;Satie
+music|nocturne|Frederic Chopin - Nocturne;Chopin - Nocturne;Nocturne;Chopin
+music|pastoral1|Ludwig van Beethoven - symphony no. 6;Beethoven - Symphony No. 6;Beethoven Symphony No. 6;Ludwig van Beethoven - Symphonie 6
+music|arabesque|Claude Debussy - Premi;Deux arabesques;Debussy Arabesque;Arabesque
+music|aquarium|Camille Saint-Saëns - Le Carnaval;Aquarium;Saint-Saëns - The Carnival;The Carnival of the Animals
+music|schubert8|Schubert Symphony No. 8;Franz Schubert - Symphony No. 8;Schubert - Symphony;Unfinished Symphony
+music|brahms3|Brahms - Symphony No. 3;Johannes Brahms - Symphony;Brahms Symphony
