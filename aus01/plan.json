@@ -1,0 +1,1591 @@
+{
+ "name": "AUSTRALIA_4K",
+ "reserve": {},
+ "reuse": false,
+ "max_reuse": 1,
+ "sections": {
+  "P1 COLD OPEN": {
+   "keys": [
+    "australian_outback1",
+    "australian_outback12",
+    "emu7",
+    "emu13",
+    "australian_outback4"
+   ],
+   "music": "hebrides"
+  },
+  "P1 PROMISE": {
+   "keys": [
+    "byron_bay9",
+    "redback3",
+    "brumby11",
+    "great_barrier_reef18",
+    "daintree_rainforest1",
+    "great_ocean_road6"
+   ],
+   "music": "hebrides"
+  },
+  "P1 HOW EMPTY": {
+   "keys": [
+    "australian_outback11",
+    "australian_outback10",
+    "australian_outback3",
+    "australian_outback8",
+    "australia19",
+    "bondi_beach13",
+    "gold_coast7",
+    "western_australia1"
+   ],
+   "music": "hebrides",
+   "card": [
+    "THE EMPTY CONTINENT",
+    "Australia, from the air"
+   ]
+  },
+  "P1 WHY EMPTY": {
+   "keys": [
+    "australian_outback18",
+    "salt_lake3",
+    "northern_territory_australia16",
+    "dust_storm15",
+    "australian_outback6",
+    "australian_outback21"
+   ],
+   "music": "dvorak_largo",
+   "card": [
+    "WHY IS IT RED?",
+    "Hundreds of millions of years of rust"
+   ]
+  },
+  "P1 CATTLE STATION": {
+   "keys": [
+    "cattle5",
+    "windmill3",
+    "bush_road13",
+    "australian_outback9",
+    "windmill7"
+   ],
+   "music": "dvorak_largo",
+   "card": [
+    "ANNA CREEK STATION",
+    "South Australia"
+   ]
+  },
+  "P1 FLYING DOCTOR": {
+   "keys": [
+    "bush_road8",
+    "plane3",
+    "plane13",
+    "plane1",
+    "australian_outback15",
+    "plane5"
+   ],
+   "music": "dvorak_largo",
+   "card": [
+    "THE FLYING DOCTOR",
+    "Since 1928"
+   ]
+  },
+  "P1 SCHOOL": {
+   "keys": [
+    "australian_outback20",
+    "dish3",
+    "sat3",
+    "australian_outback5"
+   ],
+   "music": "mend_italian",
+   "card": [
+    "SCHOOL OF THE AIR",
+    "Since 1951"
+   ]
+  },
+  "P1 STRAIGHT ROAD": {
+   "keys": [
+    "australian_outback18",
+    "australian_outback12",
+    "australian_outback8",
+    "road_train13",
+    "road_train13"
+   ],
+   "music": "mend_italian",
+   "card": [
+    "THE STRAIGHTEST ROAD",
+    "Nullarbor Plain"
+   ]
+  },
+  "P1 SKYLAB": {
+   "keys": [
+    "earth1",
+    "milky_way4",
+    "sat4",
+    "western_australia7",
+    "western_australia8",
+    "western_australia22",
+    "western_australia14",
+    "western_australia5"
+   ],
+   "music": "mozart_turca",
+   "card": [
+    "THE NIGHT SKYLAB FELL",
+    "Esperance, 1979"
+   ]
+  },
+  "P1 ROAD TRAINS": {
+   "keys": [
+    "road_train1",
+    "australian_outback14",
+    "australian_outback22",
+    "roo6"
+   ],
+   "music": "mountainking",
+   "card": [
+    "ROAD TRAINS",
+    "170 feet long"
+   ]
+  },
+  "P1 THE FENCE": {
+   "keys": [
+    "great_ocean_road6",
+    "australian_outback10",
+    "dingo10",
+    "sheep_farm4",
+    "sheep_farm14",
+    "kalbarri1",
+    "bush_road12"
+   ],
+   "music": "borodin_steppes",
+   "card": [
+    "THE DINGO FENCE",
+    "Nearly 3,500 miles"
+   ]
+  },
+  "P1 DIG TREE": {
+   "keys": [
+    "galloping_horse15",
+    "camel9",
+    "dust_storm3",
+    "northern_territory_australia14",
+    "australian_outback7",
+    "northern_territory_australia17",
+    "eucalyptus11",
+    "northern_territory_australia13",
+    "campfire_night4"
+   ],
+   "music": "grieg_aase",
+   "card": [
+    "THE DIG TREE",
+    "Cooper Creek, 1861"
+   ]
+  },
+  "P1 WRONG TURN": {
+   "keys": [
+    "northern_territory_australia15",
+    "australian_outback4",
+    "uluru1"
+   ],
+   "music": "moldau"
+  },
+  "P1 END": {
+   "keys": [
+    "uluru1",
+    "uluru1"
+   ],
+   "music": "moldau",
+   "card": [
+    "NEXT: THE RED HEART",
+    "Part 2 of 7"
+   ]
+  },
+  "P2 COLD OPEN": {
+   "keys": [
+    "uluru1",
+    "uluru_px1",
+    "uluru1",
+    "australian_outback17",
+    "ayers_rock1"
+   ],
+   "music": "borodin_steppes"
+  },
+  "P2 ULURU": {
+   "keys": [
+    "ayers_rock1",
+    "northern_territory_australia12",
+    "karijini14",
+    "kalbarri20",
+    "ayers_rock1",
+    "australian_outback4",
+    "australian_outback6"
+   ],
+   "music": "borodin_steppes",
+   "card": [
+    "ULURU",
+    "1,142 feet high"
+   ]
+  },
+  "P2 ULURU RAIN": {
+   "keys": [
+    "karijini11",
+    "karijini15",
+    "karijini13"
+   ],
+   "music": "borodin_steppes",
+   "card": [
+    "WHEN THE DESERT RAINS",
+    "A sight few visitors ever see"
+   ]
+  },
+  "P2 ANANGU": {
+   "keys": [
+    "flag1",
+    "ayers_rock1",
+    "campfire_night11",
+    "australian_outback21",
+    "uluru1",
+    "ayers_rock1",
+    "australian_outback19",
+    "australian_outback11"
+   ],
+   "music": "dvorak_largo",
+   "card": [
+    "THE ANANGU",
+    "Traditional owners of Uluru"
+   ]
+  },
+  "P2 SORRY ROCKS": {
+   "keys": [
+    "australian_outback6",
+    "australian_outback14",
+    "karijini9",
+    "australian_outback20"
+   ],
+   "music": "dvorak_largo",
+   "card": [
+    "SORRY ROCKS",
+    "The stones that come back"
+   ]
+  },
+  "P2 AZARIA": {
+   "keys": [
+    "campfire_night3",
+    "australian_outback17",
+    "milky_way2",
+    "jail1",
+    "jail3",
+    "bush_road12",
+    "ayers_rock1",
+    "eucalyptus9",
+    "bush_road2"
+   ],
+   "music": "grieg_aase",
+   "card": [
+    "A DINGO TOOK MY BABY",
+    "August 1980"
+   ]
+  },
+  "P2 KATA TJUTA": {
+   "keys": [
+    "northern_territory_australia15",
+    "northern_territory_australia15",
+    "pinnacles_desert13",
+    "northern_territory_australia15",
+    "australian_outback4"
+   ],
+   "music": "dvorak_largo",
+   "card": [
+    "KATA TJUTA",
+    "Many Heads"
+   ]
+  },
+  "P2 CAMELS": {
+   "keys": [
+    "camel9",
+    "camel24",
+    "tship1",
+    "camel14",
+    "dust_storm15",
+    "camel2",
+    "camel22",
+    "camel24"
+   ],
+   "music": "saintsaens_bacchanale",
+   "card": [
+    "WILD CAMELS",
+    "In Australia?"
+   ]
+  },
+  "P2 UNDERGROUND TOWN": {
+   "keys": [
+    "mining2",
+    "dust_storm14",
+    "opal1",
+    "pinnacles_desert10",
+    "mining8",
+    "cave2",
+    "cave3",
+    "mining10",
+    "australian_outback12",
+    "cave2",
+    "cave3",
+    "mining2"
+   ],
+   "music": "mend_italian",
+   "card": [
+    "COOBER PEDY",
+    "The town that lives underground"
+   ]
+  },
+  "P2 OPAL": {
+   "keys": [
+    "opal1",
+    "gem3",
+    "salt_lake9",
+    "shark_bay17"
+   ],
+   "music": "mend_italian",
+   "card": [
+    "OPAL",
+    "A rainbow made of sand"
+   ]
+  },
+  "P2 LAKE": {
+   "keys": [
+    "salt_lake3",
+    "salt_lake2",
+    "northern_territory_australia9",
+    "northern_territory_australia6",
+    "pelican14",
+    "pelican1",
+    "pelican21"
+   ],
+   "music": "moldau",
+   "card": [
+    "KATI THANDA, LAKE EYRE",
+    "The sea that appears in a desert"
+   ]
+  },
+  "P2 STARS": {
+   "keys": [
+    "milky_way6",
+    "milky_way4",
+    "milky_way2",
+    "milky_way7",
+    "milky_way1",
+    "campfire_night4"
+   ],
+   "music": "clair",
+   "card": [
+    "THE EMU IN THE SKY",
+    "Aboriginal astronomy"
+   ]
+  },
+  "P2 END": {
+   "keys": [
+    "croc13"
+   ],
+   "music": "clair",
+   "card": [
+    "NEXT: THE DEADLIEST ANIMALS",
+    "Part 3 of 7"
+   ]
+  },
+  "P3 COLD OPEN": {
+   "keys": [
+    "northern_territory_australia2",
+    "croc1",
+    "croc2",
+    "croc7"
+   ],
+   "music": "saintsaens_bacchanale"
+  },
+  "P3 CROCODILES": {
+   "keys": [
+    "croc5",
+    "croc9",
+    "northern_territory_australia13",
+    "croc3",
+    "croc4",
+    "northern_territory_australia9"
+   ],
+   "music": "saintsaens_bacchanale",
+   "card": [
+    "SALTWATER CROCODILE",
+    "The largest living reptile"
+   ]
+  },
+  "P3 THE LIST": {
+   "keys": [
+    "snakec1",
+    "snakec2",
+    "snakec5",
+    "australian_outback10"
+   ],
+   "music": "mozart_turca",
+   "card": [
+    "INLAND TAIPAN",
+    "The world's most venomous snake"
+   ]
+  },
+  "P3 SPIDERS": {
+   "keys": [
+    "web2",
+    "australia22",
+    "web6",
+    "web7",
+    "web3",
+    "web8"
+   ],
+   "music": "mozart_turca",
+   "card": [
+    "FUNNEL-WEB SPIDER",
+    "Sydney"
+   ]
+  },
+  "P3 IN THE WATER": {
+   "keys": [
+    "jellyfish12",
+    "jellyfish9",
+    "jellyfish16",
+    "great_white_shark2",
+    "magnetic_island2",
+    "magnetic_island1",
+    "jellyfish11",
+    "byron_bay18",
+    "cairns8",
+    "byron_bay14",
+    "darwin_australia2"
+   ],
+   "music": "hebrides",
+   "card": [
+    "BOX JELLYFISH",
+    "Northern waters"
+   ]
+  },
+  "P3 THE REAL KILLER": {
+   "keys": [
+    "croc6",
+    "brumby11",
+    "galloping_horse3",
+    "brumby7",
+    "brumby17"
+   ],
+   "music": "mend_italian",
+   "card": [
+    "THE REAL KILLER",
+    "It is not what you think"
+   ]
+  },
+  "P3 KANGAROO": {
+   "keys": [
+    "kangaroo7",
+    "roo2",
+    "australian_outback2",
+    "kangaroo12",
+    "kangaroo20",
+    "kangaroo15",
+    "kangaroo5",
+    "kangaroo3",
+    "emu7",
+    "kangaroo11"
+   ],
+   "music": "grieg_morning",
+   "card": [
+    "KANGAROO",
+    "25 feet in one leap"
+   ]
+  },
+  "P3 KOALA": {
+   "keys": [
+    "koala16",
+    "koalaeat1",
+    "koala10",
+    "koalaeat7",
+    "koala15",
+    "koala14",
+    "wombat4"
+   ],
+   "music": "clair",
+   "card": [
+    "KOALA",
+    "Not a bear"
+   ]
+  },
+  "P3 PLATYPUS": {
+   "keys": [
+    "water2",
+    "kakadu3",
+    "australian_forest16",
+    "water3",
+    "australian_forest2"
+   ],
+   "music": "mozart_turca",
+   "card": [
+    "PLATYPUS",
+    "The animal nobody believed"
+   ]
+  },
+  "P3 CASSOWARY": {
+   "keys": [
+    "cassowary7",
+    "cassowary1",
+    "daintree_rainforest1",
+    "cassowary3"
+   ],
+   "music": "borodin_steppes",
+   "card": [
+    "CASSOWARY",
+    "A living dinosaur"
+   ]
+  },
+  "P3 MAGPIE": {
+   "keys": [
+    "kookaburra8",
+    "magpie9",
+    "bondi_beach22",
+    "magpie16",
+    "magpie13"
+   ],
+   "music": "mountainking",
+   "card": [
+    "SWOOPING SEASON",
+    "Every spring"
+   ]
+  },
+  "P3 DROP BEAR": {
+   "keys": [
+    "eucalyptus9",
+    "koala14",
+    "eucalyptus10",
+    "koalaeat7",
+    "australian_forest4",
+    "kookaburra6",
+    "wombat4"
+   ],
+   "music": "mend_italian",
+   "card": [
+    "DROP BEAR",
+    "Beware of the gum trees"
+   ]
+  },
+  "P3 END": {
+   "keys": [
+    "manta10",
+    "great_barrier_reef23"
+   ],
+   "music": "moldau",
+   "card": [
+    "NEXT: THE GREAT BARRIER REEF",
+    "Part 4 of 7"
+   ]
+  },
+  "P4 COLD OPEN": {
+   "keys": [
+    "fraser_island1",
+    "great_barrier_reef23",
+    "great_barrier_reef18",
+    "magnetic_island3",
+    "great_barrier_reef5"
+   ],
+   "music": "moldau"
+  },
+  "P4 THE BUILDERS": {
+   "keys": [
+    "great_barrier_reef11",
+    "great_barrier_reef8",
+    "manta8",
+    "seat1",
+    "shark_bay4"
+   ],
+   "music": "moldau",
+   "card": [
+    "THE GREAT BARRIER REEF",
+    "1,400 miles long"
+   ]
+  },
+  "P4 NEMO": {
+   "keys": [
+    "clownfish1",
+    "great_barrier_reef3",
+    "clownfish20",
+    "clownfish9"
+   ],
+   "music": "grieg_morning",
+   "card": [
+    "CLOWNFISH",
+    "The part the movie left out"
+   ]
+  },
+  "P4 SPAWNING": {
+   "keys": [
+    "moon5",
+    "reef1",
+    "reef2",
+    "great_barrier_reef19",
+    "reef3"
+   ],
+   "music": "clair",
+   "card": [
+    "THE NIGHT THE REEF EXPLODES",
+    "Once a year"
+   ]
+  },
+  "P4 TURTLES": {
+   "keys": [
+    "seat2",
+    "hatch3",
+    "hatch4",
+    "hatch5",
+    "seat3"
+   ],
+   "music": "clair",
+   "card": [
+    "RAINE ISLAND",
+    "Green turtle capital of the world"
+   ]
+  },
+  "P4 BLEACHING": {
+   "keys": [
+    "great_barrier_reef15",
+    "great_barrier_reef18",
+    "great_barrier_reef22",
+    "great_barrier_reef12",
+    "reef4",
+    "manta3"
+   ],
+   "music": "brahms3",
+   "card": [
+    "CORAL BLEACHING",
+    "The reef under pressure"
+   ]
+  },
+  "P4 COOK": {
+   "keys": [
+    "tship2",
+    "tship3",
+    "tship4",
+    "moon3",
+    "tship5",
+    "byron_bay13",
+    "darwin_australia17",
+    "great_barrier_reef10"
+   ],
+   "music": "hebrides",
+   "card": [
+    "THE ENDEAVOUR",
+    "June 1770"
+   ]
+  },
+  "P4 WHITSUNDAYS": {
+   "keys": [
+    "western_australia14",
+    "whitsundays8",
+    "western_australia8",
+    "western_australia10",
+    "western_australia13"
+   ],
+   "music": "moldau",
+   "card": [
+    "WHITSUNDAYS",
+    "98 percent pure silica"
+   ]
+  },
+  "P4 KGARI": {
+   "keys": [
+    "fraser_island14",
+    "fraser_island4",
+    "fraser_island6",
+    "fraser_island9",
+    "fraser_island18",
+    "fraser_island8",
+    "fraser_island23",
+    "fraser_island2"
+   ],
+   "music": "moldau",
+   "card": [
+    "K'GARI",
+    "The largest sand island on Earth"
+   ]
+  },
+  "P4 DAINTREE": {
+   "keys": [
+    "daintree_rainforest7",
+    "daintree_rainforest1",
+    "daintree_rainforest5",
+    "daintree_rainforest6",
+    "daintree_rainforest9"
+   ],
+   "music": "borodin_steppes",
+   "card": [
+    "DAINTREE RAINFOREST",
+    "Older than the Amazon"
+   ]
+  },
+  "P4 WHALES": {
+   "keys": [
+    "humpback_whale4",
+    "humpback_whale13",
+    "humpback_whale5",
+    "humpback_whale6"
+   ],
+   "music": "dvorak_largo",
+   "card": [
+    "HUMPBACK WHALES",
+    "A comeback story"
+   ]
+  },
+  "P4 PRIME MINISTER": {
+   "keys": [
+    "great_ocean_road10",
+    "big_wave_surfing1",
+    "big_wave_surfing12",
+    "byron_bay13",
+    "great_ocean_road22",
+    "big_wave_surfing16",
+    "great_ocean_road11",
+    "big_wave_surfing20",
+    "bondi_beach21",
+    "melbourne12",
+    "bondi_beach11",
+    "big_wave_surfing22",
+    "bondi_beach17",
+    "fraser_island21"
+   ],
+   "music": "brahms3",
+   "card": [
+    "THE PRIME MINISTER WHO VANISHED",
+    "December 17th, 1967"
+   ]
+  },
+  "P4 END": {
+   "keys": [
+    "kalbarri13",
+    "kalbarri10"
+   ],
+   "music": "hebrides",
+   "card": [
+    "NEXT: THE OLDEST CULTURE ON EARTH",
+    "Part 5 of 7"
+   ]
+  },
+  "P5 COLD OPEN": {
+   "keys": [
+    "kalbarri8",
+    "kalbarri16",
+    "northern_territory_australia12"
+   ],
+   "music": "dvorak_largo"
+  },
+  "P5 FIRST PEOPLE": {
+   "keys": [
+    "northern_territory_australia15",
+    "campfire_night11",
+    "kakadu5",
+    "campfire_night4",
+    "northern_territory_australia7",
+    "flag1",
+    "australian_outback4"
+   ],
+   "music": "dvorak_largo",
+   "card": [
+    "65,000 YEARS",
+    "The first Australians"
+   ]
+  },
+  "P5 ROCK ART": {
+   "keys": [
+    "ayers_rock1",
+    "karijini14",
+    "kangaroo15",
+    "australian_outback11",
+    "northern_territory_australia14",
+    "bush_road12",
+    "kalbarri2",
+    "western_australia20",
+    "kalbarri9"
+   ],
+   "music": "dvorak_largo",
+   "card": [
+    "SONGLINES",
+    "A map you can sing"
+   ]
+  },
+  "P5 CONVICTS": {
+   "keys": [
+    "tship6",
+    "tship7",
+    "jail4",
+    "tship8",
+    "jail2",
+    "jail1",
+    "bridge15",
+    "fremantle14",
+    "australia5"
+   ],
+   "music": "hebrides",
+   "card": [
+    "THE FIRST FLEET",
+    "January 1788"
+   ]
+  },
+  "P5 THE COST": {
+   "keys": [
+    "northern_territory_australia17",
+    "campfire_night3",
+    "australian_outback23",
+    "kalbarri20",
+    "flag1",
+    "australian_outback19",
+    "northern_territory_australia6",
+    "bush_road2"
+   ],
+   "music": "grieg_aase",
+   "card": [
+    "SORRY",
+    "February 13th, 2008"
+   ]
+  },
+  "P5 GOLD": {
+   "keys": [
+    "goldpan6",
+    "goldpan8",
+    "goldpan7",
+    "goldpan3",
+    "eucalyptus10",
+    "goldb1",
+    "goldpan5"
+   ],
+   "music": "mend_italian",
+   "card": [
+    "GOLD RUSH",
+    "1851"
+   ]
+  },
+  "P5 NED KELLY": {
+   "keys": [
+    "galloping_horse3",
+    "campfire_night4",
+    "australian_forest4",
+    "galloping_horse17",
+    "bush_road2",
+    "eucalyptus9",
+    "bushfire6",
+    "armor1",
+    "melbourne18"
+   ],
+   "music": "brahms3",
+   "card": [
+    "NED KELLY",
+    "Glenrowan, June 1880"
+   ]
+  },
+  "P5 RABBITS": {
+   "keys": [
+    "rabbit1",
+    "rabbit9",
+    "rabbit4",
+    "rabbit20",
+    "dust_storm15",
+    "bush_road13",
+    "rabbit8"
+   ],
+   "music": "mozart_turca",
+   "card": [
+    "THE RABBIT INVASION",
+    "1859"
+   ]
+  },
+  "P5 TOADS": {
+   "keys": [
+    "sugar_cane_field5",
+    "toadb1",
+    "sugar_cane_field16",
+    "toadb2",
+    "toadb3"
+   ],
+   "music": "saintsaens_bacchanale",
+   "card": [
+    "CANE TOADS",
+    "1935"
+   ]
+  },
+  "P5 EMU WAR": {
+   "keys": [
+    "australian_outback10",
+    "wheat_field17",
+    "emu7",
+    "emu8",
+    "wheat_field12",
+    "dust_storm6",
+    "emu9",
+    "emux15",
+    "wheat_field16",
+    "dust_storm3",
+    "emu19",
+    "emu13",
+    "emu1",
+    "wheat_field23",
+    "emux2",
+    "emu_px2",
+    "kangaroo11",
+    "australian_outback18"
+   ],
+   "music": "mountainking",
+   "card": [
+    "THE GREAT EMU WAR",
+    "Western Australia, 1932"
+   ]
+  },
+  "P5 END": {
+   "keys": [
+    "opera28",
+    "australia15"
+   ],
+   "music": "moldau",
+   "card": [
+    "NEXT: THE GREAT CITIES",
+    "Part 6 of 7"
+   ]
+  },
+  "P6 COLD OPEN": {
+   "keys": [
+    "opera3",
+    "australia9",
+    "opera7",
+    "opera14",
+    "australia15"
+   ],
+   "music": "moldau"
+  },
+  "P6 OPERA HOUSE": {
+   "keys": [
+    "opera1",
+    "opera8",
+    "opera2",
+    "opera6",
+    "opera16",
+    "sydney3",
+    "opera22",
+    "opera9"
+   ],
+   "music": "moldau",
+   "card": [
+    "SYDNEY OPERA HOUSE",
+    "Opened in 1973"
+   ]
+  },
+  "P6 HARBOUR BRIDGE": {
+   "keys": [
+    "bridge15",
+    "australia23",
+    "bridge13",
+    "sydney2",
+    "australia17",
+    "fw1",
+    "fw3",
+    "australia1"
+   ],
+   "music": "mend_italian",
+   "card": [
+    "SYDNEY HARBOUR BRIDGE",
+    "The Coathanger"
+   ]
+  },
+  "P6 BONDI": {
+   "keys": [
+    "bondi_beach4",
+    "bondi_beach12",
+    "bondi_beach10",
+    "bondi_beach20",
+    "bondi_beach8",
+    "bondi_beach18",
+    "bondi_beach5"
+   ],
+   "music": "hebrides",
+   "card": [
+    "BONDI BEACH",
+    "Black Sunday, 1938"
+   ]
+  },
+  "P6 GOLD COAST": {
+   "keys": [
+    "gold_coast9",
+    "gold_coast4",
+    "gold_coast22",
+    "great_white_shark4",
+    "great_ocean_road9",
+    "great_white_shark7",
+    "gold_coast11"
+   ],
+   "music": "saintsaens_bacchanale",
+   "card": [
+    "GOLD COAST",
+    "Queensland"
+   ]
+  },
+  "P6 BLUE MOUNTAINS": {
+   "keys": [
+    "blue_mountains_australia2",
+    "blue_mountains_australia4",
+    "blue_mountains_australia9",
+    "blue_mountains_australia10",
+    "blue_mountains_australia12",
+    "blue_mountains_australia21",
+    "blue_mountains_australia7",
+    "blue_mountains_australia17"
+   ],
+   "music": "borodin_steppes",
+   "card": [
+    "BLUE MOUNTAINS",
+    "Why are they blue?"
+   ]
+  },
+  "P6 MELBOURNE": {
+   "keys": [
+    "melbourne1",
+    "melbourne7",
+    "melbourne5",
+    "mtram1",
+    "melbourne19",
+    "coffee11",
+    "melbourne12",
+    "melbourne18"
+   ],
+   "music": "mend_italian",
+   "card": [
+    "MELBOURNE",
+    "Almost called Batmania"
+   ]
+  },
+  "P6 CAPITAL": {
+   "keys": [
+    "australia22",
+    "melbourne2",
+    "adelaide22"
+   ],
+   "music": "mozart_turca",
+   "card": [
+    "CANBERRA",
+    "A capital born from an argument"
+   ]
+  },
+  "P6 GREAT OCEAN ROAD": {
+   "keys": [
+    "great_ocean_road3",
+    "twelve_apostles15",
+    "great_ocean_road16",
+    "great_ocean_road10",
+    "melbourne8"
+   ],
+   "music": "hebrides",
+   "card": [
+    "THE GREAT OCEAN ROAD",
+    "The longest war memorial"
+   ]
+  },
+  "P6 TWELVE APOSTLES": {
+   "keys": [
+    "great_ocean_road1",
+    "twelve_apostles13",
+    "gor2b",
+    "great_ocean_road6",
+    "gor12b",
+    "twelve_apostles13",
+    "kalbarri3",
+    "great_ocean_road6",
+    "tasmania19"
+   ],
+   "music": "hebrides",
+   "card": [
+    "THE TWELVE APOSTLES",
+    "There were never twelve"
+   ]
+  },
+  "P6 TASMANIA": {
+   "keys": [
+    "tasmania2",
+    "tasmania9",
+    "tasmania19",
+    "tasmania17",
+    "australian_forest2",
+    "devil1",
+    "tasmania11"
+   ],
+   "music": "brahms3",
+   "card": [
+    "TASMANIA",
+    "The island at the bottom of the map"
+   ]
+  },
+  "P6 TIGER": {
+   "keys": [
+    "australian_forest14",
+    "australian_forest4",
+    "tasmania4",
+    "eucalyptus6",
+    "australian_forest6"
+   ],
+   "music": "grieg_aase",
+   "card": [
+    "THE TASMANIAN TIGER",
+    "Last seen in 1936"
+   ]
+  },
+  "P6 WOMBAT": {
+   "keys": [
+    "australian_forest3",
+    "bush_road5",
+    "australian_forest7",
+    "blue_mountains_australia23",
+    "western_australia3"
+   ],
+   "music": "mozart_turca",
+   "card": [
+    "WOMBAT",
+    "The cube mystery"
+   ]
+  },
+  "P6 END": {
+   "keys": [
+    "pink_lake8",
+    "pink_lake14"
+   ],
+   "music": "moldau",
+   "card": [
+    "NEXT: THE OLDEST PLACE ON EARTH",
+    "Part 7 of 7"
+   ]
+  },
+  "P7 COLD OPEN": {
+   "keys": [
+    "karijini9",
+    "pinnacles_desert8",
+    "pink_lake10"
+   ],
+   "music": "moldau"
+  },
+  "P7 PERTH": {
+   "keys": [
+    "perth8",
+    "perth3",
+    "adelaide14",
+    "perth4",
+    "perth7"
+   ],
+   "music": "clair",
+   "card": [
+    "PERTH",
+    "The loneliest big city"
+   ]
+  },
+  "P7 QUOKKA": {
+   "keys": [
+    "western_australia11",
+    "western_australia7",
+    "wombat5",
+    "western_australia17",
+    "fremantle3"
+   ],
+   "music": "grieg_morning",
+   "card": [
+    "ROTTNEST ISLAND",
+    "Home of the quokka"
+   ]
+  },
+  "P7 PINNACLES": {
+   "keys": [
+    "pinnacles_desert4",
+    "pinnacles_desert8",
+    "pinnacles_desert13"
+   ],
+   "music": "borodin_steppes",
+   "card": [
+    "THE PINNACLES",
+    "Once an ocean floor"
+   ]
+  },
+  "P7 PINK LAKE": {
+   "keys": [
+    "pink_lake5",
+    "pink_lake1",
+    "pink_lake14",
+    "pink_lake11",
+    "pink_lake7",
+    "pink_lake4",
+    "pink_lake8"
+   ],
+   "music": "borodin_steppes",
+   "card": [
+    "HUTT LAGOON",
+    "The pink lake"
+   ]
+  },
+  "P7 KARIJINI": {
+   "keys": [
+    "australian_outback19",
+    "karijini1",
+    "karijini3",
+    "karijini11",
+    "karijini13"
+   ],
+   "music": "dvorak_largo",
+   "card": [
+    "KARIJINI",
+    "2.5 billion years old"
+   ]
+  },
+  "P7 OLDEST THING": {
+   "keys": [
+    "australian_outback23",
+    "kalbarri21",
+    "shark_bay8",
+    "shark_bay14",
+    "shark_bay17",
+    "kalbarri4"
+   ],
+   "music": "dvorak_largo",
+   "card": [
+    "THE OLDEST THING ON EARTH",
+    "4.4 billion years"
+   ]
+  },
+  "P7 ROBOT TRAINS": {
+   "keys": [
+    "mining4",
+    "iron_ore_train2",
+    "road_train2",
+    "iron_ore_train4",
+    "mining5",
+    "road_train13"
+   ],
+   "music": "saintsaens_bacchanale",
+   "card": [
+    "THE BIGGEST ROBOTS IN THE WORLD",
+    "The Pilbara"
+   ]
+  },
+  "P7 FIRE": {
+   "keys": [
+    "bushfire3",
+    "bushfire18",
+    "bushfire14",
+    "bushfire6",
+    "burnt_forest1",
+    "burnt_forest5",
+    "burnt_forest17",
+    "eucalyptus19",
+    "bushfire15",
+    "bushfire2"
+   ],
+   "music": "grieg_aase",
+   "card": [
+    "BLACK SUMMER",
+    "2019 to 2020"
+   ]
+  },
+  "P7 IN YOUR POCKET": {
+   "keys": [
+    "melbourne10",
+    "dish1",
+    "milky_way6",
+    "queensland24",
+    "dish11",
+    "moon6",
+    "moon5",
+    "dish14"
+   ],
+   "music": "mend_italian",
+   "card": [
+    "MADE IN AUSTRALIA",
+    "Check your pocket"
+   ]
+  },
+  "P7 DAILY LIFE": {
+   "keys": [
+    "bondi_beach16",
+    "byron_bay4",
+    "bare1",
+    "bondi_beach2",
+    "byron_bay19"
+   ],
+   "music": "mozart_turca",
+   "card": [
+    "G'DAY, MATE",
+    "Life at the edge"
+   ]
+  },
+  "P7 WRONG PLACE": {
+   "keys": [
+    "earth3",
+    "western_australia9",
+    "kalbarri5",
+    "queensland15",
+    "perth18",
+    "perth14",
+    "fremantle11",
+    "byron_bay5",
+    "earth7",
+    "blue_mountains_australia18",
+    "western_australia21"
+   ],
+   "music": "moldau",
+   "card": [
+    "THE CONTINENT IN THE WRONG PLACE",
+    "1994 to 2020"
+   ]
+  },
+  "P7 FINALE": {
+   "keys": [
+    "northern_territory_australia15",
+    "bondi_beach1",
+    "australian_outback3",
+    "milky_way5",
+    "emux15"
+   ],
+   "music": "grieg_morning"
+  },
+  "P7 LAST": {
+   "keys": [
+    "uluru_px1",
+    "australian_outback4"
+   ],
+   "music": "grieg_morning",
+   "card": [
+    "THANK YOU FOR WATCHING",
+    "Subscribe for a new country every other day"
+   ]
+  }
+ },
+ "fallback": [
+  "western_australia4",
+  "western_australia6",
+  "western_australia12",
+  "western_australia15",
+  "western_australia18",
+  "western_australia23",
+  "byron_bay1",
+  "byron_bay6",
+  "byron_bay11",
+  "byron_bay16",
+  "byron_bay17",
+  "byron_bay20",
+  "byron_bay22",
+  "byron_bay23",
+  "tasmania16",
+  "darwin_australia9",
+  "darwin_australia4",
+  "darwin_australia20",
+  "kalbarri17",
+  "great_ocean_road4",
+  "great_ocean_road5",
+  "great_ocean_road8",
+  "great_ocean_road15",
+  "australian_outback9",
+  "australian_outback15",
+  "australian_outback16"
+ ],
+ "hd_ok": [
+  "australia1",
+  "australian_forest16",
+  "australian_forest3",
+  "australian_forest7",
+  "australian_outback1",
+  "australian_outback10",
+  "australian_outback12",
+  "australian_outback14",
+  "australian_outback15",
+  "australian_outback16",
+  "australian_outback18",
+  "australian_outback19",
+  "australian_outback20",
+  "australian_outback21",
+  "australian_outback22",
+  "australian_outback23",
+  "australian_outback3",
+  "australian_outback4",
+  "australian_outback5",
+  "australian_outback6",
+  "australian_outback8",
+  "australian_outback9",
+  "ayers_rock1",
+  "blue_mountains_australia9",
+  "bondi_beach1",
+  "bondi_beach12",
+  "bondi_beach18",
+  "bondi_beach2",
+  "bondi_beach20",
+  "bush_road5",
+  "campfire_night11",
+  "campfire_night3",
+  "campfire_night4",
+  "cassowary1",
+  "cattle5",
+  "cave3",
+  "daintree_rainforest7",
+  "dust_storm3",
+  "emu1",
+  "emu19",
+  "emu_px2",
+  "eucalyptus11",
+  "gold_coast7",
+  "goldpan5",
+  "great_barrier_reef10",
+  "great_barrier_reef12",
+  "great_barrier_reef15",
+  "great_barrier_reef19",
+  "great_barrier_reef22",
+  "great_barrier_reef3",
+  "great_ocean_road1",
+  "great_ocean_road10",
+  "great_ocean_road11",
+  "great_ocean_road3",
+  "great_ocean_road6",
+  "jellyfish12",
+  "kalbarri16",
+  "kalbarri20",
+  "kangaroo11",
+  "kangaroo5",
+  "kangaroo7",
+  "karijini1",
+  "karijini3",
+  "koala10",
+  "koala14",
+  "koala15",
+  "melbourne8",
+  "milky_way2",
+  "milky_way5",
+  "milky_way7",
+  "mining10",
+  "mining8",
+  "pink_lake1",
+  "pink_lake5",
+  "plane1",
+  "plane13",
+  "plane3",
+  "rabbit1",
+  "rabbit20",
+  "rabbit4",
+  "rabbit9",
+  "sheep_farm14",
+  "tasmania9",
+  "twelve_apostles13",
+  "twelve_apostles15",
+  "uluru1",
+  "western_australia10",
+  "western_australia11",
+  "western_australia14",
+  "western_australia22",
+  "western_australia5",
+  "western_australia7",
+  "western_australia8",
+  "wheat_field23",
+  "wombat5"
+ ],
+ "notes": {},
+ "chapters": [
+  [
+   "P1 COLD OPEN",
+   "P1 PROMISE",
+   "P1 HOW EMPTY",
+   "P1 WHY EMPTY",
+   "P1 CATTLE STATION",
+   "P1 FLYING DOCTOR",
+   "P1 SCHOOL",
+   "P1 STRAIGHT ROAD",
+   "P1 SKYLAB",
+   "P1 ROAD TRAINS",
+   "P1 THE FENCE",
+   "P1 DIG TREE",
+   "P1 WRONG TURN",
+   "P1 END"
+  ],
+  [
+   "P2 COLD OPEN",
+   "P2 ULURU",
+   "P2 ULURU RAIN",
+   "P2 ANANGU",
+   "P2 SORRY ROCKS",
+   "P2 AZARIA",
+   "P2 KATA TJUTA",
+   "P2 CAMELS",
+   "P2 UNDERGROUND TOWN",
+   "P2 OPAL",
+   "P2 LAKE",
+   "P2 STARS",
+   "P2 END"
+  ],
+  [
+   "P3 COLD OPEN",
+   "P3 CROCODILES",
+   "P3 THE LIST",
+   "P3 SPIDERS",
+   "P3 IN THE WATER",
+   "P3 THE REAL KILLER",
+   "P3 KANGAROO",
+   "P3 KOALA",
+   "P3 PLATYPUS",
+   "P3 CASSOWARY",
+   "P3 MAGPIE",
+   "P3 DROP BEAR",
+   "P3 END"
+  ],
+  [
+   "P4 COLD OPEN",
+   "P4 THE BUILDERS",
+   "P4 NEMO",
+   "P4 SPAWNING",
+   "P4 TURTLES",
+   "P4 BLEACHING",
+   "P4 COOK",
+   "P4 WHITSUNDAYS",
+   "P4 KGARI",
+   "P4 DAINTREE",
+   "P4 WHALES",
+   "P4 PRIME MINISTER",
+   "P4 END"
+  ],
+  [
+   "P5 COLD OPEN",
+   "P5 FIRST PEOPLE",
+   "P5 ROCK ART",
+   "P5 CONVICTS",
+   "P5 THE COST",
+   "P5 GOLD",
+   "P5 NED KELLY",
+   "P5 RABBITS",
+   "P5 TOADS",
+   "P5 EMU WAR",
+   "P5 END"
+  ],
+  [
+   "P6 COLD OPEN",
+   "P6 OPERA HOUSE",
+   "P6 HARBOUR BRIDGE",
+   "P6 BONDI",
+   "P6 GOLD COAST",
+   "P6 BLUE MOUNTAINS",
+   "P6 MELBOURNE",
+   "P6 CAPITAL",
+   "P6 GREAT OCEAN ROAD",
+   "P6 TWELVE APOSTLES",
+   "P6 TASMANIA",
+   "P6 TIGER",
+   "P6 WOMBAT",
+   "P6 END"
+  ],
+  [
+   "P7 COLD OPEN",
+   "P7 PERTH",
+   "P7 QUOKKA",
+   "P7 PINNACLES",
+   "P7 PINK LAKE",
+   "P7 KARIJINI",
+   "P7 OLDEST THING",
+   "P7 ROBOT TRAINS",
+   "P7 FIRE",
+   "P7 IN YOUR POCKET",
+   "P7 DAILY LIFE",
+   "P7 WRONG PLACE",
+   "P7 FINALE",
+   "P7 LAST"
+  ]
+ ]
+}

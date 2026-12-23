@@ -13,3 +13,4 @@ lib/music/
 lib/
 */audio_mix.wav
 arm01f/tts
+aus01/music/*.ogg
