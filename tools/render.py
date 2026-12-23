@@ -41,7 +41,7 @@ for u in sorted({x['url'] for x in J['shots'] if 'wikimedia.org' in x['url']}):
     f='cache/'+hashlib.md5(u.encode()).hexdigest()+os.path.splitext(u.split('?')[0])[1]
     for a in range(10):
         if os.path.exists(f) and os.path.getsize(f)>100000: break
-        r=subprocess.run(['curl','-sSfL','--retry','3','-A','TravelingTheWorldRender/1.0 (documentary production; github.com/tofayelap-sys)','-o',f,u])
+        r=subprocess.run(['curl','-sSfL','--retry','3','-A','StockMediaFetcher/1.0','-o',f,u])
         if r.returncode==0: break
         time.sleep(30*(a+1))
     for x in J['shots']:

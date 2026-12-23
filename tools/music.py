@@ -3,7 +3,7 @@
 # and write EPDIR/music/licences.tsv (slug, title, licence, artist, url, description page)
 import sys,os,json,urllib.request,urllib.parse,time,re
 E=sys.argv[1]; os.makedirs(f'{E}/music',exist_ok=True)
-UA={'User-Agent':'TravelingTheWorldRender/1.0 (documentary production; github.com/tofayelap-sys)'}
+UA={'User-Agent':'StockMediaFetcher/1.0'}
 def api(**p):
     p.update(format='json')
     for i in range(12):

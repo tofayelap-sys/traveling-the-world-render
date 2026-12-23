@@ -1,5 +1,5 @@
 import json,urllib.request,urllib.parse,time
-UA={'User-Agent':'TravelingTheWorldRender/1.0 (documentary production)'}
+UA={'User-Agent':'StockMediaFetcher/1.0'}
 def get(u):
     for i in range(6):
         try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60).read().decode()

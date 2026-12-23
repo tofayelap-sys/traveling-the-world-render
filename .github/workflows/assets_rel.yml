@@ -3,23 +3,34 @@ on:
   workflow_dispatch:
     inputs:
       ep: {description: "episode dir", required: true}
-      run: {description: "run id holding the 'assets' artifact", required: true}
+      run: {description: "run id holding the 'assets' artifact; 0 = fetch sfx/music here", required: true}
 permissions:
   contents: write
   actions: read
 jobs:
   rel:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - if: inputs.run != '0'
+        uses: actions/download-artifact@v4
         with: {name: assets, path: A, run-id: "${{ inputs.run }}", github-token: "${{ github.token }}"}
+      - if: inputs.run == '0'
+        env: {E: "${{ inputs.ep }}"}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          timeout 1500 python3 -u tools/sfx.py $E || true
+          timeout 1200 python3 -u tools/music.py $E || true
+          for f in $E/music/*.ogg; do [ -f "$f" ] || continue; if [ $(stat -c %s "$f") -gt 60000000 ]; then ffmpeg -v error -y -i "$f" -vn -c:a libvorbis -q:a 7 /tmp/m.ogg && mv /tmp/m.ogg "$f"; fi; done
+          mkdir -p A/$E/sfx A/$E/music; cp -r $E/sfx $E/music A/$E/ || true; git checkout -q -- . || true
       - env: {GH_TOKEN: "${{ github.token }}", E: "${{ inputs.ep }}"}
         run: |
           du -sh A/$E/* ; ls A/$E/music A/$E/sfx | head -80
           gh release view "$E-assets" >/dev/null 2>&1 || gh release create "$E-assets" --title "$E-assets" --notes "music/sfx (PD/CC) for $E"
           cd A/$E; for d in music sfx; do [ -d $d ] && for f in $d/*; do case "$f" in *.tsv) ;; *) gh release view "$E-assets" --json assets --jq ".assets[].name" | grep -qx "$(basename $f)" || gh release upload "$E-assets" "$f" || true;; esac; done; done; cd -
           mkdir -p $E/music $E/sfx $E/probe; cp A/$E/music/*.tsv $E/music/ || true; cp A/$E/sfx/*.tsv $E/sfx/ || true
-          ls A/$E/music A/$E/sfx > $E/assets_list.txt; cp A/$E/probe/commons.tsv $E/probe/ || true; cp -r A/$E/probe/c $E/probe/ || true
+          ls A/$E/music A/$E/sfx > $E/assets_list.txt; cp A/$E/probe/commons.tsv $E/probe/ 2>/dev/null || true; cp -r A/$E/probe/c $E/probe/ 2>/dev/null || true
           git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
-          git add $E && git commit -qm "assets $E (audio in release $E-assets)" && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
+          git add $E/music/*.tsv $E/sfx/*.tsv $E/assets_list.txt; git add $E/probe || true
+          git commit -qm "assets $E (audio in release $E-assets)" && for i in 1 2 3 4 5; do git stash -qu 2>/dev/null; git pull -q --rebase && git push -q && break; sleep 7; done
