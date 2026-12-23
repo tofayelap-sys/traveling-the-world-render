@@ -1,0 +1,5 @@
+A/aus01/music:
+licences.tsv
+
+A/aus01/sfx:
+licences.tsv
