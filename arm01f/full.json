@@ -1,0 +1,63 @@
+{
+ "name": "ARMENIA_FULL_4K",
+ "tag": "arm01-4k",
+ "total": 3779.36,
+ "segs": [
+  {
+   "ch": 2,
+   "file": "ARMENIA_OLDEST_CHRISTIAN_COUNTRY_4K_ch2.mp4",
+   "f0": 0,
+   "f1": 1155,
+   "t": 0.0
+  },
+  {
+   "ch": 1,
+   "file": "ARMENIA_OLDEST_CHRISTIAN_COUNTRY_4K_ch1.mp4",
+   "f0": 0,
+   "f1": 12345,
+   "t": 46.2
+  },
+  {
+   "ch": 2,
+   "file": "ARMENIA_OLDEST_CHRISTIAN_COUNTRY_4K_ch2.mp4",
+   "f0": 1155,
+   "f1": 14563,
+   "t": 540.0
+  },
+  {
+   "ch": 3,
+   "file": "ARMENIA_OLDEST_CHRISTIAN_COUNTRY_4K_ch3.mp4",
+   "f0": 0,
+   "f1": 12351,
+   "t": 1076.32
+  },
+  {
+   "ch": 4,
+   "file": "ARMENIA_OLDEST_CHRISTIAN_COUNTRY_4K_ch4.mp4",
+   "f0": 0,
+   "f1": 13769,
+   "t": 1570.36
+  },
+  {
+   "ch": 5,
+   "file": "ARMENIA_OLDEST_CHRISTIAN_COUNTRY_4K_ch5.mp4",
+   "f0": 0,
+   "f1": 13626,
+   "t": 2121.12
+  },
+  {
+   "ch": 6,
+   "file": "ARMENIA_OLDEST_CHRISTIAN_COUNTRY_4K_ch6.mp4",
+   "f0": 0,
+   "f1": 13997,
+   "t": 2666.16
+  },
+  {
+   "ch": 7,
+   "file": "ARMENIA_OLDEST_CHRISTIAN_COUNTRY_4K_ch7.mp4",
+   "f0": 0,
+   "f1": 13833,
+   "t": 3226.04
+  }
+ ]
+}
