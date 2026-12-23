@@ -1,5 +1,21 @@
 A/aus01/music:
+brahms3.flac
+clair.ogg
+gymno.ogg
 licences.tsv
+nocturne.ogg
+pastoral1.ogg
 
 A/aus01/sfx:
+cicadas.flac
+didgeridoo.ogg
+emu.wav
+fireworks.ogg
+gallop.mp3
+kookaburra.opus
 licences.tsv
+lyrebird.mp3
+machinegun.ogg
+propplane.wav
+radio.wav
+whale.ogg
