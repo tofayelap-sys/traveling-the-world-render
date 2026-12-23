@@ -1,0 +1,26 @@
+kookaburra|kookaburra call
+magpie|Australian magpie song
+didgeridoo|didgeridoo
+raven|Australian raven call
+crocodile|crocodile hiss
+devil|Tasmanian devil sound
+koala|koala bellow
+helicopter|helicopter flyby
+truck|truck passing
+train|freight train passing
+propplane|propeller airplane
+camel|camel sound
+whale|humpback whale song
+gallop|horse gallop
+cattle|cow mooing
+sheep|sheep bleating
+machinegun|machine gun fire
+radio|radio static shortwave
+rockfall|rock fall
+tram|tram bell
+fireworks|fireworks
+shiphorn|ship horn
+cicadas|cicadas
+emu|emu call
+cockatoo|cockatoo screech
+shovel|shovel digging
