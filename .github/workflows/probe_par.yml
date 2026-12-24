@@ -59,6 +59,6 @@ jobs:
           for d in dl/probe*; do [ -d "$d" ] || continue; cat $d/probe_*.tsv >> $E/probe/probe.tsv; cp $d/f/*.jpg $E/probe/f/ 2>/dev/null || true; done
           sort -u -o $E/probe/probe.tsv $E/probe/probe.tsv; wc -l $E/probe/probe.tsv
           ls $E/probe/f/*.jpg | sort > /tmp/list; split -l 8 -d -a 3 /tmp/list /tmp/part_
-          for p in /tmp/part_*; do n=${p##*_}; convert $(cat $p) -append -quality 80 $E/probe/sheet_$n.jpg; done
+          for p in /tmp/part_*; do n=${p##*_}; convert $(cat $p) -append -quality 80 $E/probe/sheet_$n.jpg || true; done
           git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
           git add "$E" && git commit -qm "probe_par $E" && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
