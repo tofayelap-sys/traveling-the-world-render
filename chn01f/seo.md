@@ -86,7 +86,7 @@ Which place in China would you visit first? And which country should we cross ne
 
 FOOTAGE: licensed stock video from Pexels and Pixabay creators. Some scenes are shown with illustrative footage and are marked on screen.
 TRAIN FOOTAGE: "Beijing to Shanghai by train timelapse" by Mark Jackson-Brown and "250 KMH-2400 KM-12 Hour Sleeper Train Across China" by Wong's Wonder, both CC BY 3.0 via Wikimedia Commons (trimmed). https://creativecommons.org/licenses/by/3.0/
-MUSIC: original score composed for this film.
+MUSIC: Titan, Starfire, Phase Shift, Clear Skies, Song Of The Forge, Clarion, Goliath, Passage of Time, First Snow, Moonlight, The Long Dark, Eyes In The Void, Hyperion, Decoherence, Path Through The Mountains, Sanctuary, Age of Wonder, Sanctum, Midvinter, Rise Above, Simplicity, Bring Me The Sky, Jul, Penumbra, Discovery, Aphelion, Memories of Stone, The Great Sea, Freedom, Artemis by Scott Buckley - released under CC-BY 4.0 (edited). www.scottbuckley.com.au
 NARRATION: AI-generated voice reading an original, researched script.
 ```
 
