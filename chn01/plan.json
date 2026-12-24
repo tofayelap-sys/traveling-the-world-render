@@ -988,14 +988,14 @@
   },
   "P6 THE LOST DOLPHIN": {
    "keys": [
+    "baiji6",
     "yang1",
-    "baiji1",
     "gorge7",
-    "baiji2",
-    "gorge10",
-    "fujian15",
     "yang12",
-    "baiji3"
+    "gorge10",
+    "baiji3",
+    "fujian15",
+    "baiji6"
    ],
    "music": "cn_sorrow",
    "card": [

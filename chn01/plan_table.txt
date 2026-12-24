@@ -61,7 +61,7 @@ P5 END|NEXT: THE RIVER THAT MADE CHINA / Part 6 of 7|cn_river|gorge6
 P6 COLD OPEN||cn_river|tibet9 shanghai3 gorge8 yang8
 P6 GORGES|THE THREE GORGES / Yangtze River|cn_river|gorge1 gorge5 gorge14 gorge3 yang7 gorge13
 P6 THE DAM|THE THREE GORGES DAM / A mile and a half long|cn_epic|DAM DAM gorge4 gorge5 village13 orbit1 gorge4 DAM
-P6 THE LOST DOLPHIN|THE LOST DOLPHIN / Last searched for in 2006|cn_sorrow|yang1 baiji1 gorge7 baiji2 gorge10 fujian15 yang12 baiji3
+P6 THE LOST DOLPHIN|THE LOST DOLPHIN / Last searched for in 2006|cn_sorrow|baiji6 yang1 gorge7 yang12 gorge10 baiji3 fujian15 baiji6
 P6 WUHAN|WUHAN / 11 million people|cn_hope|wuhan18 wuhan11 wuhan3 luoyang8 wuhan15 wuhan6 wuhan2
 P6 NANJING|NANJING / The southern capital|cn_sorrow|nanjing17 nanjing8 nanjing11 nanjing12 nanjing5 candle17 candle4 nanjing6
 P6 THE PALACE IN THE MINE|USNISA PALACE / Nanjing, opened 2015|cn_mist|nanjing7 dunhuang4 dunhuang13 dunhuang14 dunhuang15 dunhuang18
