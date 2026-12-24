@@ -49,7 +49,7 @@ P4 END|NEXT: THE BEAR THAT BREAKS THE RULES / Part 5 of 7|cn_garden|panda24
 P5 COLD OPEN||cn_garden|bamb15 panda10 panda1 panda4 panda16
 P5 PANDAS|GIANT PANDA / Sichuan|cn_garden|panda10 panda3 panda14 panda19 panda2 panda22 panda10 panda9 panda18 panda23
 P5 PANDA COMEBACK|OFF THE ENDANGERED LIST / 2016|cn_hope|bamb5 panda24 huangshan2 panda15 panda17 panda20 panda11 panda12
-P5 ONE DOG|"ONE DOG, $20" / Ruth Harkness, 1936|cn_river|?ship emei3 bamb20 panda8 panda21 ?ship panda10
+P5 ONE DOG|ONE DOG, $20 / Ruth Harkness, 1936|cn_river|?ship emei3 bamb20 panda8 panda21 ?ship panda10
 P5 CHENGDU|CHENGDU / 21 million people, no hurry|cn_garden|chengdu12 chengdu24 chengdu11 tea11 chengdu23 sichuan15 sichuan7
 P5 RED PANDA|RED PANDA / The first panda|cn_garden|redp7 redp5 redp1 redp7
 P5 SNOW LEOPARD|SNOW LEOPARD / Ghost of the mountains|cn_mist|cmount4 ?snl ?snl ?snl
