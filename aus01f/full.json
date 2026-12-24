@@ -1,0 +1,56 @@
+{
+ "name": "AUSTRALIA_FULL_4K",
+ "tag": "aus01-4k",
+ "total": 3552.84,
+ "segs": [
+  {
+   "ch": 1,
+   "file": "AUSTRALIA_4K_ch1.mp4",
+   "f0": 0,
+   "f1": 12617,
+   "t": 0.0
+  },
+  {
+   "ch": 2,
+   "file": "AUSTRALIA_4K_ch2.mp4",
+   "f0": 0,
+   "f1": 12495,
+   "t": 504.68
+  },
+  {
+   "ch": 3,
+   "file": "AUSTRALIA_4K_ch3.mp4",
+   "f0": 0,
+   "f1": 11990,
+   "t": 1004.48
+  },
+  {
+   "ch": 4,
+   "file": "AUSTRALIA_4K_ch4.mp4",
+   "f0": 0,
+   "f1": 11888,
+   "t": 1484.08
+  },
+  {
+   "ch": 5,
+   "file": "AUSTRALIA_4K_ch5.mp4",
+   "f0": 0,
+   "f1": 13110,
+   "t": 1959.6
+  },
+  {
+   "ch": 6,
+   "file": "AUSTRALIA_4K_ch6.mp4",
+   "f0": 0,
+   "f1": 13664,
+   "t": 2484.0
+  },
+  {
+   "ch": 7,
+   "file": "AUSTRALIA_4K_ch7.mp4",
+   "f0": 0,
+   "f1": 13057,
+   "t": 3030.56
+  }
+ ]
+}

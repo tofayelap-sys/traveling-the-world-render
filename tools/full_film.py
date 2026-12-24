@@ -34,8 +34,9 @@ for s in secs:
         if mc: mc[-1][1]=s['t0']; off[cur]=off.get(cur,0)+mc[-1][1]-mc[-1][0]
         mc.append([s['t0'],0,os.path.abspath(m),off.get(m,0)]); cur=m
 mc[-1][1]=round(t,3)
-import soundfile as sf
-for c in mc: c[3]=round(c[3]%max(1,sf.info(c[2]).duration-20),2)
+import subprocess
+dur=lambda f: float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout)
+for c in mc: c[3]=round(c[3]%max(1,dur(c[2])-20),2)
 json.dump(dict(total=round(t,3),beats=beats,sections=secs),open(f'{O}/timeline.json','w'),indent=1)
 json.dump(mc,open(f'{O}/music_cues.json','w'),indent=0); json.dump(ac,open(f'{O}/amb_cues.json','w'))
 json.dump(dict(name=C['name'],tag=C['tag'],total=round(t,3),segs=segs),open(f'{O}/full.json','w'),indent=1)
