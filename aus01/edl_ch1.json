@@ -794,14 +794,14 @@
 "t0": 382.55
 },
 {
-"id": "35076660",
-"key": "dingo10",
-"url": "https://videos.pexels.com/video-files/35076660/14858923_3840_2160_50fps.mp4",
-"start": 0.3,
+"id": "18233295",
+"key": "dingo1",
+"url": "https://videos.pexels.com/video-files/18233295/18233295-hd_1920_1080_25fps.mp4",
+"start": 18,
 "dur": 6.869,
 "move": "rise",
-"fps": 50,
-"speed": 0.8,
+"fps": 25,
+"speed": 1.0,
 "sec": "P1 THE FENCE",
 "t0": 389.419,
 "note": "Illustrative footage"
@@ -857,13 +857,13 @@
 "t0": 416.895
 },
 {
-"id": "35930149",
-"key": "galloping_horse15",
-"url": "https://videos.pexels.com/video-files/35930149/15243504_3840_2160_30fps.mp4",
+"id": "5977848",
+"key": "camel9",
+"url": "https://videos.pexels.com/video-files/5977848/5977848-uhd_3840_2160_25fps.mp4",
 "start": 0.3,
 "dur": 6.737,
 "move": "rise",
-"fps": 30,
+"fps": 25,
 "speed": 1.0,
 "sec": "P1 DIG TREE",
 "t0": 423.767,
@@ -877,17 +877,16 @@
 "note": "Illustrative footage"
 },
 {
-"id": "5977848",
-"key": "camel9",
-"url": "https://videos.pexels.com/video-files/5977848/5977848-uhd_3840_2160_25fps.mp4",
-"start": 0.3,
+"id": "40886805",
+"key": "australian_outback16",
+"url": "https://videos.pexels.com/video-files/40886805/17476960_1920_1080_30fps.mp4",
+"start": 3,
 "dur": 6.737,
 "move": "none",
-"fps": 25,
+"fps": 30,
 "speed": 1.0,
 "sec": "P1 DIG TREE",
-"t0": 430.504,
-"note": "Illustrative footage"
+"t0": 430.504
 },
 {
 "id": "7490014",
