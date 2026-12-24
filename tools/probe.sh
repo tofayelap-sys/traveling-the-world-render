@@ -14,7 +14,7 @@ while read id url; do
   if [[ "$loc" =~ _([0-9]+)_([0-9]+)_([0-9]+)fps ]]; then W=${BASH_REMATCH[1]}; H=${BASH_REMATCH[2]}; F=${BASH_REMATCH[3]}; else W=0;H=0;F=0; fi
   fi
   d=0
-  if [ "$W" -ge 1920 ] && [ "$H" -ge 1080 ] && [ "$W" -gt "$H" ]; then
+  if [ "$W" -ge 1920 ] && [ "$H" -ge 1080 ] && { [ "$W" -gt "$H" ] || { [ "$W" -ge 2160 ] && grep -q "^$id .* portrait" $E/candidates.txt; }; }; then
     d=$(ffprobe -v error -user_agent "$UA" -show_entries format=duration -of csv=p=0 "$loc" </dev/null)
     for p in 0.1 0.5 0.9; do t=$(python3 -c "print(round(float('$d')*$p,2))"); ffmpeg -nostdin -v error -user_agent "$UA" -ss $t -i "$loc" -frames:v 1 -vf scale=384:-2 -y /tmp/f_$p.jpg; done
     convert /tmp/f_0.1.jpg /tmp/f_0.5.jpg /tmp/f_0.9.jpg +append -gravity NorthWest -fill yellow -undercolor black -pointsize 22 -annotate +4+4 "$id  ${d%.*}s ${F}fps" $E/probe/f/$id.jpg
