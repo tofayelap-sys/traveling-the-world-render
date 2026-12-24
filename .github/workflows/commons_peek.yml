@@ -2,7 +2,7 @@ name: commons_peek
 on:
   push:
     branches: [claude/project-thread-9z9iaz]
-    paths: ['.github/workflows/commons_peek.yml']
+    paths: ['.github/workflows/commons_peek.yml', '*/pick.txt']
   workflow_dispatch:
     inputs:
       ep: {description: "episode dir", required: true}

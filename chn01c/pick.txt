@@ -1,3 +1,2 @@
-crh1|File:Beijing to Shanghai by train timelapse.webm
-crh2|File:250 KMH-2400 KM-12 Hour Sleeper Train Across China ｜Shenzhen-Beijing on CRH2E-2463 (纵向动卧).webm
-crh3|File:Walking Shanghai Hongqiao Railway Station - One of the Most Important Stations in Shanghai 4K HDR.webm
+crh1|File:Beijing to Shanghai by train timelapse.webm|264-280,722-740,756-790
+crh2|File:250 KMH-2400 KM-12 Hour Sleeper Train Across China ｜Shenzhen-Beijing on CRH2E-2463 (纵向动卧).webm|314-338,372-400,1108-1132
