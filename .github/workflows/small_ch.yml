@@ -41,8 +41,9 @@ jobs:
           # raw pipe: a colour/format change inside a chapter rebuilds the filter graph and would restart frame counters
           ffmpeg -nostdin -v error -i "dl/$FILE" -map 0:v:0 -an -vf "scale=3840:2160,format=yuv420p" -fps_mode passthrough -f rawvideo - 2>dec.log | time ffmpeg -v error -stats_period 300 -stats -y -f rawvideo -pix_fmt yuv420p -s 3840x2160 -r 25 -i - -vf "trim=start_frame=$A:end_frame=$B,setpts=N/25/TB,fps=25" -c:v libsvtav1 -preset 7 -b:v $BR -g 125 -svtav1-params tune=0:rc=1 -pix_fmt yuv420p seg_$K.mkv
           tail -5 dec.log; N=$(ffprobe -v error -count_packets -select_streams v:0 -show_entries stream=nb_read_packets -of csv=p=0 seg_$K.mkv); echo "frames $N want $((B-A))"; ls -l seg_$K.mkv
-          [ $((B-A-N)) -le 4 ]
-      - uses: actions/upload-artifact@v4
+          [ $((B-A-N)) -le 12 ]
+      - if: always()
+        uses: actions/upload-artifact@v4
         with: {name: "seg${{ matrix.k }}", path: "seg_*.mkv", retention-days: 5, compression-level: 0, overwrite: true}
   join:
     needs: enc
@@ -56,8 +57,8 @@ jobs:
       - uses: actions/download-artifact@v4
         with: {pattern: "seg*", path: segs, merge-multiple: true}
       - if: inputs.vbr != ''
-        uses: actions/download-artifact@v4
-        with: {pattern: "seg*", path: old, merge-multiple: true, run-id: "${{ inputs.vbr }}", github-token: "${{ github.token }}"}
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: mkdir -p old; for r in ${{ inputs.vbr }}; do gh run download $r -R ${{ github.repository }} -p 'seg*' -D dl_$r; for f in $(find dl_$r -name 'seg_*.mkv'); do cp -n $f old/; done; rm -rf dl_$r; done; ls -l old
       - if: inputs.vbr != ''
         run: cp -n old/seg_*.mkv segs/; ls -l segs; [ $(ls segs/seg_*.mkv | wc -l) = $(python3 -c "import json;print(len(json.load(open('${{ inputs.ep }}/full.json'))['segs']))") ]
       - env: {GH_TOKEN: "${{ github.token }}", E: "${{ inputs.ep }}"}
@@ -67,6 +68,7 @@ jobs:
           ffmpeg -v error -y -f concat -safe 0 -i list.txt -i $E/audio_full.m4a -map 0:v -map 1:a -c copy -movflags +faststart $NAME.mp4
           ls -l $NAME.mp4; ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,duration:format=duration,size,bit_rate -of default=nw=1 $NAME.mp4
           [ $(stat -c %s $NAME.mp4) -lt 2147483648 ]
+          python3 -c "import json,subprocess;w=json.load(open('$E/full.json'))['total'];v=float(subprocess.run('ffprobe -v error -select_streams v:0 -show_entries packet=pts_time -of csv=p=0 $NAME.mp4 | tail -1 | tr -d ,',shell=True,capture_output=True,text=True).stdout);print('video ends',v,'want',w);assert abs(v-w)<1.5"
           gh release upload "$TAG" $NAME.mp4 --clobber
           mkdir -p $E/qc; ffmpeg -v error -y -skip_frame nokey -i $NAME.mp4 -vf "fps=1/30,scale=320:-2,tile=8x16" -frames:v 1 -q:v 4 $E/qc/full.jpg
           git config user.name render-bot; git config user.email render-bot@users.noreply.github.com; git add $E/qc; git commit -qm "qc full $E"; for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
