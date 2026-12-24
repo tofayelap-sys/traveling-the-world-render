@@ -1,0 +1,16 @@
+name: music_lib
+on:
+  push:
+    paths: [musiclib/sb_want.txt, .github/workflows/music_lib.yml]
+permissions: {contents: write}
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: python3 tools/fetch_sb.py
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          gh release view music-lib >/dev/null 2>&1 || gh release create music-lib --title music-lib --notes "Music by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au"
+          gh release upload music-lib out/* --clobber
