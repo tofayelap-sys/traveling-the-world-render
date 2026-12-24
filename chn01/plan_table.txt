@@ -1,5 +1,5 @@
 P1 COLD OPEN||cn_mist|chongqing24 monorail5 monorail2 chongqing13 cnight5
-P1 PROMISE||cn_epic|terracotta21 forb8 sparrow7 sichuan16 ship6 gwall3 panda5 shsky7
+P1 PROMISE||cn_epic|army8 forb8 sparrow7 sichuan16 ship6 gwall3 panda5 shsky7
 P1 CHONGQING|CHONGQING / The 8D city|cn_city|chongqing5 chongqing7 yang6 chongqing21 chongqing23 monorail5 chongqing14 chongqing22 chongqing12 market9 chongqing9 chongqing10
 P1 HONGYADONG|HONGYADONG / Eleven stories on a cliff|cn_city|chongqing16 chongqing11 chongqing17 chongqing18 chongqing3
 P1 FOG|FOG CITY / Chongqing, 1938-1943|cn_sorrow|yang2 huangshan14 chongqing20 yang10 tunnel9 tunnel3 candle5 hotpot10 chongqing4
@@ -13,7 +13,7 @@ P1 END|NEXT: THE WALL AND THE LAST EMPEROR / Part 2 of 7|cn_mist|gwall2
 P2 COLD OPEN||cn_epic|gwall1 gwall7 gwall12
 P2 NOT ONE WALL|MANY WALLS / More than 13,000 miles|cn_river|gwall8 gwall9 gwall13 danxia9 dunhuang12 danxia17 gwall14 gwall6 gwall3
 P2 STICKY RICE|HELD TOGETHER BY RICE / Ming mortar|cn_garden|gwall12 harv4 harv5 gwall5 xian13 gwall6 gwall8
-P2 SPACE|FROM SPACE? / Yang Liwei, 2003|cn_mist|astro7 astro4 gwall9 star5
+P2 SPACE|FROM SPACE? / Yang Liwei, 2003|cn_mist|astro7 astro4 gwall9 orbit3
 P2 THE GATE|THE GENERAL WHO OPENED THE GATE / 1644|cn_sorrow|china23 ember8 forb11 pingyao8 gwall13 horse3 china23 forb2 gwall2
 P2 FORBIDDEN CITY|THE FORBIDDEN CITY / Beijing|cn_epic|forb2 forbb1 beijing1 forb5 china5
 P2 ICE ROAD|THE ROAD MADE OF ICE / 1557|cn_mist|forb7 gwall16 forb13 ice11 ice13 forb10 ice2 forbb7
@@ -21,12 +21,12 @@ P2 THE NUMBER|9,999 AND A HALF ROOMS? / A palace legend|cn_garden|forb4 forbb2 c
 P2 LAST EMPEROR|PUYI / The last emperor of China|cn_sorrow|dress5 forb12 forb16 gwall22 forb15 dress10 china18 forb6 bars4 candle19 hangzhou16 suzhou15 forb17
 P2 TEMPLE OF HEAVEN|TEMPLE OF HEAVEN / Beijing|cn_garden|toh2 toh5 toh11 toh4 toh15 toh16 toh8 toh17 taichi9 taichi7
 P2 THE SQUARE|TIANANMEN / The Gate of Heavenly Peace|cn_sorrow|beijing16 beijing21 beijing19 china8 candle2 beijing24 candle8 beijing18 beijing4
-P2 WRONG TURN||cn_tomb|xian7 terracotta18
+P2 WRONG TURN||cn_tomb|army21 army19 army25
 P2 END|NEXT: THE TOMB NOBODY DARES TO OPEN / Part 3 of 7|cn_tomb|china7
-P3 COLD OPEN||cn_tomb|cdrone12 buff4 terracotta5 terracotta4
-P3 THE ARMY|THE TERRACOTTA ARMY / Xi'an|cn_tomb|terracotta9 terracotta16 terracotta13 terracotta10 terracotta8 terracotta10 terracotta18 terracotta10 terracotta22 terracotta10 terracotta23 terracotta17
-P3 WEAPONS|40,000 WEAPONS / Bronze, and still sharp|cn_epic|terracotta21 terracotta10 terracotta16 xian7
-P3 FIRST EMPEROR|QIN SHI HUANG / The first emperor|cn_epic|gwall2 xian7 calli14 gwall9 gwall13 ember9 calli1
+P3 COLD OPEN||cn_tomb|cdrone12 buff4 terracotta22 army19 army26
+P3 THE ARMY|THE TERRACOTTA ARMY / Xi'an|cn_tomb|army2 army6 terracotta9 army3 army13 army22 army14 army19 terracotta16 army16 army23 army5 army21 terracotta17 army27 terracotta10 army20
+P3 WEAPONS|40,000 WEAPONS / Bronze, and still sharp|cn_epic|terracotta18 army17 army18 army7 xian7
+P3 FIRST EMPEROR|QIN SHI HUANG / The first emperor|cn_epic|gwall2 terracotta4 calli14 gwall9 gwall13 ember9 calli1
 P3 IMMORTALITY|THE PILL OF IMMORTALITY / Islands in the eastern sea|cn_mist|candle12 qingdao8 ship1 qingdao6 fujian1 merc7 merc4
 P3 ROTTEN FISH|THE EMPEROR'S LAST RIDE / 210 BC|cn_tomb|gorge5 huangshan15 candle10 fish8 fish8 huangshan12
 P3 THE TOMB|THE SEALED TOMB / Never opened|cn_tomb|zhangjiajie6 tunnel4 star2 merc4 terracotta13 cave7 merc5 terracotta10 calli6 zhangjiajie6 star5
@@ -60,7 +60,7 @@ P5 WRONG TURN||cn_river|crane8 gorge10
 P5 END|NEXT: THE RIVER THAT MADE CHINA / Part 6 of 7|cn_river|gorge6
 P6 COLD OPEN||cn_river|cmount1 gorge8 yang8 shanghai3
 P6 GORGES|THE THREE GORGES / Yangtze River|cn_river|gorge1 gorge5 gorge14 gorge3 yang7 gorge13
-P6 THE DAM|THE THREE GORGES DAM / A mile and a half long|cn_epic|DAM DAM gorge4 gorge5 village13 astro4 gorge4 DAM
+P6 THE DAM|THE THREE GORGES DAM / A mile and a half long|cn_epic|DAM DAM gorge4 gorge5 village13 orbit1 gorge4 DAM
 P6 THE LOST DOLPHIN|THE LOST DOLPHIN / Last searched for in 2006|cn_sorrow|yang1 yang2 yang5 gorge7 nanjing12 gorge10 fujian15 yang12
 P6 WUHAN|WUHAN / 11 million people|cn_hope|wuhan18 wuhan11 cdrone10 cnight7 wuhan10 wuhan2 wuhan15
 P6 NANJING|NANJING / The southern capital|cn_sorrow|nanjing17 nanjing11 nanjing8 nanjing12 nanjing5 candle17 candle4 nanjing6
@@ -70,15 +70,15 @@ P6 GRAND CANAL|THE GRAND CANAL / 1,100 miles|cn_river|suzhou11 suzhou17 suzhou5 
 P6 WATER TOWNS|WATER TOWNS / Zhujiajiao, Shanghai|cn_garden|zhu4 zhu8 zhu2 zhu15 zhu20
 P6 HANGZHOU|WEST LAKE / Hangzhou|cn_garden|hangzhou2 hangzhou7 pagoda5 hangzhou11 china12 hangzhou14
 P6 TEA THIEF|THE TEA THIEF / Robert Fortune, 1848|cn_garden|teap9 teap20 tea13 ship5 teap18 tea2 teap18 teap13 teap17
-P6 WRONG TURN||cn_mist|qingdao3
+P6 WRONG TURN||cn_mist|qingdao3 hkwild5
 P6 END|NEXT: THE NUMBER THAT WORRIES CHINA / Part 7 of 7|cn_mist|hk1 hk18
 P7 COLD OPEN||cn_city|hk1 hk23 hk12
 P7 OPIUM|THE OPIUM WAR / 1839-1842|cn_sorrow|ship1 tea16 poppy7 smoke3 qingdao11 ship5 ship1 macau2
-P7 HONG KONG|HONG KONG / More skyscrapers than any other city|cn_city|hk7 hk18 hk7 hkst18 hk4 hk21 tram13 hkst20 macau2 hkst3 macau2
+P7 HONG KONG|HONG KONG / More skyscrapers than any other city|cn_city|hk7 hk18 hk7 hkst18 hk4 hk21 tram13 hkst20 hkst3 hkwild3 hkwild8 hkwild1
 P7 FOOD|THERE IS NO CHINESE FOOD / Dozens of kitchens|cn_garden|food11 dump12 dump1 food17 hotpot5 hotpot10 food13 food23 food20
 P7 LUCKY NUMBERS|NO FOURTH FLOOR / Unlucky 4, lucky 8|cn_city|elev2 cdrone5 fireworks9 fireworks12
 P7 PARKS|SIX IN THE MORNING / A park in China|cn_garden|taichi1 taichi6 taichi5 taichi4 taichi17
 P7 NEW YEAR|LUNAR NEW YEAR / The world's largest human migration|cn_epic|lantern2 tianjin17 twin1 village6 shenzhen22 lantern20 dragon9 dragon4 dragon19 fireworks10 fireworks21
 P7 THE NUMBER|THE NUMBER / 7.9 million births, 11.3 million deaths|cn_sorrow|baby5 baby3 playg4 beijing7 beijing8 luoyang2 playg6 beijing6 granny4 robot1 robot2 luoyang8
-P7 FINALE|THE COUNTRY THAT REBUILT ITSELF / One lifetime|cn_hope|calli21 comp8 gwall6 shenzhen2 shanghai3 gorge6 forb13 terracotta10 chongqing5 monorail5
-P7 LAST|WHICH PLACE FIRST? / Tell us in the comments|cn_hope|chongqing20 chongqing4 chongqing2
+P7 FINALE|THE COUNTRY THAT REBUILT ITSELF / One lifetime|cn_hope|calli21 comp8 gwall6 shenzhen2 shanghai3 gorge6 forb13 terracotta21 chongqing5 monorail5
+P7 LAST|WHICH PLACE FIRST? / Tell us in the comments|cn_hope|chongqing20 chongqing4 chongqing2 chongqing1

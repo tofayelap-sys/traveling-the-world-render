@@ -39,7 +39,7 @@ def take(k,d,sp):
 RESV=P.get('reserve',{}); RES=set(RESV.values()); reuses={}; shots=[]; standin=set(P.get('stand_in',[])); miss=[]
 for s in secs:
     sp_=P['sections'][s['sec']]; keys=sp_['keys']; span=s['t1']-s['t0']
-    n=max(1,round(span/6.5))
+    SL=P.get('shot_len',{}).get(s['sec'],6.5); n=max(1,round(span/SL))
     while span/n>8: n+=1
     while n>1 and span/n<4.5: n-=1
     base=span/n; t=s['t0']; ki=0

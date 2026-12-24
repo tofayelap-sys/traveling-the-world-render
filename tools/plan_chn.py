@@ -26,5 +26,5 @@ for k in sorted(allk|set(FB)):
 notes={}
 for g,txt in W['notes']:
     for k in g.split(): notes[ex(k)]=txt
-json.dump(dict(name='CHINA_4K',reserve={},reuse=bool(W.get('reuse')),max_reuse=W.get('max_reuse',1),sections=S,fallback=FB,hd_ok=hd,notes=notes,chapters=chs),open('chn01/plan.json','w'),indent=1)
+json.dump(dict(name='CHINA_4K',reserve={},reuse=bool(W.get('reuse')),max_reuse=W.get('max_reuse',1),shot_len=W.get('shot_len',{}),sections=S,fallback=FB,hd_ok=hd,notes=notes,chapters=chs),open('chn01/plan.json','w'),indent=1)
 print('sections',len(S),'keys',len(allk),'hd',len(hd))

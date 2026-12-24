@@ -15,5 +15,11 @@
 "snl3 snl4 snl6 snl11",
 "Snow leopard filmed in captivity"
 ]
-]
+],
+"shot_len": {
+"P3 COLD OPEN": 5.0,
+"P3 THE ARMY": 5.4,
+"P3 WEAPONS": 5.4,
+"P2 WRONG TURN": 5.0
+}
 }
