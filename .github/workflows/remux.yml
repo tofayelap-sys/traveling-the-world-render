@@ -1,0 +1,17 @@
+name: remux
+# replaces the sound of a released film: remux.txt line "tag|file.mp4|path/to/audio.m4a"
+on:
+  push:
+    paths: [remux.txt]
+permissions: {contents: write}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          IFS='|' read T F A < remux.txt; gh release download $T -p $F -D dl
+          ffmpeg -v error -i dl/$F -i $A -map 0:v -map 1:a -c copy -movflags +faststart $F
+          [ $(stat -c %s $F) -lt 2147483648 ]; gh release upload $T $F --clobber
