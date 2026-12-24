@@ -1,4 +1,4 @@
-P1 COLD OPEN||cn_mist|chongqing24 monorail5 monorail2 chongqing13 cnight5
+P1 COLD OPEN||cn_mist|chongqing13 monorail5 monorail2 chongqing24 cnight5
 P1 PROMISE||cn_epic|army8 forb8 sparrow7 sichuan16 ship6 gwall3 panda5 shsky7
 P1 CHONGQING|CHONGQING / The 8D city|cn_city|chongqing5 chongqing7 yang6 chongqing21 chongqing23 monorail5 chongqing14 chongqing22 chongqing12 market9 chongqing9 chongqing10
 P1 HONGYADONG|HONGYADONG / Eleven stories on a cliff|cn_city|chongqing16 chongqing11 chongqing17 chongqing18 chongqing3
@@ -6,11 +6,11 @@ P1 FOG|FOG CITY / Chongqing, 1938-1943|cn_sorrow|yang2 huangshan14 chongqing20 y
 P1 HOW BIG|ONE TIME ZONE / 32 million people in one city|cn_river|chongqing4 chongqing15 aerial2 tianjin5 cmount2 tianjin9
 P1 SHENZHEN|SHENZHEN / 30,000 people in 1980|cn_city|shenzhen11 shenzhen13 cdrone12 village2 shenzhen2 shenzhen21 shenzhen22 shenzhen20 shenzhen2 cdrone15 liriver6 shenzhen8 ebus3
 P1 CEMENT|THREE YEARS OF CEMENT / 2011-2013|cn_epic|fujian9 concrete2 macau4 shanghai20 ccrane10 macau6 macau5
-P1 SHANGHAI|SHANGHAI / Pudong was mostly farmland in 1990|cn_hope|shsky5 shanghai5 shsky12 shanghai1 shanghai10 shsky13 shanghai16 shanghai12
+P1 SHANGHAI|SHANGHAI / Pudong was mostly farmland in 1990|cn_hope|shsky5 shanghai12 shanghai5 shanghai1 shanghai10 shanghai16 shsky12 shsky5
 P1 FAST TRAINS|31,000 MILES OF HIGH-SPEED RAIL / Since 2008|cn_epic|CRH CRH twin1 CRH twin4
 P1 WRONG TURN||cn_mist|cnight4 gwall5 forb9 dress5
 P1 END|NEXT: THE WALL AND THE LAST EMPEROR / Part 2 of 7|cn_mist|gwall2
-P2 COLD OPEN||cn_epic|gwall1 gwall7 gwall12
+P2 COLD OPEN||cn_epic|gwall7 gwall1 gwall12
 P2 NOT ONE WALL|MANY WALLS / More than 13,000 miles|cn_river|gwall8 gwall9 gwall13 danxia9 dunhuang12 danxia17 gwall14 gwall6 gwall3
 P2 STICKY RICE|HELD TOGETHER BY RICE / Ming mortar|cn_garden|gwall12 harv4 harv5 gwall5 xian13 gwall6 gwall8
 P2 SPACE|FROM SPACE? / Yang Liwei, 2003|cn_mist|astro7 astro4 gwall9 orbit3
@@ -18,18 +18,18 @@ P2 THE GATE|THE GENERAL WHO OPENED THE GATE / 1644|cn_sorrow|china23 ember8 forb
 P2 FORBIDDEN CITY|THE FORBIDDEN CITY / Beijing|cn_epic|forb2 forbb1 beijing1 forb5 china5
 P2 ICE ROAD|THE ROAD MADE OF ICE / 1557|cn_mist|forb7 gwall16 forb13 ice11 ice13 forb10 ice2 forbb7
 P2 THE NUMBER|9,999 AND A HALF ROOMS? / A palace legend|cn_garden|forb4 forbb2 china1 beijing11 forb14 forbb5 gwall15 beijing23 forb9
-P2 LAST EMPEROR|PUYI / The last emperor of China|cn_sorrow|dress5 forb12 forb16 gwall22 forb15 dress10 china18 forb6 bars4 candle19 hangzhou16 suzhou15 forb17
+P2 LAST EMPEROR|PUYI / The last emperor of China|cn_sorrow|forb12 forb16 gwall22 forb15 dress10 china18 forb6 forb17 bars4 candle19 bars4 suzhou15 hangzhou16
 P2 TEMPLE OF HEAVEN|TEMPLE OF HEAVEN / Beijing|cn_garden|toh2 toh5 toh11 toh4 toh15 toh16 toh8 toh17 taichi9 taichi7
 P2 THE SQUARE|TIANANMEN / The Gate of Heavenly Peace|cn_sorrow|beijing16 beijing21 beijing19 china8 candle2 beijing24 candle8 beijing18 beijing4
 P2 WRONG TURN||cn_tomb|army21 army19 army25
 P2 END|NEXT: THE TOMB NOBODY DARES TO OPEN / Part 3 of 7|cn_tomb|china7
 P3 COLD OPEN||cn_tomb|cdrone12 buff4 terracotta22 army19 army26
 P3 THE ARMY|THE TERRACOTTA ARMY / Xi'an|cn_tomb|army2 army6 terracotta9 army3 army13 army22 army14 army19 terracotta16 army16 army23 army5 army21 terracotta17 army27 terracotta10 army20
-P3 WEAPONS|40,000 WEAPONS / Bronze, and still sharp|cn_epic|terracotta18 army17 army18 army7 xian7
-P3 FIRST EMPEROR|QIN SHI HUANG / The first emperor|cn_epic|gwall2 terracotta4 calli14 gwall9 gwall13 ember9 calli1
+P3 WEAPONS|40,000 WEAPONS / Bronze, and still sharp|cn_epic|terracotta18 army7 terracotta18 xian7
+P3 FIRST EMPEROR|QIN SHI HUANG / The first emperor|cn_epic|terracotta4 terracotta8 gwall9 calli14 gwall13 ember9 gwall9
 P3 IMMORTALITY|THE PILL OF IMMORTALITY / Islands in the eastern sea|cn_mist|candle12 qingdao8 ship1 qingdao6 fujian1 merc7 merc4
 P3 ROTTEN FISH|THE EMPEROR'S LAST RIDE / 210 BC|cn_tomb|gorge5 huangshan15 candle10 fish8 fish8 huangshan12
-P3 THE TOMB|THE SEALED TOMB / Never opened|cn_tomb|zhangjiajie6 tunnel4 star2 merc4 terracotta13 cave7 merc5 terracotta10 calli6 zhangjiajie6 star5
+P3 THE TOMB|THE SEALED TOMB / Never opened|cn_tomb|zhangjiajie6 tunnel4 star5 merc4 terracotta13 cave7 merc5 terracotta10 calli6 zhangjiajie6 star5
 P3 GUNPOWDER|THE WRONG RECIPE / 9th century|cn_mist|smoke6 ember2 smoke8 ember5 fireworks5
 P3 XIAN|CHANG'AN / Once the largest city on Earth|cn_garden|xian13 xian10 xian18 xian8 xian22 hanfu7 hanfu12 hanfu9
 P3 PAGODA|THE MONK WHO BROKE THE LAW / 629|cn_river|xian21 xian9 xian21 dunhuang12 camel8 calli3 xian21 opera20
@@ -40,13 +40,13 @@ P3 END|NEXT: PLACES THAT DON'T LOOK LIKE EARTH / Part 4 of 7|cn_mist|danxia7
 P4 COLD OPEN||cn_epic|danxia14 danxia4 danxia16
 P4 DANXIA|ZHANGYE DANXIA / Gansu|cn_river|danxia2 danxia3 danxia5 danxia7 danxia11 danxia13 danxia1 danxia14
 P4 GUILIN|THE LI RIVER / Guilin|cn_river|yangshuo8 yangshuo7 liriver4 guilin2 yangshuo9 liriver8 guilin7 guilin10 yangshuo4 buff6 village15
-P4 STONE GIANT|LESHAN GIANT BUDDHA / 233 feet tall|cn_epic|gorge3 gorge13 sichuan16 sichuan5 candle6 sichuan5 sichuan2 sichuan16 sichuan2 sichuan5 gorge14 sichuan5 sichuan16 hk7 sichuan5
+P4 STONE GIANT|LESHAN GIANT BUDDHA / 233 feet tall|cn_epic|gorge3 gorge13 sichuan16 sichuan5 candle6 sichuan5 sichuan2 sichuan16 sichuan2 sichuan5 gorge14 sichuan5 sichuan16 huangshan14 sichuan5
 P4 EMEI|MOUNT EMEI / 10,000 feet|cn_mist|emei1 emei2 pagoda17 pagoda17 emei9 emei4 emei3 emei11
-P4 DALI|DALI / Yunnan|cn_garden|dali4 dalib2 dali2 dalib6 pagoda14 cmount4 dali1 dali8 dalib8 dali10 dali14 dalib10
-P4 HIGH COUNTRY|THE ROOF OF THE WORLD / Tibetan Plateau|cn_mist|tibet9 flags10 yak6 cmount2 tibet6 RAIL RAIL RAIL lhasa6 lhasa10 tibet3 flags4 dunhuang12 dunhuang12 flags14 tibet9
+P4 DALI|DALI / Yunnan|cn_garden|dali4 dalib2 dali2 dalib6 pagoda14 cmount4 dali1 dali8 dalib8 dali10 dali14 dali15
+P4 HIGH COUNTRY|THE ROOF OF THE WORLD / Tibetan Plateau|cn_mist|tibet9 flags10 yak6 cmount2 tibet6 RAIL RAIL RAIL lhasa6 lhasa10 tibet3 flags4 dunhuang12 camel8 candle10 cmount2 tibet9
 P4 WRONG TURN||cn_garden|bamb11 panda13
 P4 END|NEXT: THE BEAR THAT BREAKS THE RULES / Part 5 of 7|cn_garden|panda24
-P5 COLD OPEN||cn_garden|bamb15 panda10 panda1 panda4 panda16
+P5 COLD OPEN||cn_garden|huangshan2 panda10 panda1 panda4 panda16
 P5 PANDAS|GIANT PANDA / Sichuan|cn_garden|panda10 panda3 panda14 panda19 panda2 panda22 panda10 panda9 panda18 panda23
 P5 PANDA COMEBACK|OFF THE ENDANGERED LIST / 2016|cn_hope|bamb5 panda24 huangshan2 panda15 panda17 panda20 panda11 panda12
 P5 ONE DOG|ONE DOG, $20 / Ruth Harkness, 1936|cn_river|ship5 emei3 bamb20 panda8 panda21 ship1 panda10
@@ -55,30 +55,30 @@ P5 RED PANDA|RED PANDA / The first panda|cn_garden|redp7 redp5 redp1 redp7
 P5 SNOW LEOPARD|SNOW LEOPARD / Ghost of the mountains|cn_mist|cmount4 snl3 snl6 snl4
 P5 SPARROW WAR|THE WAR ON SPARROWS / 1958|cn_epic|sparrow15 sparrow10 sparrow7 harv5 tianjin17 sparrow15 sparrow2 sparrow14 sparrow4 sparrow1 sparrow18 sparrow6
 P5 THE FAMINE|THE GREAT FAMINE / 1959-1961|cn_sorrow|sparrow11 loc1 loc6 sparrow5 steel1 buff4 harv9 buff8 candle18 sparrow19
-P5 THE DEER|PERE DAVID'S DEER / Extinct at home, saved abroad|cn_hope|deer5 deer10 deer6 deer11 forbb8 deer1 deer14 deer4 deer9 deer17 deer20 deer21 deer22 crane2
+P5 THE DEER|PERE DAVID'S DEER / Extinct at home, saved abroad|cn_hope|deer10 deer6 deer11 deer1 deer14 deer4 deer9 deer17 deer20 deer21 deer10 deer6 deer11 deer14
 P5 WRONG TURN||cn_river|crane8 gorge10
 P5 END|NEXT: THE RIVER THAT MADE CHINA / Part 6 of 7|cn_river|gorge6
-P6 COLD OPEN||cn_river|cmount1 gorge8 yang8 shanghai3
+P6 COLD OPEN||cn_river|tibet9 shanghai3 gorge8 yang8
 P6 GORGES|THE THREE GORGES / Yangtze River|cn_river|gorge1 gorge5 gorge14 gorge3 yang7 gorge13
 P6 THE DAM|THE THREE GORGES DAM / A mile and a half long|cn_epic|DAM DAM gorge4 gorge5 village13 orbit1 gorge4 DAM
-P6 THE LOST DOLPHIN|THE LOST DOLPHIN / Last searched for in 2006|cn_sorrow|yang1 yang2 yang5 gorge7 nanjing12 gorge10 fujian15 yang12
-P6 WUHAN|WUHAN / 11 million people|cn_hope|wuhan18 wuhan11 cdrone10 cnight7 wuhan10 wuhan2 wuhan15
-P6 NANJING|NANJING / The southern capital|cn_sorrow|nanjing17 nanjing11 nanjing8 nanjing12 nanjing5 candle17 candle4 nanjing6
+P6 THE LOST DOLPHIN|THE LOST DOLPHIN / Last searched for in 2006|cn_sorrow|yang1 baiji1 gorge7 baiji2 gorge10 fujian15 yang12 baiji3
+P6 WUHAN|WUHAN / 11 million people|cn_hope|wuhan18 wuhan11 wuhan3 luoyang8 wuhan15 wuhan6 wuhan2
+P6 NANJING|NANJING / The southern capital|cn_sorrow|nanjing17 nanjing8 nanjing11 nanjing12 nanjing5 candle17 candle4 nanjing6
 P6 THE PALACE IN THE MINE|USNISA PALACE / Nanjing, opened 2015|cn_mist|nanjing7 dunhuang4 dunhuang13 dunhuang14 dunhuang15 dunhuang18
-P6 TREASURE FLEET|THE TREASURE FLEET / 1405-1433|cn_epic|yang14 ship6 ship1 ship5 dali15 forb16 ship6 ship5 giraffe7 giraffe2 giraffe5 forb3 ship1 xiamen8 ship6 qingdao9
-P6 GRAND CANAL|THE GRAND CANAL / 1,100 miles|cn_river|suzhou11 suzhou17 suzhou5 suzhou17 suzhou5 gorge5
+P6 TREASURE FLEET|THE TREASURE FLEET / 1405-1433|cn_epic|yang7 ship6 ship5 ship1 dali1 forb10 ship6 ship5 giraffe7 giraffe2 giraffe5 forb3 ship1 xiamen8 ship6 qingdao9
+P6 GRAND CANAL|THE GRAND CANAL / 1,100 miles|cn_river|suzhou17 suzhou5 suzhou1 suzhou5 suzhou16 suzhou17
 P6 WATER TOWNS|WATER TOWNS / Zhujiajiao, Shanghai|cn_garden|zhu4 zhu8 zhu2 zhu15 zhu20
 P6 HANGZHOU|WEST LAKE / Hangzhou|cn_garden|hangzhou2 hangzhou7 pagoda5 hangzhou11 china12 hangzhou14
 P6 TEA THIEF|THE TEA THIEF / Robert Fortune, 1848|cn_garden|teap9 teap20 tea13 ship5 teap18 tea2 teap18 teap13 teap17
 P6 WRONG TURN||cn_mist|qingdao3 hkwild5
-P6 END|NEXT: THE NUMBER THAT WORRIES CHINA / Part 7 of 7|cn_mist|hk1 hk18
-P7 COLD OPEN||cn_city|hk1 hk23 hk12
-P7 OPIUM|THE OPIUM WAR / 1839-1842|cn_sorrow|ship1 tea16 poppy7 smoke3 qingdao11 ship5 ship1 macau2
-P7 HONG KONG|HONG KONG / More skyscrapers than any other city|cn_city|hk7 hk18 hk7 hkst18 hk4 hk21 tram13 hkst20 hkst3 hkwild3 hkwild8 hkwild1
-P7 FOOD|THERE IS NO CHINESE FOOD / Dozens of kitchens|cn_garden|food11 dump12 dump1 food17 hotpot5 hotpot10 food13 food23 food20
+P6 END|NEXT: THE NUMBER THAT WORRIES CHINA / Part 7 of 7|cn_mist|hk1 wuhan12
+P7 COLD OPEN||cn_city|hk18 hk12 hk1
+P7 OPIUM|THE OPIUM WAR / 1839-1842|cn_sorrow|ship1 tea16 poppy7 smoke3 qingdao11 ship5 ship1 hkwild1
+P7 HONG KONG|HONG KONG / More skyscrapers than any other city|cn_city|hk7 hkwild1 hk7 hkst18 hk4 hk21 hkst20 tram13 hkst3 hkwild3 hkwild8
+P7 FOOD|THERE IS NO CHINESE FOOD / Dozens of kitchens|cn_garden|food11 dump12 dump1 hotpot10 hotpot5 hotpot10 food13 food23 food20
 P7 LUCKY NUMBERS|NO FOURTH FLOOR / Unlucky 4, lucky 8|cn_city|elev2 cdrone5 fireworks9 fireworks12
 P7 PARKS|SIX IN THE MORNING / A park in China|cn_garden|taichi1 taichi6 taichi5 taichi4 taichi17
-P7 NEW YEAR|LUNAR NEW YEAR / The world's largest human migration|cn_epic|lantern2 tianjin17 twin1 village6 shenzhen22 lantern20 dragon9 dragon4 dragon19 fireworks10 fireworks21
+P7 NEW YEAR|LUNAR NEW YEAR / The world's largest human migration|cn_epic|lantern2 tianjin17 twin1 village6 lantern20 ccrane10 dragon4 dragon9 fireworks10 fireworks21 fireworks10
 P7 THE NUMBER|THE NUMBER / 7.9 million births, 11.3 million deaths|cn_sorrow|baby5 baby3 playg4 beijing7 beijing8 luoyang2 playg6 beijing6 granny4 robot1 robot2 luoyang8
-P7 FINALE|THE COUNTRY THAT REBUILT ITSELF / One lifetime|cn_hope|calli21 comp8 gwall6 shenzhen2 shanghai3 gorge6 forb13 terracotta21 chongqing5 monorail5
+P7 FINALE|THE COUNTRY THAT REBUILT ITSELF / One lifetime|cn_hope|calli7 gwall6 shenzhen2 gorge6 shanghai3 army5 terracotta21 terracotta10 chongqing5 monorail5
 P7 LAST|WHICH PLACE FIRST? / Tell us in the comments|cn_hope|chongqing20 chongqing4 chongqing2 chongqing1

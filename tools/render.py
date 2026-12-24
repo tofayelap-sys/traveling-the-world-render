@@ -12,7 +12,7 @@ def one(i,s):
     if mv=='pan_r': pre=f"scale=4032:2268:force_original_aspect_ratio=increase,crop=4032:2268,crop=3840:2160:x='(iw-ow)*t/{d}':y='(ih-oh)/2'"
     elif mv=='pan_l': pre=f"scale=4032:2268:force_original_aspect_ratio=increase,crop=4032:2268,crop=3840:2160:x='(iw-ow)*(1-t/{d})':y='(ih-oh)/2'"
     elif mv=='rise': pre=f"scale=4032:2268:force_original_aspect_ratio=increase,crop=4032:2268,crop=3840:2160:x='(iw-ow)/2':y='(ih-oh)*(1-t/{d})'"
-    else: pre="scale=3840:2160:force_original_aspect_ratio=increase:out_color_matrix=bt709:out_range=tv,crop=3840:2160"
+    else: pre="scale=3840:2160:force_original_aspect_ratio=increase:out_color_matrix=bt709:out_range=tv,crop=3840:2160"+(f":(iw-ow)/2:(ih-oh)*{s['cy']}" if 'cy' in s else '')  # cy: where to cut a tall clip
     sp=float(s.get('speed',1)); vf=(f"setpts=PTS/{sp}," if sp!=1 else "")+f"fps=25,{pre},setsar=1,{GRADE},setparams=range=tv:color_primaries=bt709:color_trc=bt709:colorspace=bt709"
     if s.get('fade_in'): vf+=f",fade=t=in:st=0:d={s['fade_in']}"
     if s.get('fade_out'): vf+=f",fade=t=out:st={d-s['fade_out']:.3f}:d={s['fade_out']}"

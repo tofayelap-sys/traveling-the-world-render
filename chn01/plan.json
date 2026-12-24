@@ -1,0 +1,1939 @@
+{
+ "name": "CHINA_4K",
+ "reserve": {},
+ "reuse": true,
+ "max_reuse": 1,
+ "cy": {
+  "snl3": 0.1,
+  "snl6": 0.13,
+  "snl4": 0.17
+ },
+ "shot_len": {
+  "P3 COLD OPEN": 5.0,
+  "P3 THE ARMY": 5.4,
+  "P3 WEAPONS": 5.4,
+  "P2 WRONG TURN": 5.0
+ },
+ "sections": {
+  "P1 COLD OPEN": {
+   "keys": [
+    "chongqing13",
+    "monorail5",
+    "monorail2",
+    "chongqing24",
+    "cnight5"
+   ],
+   "music": "cn_mist"
+  },
+  "P1 PROMISE": {
+   "keys": [
+    "army8",
+    "forb8",
+    "sparrow7",
+    "sichuan16",
+    "ship6",
+    "gwall3",
+    "panda5",
+    "shsky7"
+   ],
+   "music": "cn_epic"
+  },
+  "P1 CHONGQING": {
+   "keys": [
+    "chongqing5",
+    "chongqing7",
+    "yang6",
+    "chongqing21",
+    "chongqing23",
+    "monorail5",
+    "chongqing14",
+    "chongqing22",
+    "chongqing12",
+    "market9",
+    "chongqing9",
+    "chongqing10"
+   ],
+   "music": "cn_city",
+   "card": [
+    "CHONGQING",
+    "The 8D city"
+   ]
+  },
+  "P1 HONGYADONG": {
+   "keys": [
+    "chongqing16",
+    "chongqing11",
+    "chongqing17",
+    "chongqing18",
+    "chongqing3"
+   ],
+   "music": "cn_city",
+   "card": [
+    "HONGYADONG",
+    "Eleven stories on a cliff"
+   ]
+  },
+  "P1 FOG": {
+   "keys": [
+    "yang2",
+    "huangshan14",
+    "chongqing20",
+    "yang10",
+    "tunnel9",
+    "tunnel3",
+    "candle5",
+    "hotpot10",
+    "chongqing4"
+   ],
+   "music": "cn_sorrow",
+   "card": [
+    "FOG CITY",
+    "Chongqing, 1938-1943"
+   ]
+  },
+  "P1 HOW BIG": {
+   "keys": [
+    "chongqing4",
+    "chongqing15",
+    "aerial2",
+    "tianjin5",
+    "cmount2",
+    "tianjin9"
+   ],
+   "music": "cn_river",
+   "card": [
+    "ONE TIME ZONE",
+    "32 million people in one city"
+   ]
+  },
+  "P1 SHENZHEN": {
+   "keys": [
+    "shenzhen11",
+    "shenzhen13",
+    "cdrone12",
+    "village2",
+    "shenzhen2",
+    "shenzhen21",
+    "shenzhen22",
+    "shenzhen20",
+    "shenzhen2",
+    "cdrone15",
+    "liriver6",
+    "shenzhen8",
+    "ebus3"
+   ],
+   "music": "cn_city",
+   "card": [
+    "SHENZHEN",
+    "30,000 people in 1980"
+   ]
+  },
+  "P1 CEMENT": {
+   "keys": [
+    "fujian9",
+    "concrete2",
+    "macau4",
+    "shanghai20",
+    "ccrane10",
+    "macau6",
+    "macau5"
+   ],
+   "music": "cn_epic",
+   "card": [
+    "THREE YEARS OF CEMENT",
+    "2011-2013"
+   ]
+  },
+  "P1 SHANGHAI": {
+   "keys": [
+    "shsky5",
+    "shanghai12",
+    "shanghai5",
+    "shanghai1",
+    "shanghai10",
+    "shanghai16",
+    "shsky12",
+    "shsky5"
+   ],
+   "music": "cn_hope",
+   "card": [
+    "SHANGHAI",
+    "Pudong was mostly farmland in 1990"
+   ]
+  },
+  "P1 FAST TRAINS": {
+   "keys": [
+    "twin1",
+    "twin4",
+    "twin1",
+    "twin4",
+    "twin4"
+   ],
+   "music": "cn_epic",
+   "card": [
+    "31,000 MILES OF HIGH-SPEED RAIL",
+    "Since 2008"
+   ]
+  },
+  "P1 WRONG TURN": {
+   "keys": [
+    "cnight4",
+    "gwall5",
+    "forb9",
+    "dress5"
+   ],
+   "music": "cn_mist"
+  },
+  "P1 END": {
+   "keys": [
+    "gwall2"
+   ],
+   "music": "cn_mist",
+   "card": [
+    "NEXT: THE WALL AND THE LAST EMPEROR",
+    "Part 2 of 7"
+   ]
+  },
+  "P2 COLD OPEN": {
+   "keys": [
+    "gwall7",
+    "gwall1",
+    "gwall12"
+   ],
+   "music": "cn_epic"
+  },
+  "P2 NOT ONE WALL": {
+   "keys": [
+    "gwall8",
+    "gwall9",
+    "gwall13",
+    "danxia9",
+    "dunhuang12",
+    "danxia17",
+    "gwall14",
+    "gwall6",
+    "gwall3"
+   ],
+   "music": "cn_river",
+   "card": [
+    "MANY WALLS",
+    "More than 13,000 miles"
+   ]
+  },
+  "P2 STICKY RICE": {
+   "keys": [
+    "gwall12",
+    "harv4",
+    "harv5",
+    "gwall5",
+    "xian13",
+    "gwall6",
+    "gwall8"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "HELD TOGETHER BY RICE",
+    "Ming mortar"
+   ]
+  },
+  "P2 SPACE": {
+   "keys": [
+    "astro7",
+    "astro4",
+    "gwall9",
+    "orbit3"
+   ],
+   "music": "cn_mist",
+   "card": [
+    "FROM SPACE?",
+    "Yang Liwei, 2003"
+   ]
+  },
+  "P2 THE GATE": {
+   "keys": [
+    "china23",
+    "ember8",
+    "forb11",
+    "pingyao8",
+    "gwall13",
+    "horse3",
+    "china23",
+    "forb2",
+    "gwall2"
+   ],
+   "music": "cn_sorrow",
+   "card": [
+    "THE GENERAL WHO OPENED THE GATE",
+    "1644"
+   ]
+  },
+  "P2 FORBIDDEN CITY": {
+   "keys": [
+    "forb2",
+    "forbb1",
+    "beijing1",
+    "forb5",
+    "china5"
+   ],
+   "music": "cn_epic",
+   "card": [
+    "THE FORBIDDEN CITY",
+    "Beijing"
+   ]
+  },
+  "P2 ICE ROAD": {
+   "keys": [
+    "forb7",
+    "gwall16",
+    "forb13",
+    "ice11",
+    "ice13",
+    "forb10",
+    "ice2",
+    "forbb7"
+   ],
+   "music": "cn_mist",
+   "card": [
+    "THE ROAD MADE OF ICE",
+    "1557"
+   ]
+  },
+  "P2 THE NUMBER": {
+   "keys": [
+    "forb4",
+    "forbb2",
+    "china1",
+    "beijing11",
+    "forb14",
+    "forbb5",
+    "gwall15",
+    "beijing23",
+    "forb9"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "9,999 AND A HALF ROOMS?",
+    "A palace legend"
+   ]
+  },
+  "P2 LAST EMPEROR": {
+   "keys": [
+    "forb12",
+    "forb16",
+    "gwall22",
+    "forb15",
+    "dress10",
+    "china18",
+    "forb6",
+    "forb17",
+    "bars4",
+    "candle19",
+    "bars4",
+    "suzhou15",
+    "hangzhou16"
+   ],
+   "music": "cn_sorrow",
+   "card": [
+    "PUYI",
+    "The last emperor of China"
+   ]
+  },
+  "P2 TEMPLE OF HEAVEN": {
+   "keys": [
+    "toh2",
+    "toh5",
+    "toh11",
+    "toh4",
+    "toh15",
+    "toh16",
+    "toh8",
+    "toh17",
+    "taichi9",
+    "taichi7"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "TEMPLE OF HEAVEN",
+    "Beijing"
+   ]
+  },
+  "P2 THE SQUARE": {
+   "keys": [
+    "beijing16",
+    "beijing21",
+    "beijing19",
+    "china8",
+    "candle2",
+    "beijing24",
+    "candle8",
+    "beijing18",
+    "beijing4"
+   ],
+   "music": "cn_sorrow",
+   "card": [
+    "TIANANMEN",
+    "The Gate of Heavenly Peace"
+   ]
+  },
+  "P2 WRONG TURN": {
+   "keys": [
+    "army21",
+    "army19",
+    "army25"
+   ],
+   "music": "cn_tomb"
+  },
+  "P2 END": {
+   "keys": [
+    "china7"
+   ],
+   "music": "cn_tomb",
+   "card": [
+    "NEXT: THE TOMB NOBODY DARES TO OPEN",
+    "Part 3 of 7"
+   ]
+  },
+  "P3 COLD OPEN": {
+   "keys": [
+    "cdrone12",
+    "buff4",
+    "terracotta22",
+    "army19",
+    "army26"
+   ],
+   "music": "cn_tomb"
+  },
+  "P3 THE ARMY": {
+   "keys": [
+    "army2",
+    "army6",
+    "terracotta9",
+    "army3",
+    "army13",
+    "army22",
+    "army14",
+    "army19",
+    "terracotta16",
+    "army16",
+    "army23",
+    "army5",
+    "army21",
+    "terracotta17",
+    "army27",
+    "terracotta10",
+    "army20"
+   ],
+   "music": "cn_tomb",
+   "card": [
+    "THE TERRACOTTA ARMY",
+    "Xi'an"
+   ]
+  },
+  "P3 WEAPONS": {
+   "keys": [
+    "terracotta18",
+    "army7",
+    "terracotta18",
+    "xian7"
+   ],
+   "music": "cn_epic",
+   "card": [
+    "40,000 WEAPONS",
+    "Bronze, and still sharp"
+   ]
+  },
+  "P3 FIRST EMPEROR": {
+   "keys": [
+    "terracotta4",
+    "terracotta8",
+    "gwall9",
+    "calli14",
+    "gwall13",
+    "ember9",
+    "gwall9"
+   ],
+   "music": "cn_epic",
+   "card": [
+    "QIN SHI HUANG",
+    "The first emperor"
+   ]
+  },
+  "P3 IMMORTALITY": {
+   "keys": [
+    "candle12",
+    "qingdao8",
+    "ship1",
+    "qingdao6",
+    "fujian1",
+    "merc7",
+    "merc4"
+   ],
+   "music": "cn_mist",
+   "card": [
+    "THE PILL OF IMMORTALITY",
+    "Islands in the eastern sea"
+   ]
+  },
+  "P3 ROTTEN FISH": {
+   "keys": [
+    "gorge5",
+    "huangshan15",
+    "candle10",
+    "fish8",
+    "fish8",
+    "huangshan12"
+   ],
+   "music": "cn_tomb",
+   "card": [
+    "THE EMPEROR'S LAST RIDE",
+    "210 BC"
+   ]
+  },
+  "P3 THE TOMB": {
+   "keys": [
+    "zhangjiajie6",
+    "tunnel4",
+    "star5",
+    "merc4",
+    "terracotta13",
+    "cave7",
+    "merc5",
+    "terracotta10",
+    "calli6",
+    "zhangjiajie6",
+    "star5"
+   ],
+   "music": "cn_tomb",
+   "card": [
+    "THE SEALED TOMB",
+    "Never opened"
+   ]
+  },
+  "P3 GUNPOWDER": {
+   "keys": [
+    "smoke6",
+    "ember2",
+    "smoke8",
+    "ember5",
+    "fireworks5"
+   ],
+   "music": "cn_mist",
+   "card": [
+    "THE WRONG RECIPE",
+    "9th century"
+   ]
+  },
+  "P3 XIAN": {
+   "keys": [
+    "xian13",
+    "xian10",
+    "xian18",
+    "xian8",
+    "xian22",
+    "hanfu7",
+    "hanfu12",
+    "hanfu9"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "CHANG'AN",
+    "Once the largest city on Earth"
+   ]
+  },
+  "P3 PAGODA": {
+   "keys": [
+    "xian21",
+    "xian9",
+    "xian21",
+    "dunhuang12",
+    "camel8",
+    "calli3",
+    "xian21",
+    "opera20"
+   ],
+   "music": "cn_river",
+   "card": [
+    "THE MONK WHO BROKE THE LAW",
+    "629"
+   ]
+  },
+  "P3 SILK": {
+   "keys": [
+    "camel9",
+    "tea13",
+    "silkw3",
+    "silkw2",
+    "silkf11",
+    "camel4",
+    "candle20",
+    "silkf2"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "THE SILK SECRET",
+    "About 552"
+   ]
+  },
+  "P3 LIBRARY CAVE": {
+   "keys": [
+    "dunhuang12",
+    "cave9",
+    "cave6",
+    "candle11",
+    "tunnel8",
+    "calli1",
+    "calli11",
+    "calli6",
+    "calli7",
+    "press3",
+    "calli3"
+   ],
+   "music": "cn_mist",
+   "card": [
+    "THE LIBRARY CAVE",
+    "Dunhuang, 1900"
+   ]
+  },
+  "P3 WRONG TURN": {
+   "keys": [
+    "danxia20",
+    "danxia15"
+   ],
+   "music": "cn_mist"
+  },
+  "P3 END": {
+   "keys": [
+    "danxia7"
+   ],
+   "music": "cn_mist",
+   "card": [
+    "NEXT: PLACES THAT DON'T LOOK LIKE EARTH",
+    "Part 4 of 7"
+   ]
+  },
+  "P4 COLD OPEN": {
+   "keys": [
+    "danxia14",
+    "danxia4",
+    "danxia16"
+   ],
+   "music": "cn_epic"
+  },
+  "P4 DANXIA": {
+   "keys": [
+    "danxia2",
+    "danxia3",
+    "danxia5",
+    "danxia7",
+    "danxia11",
+    "danxia13",
+    "danxia1",
+    "danxia14"
+   ],
+   "music": "cn_river",
+   "card": [
+    "ZHANGYE DANXIA",
+    "Gansu"
+   ]
+  },
+  "P4 GUILIN": {
+   "keys": [
+    "yangshuo8",
+    "yangshuo7",
+    "liriver4",
+    "guilin2",
+    "yangshuo9",
+    "liriver8",
+    "guilin7",
+    "guilin10",
+    "yangshuo4",
+    "buff6",
+    "village15"
+   ],
+   "music": "cn_river",
+   "card": [
+    "THE LI RIVER",
+    "Guilin"
+   ]
+  },
+  "P4 STONE GIANT": {
+   "keys": [
+    "gorge3",
+    "gorge13",
+    "sichuan16",
+    "sichuan5",
+    "candle6",
+    "sichuan5",
+    "sichuan2",
+    "sichuan16",
+    "sichuan2",
+    "sichuan5",
+    "gorge14",
+    "sichuan5",
+    "sichuan16",
+    "huangshan14",
+    "sichuan5"
+   ],
+   "music": "cn_epic",
+   "card": [
+    "LESHAN GIANT BUDDHA",
+    "233 feet tall"
+   ]
+  },
+  "P4 EMEI": {
+   "keys": [
+    "emei1",
+    "emei2",
+    "pagoda17",
+    "pagoda17",
+    "emei9",
+    "emei4",
+    "emei3",
+    "emei11"
+   ],
+   "music": "cn_mist",
+   "card": [
+    "MOUNT EMEI",
+    "10,000 feet"
+   ]
+  },
+  "P4 DALI": {
+   "keys": [
+    "dali4",
+    "dalib2",
+    "dali2",
+    "dalib6",
+    "pagoda14",
+    "cmount4",
+    "dali1",
+    "dali8",
+    "dalib8",
+    "dali10",
+    "dali14",
+    "dali15"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "DALI",
+    "Yunnan"
+   ]
+  },
+  "P4 HIGH COUNTRY": {
+   "keys": [
+    "tibet9",
+    "flags10",
+    "yak6",
+    "cmount2",
+    "tibet6",
+    "tibet7",
+    "twin2",
+    "tibet7",
+    "lhasa6",
+    "lhasa10",
+    "tibet3",
+    "flags4",
+    "dunhuang12",
+    "camel8",
+    "candle10",
+    "cmount2",
+    "tibet9"
+   ],
+   "music": "cn_mist",
+   "card": [
+    "THE ROOF OF THE WORLD",
+    "Tibetan Plateau"
+   ]
+  },
+  "P4 WRONG TURN": {
+   "keys": [
+    "bamb11",
+    "panda13"
+   ],
+   "music": "cn_garden"
+  },
+  "P4 END": {
+   "keys": [
+    "panda24"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "NEXT: THE BEAR THAT BREAKS THE RULES",
+    "Part 5 of 7"
+   ]
+  },
+  "P5 COLD OPEN": {
+   "keys": [
+    "huangshan2",
+    "panda10",
+    "panda1",
+    "panda4",
+    "panda16"
+   ],
+   "music": "cn_garden"
+  },
+  "P5 PANDAS": {
+   "keys": [
+    "panda10",
+    "panda3",
+    "panda14",
+    "panda19",
+    "panda2",
+    "panda22",
+    "panda10",
+    "panda9",
+    "panda18",
+    "panda23"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "GIANT PANDA",
+    "Sichuan"
+   ]
+  },
+  "P5 PANDA COMEBACK": {
+   "keys": [
+    "bamb5",
+    "panda24",
+    "huangshan2",
+    "panda15",
+    "panda17",
+    "panda20",
+    "panda11",
+    "panda12"
+   ],
+   "music": "cn_hope",
+   "card": [
+    "OFF THE ENDANGERED LIST",
+    "2016"
+   ]
+  },
+  "P5 ONE DOG": {
+   "keys": [
+    "ship5",
+    "emei3",
+    "bamb20",
+    "panda8",
+    "panda21",
+    "ship1",
+    "panda10"
+   ],
+   "music": "cn_river",
+   "card": [
+    "ONE DOG, $20",
+    "Ruth Harkness, 1936"
+   ]
+  },
+  "P5 CHENGDU": {
+   "keys": [
+    "chengdu12",
+    "chengdu24",
+    "chengdu11",
+    "tea11",
+    "chengdu23",
+    "sichuan15",
+    "sichuan7"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "CHENGDU",
+    "21 million people, no hurry"
+   ]
+  },
+  "P5 RED PANDA": {
+   "keys": [
+    "redp7",
+    "redp5",
+    "redp1",
+    "redp7"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "RED PANDA",
+    "The first panda"
+   ]
+  },
+  "P5 SNOW LEOPARD": {
+   "keys": [
+    "cmount4",
+    "snl3",
+    "snl6",
+    "snl4"
+   ],
+   "music": "cn_mist",
+   "card": [
+    "SNOW LEOPARD",
+    "Ghost of the mountains"
+   ]
+  },
+  "P5 SPARROW WAR": {
+   "keys": [
+    "sparrow15",
+    "sparrow10",
+    "sparrow7",
+    "harv5",
+    "tianjin17",
+    "sparrow15",
+    "sparrow2",
+    "sparrow14",
+    "sparrow4",
+    "sparrow1",
+    "sparrow18",
+    "sparrow6"
+   ],
+   "music": "cn_epic",
+   "card": [
+    "THE WAR ON SPARROWS",
+    "1958"
+   ]
+  },
+  "P5 THE FAMINE": {
+   "keys": [
+    "sparrow11",
+    "loc1",
+    "loc6",
+    "sparrow5",
+    "steel1",
+    "buff4",
+    "harv9",
+    "buff8",
+    "candle18",
+    "sparrow19"
+   ],
+   "music": "cn_sorrow",
+   "card": [
+    "THE GREAT FAMINE",
+    "1959-1961"
+   ]
+  },
+  "P5 THE DEER": {
+   "keys": [
+    "deer10",
+    "deer6",
+    "deer11",
+    "deer1",
+    "deer14",
+    "deer4",
+    "deer9",
+    "deer17",
+    "deer20",
+    "deer21",
+    "deer10",
+    "deer6",
+    "deer11",
+    "deer14"
+   ],
+   "music": "cn_hope",
+   "card": [
+    "PERE DAVID'S DEER",
+    "Extinct at home, saved abroad"
+   ]
+  },
+  "P5 WRONG TURN": {
+   "keys": [
+    "crane8",
+    "gorge10"
+   ],
+   "music": "cn_river"
+  },
+  "P5 END": {
+   "keys": [
+    "gorge6"
+   ],
+   "music": "cn_river",
+   "card": [
+    "NEXT: THE RIVER THAT MADE CHINA",
+    "Part 6 of 7"
+   ]
+  },
+  "P6 COLD OPEN": {
+   "keys": [
+    "tibet9",
+    "shanghai3",
+    "gorge8",
+    "yang8"
+   ],
+   "music": "cn_river"
+  },
+  "P6 GORGES": {
+   "keys": [
+    "gorge1",
+    "gorge5",
+    "gorge14",
+    "gorge3",
+    "yang7",
+    "gorge13"
+   ],
+   "music": "cn_river",
+   "card": [
+    "THE THREE GORGES",
+    "Yangtze River"
+   ]
+  },
+  "P6 THE DAM": {
+   "keys": [
+    "dam6",
+    "dam11",
+    "gorge4",
+    "gorge5",
+    "village13",
+    "orbit1",
+    "gorge4",
+    "dam1"
+   ],
+   "music": "cn_epic",
+   "card": [
+    "THE THREE GORGES DAM",
+    "A mile and a half long"
+   ]
+  },
+  "P6 THE LOST DOLPHIN": {
+   "keys": [
+    "yang1",
+    "baiji1",
+    "gorge7",
+    "baiji2",
+    "gorge10",
+    "fujian15",
+    "yang12",
+    "baiji3"
+   ],
+   "music": "cn_sorrow",
+   "card": [
+    "THE LOST DOLPHIN",
+    "Last searched for in 2006"
+   ]
+  },
+  "P6 WUHAN": {
+   "keys": [
+    "wuhan18",
+    "wuhan11",
+    "wuhan3",
+    "luoyang8",
+    "wuhan15",
+    "wuhan6",
+    "wuhan2"
+   ],
+   "music": "cn_hope",
+   "card": [
+    "WUHAN",
+    "11 million people"
+   ]
+  },
+  "P6 NANJING": {
+   "keys": [
+    "nanjing17",
+    "nanjing8",
+    "nanjing11",
+    "nanjing12",
+    "nanjing5",
+    "candle17",
+    "candle4",
+    "nanjing6"
+   ],
+   "music": "cn_sorrow",
+   "card": [
+    "NANJING",
+    "The southern capital"
+   ]
+  },
+  "P6 THE PALACE IN THE MINE": {
+   "keys": [
+    "nanjing7",
+    "dunhuang4",
+    "dunhuang13",
+    "dunhuang14",
+    "dunhuang15",
+    "dunhuang18"
+   ],
+   "music": "cn_mist",
+   "card": [
+    "USNISA PALACE",
+    "Nanjing, opened 2015"
+   ]
+  },
+  "P6 TREASURE FLEET": {
+   "keys": [
+    "yang7",
+    "ship6",
+    "ship5",
+    "ship1",
+    "dali1",
+    "forb10",
+    "ship6",
+    "ship5",
+    "giraffe7",
+    "giraffe2",
+    "giraffe5",
+    "forb3",
+    "ship1",
+    "xiamen8",
+    "ship6",
+    "qingdao9"
+   ],
+   "music": "cn_epic",
+   "card": [
+    "THE TREASURE FLEET",
+    "1405-1433"
+   ]
+  },
+  "P6 GRAND CANAL": {
+   "keys": [
+    "suzhou17",
+    "suzhou5",
+    "suzhou1",
+    "suzhou5",
+    "suzhou16",
+    "suzhou17"
+   ],
+   "music": "cn_river",
+   "card": [
+    "THE GRAND CANAL",
+    "1,100 miles"
+   ]
+  },
+  "P6 WATER TOWNS": {
+   "keys": [
+    "zhu4",
+    "zhu8",
+    "zhu2",
+    "zhu15",
+    "zhu20"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "WATER TOWNS",
+    "Zhujiajiao, Shanghai"
+   ]
+  },
+  "P6 HANGZHOU": {
+   "keys": [
+    "hangzhou2",
+    "hangzhou7",
+    "pagoda5",
+    "hangzhou11",
+    "china12",
+    "hangzhou14"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "WEST LAKE",
+    "Hangzhou"
+   ]
+  },
+  "P6 TEA THIEF": {
+   "keys": [
+    "teap9",
+    "teap20",
+    "tea13",
+    "ship5",
+    "teap18",
+    "tea2",
+    "teap18",
+    "teap13",
+    "teap17"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "THE TEA THIEF",
+    "Robert Fortune, 1848"
+   ]
+  },
+  "P6 WRONG TURN": {
+   "keys": [
+    "qingdao3",
+    "hkwild5"
+   ],
+   "music": "cn_mist"
+  },
+  "P6 END": {
+   "keys": [
+    "hk1",
+    "wuhan12"
+   ],
+   "music": "cn_mist",
+   "card": [
+    "NEXT: THE NUMBER THAT WORRIES CHINA",
+    "Part 7 of 7"
+   ]
+  },
+  "P7 COLD OPEN": {
+   "keys": [
+    "hk18",
+    "hk12",
+    "hk1"
+   ],
+   "music": "cn_city"
+  },
+  "P7 OPIUM": {
+   "keys": [
+    "ship1",
+    "tea16",
+    "poppy7",
+    "smoke3",
+    "qingdao11",
+    "ship5",
+    "ship1",
+    "hkwild1"
+   ],
+   "music": "cn_sorrow",
+   "card": [
+    "THE OPIUM WAR",
+    "1839-1842"
+   ]
+  },
+  "P7 HONG KONG": {
+   "keys": [
+    "hk7",
+    "hkwild1",
+    "hk7",
+    "hkst18",
+    "hk4",
+    "hk21",
+    "hkst20",
+    "tram13",
+    "hkst3",
+    "hkwild3",
+    "hkwild8"
+   ],
+   "music": "cn_city",
+   "card": [
+    "HONG KONG",
+    "More skyscrapers than any other city"
+   ]
+  },
+  "P7 FOOD": {
+   "keys": [
+    "food11",
+    "dump12",
+    "dump1",
+    "hotpot10",
+    "hotpot5",
+    "hotpot10",
+    "food13",
+    "food23",
+    "food20"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "THERE IS NO CHINESE FOOD",
+    "Dozens of kitchens"
+   ]
+  },
+  "P7 LUCKY NUMBERS": {
+   "keys": [
+    "elev2",
+    "cdrone5",
+    "fireworks9",
+    "fireworks12"
+   ],
+   "music": "cn_city",
+   "card": [
+    "NO FOURTH FLOOR",
+    "Unlucky 4, lucky 8"
+   ]
+  },
+  "P7 PARKS": {
+   "keys": [
+    "taichi1",
+    "taichi6",
+    "taichi5",
+    "taichi4",
+    "taichi17"
+   ],
+   "music": "cn_garden",
+   "card": [
+    "SIX IN THE MORNING",
+    "A park in China"
+   ]
+  },
+  "P7 NEW YEAR": {
+   "keys": [
+    "lantern2",
+    "tianjin17",
+    "twin1",
+    "village6",
+    "lantern20",
+    "ccrane10",
+    "dragon4",
+    "dragon9",
+    "fireworks10",
+    "fireworks21",
+    "fireworks10"
+   ],
+   "music": "cn_epic",
+   "card": [
+    "LUNAR NEW YEAR",
+    "The world's largest human migration"
+   ]
+  },
+  "P7 THE NUMBER": {
+   "keys": [
+    "baby5",
+    "baby3",
+    "playg4",
+    "beijing7",
+    "beijing8",
+    "luoyang2",
+    "playg6",
+    "beijing6",
+    "granny4",
+    "robot1",
+    "robot2",
+    "luoyang8"
+   ],
+   "music": "cn_sorrow",
+   "card": [
+    "THE NUMBER",
+    "7.9 million births, 11.3 million deaths"
+   ]
+  },
+  "P7 FINALE": {
+   "keys": [
+    "calli7",
+    "gwall6",
+    "shenzhen2",
+    "gorge6",
+    "shanghai3",
+    "army5",
+    "terracotta21",
+    "terracotta10",
+    "chongqing5",
+    "monorail5"
+   ],
+   "music": "cn_hope",
+   "card": [
+    "THE COUNTRY THAT REBUILT ITSELF",
+    "One lifetime"
+   ]
+  },
+  "P7 LAST": {
+   "keys": [
+    "chongqing20",
+    "chongqing4",
+    "chongqing2",
+    "chongqing1"
+   ],
+   "music": "cn_hope",
+   "card": [
+    "WHICH PLACE FIRST?",
+    "Tell us in the comments"
+   ]
+  }
+ },
+ "fallback": [
+  "gwall4",
+  "gwall5",
+  "gwall8",
+  "gwall9",
+  "yangshuo6",
+  "yangshuo8",
+  "liriver13",
+  "dali1",
+  "dali4",
+  "danxia14",
+  "danxia16",
+  "danxia12",
+  "huangshan1",
+  "huangshan3",
+  "huangshan12",
+  "zhu4",
+  "zhu8",
+  "zhu15",
+  "toh11",
+  "toh5",
+  "xian18",
+  "xian21",
+  "forb2",
+  "shsky5",
+  "shsky6",
+  "chongqing2",
+  "chongqing20",
+  "cmount4",
+  "emei7",
+  "emei1",
+  "hk1",
+  "qingdao2",
+  "hangzhou2",
+  "cdrone16"
+ ],
+ "hd_ok": [
+  "astro7",
+  "bamb20",
+  "beijing21",
+  "beijing8",
+  "buff4",
+  "buff8",
+  "camel4",
+  "camel8",
+  "camel9",
+  "candle18",
+  "candle19",
+  "candle4",
+  "candle6",
+  "candle8",
+  "cdrone16",
+  "chongqing7",
+  "deer14",
+  "deer4",
+  "dunhuang12",
+  "ember5",
+  "ember9",
+  "flags4",
+  "fujian15",
+  "giraffe5",
+  "giraffe7",
+  "gwall4",
+  "harv4",
+  "harv9",
+  "hk12",
+  "hk21",
+  "hk7",
+  "hkst18",
+  "hkst3",
+  "hkwild1",
+  "hkwild3",
+  "hkwild5",
+  "hkwild8",
+  "horse3",
+  "ice13",
+  "loc6",
+  "merc4",
+  "monorail2",
+  "monorail5",
+  "redp1",
+  "shenzhen2",
+  "shenzhen20",
+  "smoke3",
+  "snl3",
+  "snl4",
+  "snl6",
+  "sparrow11",
+  "sparrow18",
+  "sparrow19",
+  "sparrow2",
+  "sparrow4",
+  "sparrow5",
+  "sparrow6",
+  "sparrow7",
+  "star5",
+  "suzhou1",
+  "tea11",
+  "tea16",
+  "tianjin17",
+  "tunnel8",
+  "twin1"
+ ],
+ "notes": {
+  "teap1": "Illustrative footage",
+  "teap2": "Illustrative footage",
+  "teap3": "Illustrative footage",
+  "teap4": "Illustrative footage",
+  "teap5": "Illustrative footage",
+  "teap6": "Illustrative footage",
+  "teap7": "Illustrative footage",
+  "teap8": "Illustrative footage",
+  "teap9": "Illustrative footage",
+  "teap10": "Illustrative footage",
+  "teap11": "Illustrative footage",
+  "teap12": "Illustrative footage",
+  "teap13": "Illustrative footage",
+  "teap14": "Illustrative footage",
+  "teap15": "Illustrative footage",
+  "teap16": "Illustrative footage",
+  "teap17": "Illustrative footage",
+  "teap18": "Illustrative footage",
+  "teap19": "Illustrative footage",
+  "teap20": "Illustrative footage",
+  "teap21": "Illustrative footage",
+  "terr1": "Illustrative footage",
+  "terr2": "Illustrative footage",
+  "terr3": "Illustrative footage",
+  "terr4": "Illustrative footage",
+  "terr5": "Illustrative footage",
+  "terr6": "Illustrative footage",
+  "terr7": "Illustrative footage",
+  "terr8": "Illustrative footage",
+  "terr9": "Illustrative footage",
+  "terr10": "Illustrative footage",
+  "terr11": "Illustrative footage",
+  "terr12": "Illustrative footage",
+  "terr13": "Illustrative footage",
+  "terr14": "Illustrative footage",
+  "terr15": "Illustrative footage",
+  "terr16": "Illustrative footage",
+  "camel1": "Illustrative footage",
+  "camel2": "Illustrative footage",
+  "camel3": "Illustrative footage",
+  "camel4": "Illustrative footage",
+  "camel5": "Illustrative footage",
+  "camel6": "Illustrative footage",
+  "camel7": "Illustrative footage",
+  "camel8": "Illustrative footage",
+  "camel9": "Illustrative footage",
+  "camel10": "Illustrative footage",
+  "camel11": "Illustrative footage",
+  "camel12": "Illustrative footage",
+  "camel13": "Illustrative footage",
+  "camel14": "Illustrative footage",
+  "deer1": "Illustrative footage",
+  "deer2": "Illustrative footage",
+  "deer3": "Illustrative footage",
+  "deer4": "Illustrative footage",
+  "deer5": "Illustrative footage",
+  "deer6": "Illustrative footage",
+  "deer7": "Illustrative footage",
+  "deer8": "Illustrative footage",
+  "deer9": "Illustrative footage",
+  "deer10": "Illustrative footage",
+  "deer11": "Illustrative footage",
+  "deer12": "Illustrative footage",
+  "deer13": "Illustrative footage",
+  "deer14": "Illustrative footage",
+  "deer15": "Illustrative footage",
+  "deer16": "Illustrative footage",
+  "deer17": "Illustrative footage",
+  "deer18": "Illustrative footage",
+  "deer19": "Illustrative footage",
+  "deer20": "Illustrative footage",
+  "deer21": "Illustrative footage",
+  "deer22": "Illustrative footage",
+  "ship1": "Illustrative footage",
+  "ship4": "Illustrative footage",
+  "ship5": "Illustrative footage",
+  "ship6": "Illustrative footage",
+  "ship7": "Illustrative footage",
+  "ship9": "Illustrative footage",
+  "ship10": "Illustrative footage",
+  "ship13": "Illustrative footage",
+  "ship14": "Illustrative footage",
+  "ship15": "Illustrative footage",
+  "ship17": "Illustrative footage",
+  "twin1": "Illustrative footage",
+  "twin2": "Illustrative footage",
+  "twin3": "Illustrative footage",
+  "twin4": "Illustrative footage",
+  "twin5": "Illustrative footage",
+  "twin6": "Illustrative footage",
+  "twin7": "Illustrative footage",
+  "twin8": "Illustrative footage",
+  "twin9": "Illustrative footage",
+  "monkey1": "Illustrative footage",
+  "monkey2": "Illustrative footage",
+  "horse2": "Illustrative footage",
+  "horse3": "Illustrative footage",
+  "horse4": "Illustrative footage",
+  "horse6": "Illustrative footage",
+  "horse10": "Illustrative footage",
+  "ember1": "Illustrative footage",
+  "ember2": "Illustrative footage",
+  "ember3": "Illustrative footage",
+  "ember4": "Illustrative footage",
+  "ember5": "Illustrative footage",
+  "ember6": "Illustrative footage",
+  "ember7": "Illustrative footage",
+  "ember8": "Illustrative footage",
+  "ember9": "Illustrative footage",
+  "ember10": "Illustrative footage",
+  "star1": "Illustrative footage",
+  "star2": "Illustrative footage",
+  "star5": "Illustrative footage",
+  "star6": "Illustrative footage",
+  "star7": "Illustrative footage",
+  "star8": "Illustrative footage",
+  "star11": "Illustrative footage",
+  "star12": "Illustrative footage",
+  "cave6": "Illustrative footage",
+  "cave7": "Illustrative footage",
+  "cave8": "Illustrative footage",
+  "cave9": "Illustrative footage",
+  "cave10": "Illustrative footage",
+  "cave12": "Illustrative footage",
+  "steel1": "Illustrative footage",
+  "steel2": "Illustrative footage",
+  "steel3": "Illustrative footage",
+  "steel4": "Illustrative footage",
+  "steel5": "Illustrative footage",
+  "steel6": "Illustrative footage",
+  "steel7": "Illustrative footage",
+  "steel8": "Illustrative footage",
+  "steel9": "Illustrative footage",
+  "steel10": "Illustrative footage",
+  "steel11": "Illustrative footage",
+  "poppy1": "Illustrative footage",
+  "poppy2": "Illustrative footage",
+  "poppy3": "Illustrative footage",
+  "poppy4": "Illustrative footage",
+  "poppy5": "Illustrative footage",
+  "poppy6": "Illustrative footage",
+  "poppy7": "Illustrative footage",
+  "poppy8": "Illustrative footage",
+  "smoke1": "Illustrative footage",
+  "smoke2": "Illustrative footage",
+  "smoke3": "Illustrative footage",
+  "smoke4": "Illustrative footage",
+  "smoke5": "Illustrative footage",
+  "smoke6": "Illustrative footage",
+  "smoke7": "Illustrative footage",
+  "smoke8": "Illustrative footage",
+  "smoke9": "Illustrative footage",
+  "ccrane1": "Illustrative footage",
+  "ccrane2": "Illustrative footage",
+  "ccrane3": "Illustrative footage",
+  "ccrane4": "Illustrative footage",
+  "ccrane5": "Illustrative footage",
+  "ccrane6": "Illustrative footage",
+  "ccrane7": "Illustrative footage",
+  "ccrane8": "Illustrative footage",
+  "ccrane9": "Illustrative footage",
+  "ccrane10": "Illustrative footage",
+  "concrete1": "Illustrative footage",
+  "concrete2": "Illustrative footage",
+  "concrete3": "Illustrative footage",
+  "concrete4": "Illustrative footage",
+  "concrete5": "Illustrative footage",
+  "concrete6": "Illustrative footage",
+  "concrete7": "Illustrative footage",
+  "concrete8": "Illustrative footage",
+  "bow1": "Illustrative footage",
+  "bow2": "Illustrative footage",
+  "bow3": "Illustrative footage",
+  "bow4": "Illustrative footage",
+  "bow5": "Illustrative footage",
+  "bow6": "Illustrative footage",
+  "bow7": "Illustrative footage",
+  "bow8": "Illustrative footage",
+  "sword1": "Illustrative footage",
+  "sword2": "Illustrative footage",
+  "harv1": "Illustrative footage",
+  "harv2": "Illustrative footage",
+  "harv3": "Illustrative footage",
+  "harv4": "Illustrative footage",
+  "harv5": "Illustrative footage",
+  "harv6": "Illustrative footage",
+  "harv7": "Illustrative footage",
+  "harv8": "Illustrative footage",
+  "harv9": "Illustrative footage",
+  "harv10": "Illustrative footage",
+  "harv11": "Illustrative footage",
+  "harv12": "Illustrative footage",
+  "ice1": "Illustrative footage",
+  "ice2": "Illustrative footage",
+  "ice3": "Illustrative footage",
+  "ice4": "Illustrative footage",
+  "ice5": "Illustrative footage",
+  "ice6": "Illustrative footage",
+  "ice7": "Illustrative footage",
+  "ice8": "Illustrative footage",
+  "ice9": "Illustrative footage",
+  "ice10": "Illustrative footage",
+  "ice11": "Illustrative footage",
+  "ice12": "Illustrative footage",
+  "ice13": "Illustrative footage",
+  "ice14": "Illustrative footage",
+  "ice15": "Illustrative footage",
+  "ice16": "Illustrative footage",
+  "ice17": "Illustrative footage",
+  "ice18": "Illustrative footage",
+  "fish8": "Illustrative footage",
+  "dam1": "Illustrative footage",
+  "dam5": "Illustrative footage",
+  "dam6": "Illustrative footage",
+  "dam7": "Illustrative footage",
+  "dam9": "Illustrative footage",
+  "dam11": "Illustrative footage",
+  "dam14": "Illustrative footage",
+  "giraffe1": "Illustrative footage",
+  "giraffe2": "Illustrative footage",
+  "giraffe3": "Illustrative footage",
+  "giraffe4": "Illustrative footage",
+  "giraffe5": "Illustrative footage",
+  "giraffe6": "Illustrative footage",
+  "giraffe7": "Illustrative footage",
+  "giraffe8": "Illustrative footage",
+  "giraffe9": "Illustrative footage",
+  "giraffe10": "Illustrative footage",
+  "giraffe11": "Illustrative footage",
+  "giraffe12": "Illustrative footage",
+  "silkw1": "Illustrative footage",
+  "silkw2": "Illustrative footage",
+  "silkw3": "Illustrative footage",
+  "silkw4": "Illustrative footage",
+  "silkw5": "Illustrative footage",
+  "silkf1": "Illustrative footage",
+  "silkf2": "Illustrative footage",
+  "silkf3": "Illustrative footage",
+  "silkf4": "Illustrative footage",
+  "silkf5": "Illustrative footage",
+  "silkf6": "Illustrative footage",
+  "silkf7": "Illustrative footage",
+  "silkf8": "Illustrative footage",
+  "silkf9": "Illustrative footage",
+  "silkf10": "Illustrative footage",
+  "silkf11": "Illustrative footage",
+  "merc1": "Illustrative footage",
+  "merc2": "Illustrative footage",
+  "merc4": "Illustrative footage",
+  "merc7": "Illustrative footage",
+  "merc8": "Illustrative footage",
+  "merc9": "Illustrative footage",
+  "merc10": "Illustrative footage",
+  "merc11": "Illustrative footage",
+  "loc1": "Illustrative footage",
+  "loc2": "Illustrative footage",
+  "loc3": "Illustrative footage",
+  "loc5": "Illustrative footage",
+  "loc6": "Illustrative footage",
+  "loc7": "Illustrative footage",
+  "loc8": "Illustrative footage",
+  "loc9": "Illustrative footage",
+  "loc10": "Illustrative footage",
+  "loc11": "Illustrative footage",
+  "comp1": "Illustrative footage",
+  "comp2": "Illustrative footage",
+  "comp4": "Illustrative footage",
+  "comp7": "Illustrative footage",
+  "comp8": "Illustrative footage",
+  "press1": "Illustrative footage",
+  "press2": "Illustrative footage",
+  "press3": "Illustrative footage",
+  "press4": "Illustrative footage",
+  "press5": "Illustrative footage",
+  "press7": "Illustrative footage",
+  "paper1": "Illustrative footage",
+  "paper2": "Illustrative footage",
+  "paper3": "Illustrative footage",
+  "paper4": "Illustrative footage",
+  "robot1": "Illustrative footage",
+  "robot2": "Illustrative footage",
+  "robot3": "Illustrative footage",
+  "robot4": "Illustrative footage",
+  "robot5": "Illustrative footage",
+  "robot6": "Illustrative footage",
+  "robot7": "Illustrative footage",
+  "robot8": "Illustrative footage",
+  "robot9": "Illustrative footage",
+  "robot10": "Illustrative footage",
+  "robot11": "Illustrative footage",
+  "astro1": "Illustrative footage",
+  "astro2": "Illustrative footage",
+  "astro3": "Illustrative footage",
+  "astro4": "Illustrative footage",
+  "astro5": "Illustrative footage",
+  "astro6": "Illustrative footage",
+  "astro7": "Illustrative footage",
+  "astro8": "Illustrative footage",
+  "buff1": "Illustrative footage",
+  "buff2": "Illustrative footage",
+  "buff3": "Illustrative footage",
+  "buff4": "Illustrative footage",
+  "buff5": "Illustrative footage",
+  "buff6": "Illustrative footage",
+  "buff7": "Illustrative footage",
+  "buff8": "Illustrative footage",
+  "buff9": "Illustrative footage",
+  "buff10": "Illustrative footage",
+  "candle2": "Illustrative footage",
+  "candle3": "Illustrative footage",
+  "candle4": "Illustrative footage",
+  "candle5": "Illustrative footage",
+  "candle6": "Illustrative footage",
+  "candle7": "Illustrative footage",
+  "candle8": "Illustrative footage",
+  "candle9": "Illustrative footage",
+  "candle10": "Illustrative footage",
+  "candle11": "Illustrative footage",
+  "candle12": "Illustrative footage",
+  "candle13": "Illustrative footage",
+  "candle14": "Illustrative footage",
+  "candle15": "Illustrative footage",
+  "candle16": "Illustrative footage",
+  "candle17": "Illustrative footage",
+  "candle18": "Illustrative footage",
+  "candle19": "Illustrative footage",
+  "candle20": "Illustrative footage",
+  "tunnel2": "Illustrative footage",
+  "tunnel3": "Illustrative footage",
+  "tunnel4": "Illustrative footage",
+  "tunnel7": "Illustrative footage",
+  "tunnel8": "Illustrative footage",
+  "tunnel9": "Illustrative footage",
+  "tunnel10": "Illustrative footage",
+  "tunnel11": "Illustrative footage",
+  "tunnel12": "Illustrative footage",
+  "bars2": "Illustrative footage",
+  "bars4": "Illustrative footage",
+  "bars5": "Illustrative footage",
+  "bars6": "Illustrative footage",
+  "bars7": "Illustrative footage",
+  "bars8": "Illustrative footage",
+  "bars9": "Illustrative footage",
+  "baby1": "Illustrative footage",
+  "baby2": "Illustrative footage",
+  "baby3": "Illustrative footage",
+  "baby5": "Illustrative footage",
+  "baby6": "Illustrative footage",
+  "baby7": "Illustrative footage",
+  "baby8": "Illustrative footage",
+  "baby9": "Illustrative footage",
+  "baby11": "Illustrative footage",
+  "playg1": "Illustrative footage",
+  "playg2": "Illustrative footage",
+  "playg3": "Illustrative footage",
+  "playg4": "Illustrative footage",
+  "playg5": "Illustrative footage",
+  "playg6": "Illustrative footage",
+  "playg7": "Illustrative footage",
+  "playg8": "Illustrative footage",
+  "playg9": "Illustrative footage",
+  "playg10": "Illustrative footage",
+  "playg11": "Illustrative footage",
+  "granny1": "Illustrative footage",
+  "granny2": "Illustrative footage",
+  "granny3": "Illustrative footage",
+  "granny4": "Illustrative footage",
+  "granny5": "Illustrative footage",
+  "granny6": "Illustrative footage",
+  "granny7": "Illustrative footage",
+  "granny8": "Illustrative footage",
+  "granny9": "Illustrative footage",
+  "granny10": "Illustrative footage",
+  "granny11": "Illustrative footage",
+  "granny12": "Illustrative footage",
+  "elev1": "Illustrative footage",
+  "elev2": "Illustrative footage",
+  "elev3": "Illustrative footage",
+  "elev4": "Illustrative footage",
+  "elev5": "Illustrative footage",
+  "elev6": "Illustrative footage",
+  "elev7": "Illustrative footage",
+  "elev8": "Illustrative footage",
+  "elev9": "Illustrative footage",
+  "hotpot1": "Illustrative footage",
+  "hotpot2": "Illustrative footage",
+  "hotpot3": "Illustrative footage",
+  "hotpot4": "Illustrative footage",
+  "hotpot5": "Illustrative footage",
+  "hotpot6": "Illustrative footage",
+  "hotpot7": "Illustrative footage",
+  "hotpot8": "Illustrative footage",
+  "hotpot9": "Illustrative footage",
+  "hotpot10": "Illustrative footage",
+  "merc5": "Computer animation",
+  "snl3": "Snow leopard filmed in captivity",
+  "snl4": "Snow leopard filmed in captivity",
+  "snl6": "Snow leopard filmed in captivity",
+  "snl11": "Snow leopard filmed in captivity",
+  "zhangjiajie6": "Illustrative footage",
+  "dunhuang12": "Illustrative footage",
+  "orbit1": "Computer animation",
+  "orbit3": "Computer animation",
+  "baiji1": "Ocean dolphins, not the baiji",
+  "baiji2": "Ocean dolphins, not the baiji",
+  "baiji3": "Ocean dolphins, not the baiji",
+  "baiji4": "Ocean dolphins, not the baiji",
+  "baiji5": "Ocean dolphins, not the baiji",
+  "baiji6": "Ocean dolphins, not the baiji",
+  "baiji7": "Ocean dolphins, not the baiji",
+  "baiji8": "Ocean dolphins, not the baiji"
+ },
+ "chapters": [
+  [
+   "P1 COLD OPEN",
+   "P1 PROMISE",
+   "P1 CHONGQING",
+   "P1 HONGYADONG",
+   "P1 FOG",
+   "P1 HOW BIG",
+   "P1 SHENZHEN",
+   "P1 CEMENT",
+   "P1 SHANGHAI",
+   "P1 FAST TRAINS",
+   "P1 WRONG TURN",
+   "P1 END"
+  ],
+  [
+   "P2 COLD OPEN",
+   "P2 NOT ONE WALL",
+   "P2 STICKY RICE",
+   "P2 SPACE",
+   "P2 THE GATE",
+   "P2 FORBIDDEN CITY",
+   "P2 ICE ROAD",
+   "P2 THE NUMBER",
+   "P2 LAST EMPEROR",
+   "P2 TEMPLE OF HEAVEN",
+   "P2 THE SQUARE",
+   "P2 WRONG TURN",
+   "P2 END"
+  ],
+  [
+   "P3 COLD OPEN",
+   "P3 THE ARMY",
+   "P3 WEAPONS",
+   "P3 FIRST EMPEROR",
+   "P3 IMMORTALITY",
+   "P3 ROTTEN FISH",
+   "P3 THE TOMB",
+   "P3 GUNPOWDER",
+   "P3 XIAN",
+   "P3 PAGODA",
+   "P3 SILK",
+   "P3 LIBRARY CAVE",
+   "P3 WRONG TURN",
+   "P3 END"
+  ],
+  [
+   "P4 COLD OPEN",
+   "P4 DANXIA",
+   "P4 GUILIN",
+   "P4 STONE GIANT",
+   "P4 EMEI",
+   "P4 DALI",
+   "P4 HIGH COUNTRY",
+   "P4 WRONG TURN",
+   "P4 END"
+  ],
+  [
+   "P5 COLD OPEN",
+   "P5 PANDAS",
+   "P5 PANDA COMEBACK",
+   "P5 ONE DOG",
+   "P5 CHENGDU",
+   "P5 RED PANDA",
+   "P5 SNOW LEOPARD",
+   "P5 SPARROW WAR",
+   "P5 THE FAMINE",
+   "P5 THE DEER",
+   "P5 WRONG TURN",
+   "P5 END"
+  ],
+  [
+   "P6 COLD OPEN",
+   "P6 GORGES",
+   "P6 THE DAM",
+   "P6 THE LOST DOLPHIN",
+   "P6 WUHAN",
+   "P6 NANJING",
+   "P6 THE PALACE IN THE MINE",
+   "P6 TREASURE FLEET",
+   "P6 GRAND CANAL",
+   "P6 WATER TOWNS",
+   "P6 HANGZHOU",
+   "P6 TEA THIEF",
+   "P6 WRONG TURN",
+   "P6 END"
+  ],
+  [
+   "P7 COLD OPEN",
+   "P7 OPIUM",
+   "P7 HONG KONG",
+   "P7 FOOD",
+   "P7 LUCKY NUMBERS",
+   "P7 PARKS",
+   "P7 NEW YEAR",
+   "P7 THE NUMBER",
+   "P7 FINALE",
+   "P7 LAST"
+  ]
+ ]
+}

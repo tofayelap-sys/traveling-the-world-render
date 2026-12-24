@@ -85,6 +85,7 @@ for s in secs:
         if k in standin: sh['note']=P.get('stand_in_note','Illustrative footage: related species')
         if sp_.get('illus') and k not in sp_.get('exact',[]): sh['note']=sp_.get('note_text','Illustrative footage')
         if k in P.get('notes',{}): sh['note']=P['notes'][k]
+        if k in P.get('cy',{}): sh['cy']=P['cy'][k]
         shots.append(sh); t+=d
 if shots: shots[0]['fade_in']=1.5; shots[-1]['fade_out']=2.5
 # chapters

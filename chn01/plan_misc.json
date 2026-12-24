@@ -14,6 +14,18 @@
 [
 "snl3 snl4 snl6 snl11",
 "Snow leopard filmed in captivity"
+],
+[
+"zhangjiajie6 dunhuang12",
+"Illustrative footage"
+],
+[
+"orbit1 orbit3",
+"Computer animation"
+],
+[
+"baiji1 baiji2 baiji3 baiji4 baiji5 baiji6 baiji7 baiji8",
+"Ocean dolphins, not the baiji"
 ]
 ],
 "shot_len": {
@@ -21,5 +33,10 @@
 "P3 THE ARMY": 5.4,
 "P3 WEAPONS": 5.4,
 "P2 WRONG TURN": 5.0
+},
+"cy": {
+"snl3": 0.1,
+"snl6": 0.13,
+"snl4": 0.17
 }
 }
