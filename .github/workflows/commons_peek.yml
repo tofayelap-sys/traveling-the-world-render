@@ -1,5 +1,8 @@
 name: commons_peek
 on:
+  push:
+    branches: [claude/project-thread-9z9iaz]
+    paths: ['.github/workflows/commons_peek.yml']
   workflow_dispatch:
     inputs:
       ep: {description: "episode dir", required: true}
@@ -12,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg imagemagick >/dev/null
-      - run: python3 tools/commons_peek.py ${{ inputs.ep }}
+      - run: python3 tools/commons_peek.py ${{ inputs.ep || 'chn01c' }}
       - run: |
           git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
-          git add ${{ inputs.ep }} && git commit -qm "peek ${{ inputs.ep }}" && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
+          git add ${{ inputs.ep || 'chn01c' }} && git commit -qm "peek ${{ inputs.ep || 'chn01c' }}" && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
