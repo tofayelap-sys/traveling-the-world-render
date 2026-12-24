@@ -14,6 +14,13 @@
   "P3 WEAPONS": 5.4,
   "P2 WRONG TURN": 5.0
  },
+ "start": {
+  "crhx1": 1111.0,
+  "crhx2": 380.6,
+  "crhx3": 1123.2,
+  "crhx4": 732.0,
+  "crhx5": 769.0
+ },
  "sections": {
   "P1 COLD OPEN": {
    "keys": [
@@ -163,10 +170,11 @@
   },
   "P1 FAST TRAINS": {
    "keys": [
-    "twin1",
-    "twin4",
-    "twin1",
-    "twin4",
+    "crhx1",
+    "crhx2",
+    "crhx3",
+    "crhx4",
+    "crhx5",
     "twin4"
    ],
    "music": "cn_epic",

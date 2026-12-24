@@ -938,14 +938,14 @@
 "t0": 466.116
 },
 {
-"id": "4832768",
-"key": "twin1",
-"url": "https://videos.pexels.com/video-files/4832768/4832768-hd_1920_1080_30fps.mp4",
-"start": 0.3,
+"id": "C900",
+"key": "crhx1",
+"url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/250_KMH-2400_KM-12_Hour_Sleeper_Train_Across_China_%EF%BD%9CShenzhen-Beijing_on_CRH2E-2463_%28%E7%BA%B5%E5%90%91%E5%8A%A8%E5%8D%A7%29.webm",
+"start": 1111.0,
 "dur": 6.066,
-"move": "none",
-"fps": 30,
-"speed": 1.0,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
 "sec": "P1 FAST TRAINS",
 "t0": 472.473,
 "text": [
@@ -954,60 +954,55 @@
 "sub": "Since 2008",
 "at": 0.5
 }
-],
-"note": "Illustrative footage"
+]
 },
 {
-"id": "39725694",
-"key": "twin4",
-"url": "https://videos.pexels.com/video-files/39725694/16938535_3840_2160_30fps.mp4",
-"start": 0.3,
+"id": "C901",
+"key": "crhx2",
+"url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/250_KMH-2400_KM-12_Hour_Sleeper_Train_Across_China_%EF%BD%9CShenzhen-Beijing_on_CRH2E-2463_%28%E7%BA%B5%E5%90%91%E5%8A%A8%E5%8D%A7%29.webm",
+"start": 380.6,
 "dur": 6.066,
 "move": "rise",
-"fps": 30,
-"speed": 1.0,
+"fps": 60,
+"speed": 0.8,
 "sec": "P1 FAST TRAINS",
-"t0": 478.539,
-"note": "Illustrative footage"
+"t0": 478.539
 },
 {
-"id": "4832768",
-"key": "twin1",
-"url": "https://videos.pexels.com/video-files/4832768/4832768-hd_1920_1080_30fps.mp4",
-"start": 6.87,
+"id": "C902",
+"key": "crhx3",
+"url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/250_KMH-2400_KM-12_Hour_Sleeper_Train_Across_China_%EF%BD%9CShenzhen-Beijing_on_CRH2E-2463_%28%E7%BA%B5%E5%90%91%E5%8A%A8%E5%8D%A7%29.webm",
+"start": 1123.2,
 "dur": 6.066,
 "move": "none",
-"fps": 30,
-"speed": 1.0,
+"fps": 60,
+"speed": 0.8,
 "sec": "P1 FAST TRAINS",
-"t0": 484.605,
-"note": "Illustrative footage"
+"t0": 484.605
 },
 {
-"id": "39725694",
-"key": "twin4",
-"url": "https://videos.pexels.com/video-files/39725694/16938535_3840_2160_30fps.mp4",
-"start": 6.87,
+"id": "C903",
+"key": "crhx4",
+"url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Beijing_to_Shanghai_by_train_timelapse.webm",
+"start": 732.0,
 "dur": 6.066,
 "move": "pan_r",
 "fps": 30,
 "speed": 1.0,
 "sec": "P1 FAST TRAINS",
-"t0": 490.671,
-"note": "Illustrative footage"
+"t0": 490.671
 },
 {
-"id": "4832768",
-"key": "twin1",
-"url": "https://videos.pexels.com/video-files/4832768/4832768-hd_1920_1080_30fps.mp4",
-"start": 13.43,
+"id": "C904",
+"key": "crhx5",
+"url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Beijing_to_Shanghai_by_train_timelapse.webm",
+"start": 769.0,
 "dur": 6.068,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P1 FAST TRAINS",
-"t0": 496.737,
-"note": "Illustrative footage"
+"t0": 496.737
 },
 {
 "id": "39503911",

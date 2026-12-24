@@ -7,7 +7,7 @@ P1 HOW BIG|ONE TIME ZONE / 32 million people in one city|cn_river|chongqing4 cho
 P1 SHENZHEN|SHENZHEN / 30,000 people in 1980|cn_city|shenzhen11 shenzhen13 cdrone12 village2 shenzhen2 shenzhen21 shenzhen22 shenzhen20 shenzhen2 cdrone15 liriver6 shenzhen8 ebus3
 P1 CEMENT|THREE YEARS OF CEMENT / 2011-2013|cn_epic|fujian9 concrete2 macau4 shanghai20 ccrane10 macau6 macau5
 P1 SHANGHAI|SHANGHAI / Pudong was mostly farmland in 1990|cn_hope|shsky5 shanghai12 shanghai5 shanghai1 shanghai10 shanghai16 shsky12 shsky5
-P1 FAST TRAINS|31,000 MILES OF HIGH-SPEED RAIL / Since 2008|cn_epic|CRH CRH twin1 CRH twin4
+P1 FAST TRAINS|31,000 MILES OF HIGH-SPEED RAIL / Since 2008|cn_epic|crhx1 crhx2 crhx3 crhx4 crhx5 twin4
 P1 WRONG TURN||cn_mist|cnight4 gwall5 forb9 dress5
 P1 END|NEXT: THE WALL AND THE LAST EMPEROR / Part 2 of 7|cn_mist|gwall2
 P2 COLD OPEN||cn_epic|gwall7 gwall1 gwall12

@@ -33,7 +33,7 @@ used={}  # id -> next free source second
 def take(k,d,sp):
     i=key2id.get(k)
     if not i or i not in probe: return None
-    s=used.get(i,0.3); need=d*sp
+    s=used.get(i,P.get("start",{}).get(k,0.3)); need=d*sp
     if s+need>probe[i]['dur']-0.2: return None
     used[i]=s+need+0.5; return i,s
 RESV=P.get('reserve',{}); RES=set(RESV.values()); reuses={}; shots=[]; standin=set(P.get('stand_in',[])); miss=[]

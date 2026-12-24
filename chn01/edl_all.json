@@ -935,14 +935,14 @@
 "t0": 466.116
 },
 {
-"id": "4832768",
-"key": "twin1",
-"url": "https://videos.pexels.com/video-files/4832768/4832768-hd_1920_1080_30fps.mp4",
-"start": 0.3,
+"id": "C900",
+"key": "crhx1",
+"url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/250_KMH-2400_KM-12_Hour_Sleeper_Train_Across_China_%EF%BD%9CShenzhen-Beijing_on_CRH2E-2463_%28%E7%BA%B5%E5%90%91%E5%8A%A8%E5%8D%A7%29.webm",
+"start": 1111.0,
 "dur": 6.066,
-"move": "none",
-"fps": 30,
-"speed": 1.0,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
 "sec": "P1 FAST TRAINS",
 "t0": 472.473,
 "text": [
@@ -951,60 +951,55 @@
 "sub": "Since 2008",
 "at": 0.5
 }
-],
-"note": "Illustrative footage"
+]
 },
 {
-"id": "39725694",
-"key": "twin4",
-"url": "https://videos.pexels.com/video-files/39725694/16938535_3840_2160_30fps.mp4",
-"start": 0.3,
+"id": "C901",
+"key": "crhx2",
+"url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/250_KMH-2400_KM-12_Hour_Sleeper_Train_Across_China_%EF%BD%9CShenzhen-Beijing_on_CRH2E-2463_%28%E7%BA%B5%E5%90%91%E5%8A%A8%E5%8D%A7%29.webm",
+"start": 380.6,
 "dur": 6.066,
 "move": "rise",
-"fps": 30,
-"speed": 1.0,
+"fps": 60,
+"speed": 0.8,
 "sec": "P1 FAST TRAINS",
-"t0": 478.539,
-"note": "Illustrative footage"
+"t0": 478.539
 },
 {
-"id": "4832768",
-"key": "twin1",
-"url": "https://videos.pexels.com/video-files/4832768/4832768-hd_1920_1080_30fps.mp4",
-"start": 6.87,
+"id": "C902",
+"key": "crhx3",
+"url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/250_KMH-2400_KM-12_Hour_Sleeper_Train_Across_China_%EF%BD%9CShenzhen-Beijing_on_CRH2E-2463_%28%E7%BA%B5%E5%90%91%E5%8A%A8%E5%8D%A7%29.webm",
+"start": 1123.2,
 "dur": 6.066,
 "move": "none",
-"fps": 30,
-"speed": 1.0,
+"fps": 60,
+"speed": 0.8,
 "sec": "P1 FAST TRAINS",
-"t0": 484.605,
-"note": "Illustrative footage"
+"t0": 484.605
 },
 {
-"id": "39725694",
-"key": "twin4",
-"url": "https://videos.pexels.com/video-files/39725694/16938535_3840_2160_30fps.mp4",
-"start": 6.87,
+"id": "C903",
+"key": "crhx4",
+"url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Beijing_to_Shanghai_by_train_timelapse.webm",
+"start": 732.0,
 "dur": 6.066,
 "move": "pan_r",
 "fps": 30,
 "speed": 1.0,
 "sec": "P1 FAST TRAINS",
-"t0": 490.671,
-"note": "Illustrative footage"
+"t0": 490.671
 },
 {
-"id": "4832768",
-"key": "twin1",
-"url": "https://videos.pexels.com/video-files/4832768/4832768-hd_1920_1080_30fps.mp4",
-"start": 13.43,
+"id": "C904",
+"key": "crhx5",
+"url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Beijing_to_Shanghai_by_train_timelapse.webm",
+"start": 769.0,
 "dur": 6.068,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P1 FAST TRAINS",
-"t0": 496.737,
-"note": "Illustrative footage"
+"t0": 496.737
 },
 {
 "id": "39503911",
@@ -5829,13 +5824,13 @@
 "note": "Illustrative footage"
 },
 {
-"id": "39979451",
-"key": "yang1",
-"url": "https://videos.pexels.com/video-files/39979451/17062067_3840_2160_25fps.mp4",
+"id": "5277928",
+"key": "baiji6",
+"url": "https://videos.pexels.com/video-files/5277928/5277928-uhd_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 6.709,
 "move": "none",
-"fps": 25,
+"fps": 30,
 "speed": 1.0,
 "sec": "P6 THE LOST DOLPHIN",
 "t0": 2881.008,
@@ -5845,12 +5840,13 @@
 "sub": "Last searched for in 2006",
 "at": 0.5
 }
-]
+],
+"note": "Ocean dolphins, not the baiji"
 },
 {
-"id": "37864097",
-"key": "gorge7",
-"url": "https://videos.pexels.com/video-files/37864097/16063741_3840_2160_25fps.mp4",
+"id": "39979451",
+"key": "yang1",
+"url": "https://videos.pexels.com/video-files/39979451/17062067_3840_2160_25fps.mp4",
 "start": 0.3,
 "dur": 6.709,
 "move": "pan_l",
@@ -5860,16 +5856,53 @@
 "t0": 2887.717
 },
 {
+"id": "37864097",
+"key": "gorge7",
+"url": "https://videos.pexels.com/video-files/37864097/16063741_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.709,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P6 THE LOST DOLPHIN",
+"t0": 2894.426
+},
+{
+"id": "39724517",
+"key": "yang12",
+"url": "https://videos.pexels.com/video-files/39724517/16938106_3840_2160_50fps.mp4",
+"start": 0.3,
+"dur": 6.709,
+"move": "none",
+"fps": 50,
+"speed": 0.8,
+"sec": "P6 THE LOST DOLPHIN",
+"t0": 2901.135
+},
+{
 "id": "30640380",
 "key": "gorge10",
 "url": "https://videos.pexels.com/video-files/30640380/13114471_3840_2160_50fps.mp4",
 "start": 5.41,
 "dur": 6.709,
-"move": "rise",
+"move": "pan_r",
 "fps": 50,
 "speed": 0.8,
 "sec": "P6 THE LOST DOLPHIN",
-"t0": 2894.426
+"t0": 2907.844
+},
+{
+"id": "11042832",
+"key": "baiji3",
+"url": "https://videos.pexels.com/video-files/11042832/11042832-uhd_3840_2160_30fps.mp4",
+"start": 0.3,
+"dur": 6.709,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
+"sec": "P6 THE LOST DOLPHIN",
+"t0": 2914.553,
+"note": "Ocean dolphins, not the baiji"
 },
 {
 "id": "10055067",
@@ -5881,55 +5914,20 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P6 THE LOST DOLPHIN",
-"t0": 2901.135
-},
-{
-"id": "39724517",
-"key": "yang12",
-"url": "https://videos.pexels.com/video-files/39724517/16938106_3840_2160_50fps.mp4",
-"start": 0.3,
-"dur": 6.709,
-"move": "pan_r",
-"fps": 50,
-"speed": 0.8,
-"sec": "P6 THE LOST DOLPHIN",
-"t0": 2907.844
-},
-{
-"id": "39724517",
-"key": "yang12",
-"url": "https://videos.pexels.com/video-files/39724517/16938106_3840_2160_50fps.mp4",
-"start": 6.17,
-"dur": 6.709,
-"move": "none",
-"fps": 50,
-"speed": 0.8,
-"sec": "P6 THE LOST DOLPHIN",
-"t0": 2914.553
-},
-{
-"id": "39979451",
-"key": "yang1",
-"url": "https://videos.pexels.com/video-files/39979451/17062067_3840_2160_25fps.mp4",
-"start": 1.77,
-"dur": 6.709,
-"move": "pan_l",
-"fps": 25,
-"speed": 1.0,
-"sec": "P6 THE LOST DOLPHIN",
 "t0": 2921.262
 },
 {
-"id": "37864097",
-"key": "gorge7",
-"url": "https://videos.pexels.com/video-files/37864097/16063741_3840_2160_25fps.mp4",
-"start": 1.01,
+"id": "5277928",
+"key": "baiji6",
+"url": "https://videos.pexels.com/video-files/5277928/5277928-uhd_3840_2160_30fps.mp4",
+"start": 7.51,
 "dur": 6.712,
 "move": "rise",
-"fps": 25,
+"fps": 30,
 "speed": 1.0,
 "sec": "P6 THE LOST DOLPHIN",
-"t0": 2927.971
+"t0": 2927.971,
+"note": "Ocean dolphins, not the baiji"
 },
 {
 "id": "38957826",
@@ -7377,7 +7375,7 @@
 "id": "4832768",
 "key": "twin1",
 "url": "https://videos.pexels.com/video-files/4832768/4832768-hd_1920_1080_30fps.mp4",
-"start": 20.0,
+"start": 0.3,
 "dur": 6.645,
 "move": "none",
 "fps": 30,
