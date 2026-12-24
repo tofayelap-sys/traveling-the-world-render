@@ -38,8 +38,9 @@ jobs:
           gh release download "$TAG" -p "$FILE" -D dl
           ffprobe -v error -select_streams v:0 -show_entries packet=pts_time -of csv=p=0 "dl/$FILE" | tr -d , | sort -n | awk 'NR>1{d=$1-p; if(d<0.03||d>0.05){c++; if(c<20)print "pts step",NR,p,d}}{p=$1}END{print "packets",NR,"bad steps",c+0}'
           echo "$FILE $A $B $BR"; nproc
-          time ffmpeg -nostdin -v error -stats_period 60 -stats -y -i "dl/$FILE" -an -vf "trim=start_frame=$A:end_frame=$B,setpts=N/25/TB,fps=25" -c:v libsvtav1 -preset 7 -b:v $BR -g 125 -svtav1-params tune=0:rc=1 -pix_fmt yuv420p seg_$K.mkv
-          N=$(ffprobe -v error -count_packets -select_streams v:0 -show_entries stream=nb_read_packets -of csv=p=0 seg_$K.mkv); echo "frames $N want $((B-A))"; ls -l seg_$K.mkv
+          # raw pipe: a colour/format change inside a chapter rebuilds the filter graph and would restart frame counters
+          ffmpeg -nostdin -v error -i "dl/$FILE" -map 0:v:0 -an -vf "scale=3840:2160,format=yuv420p" -fps_mode passthrough -f rawvideo - 2>dec.log | time ffmpeg -v error -stats_period 300 -stats -y -f rawvideo -pix_fmt yuv420p -s 3840x2160 -r 25 -i - -vf "trim=start_frame=$A:end_frame=$B,setpts=N/25/TB,fps=25" -c:v libsvtav1 -preset 7 -b:v $BR -g 125 -svtav1-params tune=0:rc=1 -pix_fmt yuv420p seg_$K.mkv
+          tail -5 dec.log; N=$(ffprobe -v error -count_packets -select_streams v:0 -show_entries stream=nb_read_packets -of csv=p=0 seg_$K.mkv); echo "frames $N want $((B-A))"; ls -l seg_$K.mkv
           [ $((B-A-N)) -le 4 ]
       - uses: actions/upload-artifact@v4
         with: {name: "seg${{ matrix.k }}", path: "seg_*.mkv", retention-days: 5, compression-level: 0, overwrite: true}
