@@ -679,7 +679,8 @@
 "sub": "A capital born from an argument",
 "at": 0.5
 }
-]
+],
+"note": "Sydney"
 },
 {
 "id": "39144770",
@@ -691,7 +692,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P6 CAPITAL",
-"t0": 2869.317
+"t0": 2869.317,
+"note": "Melbourne"
 },
 {
 "id": "20800269",
@@ -703,7 +705,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P6 CAPITAL",
-"t0": 2875.8
+"t0": 2875.8,
+"note": "Adelaide"
 },
 {
 "id": "11851642",
@@ -722,7 +725,8 @@
 "sub": "The longest war memorial",
 "at": 0.5
 }
-]
+],
+"note": "Sea Cliff Bridge, New South Wales"
 },
 {
 "id": "5738609",
@@ -746,7 +750,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P6 GREAT OCEAN ROAD",
-"t0": 2894.271
+"t0": 2894.271,
+"note": "Sea Cliff Bridge, New South Wales"
 },
 {
 "id": "19821145",
@@ -825,7 +830,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P6 TWELVE APOSTLES",
-"t0": 2931.867
+"t0": 2931.867,
+"note": "Sea Cliff Bridge, New South Wales"
 },
 {
 "id": "5738619",
@@ -873,7 +879,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P6 TWELVE APOSTLES",
-"t0": 2958.019
+"t0": 2958.019,
+"note": "Sea Cliff Bridge, New South Wales"
 },
 {
 "id": "40352988",
@@ -1046,13 +1053,13 @@
 "t0": 3043.301
 },
 {
-"id": "9973296",
-"key": "australian_forest3",
-"url": "https://videos.pexels.com/video-files/9973296/9973296-hd_1920_1080_24fps.mp4",
+"id": "40506443",
+"key": "bush_road5",
+"url": "https://videos.pexels.com/video-files/40506443/17310620_1920_1080_30fps.mp4",
 "start": 0.3,
 "dur": 6.672,
 "move": "none",
-"fps": 24,
+"fps": 30,
 "speed": 1.0,
 "sec": "P6 WOMBAT",
 "t0": 3049.405,
@@ -1065,16 +1072,17 @@
 ]
 },
 {
-"id": "40506443",
-"key": "bush_road5",
-"url": "https://videos.pexels.com/video-files/40506443/17310620_1920_1080_30fps.mp4",
+"id": "9973296",
+"key": "australian_forest3",
+"url": "https://videos.pexels.com/video-files/9973296/9973296-hd_1920_1080_24fps.mp4",
 "start": 0.3,
 "dur": 6.672,
 "move": "none",
-"fps": 30,
+"fps": 24,
 "speed": 1.0,
 "sec": "P6 WOMBAT",
-"t0": 3056.077
+"t0": 3056.077,
+"note": "Short-beaked echidna, a wild neighbor of the wombat"
 },
 {
 "id": "9973297",
@@ -1086,7 +1094,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P6 WOMBAT",
-"t0": 3062.749
+"t0": 3062.749,
+"note": "Short-beaked echidna, a wild neighbor of the wombat"
 },
 {
 "id": "31332743",
