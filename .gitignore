@@ -16,3 +16,6 @@ arm01f/tts
 aus01/music/*.ogg
 */dl/
 aus01f/tts
+chn01/tts/
+chn01/amb/
+chn01/music/*.ogg
