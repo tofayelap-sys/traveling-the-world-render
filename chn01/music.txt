@@ -1,0 +1,18 @@
+pagodes|Debussy Pagodes Estampes piano
+flaxen|Debussy La fille aux cheveux de lin
+reverie|Debussy Reverie piano
+gnossienne|Satie Gnossienne No. 1
+goldberg|Open Goldberg Variations Aria Kimiko Ishizaka
+guzheng|guzheng music
+guqin|guqin music
+erhu|erhu performance
+pipa|pipa Chinese lute performance
+dizi|dizi bamboo flute
+ravel_pavane|Ravel Pavane pour une infante defunte
+faure_pavane|Faure Pavane
+beethoven7|Beethoven Symphony No. 7 second movement Musopen
+moonlight|Beethoven Moonlight Sonata first movement
+dvorak9|Dvorak Symphony No. 9 New World Musopen
+holst|Holst Jupiter Planets
+chopin_raindrop|Chopin Prelude Raindrop
+bachcello|Bach Cello Suite No. 1 Prelude

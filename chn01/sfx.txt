@@ -1,0 +1,20 @@
+hsr|high speed train passing
+metro|metro train arriving
+gong|gong
+firecracker|firecrackers
+fireworks|fireworks
+drum|drum big
+bell|temple bell
+sparrow|house sparrow chirping
+crane|crane bird call
+panda|giant panda sound
+monkey|macaque monkey call
+deer|deer call
+shiphorn|ship horn
+crowd|crowd market ambience
+bowl|singing bowl
+avalanche|avalanche
+crossbow|bow arrow shot
+jackhammer|jackhammer
+wok|frying food sizzling
+elevator|elevator

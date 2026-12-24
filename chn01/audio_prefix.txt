@@ -1,0 +1,39 @@
+music|pagodes|Pagodes;Estampes;Claude Debussy;Debussy
+music|flaxen|La fille aux cheveux de lin;Girl with the Flaxen;Claude Debussy;Debussy
+music|reverie|Reverie;Rêverie;Debussy;Claude Debussy
+music|gnossienne|Gnossienne;Erik Satie;Satie
+music|goldberg|Goldberg;Open Goldberg;Kimiko Ishizaka;Variatio
+music|guzheng|Guzheng;Gu zheng;Zheng
+music|guqin|Guqin;Gu qin;Qin
+music|erhu|Erhu;Er hu;Huqin
+music|pipa|Pipa;Pi pa
+music|dizi|Dizi;Bamboo flute;Xiao
+music|ravel_pavane|Ravel;Maurice Ravel;Pavane
+music|faure_pavane|Faur;Gabriel Faur;Pavane
+music|beethoven7|Beethoven;Ludwig van Beethoven - symphony no. 7;Symphony No. 7
+music|moonlight|Beethoven;Moonlight;Ludwig van Beethoven
+music|dvorak9|Dvo;Antonin Dvorak;Symphony No. 9;New World
+music|holst|Holst;Jupiter;Gustav Holst
+music|chopin_raindrop|Chopin;Frederic Chopin;Prelude
+music|bachcello|Bach;Johann Sebastian Bach;Cello
+sfx|hsr|High-speed train;High speed train;Shinkansen;TGV;CRH;China Railway;ICE
+sfx|metro|Subway;Metro;Monorail
+sfx|gong|Gong;Tam-tam;Tamtam
+sfx|firecracker|Firecracker;Firecrackers;Fireworks
+sfx|fireworks|Fireworks;Feuerwerk
+sfx|drum|Drum;Taiko;Bass drum;Dagu
+sfx|bell|Temple bell;Bell;Buddhist bell
+sfx|sparrow|Passer domesticus;Passer montanus;Sparrow;House sparrow
+sfx|crane|Grus;Crane;Common crane
+sfx|panda|Giant panda;Ailuropoda;Panda
+sfx|monkey|Macaca;Monkey;Macaque
+sfx|deer|Cervus;Deer;Red deer;Elaphurus
+sfx|shiphorn|Ship horn;Ship;Foghorn
+sfx|crowd|Crowd;Market;Chinese market
+sfx|bowl|Singing bowl;Tibetan
+sfx|avalanche|Avalanche;Rock fall
+sfx|crossbow|Bow;Arrow;Crossbow
+sfx|jackhammer|Jackhammer;Construction;Pneumatic
+sfx|wok|Frying;Cooking;Sizzling;Wok
+sfx|elevator|Elevator;Lift
+sfx|dragonboat|Drum;Rowing
