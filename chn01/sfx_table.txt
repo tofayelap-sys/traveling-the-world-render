@@ -1,0 +1,68 @@
+P1 COLD OPEN|monorail5|metro|1.1|6
+P1 COLD OPEN|0.3|whoosh|0.6|2
+P1 PROMISE|0.4|gong|0.9|5
+P1 PROMISE|13|sparrow|0.7|4
+P1 PROMISE|27|drum|0.8|4
+P1 CHONGQING|monorail5|metro|1.0|6
+P1 FOG|24|helicopter|0.35|6
+P1 FOG|27|boom|0.7|4
+P1 FOG|33|heartbeat|0.7|8
+P1 CEMENT|2|truck|0.6|7
+P1 FAST TRAINS|1|hsr|1.0|7
+P1 WRONG TURN|0.3|gong|0.7|6
+P2 COLD OPEN|0.3|drum|0.9|5
+P2 NOT ONE WALL|0.3|wind_strong|0.5|6
+P2 THE GATE|2|bell|0.7|6
+P2 THE GATE|14|fire|0.8|6
+P2 THE GATE|37|impact|0.8|4
+P2 THE GATE|42|gallop|0.8|8
+P2 FORBIDDEN CITY|0.3|gong|0.9|6
+P2 ICE ROAD|24|rope|0.7|6
+P2 LAST EMPEROR|0.4|bell|0.6|6
+P2 LAST EMPEROR|62|impact|0.5|3
+P2 TEMPLE OF HEAVEN|0.4|bell|0.7|6
+P2 THE SQUARE|27|heartbeat|0.7|10
+P2 WRONG TURN|0.3|gong|0.8|6
+P3 COLD OPEN|8|shovel|0.9|7
+P3 COLD OPEN|14|impact|0.8|3
+P3 THE ARMY|1|march|0.8|9
+P3 WEAPONS|0.5|drum|0.9|6
+P3 FIRST EMPEROR|0.4|gong|0.9|6
+P3 ROTTEN FISH|1|gallop|0.4|7
+P3 THE TOMB|2|heartbeat|0.7|8
+P3 THE TOMB|28|impact|0.6|3
+P3 GUNPOWDER|28|boom|1.0|4
+P3 PAGODA|0.3|bell|0.8|6
+P3 LIBRARY CAVE|0.3|wind_strong|0.4|6
+P3 LIBRARY CAVE|24|chisel|0.8|5
+P3 LIBRARY CAVE|30|impact|0.5|3
+P4 COLD OPEN|0.3|whoosh|0.6|2
+P4 STONE GIANT|14|thunder|0.5|6
+P4 STONE GIANT|22|chisel|0.8|8
+P4 STONE GIANT|42|drum|0.9|6
+P4 EMEI|0.3|bell|0.8|7
+P4 HIGH COUNTRY|28|train|0.7|8
+P5 ONE DOG|1|ship_horn|0.7|5
+P5 SPARROW WAR|2|sparrow|0.9|5
+P5 SPARROW WAR|24|pots|1.0|12
+P5 SPARROW WAR|38|gong|0.7|5
+P5 SPARROW WAR|62|drum|0.8|8
+P5 THE FAMINE|10|locusts|0.8|9
+P5 THE DEER|37|splash|0.7|4
+P6 GORGES|10|rope|0.8|8
+P6 THE DAM|1|waterfall|0.7|9
+P6 THE DAM|45|impact|0.7|4
+P6 WUHAN|14|cheer|0.4|8
+P6 NANJING|40|bell|0.6|8
+P6 TREASURE FLEET|1|drum|0.9|7
+P6 TREASURE FLEET|10|waves|0.7|10
+P7 OPIUM|28|boom|0.8|4
+P7 OPIUM|0.5|ship_horn|0.5|5
+P7 HONG KONG|0.5|rain|0.8|9
+P7 HONG KONG|42|tram|0.7|7
+P7 NEW YEAR|44|drum|0.9|8
+P7 NEW YEAR|51|firecracker|0.9|6
+P7 NEW YEAR|60|fireworks|1.0|12
+P7 THE NUMBER|3|heartbeat|0.5|6
+P7 FINALE|33|gong|0.6|6
+P7 FINALE|monorail5|metro|0.9|6
