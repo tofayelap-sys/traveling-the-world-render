@@ -17,13 +17,13 @@
 "t0": 1999.525
 },
 {
-"id": "18429009",
-"key": "kalbarri16",
-"url": "https://videos.pexels.com/video-files/18429009/18429009-uhd_3240_2160_25fps.mp4",
+"id": "27047981",
+"key": "kalbarri6",
+"url": "https://videos.pexels.com/video-files/27047981/12056424_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 7.103,
 "move": "none",
-"fps": 25,
+"fps": 30,
 "speed": 1.0,
 "sec": "P5 COLD OPEN",
 "t0": 2006.628
@@ -32,7 +32,7 @@
 "id": "18429009",
 "key": "kalbarri16",
 "url": "https://videos.pexels.com/video-files/18429009/18429009-uhd_3240_2160_25fps.mp4",
-"start": 7.9,
+"start": 0.3,
 "dur": 7.102,
 "move": "none",
 "fps": 25,
@@ -57,19 +57,21 @@
 "sub": "The first Australians",
 "at": 0.5
 }
-]
+],
+"note": "Bungle Bungle domes, Western Australia"
 },
 {
 "id": "14970881",
 "key": "campfire_night11",
 "url": "https://videos.pexels.com/video-files/14970881/14970881-uhd_2560_1440_60fps.mp4",
-"start": 5.75,
+"start": 11.2,
 "dur": 6.053,
 "move": "none",
 "fps": 60,
 "speed": 0.8,
 "sec": "P5 FIRST PEOPLE",
-"t0": 2026.886
+"t0": 2026.886,
+"note": "Illustrative footage"
 },
 {
 "id": "9425628",
@@ -93,7 +95,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 FIRST PEOPLE",
-"t0": 2038.992
+"t0": 2038.992,
+"note": "Illustrative footage"
 },
 {
 "id": "17283592",
@@ -111,7 +114,7 @@
 "id": "36747535",
 "key": "flag1",
 "url": "https://videos.pexels.com/video-files/36747535/15573660_1920_1080_30fps.mp4",
-"start": 6.99,
+"start": 13.68,
 "dur": 6.053,
 "move": "none",
 "fps": 30,
@@ -129,7 +132,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P5 FIRST PEOPLE",
-"t0": 2057.151
+"t0": 2057.151,
+"note": "Bungle Bungle domes, Western Australia"
 },
 {
 "id": "19038172",
@@ -226,7 +230,7 @@
 "id": "19038172",
 "key": "ayers_rock1",
 "url": "https://videos.pexels.com/video-files/19038172/19038172-hd_1920_1080_24fps.mp4",
-"start": 41.8,
+"start": 41.79,
 "dur": 6.585,
 "move": "none",
 "fps": 24,
@@ -263,7 +267,8 @@
 "sub": "January 1788",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage: modern replica ships"
 },
 {
 "id": "39364480",
@@ -275,7 +280,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 CONVICTS",
-"t0": 2128.678
+"t0": 2128.678,
+"note": "Illustrative footage: modern replica ships"
 },
 {
 "id": "7579783",
@@ -287,7 +293,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P5 CONVICTS",
-"t0": 2134.891
+"t0": 2134.891,
+"note": "Illustrative footage"
 },
 {
 "id": "5243257",
@@ -299,7 +306,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P5 CONVICTS",
-"t0": 2141.104
+"t0": 2141.104,
+"note": "Illustrative footage"
 },
 {
 "id": "5243246",
@@ -311,7 +319,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P5 CONVICTS",
-"t0": 2147.317
+"t0": 2147.317,
+"note": "Illustrative footage"
 },
 {
 "id": "37217253",
@@ -323,7 +332,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 CONVICTS",
-"t0": 2153.53
+"t0": 2153.53,
+"note": "Illustrative footage"
 },
 {
 "id": "31628355",
@@ -359,7 +369,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 CONVICTS",
-"t0": 2172.169
+"t0": 2172.169,
+"note": "Illustrative footage: modern replica ships"
 },
 {
 "id": "3337891",
@@ -378,7 +389,8 @@
 "sub": "February 13th, 2008",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "20690497",
@@ -408,7 +420,7 @@
 "id": "36747535",
 "key": "flag1",
 "url": "https://videos.pexels.com/video-files/36747535/15573660_1920_1080_30fps.mp4",
-"start": 13.54,
+"start": 20.23,
 "dur": 6.336,
 "move": "none",
 "fps": 30,
@@ -481,7 +493,8 @@
 "sub": "1851",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "36693907",
@@ -493,7 +506,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P5 GOLD",
-"t0": 2235.124
+"t0": 2235.124,
+"note": "Illustrative footage"
 },
 {
 "id": "36433469",
@@ -505,7 +519,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P5 GOLD",
-"t0": 2241.177
+"t0": 2241.177,
+"note": "Illustrative footage"
 },
 {
 "id": "36693905",
@@ -517,7 +532,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P5 GOLD",
-"t0": 2247.23
+"t0": 2247.23,
+"note": "Illustrative footage"
 },
 {
 "id": "5354588",
@@ -541,7 +557,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 GOLD",
-"t0": 2259.336
+"t0": 2259.336,
+"note": "Illustrative footage"
 },
 {
 "id": "40458544",
@@ -553,7 +570,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 GOLD",
-"t0": 2265.389
+"t0": 2265.389,
+"note": "Illustrative footage"
 },
 {
 "id": "7030396",
@@ -572,7 +590,8 @@
 "sub": "Glenrowan, June 1880",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "8192513",
@@ -584,7 +603,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 NED KELLY",
-"t0": 2277.585
+"t0": 2277.585,
+"note": "Illustrative footage"
 },
 {
 "id": "20698184",
@@ -608,7 +628,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 NED KELLY",
-"t0": 2289.877
+"t0": 2289.877,
+"note": "Illustrative footage"
 },
 {
 "id": "33660396",
@@ -620,7 +641,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P5 NED KELLY",
-"t0": 2296.023
+"t0": 2296.023,
+"note": "Illustrative footage"
 },
 {
 "id": "37685632",
@@ -632,7 +654,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 NED KELLY",
-"t0": 2302.169
+"t0": 2302.169,
+"note": "Illustrative footage"
 },
 {
 "id": "33660396",
@@ -644,7 +667,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P5 NED KELLY",
-"t0": 2308.315
+"t0": 2308.315,
+"note": "Illustrative footage"
 },
 {
 "id": "8949506",
@@ -668,7 +692,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 NED KELLY",
-"t0": 2320.607
+"t0": 2320.607,
+"note": "Illustrative footage"
 },
 {
 "id": "17015211",
@@ -687,7 +712,8 @@
 "sub": "1859",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "4308918",
@@ -699,7 +725,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 RABBITS",
-"t0": 2333.401
+"t0": 2333.401,
+"note": "Illustrative footage"
 },
 {
 "id": "31830300",
@@ -711,7 +738,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P5 RABBITS",
-"t0": 2340.045
+"t0": 2340.045,
+"note": "Illustrative footage"
 },
 {
 "id": "31875420",
@@ -723,7 +751,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 RABBITS",
-"t0": 2346.689
+"t0": 2346.689,
+"note": "Illustrative footage"
 },
 {
 "id": "10649796",
@@ -735,7 +764,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 RABBITS",
-"t0": 2353.333
+"t0": 2353.333,
+"note": "Illustrative footage"
 },
 {
 "id": "17015211",
@@ -747,7 +777,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 RABBITS",
-"t0": 2359.977
+"t0": 2359.977,
+"note": "Illustrative footage"
 },
 {
 "id": "10649796",
@@ -759,7 +790,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 RABBITS",
-"t0": 2366.621
+"t0": 2366.621,
+"note": "Illustrative footage"
 },
 {
 "id": "7456829",
@@ -778,7 +810,8 @@
 "sub": "1935",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "9960102",
@@ -790,7 +823,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 TOADS",
-"t0": 2379.671
+"t0": 2379.671,
+"note": "Illustrative footage"
 },
 {
 "id": "40503904",
@@ -802,7 +836,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 TOADS",
-"t0": 2386.079
+"t0": 2386.079,
+"note": "Illustrative footage"
 },
 {
 "id": "19009270",
@@ -814,7 +849,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 TOADS",
-"t0": 2392.487
+"t0": 2392.487,
+"note": "Illustrative footage"
 },
 {
 "id": "31718689",
@@ -826,7 +862,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P5 TOADS",
-"t0": 2398.895
+"t0": 2398.895,
+"note": "Illustrative footage"
 },
 {
 "id": "40499525",
@@ -857,7 +894,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 EMU WAR",
-"t0": 2411.901
+"t0": 2411.901,
+"note": "Illustrative footage"
 },
 {
 "id": "5795266",
@@ -881,7 +919,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 EMU WAR",
-"t0": 2425.097
+"t0": 2425.097,
+"note": "Illustrative footage"
 },
 {
 "id": "7781710",
@@ -905,7 +944,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 EMU WAR",
-"t0": 2438.293
+"t0": 2438.293,
+"note": "Illustrative footage"
 },
 {
 "id": "7781718",
@@ -929,7 +969,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 EMU WAR",
-"t0": 2451.489
+"t0": 2451.489,
+"note": "Illustrative footage"
 },
 {
 "id": "13521000",
@@ -953,7 +994,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 EMU WAR",
-"t0": 2464.685
+"t0": 2464.685,
+"note": "Illustrative footage"
 },
 {
 "id": "41733510",
@@ -1001,7 +1043,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 EMU WAR",
-"t0": 2491.077
+"t0": 2491.077,
+"note": "Illustrative footage"
 },
 {
 "id": "26571960",
@@ -1025,7 +1068,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 EMU WAR",
-"t0": 2504.273
+"t0": 2504.273,
+"note": "Illustrative footage"
 },
 {
 "id": "34214782",
@@ -1037,7 +1081,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 EMU WAR",
-"t0": 2510.871
+"t0": 2510.871,
+"note": "Illustrative footage"
 },
 {
 "id": "13521000",

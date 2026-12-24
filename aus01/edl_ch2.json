@@ -5,24 +5,24 @@
 "audio": "audio_ch2.m4a",
 "shots": [
 {
-"id": "30820446",
-"key": "australian_outback17",
-"url": "https://videos.pexels.com/video-files/30820446/13181557_3840_2160_60fps.mp4",
-"start": 0.3,
-"dur": 6.81,
-"move": "pan_l",
-"fps": 60,
-"speed": 0.8,
-"sec": "P2 COLD OPEN",
-"t0": 515.216
-},
-{
 "id": "px110245",
 "key": "uluru_px1",
 "url": "https://cdn.pixabay.com/video/2022/03/09/110245-688187433_large.mp4",
 "start": 0.3,
 "dur": 6.81,
-"move": "rise",
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P2 COLD OPEN",
+"t0": 515.216
+},
+{
+"id": "40452575",
+"key": "uluru1",
+"url": "https://videos.pexels.com/video-files/40452575/17286046_1920_1080_30fps.mp4",
+"start": 13.23,
+"dur": 6.81,
+"move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P2 COLD OPEN",
@@ -41,26 +41,26 @@
 "t0": 528.836
 },
 {
-"id": "40452575",
-"key": "uluru1",
-"url": "https://videos.pexels.com/video-files/40452575/17286046_1920_1080_30fps.mp4",
-"start": 13.23,
+"id": "30820446",
+"key": "australian_outback17",
+"url": "https://videos.pexels.com/video-files/30820446/13181557_3840_2160_60fps.mp4",
+"start": 0.3,
 "dur": 6.81,
-"move": "none",
-"fps": 30,
-"speed": 1.0,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
 "sec": "P2 COLD OPEN",
 "t0": 535.646
 },
 {
-"id": "30820446",
-"key": "australian_outback17",
-"url": "https://videos.pexels.com/video-files/30820446/13181557_3840_2160_60fps.mp4",
-"start": 6.25,
+"id": "40452575",
+"key": "uluru1",
+"url": "https://videos.pexels.com/video-files/40452575/17286046_1920_1080_30fps.mp4",
+"start": 20.54,
 "dur": 6.808,
 "move": "none",
-"fps": 60,
-"speed": 0.8,
+"fps": 30,
+"speed": 1.0,
 "sec": "P2 COLD OPEN",
 "t0": 542.456
 },
@@ -108,18 +108,6 @@
 "t0": 561.984
 },
 {
-"id": "40452575",
-"key": "uluru1",
-"url": "https://videos.pexels.com/video-files/40452575/17286046_1920_1080_30fps.mp4",
-"start": 20.54,
-"dur": 6.36,
-"move": "none",
-"fps": 30,
-"speed": 1.0,
-"sec": "P2 ULURU",
-"t0": 568.344
-},
-{
 "id": "40701489",
 "key": "kalbarri20",
 "url": "https://videos.pexels.com/video-files/40701489/17386257_1920_1080_30fps.mp4",
@@ -129,7 +117,7 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P2 ULURU",
-"t0": 574.704
+"t0": 568.344
 },
 {
 "id": "40688832",
@@ -141,15 +129,27 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P2 ULURU",
-"t0": 581.064
+"t0": 574.704
 },
 {
 "id": "19038172",
 "key": "ayers_rock1",
 "url": "https://videos.pexels.com/video-files/19038172/19038172-hd_1920_1080_24fps.mp4",
 "start": 14.47,
-"dur": 6.363,
+"dur": 6.36,
 "move": "none",
+"fps": 24,
+"speed": 1.0,
+"sec": "P2 ULURU",
+"t0": 581.064
+},
+{
+"id": "16070551",
+"key": "northern_territory_australia12",
+"url": "https://videos.pexels.com/video-files/16070551/16070551-uhd_3840_2160_24fps.mp4",
+"start": 7.16,
+"dur": 6.363,
+"move": "rise",
 "fps": 24,
 "speed": 1.0,
 "sec": "P2 ULURU",
@@ -227,19 +227,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P2 ANANGU",
-"t0": 618.596
-},
-{
-"id": "40452575",
-"key": "uluru1",
-"url": "https://videos.pexels.com/video-files/40452575/17286046_1920_1080_30fps.mp4",
-"start": 27.4,
-"dur": 6.189,
-"move": "none",
-"fps": 30,
-"speed": 1.0,
-"sec": "P2 ANANGU",
-"t0": 624.785
+"t0": 618.596,
+"note": "Illustrative footage"
 },
 {
 "id": "19038172",
@@ -251,7 +240,7 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P2 ANANGU",
-"t0": 630.974
+"t0": 624.785
 },
 {
 "id": "30820445",
@@ -259,11 +248,11 @@
 "url": "https://videos.pexels.com/video-files/30820445/13181563_3840_2160_60fps.mp4",
 "start": 10.29,
 "dur": 6.189,
-"move": "none",
+"move": "pan_r",
 "fps": 60,
 "speed": 0.8,
 "sec": "P2 ANANGU",
-"t0": 637.163
+"t0": 630.974
 },
 {
 "id": "19038172",
@@ -275,7 +264,7 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P2 ANANGU",
-"t0": 643.352
+"t0": 637.163
 },
 {
 "id": "30820445",
@@ -283,23 +272,36 @@
 "url": "https://videos.pexels.com/video-files/30820445/13181563_3840_2160_60fps.mp4",
 "start": 15.74,
 "dur": 6.189,
-"move": "rise",
+"move": "pan_l",
 "fps": 60,
 "speed": 0.8,
+"sec": "P2 ANANGU",
+"t0": 643.352
+},
+{
+"id": "36747535",
+"key": "flag1",
+"url": "https://videos.pexels.com/video-files/36747535/15573660_1920_1080_30fps.mp4",
+"start": 6.99,
+"dur": 6.189,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
 "sec": "P2 ANANGU",
 "t0": 649.541
 },
 {
-"id": "16070551",
-"key": "northern_territory_australia12",
-"url": "https://videos.pexels.com/video-files/16070551/16070551-uhd_3840_2160_24fps.mp4",
-"start": 7.16,
+"id": "14970881",
+"key": "campfire_night11",
+"url": "https://videos.pexels.com/video-files/14970881/14970881-uhd_2560_1440_60fps.mp4",
+"start": 5.75,
 "dur": 6.192,
 "move": "none",
-"fps": 24,
-"speed": 1.0,
+"fps": 60,
+"speed": 0.8,
 "sec": "P2 ANANGU",
-"t0": 655.73
+"t0": 655.73,
+"note": "Illustrative footage"
 },
 {
 "id": "40886669",
@@ -373,13 +375,14 @@
 "sub": "August 1980",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "30820446",
 "key": "australian_outback17",
 "url": "https://videos.pexels.com/video-files/30820446/13181557_3840_2160_60fps.mp4",
-"start": 12.19,
+"start": 6.25,
 "dur": 6.391,
 "move": "pan_r",
 "fps": 60,
@@ -397,7 +400,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P2 AZARIA",
-"t0": 701.111
+"t0": 701.111,
+"note": "Illustrative footage"
 },
 {
 "id": "5243246",
@@ -409,7 +413,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P2 AZARIA",
-"t0": 707.502
+"t0": 707.502,
+"note": "Illustrative footage"
 },
 {
 "id": "5504925",
@@ -433,7 +438,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P2 AZARIA",
-"t0": 720.284
+"t0": 720.284,
+"note": "Illustrative footage"
 },
 {
 "id": "17283592",
@@ -488,7 +494,8 @@
 "sub": "Many Heads",
 "at": 0.5
 }
-]
+],
+"note": "Bungle Bungle domes, Western Australia"
 },
 {
 "id": "30803527",
@@ -512,7 +519,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P2 KATA TJUTA",
-"t0": 759.635
+"t0": 759.635,
+"note": "Bungle Bungle domes, Western Australia"
 },
 {
 "id": "30803553",
@@ -536,7 +544,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P2 KATA TJUTA",
-"t0": 773.423
+"t0": 773.423,
+"note": "Bungle Bungle domes, Western Australia"
 },
 {
 "id": "34435719",
@@ -555,7 +564,8 @@
 "sub": "In Australia?",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "40350152",
@@ -567,7 +577,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P2 CAMELS",
-"t0": 786.661
+"t0": 786.661,
+"note": "Illustrative footage: modern replica ships"
 },
 {
 "id": "35482665",
@@ -579,7 +590,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P2 CAMELS",
-"t0": 793.003
+"t0": 793.003,
+"note": "Illustrative footage"
 },
 {
 "id": "7490014",
@@ -591,7 +603,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P2 CAMELS",
-"t0": 799.345
+"t0": 799.345,
+"note": "Illustrative footage"
 },
 {
 "id": "27949185",
@@ -603,7 +616,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P2 CAMELS",
-"t0": 805.687
+"t0": 805.687,
+"note": "Illustrative footage"
 },
 {
 "id": "12938550",
@@ -615,7 +629,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P2 CAMELS",
-"t0": 812.029
+"t0": 812.029,
+"note": "Illustrative footage"
 },
 {
 "id": "40350152",
@@ -627,7 +642,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P2 CAMELS",
-"t0": 818.371
+"t0": 818.371,
+"note": "Illustrative footage: modern replica ships"
 },
 {
 "id": "35482665",
@@ -639,7 +655,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P2 CAMELS",
-"t0": 824.713
+"t0": 824.713,
+"note": "Illustrative footage"
 },
 {
 "id": "36525708",
@@ -658,7 +675,8 @@
 "sub": "The town that lives underground",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "27979824",
@@ -670,7 +688,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P2 UNDERGROUND TOWN",
-"t0": 837.283
+"t0": 837.283,
+"note": "Illustrative footage"
 },
 {
 "id": "38383801",
@@ -682,7 +701,8 @@
 "fps": 50,
 "speed": 0.8,
 "sec": "P2 UNDERGROUND TOWN",
-"t0": 843.513
+"t0": 843.513,
+"note": "Illustrative footage"
 },
 {
 "id": "30803525",
@@ -706,7 +726,8 @@
 "fps": 50,
 "speed": 0.8,
 "sec": "P2 UNDERGROUND TOWN",
-"t0": 855.973
+"t0": 855.973,
+"note": "Illustrative footage"
 },
 {
 "id": "32818794",
@@ -718,7 +739,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P2 UNDERGROUND TOWN",
-"t0": 862.203
+"t0": 862.203,
+"note": "Illustrative footage"
 },
 {
 "id": "39876446",
@@ -730,7 +752,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P2 UNDERGROUND TOWN",
-"t0": 868.433
+"t0": 868.433,
+"note": "Illustrative footage"
 },
 {
 "id": "16123556",
@@ -742,7 +765,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P2 UNDERGROUND TOWN",
-"t0": 874.663
+"t0": 874.663,
+"note": "Illustrative footage"
 },
 {
 "id": "32818794",
@@ -754,7 +778,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P2 UNDERGROUND TOWN",
-"t0": 880.893
+"t0": 880.893,
+"note": "Illustrative footage"
 },
 {
 "id": "39876446",
@@ -766,7 +791,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P2 UNDERGROUND TOWN",
-"t0": 887.123
+"t0": 887.123,
+"note": "Illustrative footage"
 },
 {
 "id": "36525708",
@@ -778,7 +804,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P2 UNDERGROUND TOWN",
-"t0": 893.353
+"t0": 893.353,
+"note": "Illustrative footage"
 },
 {
 "id": "30803525",
@@ -809,7 +836,8 @@
 "sub": "A rainbow made of sand",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "4210324",
@@ -821,7 +849,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P2 OPAL",
-"t0": 912.61
+"t0": 912.61,
+"note": "Illustrative footage"
 },
 {
 "id": "8333653",
@@ -845,7 +874,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P2 OPAL",
-"t0": 926.208
+"t0": 926.208,
+"note": "Illustrative footage"
 },
 {
 "id": "38062567",
@@ -864,7 +894,8 @@
 "sub": "The sea that appears in a desert",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "38062571",
@@ -876,7 +907,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P2 LAKE",
-"t0": 939.189
+"t0": 939.189,
+"note": "Illustrative footage"
 },
 {
 "id": "20614579",
@@ -912,7 +944,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P2 LAKE",
-"t0": 957.732
+"t0": 957.732,
+"note": "Illustrative footage"
 },
 {
 "id": "12715049",
@@ -924,7 +957,8 @@
 "fps": 50,
 "speed": 0.8,
 "sec": "P2 LAKE",
-"t0": 963.913
+"t0": 963.913,
+"note": "Illustrative footage"
 },
 {
 "id": "20095886",
@@ -936,7 +970,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P2 LAKE",
-"t0": 970.094
+"t0": 970.094,
+"note": "Illustrative footage"
 },
 {
 "id": "9340918",
@@ -955,7 +990,8 @@
 "sub": "Aboriginal astronomy",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "18997337",
@@ -967,7 +1003,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P2 STARS",
-"t0": 982.665
+"t0": 982.665,
+"note": "Illustrative footage"
 },
 {
 "id": "9940664",
@@ -979,7 +1016,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P2 STARS",
-"t0": 989.058
+"t0": 989.058,
+"note": "Illustrative footage"
 },
 {
 "id": "28180439",
@@ -991,7 +1029,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P2 STARS",
-"t0": 995.451
+"t0": 995.451,
+"note": "Illustrative footage"
 },
 {
 "id": "8192513",
@@ -1003,7 +1042,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P2 STARS",
-"t0": 1001.844
+"t0": 1001.844,
+"note": "Illustrative footage"
 },
 {
 "id": "9940664",
@@ -1015,7 +1055,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P2 STARS",
-"t0": 1008.237
+"t0": 1008.237,
+"note": "Illustrative footage"
 },
 {
 "id": "29700257",

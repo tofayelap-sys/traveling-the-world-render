@@ -105,7 +105,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P4 THE BUILDERS",
-"t0": 1557.477
+"t0": 1557.477,
+"note": "Illustrative footage"
 },
 {
 "id": "34347992",
@@ -117,7 +118,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P4 THE BUILDERS",
-"t0": 1563.94
+"t0": 1563.94,
+"note": "Illustrative footage"
 },
 {
 "id": "36628334",
@@ -148,7 +150,8 @@
 "sub": "The part the movie left out",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "32468606",
@@ -172,7 +175,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P4 NEMO",
-"t0": 1590.829
+"t0": 1590.829,
+"note": "Illustrative footage"
 },
 {
 "id": "5548247",
@@ -184,7 +188,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P4 NEMO",
-"t0": 1597.81
+"t0": 1597.81,
+"note": "Illustrative footage"
 },
 {
 "id": "12495590",
@@ -203,7 +208,8 @@
 "sub": "Once a year",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "11342020",
@@ -215,7 +221,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P4 SPAWNING",
-"t0": 1610.792
+"t0": 1610.792,
+"note": "Illustrative footage"
 },
 {
 "id": "31991098",
@@ -227,7 +234,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P4 SPAWNING",
-"t0": 1616.795
+"t0": 1616.795,
+"note": "Illustrative footage"
 },
 {
 "id": "10268210",
@@ -251,7 +259,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P4 SPAWNING",
-"t0": 1628.801
+"t0": 1628.801,
+"note": "Illustrative footage"
 },
 {
 "id": "32056909",
@@ -270,7 +279,8 @@
 "sub": "Green turtle capital of the world",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "855905",
@@ -282,7 +292,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P4 TURTLES",
-"t0": 1641.671
+"t0": 1641.671,
+"note": "Illustrative footage"
 },
 {
 "id": "10041546",
@@ -294,7 +305,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P4 TURTLES",
-"t0": 1648.54
+"t0": 1648.54,
+"note": "Illustrative footage"
 },
 {
 "id": "10041553",
@@ -306,7 +318,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P4 TURTLES",
-"t0": 1655.409
+"t0": 1655.409,
+"note": "Illustrative footage"
 },
 {
 "id": "34139432",
@@ -318,7 +331,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P4 TURTLES",
-"t0": 1662.278
+"t0": 1662.278,
+"note": "Illustrative footage"
 },
 {
 "id": "31676829",
@@ -361,7 +375,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P4 BLEACHING",
-"t0": 1681.433
+"t0": 1681.433,
+"note": "Illustrative footage"
 },
 {
 "id": "9245490",
@@ -397,7 +412,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P4 BLEACHING",
-"t0": 1699.865
+"t0": 1699.865,
+"note": "Illustrative footage"
 },
 {
 "id": "36590435",
@@ -416,7 +432,8 @@
 "sub": "June 1770",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage: modern replica ships"
 },
 {
 "id": "39364480",
@@ -428,7 +445,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P4 COOK",
-"t0": 1712.329
+"t0": 1712.329,
+"note": "Illustrative footage: modern replica ships"
 },
 {
 "id": "7615706",
@@ -440,7 +458,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P4 COOK",
-"t0": 1718.652
+"t0": 1718.652,
+"note": "Illustrative footage"
 },
 {
 "id": "37091302",
@@ -464,7 +483,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P4 COOK",
-"t0": 1731.298
+"t0": 1731.298,
+"note": "Illustrative footage: modern replica ships"
 },
 {
 "id": "31889997",
@@ -500,7 +520,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P4 COOK",
-"t0": 1750.267
+"t0": 1750.267,
+"note": "Illustrative footage: modern replica ships"
 },
 {
 "id": "11766370",
@@ -823,7 +844,8 @@
 "fps": 50,
 "speed": 0.8,
 "sec": "P4 PRIME MINISTER",
-"t0": 1906.719
+"t0": 1906.719,
+"note": "Illustrative footage"
 },
 {
 "id": "4328586",
@@ -835,7 +857,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P4 PRIME MINISTER",
-"t0": 1913.053
+"t0": 1913.053,
+"note": "Illustrative footage"
 },
 {
 "id": "37091302",
@@ -871,7 +894,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P4 PRIME MINISTER",
-"t0": 1932.055
+"t0": 1932.055,
+"note": "Illustrative footage"
 },
 {
 "id": "15405514",
@@ -895,7 +919,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P4 PRIME MINISTER",
-"t0": 1944.723
+"t0": 1944.723,
+"note": "Illustrative footage"
 },
 {
 "id": "31668608",
@@ -943,7 +968,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P4 PRIME MINISTER",
-"t0": 1970.059
+"t0": 1970.059,
+"note": "Illustrative footage"
 },
 {
 "id": "31845107",

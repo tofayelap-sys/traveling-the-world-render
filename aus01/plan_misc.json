@@ -1,1 +1,23 @@
-{"reuse":false,"max_reuse":1,"fallback":"wa4 wa6 wa12 wa15 wa18 wa23 by1 by6 by11 by16 by17 by20 by22 by23 tas16 dar9 dar4 dar20 kal17 gor4 gor5 gor8 gor15 ob9 ob15 ob16","notes":[]}
+{
+ "reuse": false,
+ "max_reuse": 1,
+ "fallback": "wa4 wa6 wa12 wa15 wa18 wa23 by1 by6 by11 by16 by17 by20 by22 by23 tas16 dar9 dar4 dar20 kal17 gor4 gor5 gor8 gor15 ob9 ob15 ob16",
+ "notes": [
+  [
+   "sat3 sat4 sat5 earth6 earth9",
+   "Computer animation"
+  ],
+  [
+   "tship2 tship4 tship8 tship12",
+   "Illustrative footage: modern replica ships"
+  ],
+  [
+   "armor1 big_wave_surfing1 big_wave_surfing12 big_wave_surfing16 big_wave_surfing20 big_wave_surfing22 bridge13 bridge15 bridge3 brumby11 brumby7 burnt_forest1 burnt_forest17 burnt_forest5 bushfire14 bushfire15 bushfire18 bushfire2 bushfire3 bushfire6 camel14 camel2 camel22 camel24 camel9 campfire_night11 campfire_night3 campfire_night4 cattle5 cave2 cave3 clownfish1 clownfish20 clownfish9 coffee11 dingo10 dust_storm14 dust_storm15 dust_storm6 galloping_horse15 galloping_horse17 galloping_horse3 gem3 goldb1 goldb3 goldpan3 goldpan5 goldpan6 goldpan7 great_white_shark2 great_white_shark4 great_white_shark7 hatch2 hatch7 hatch8 iron_ore_train2 iron_ore_train4 jail1 jail2 jail3 jail4 jellyfish11 jellyfish12 jellyfish16 jellyfish9 magpie13 magpie16 magpie9 manta10 manta3 manta8 milky_way1 milky_way2 milky_way4 milky_way5 milky_way6 milky_way7 mining10 mining2 mining4 mining5 mining8 moon3 moon5 moon6 opal1 pelican1 pelican14 pelican21 plane13 plane3 plane5 rabbit1 rabbit20 rabbit4 rabbit8 rabbit9 redback_spider3 reef10 reef11 reef14 reef6 road_train13 road_train2 salt_lake2 salt_lake3 salt_lake9 seat1 seat15 seat16 seat2 sheep_farm4 sheep_farm6 snakeb2 snakeb3 snakeb7 sugar_cane_field16 sugar_cane_field5 toadb2 toadb4 toadb6 water2 web1 web11 web3 web4 web6 wheat_field12 wheat_field16 wheat_field17 wheat_field23 windmill3 windmill7",
+   "Illustrative footage"
+  ],
+  [
+   "northern_territory_australia15",
+   "Bungle Bungle domes, Western Australia"
+  ]
+ ]
+}

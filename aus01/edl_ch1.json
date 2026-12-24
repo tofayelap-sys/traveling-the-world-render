@@ -87,7 +87,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P1 PROMISE",
-"t0": 41.061
+"t0": 41.061,
+"note": "Illustrative footage"
 },
 {
 "id": "27979947",
@@ -99,7 +100,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P1 PROMISE",
-"t0": 47.792
+"t0": 47.792,
+"note": "Illustrative footage"
 },
 {
 "id": "33860684",
@@ -190,7 +192,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P1 HOW EMPTY",
-"t0": 93.491
+"t0": 93.491,
+"note": "Bungle Bungle domes, Western Australia"
 },
 {
 "id": "8600333",
@@ -269,7 +272,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P1 WHY EMPTY",
-"t0": 131.475
+"t0": 131.475,
+"note": "Illustrative footage"
 },
 {
 "id": "17283587",
@@ -293,7 +297,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P1 WHY EMPTY",
-"t0": 144.851
+"t0": 144.851,
+"note": "Illustrative footage"
 },
 {
 "id": "8854665",
@@ -336,7 +341,8 @@
 "sub": "South Australia",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "39401824",
@@ -348,7 +354,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P1 CATTLE STATION",
-"t0": 170.918
+"t0": 170.918,
+"note": "Illustrative footage"
 },
 {
 "id": "35584023",
@@ -384,7 +391,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P1 CATTLE STATION",
-"t0": 188.927
+"t0": 188.927,
+"note": "Illustrative footage"
 },
 {
 "id": "35583997",
@@ -415,7 +423,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P1 FLYING DOCTOR",
-"t0": 201.59
+"t0": 201.59,
+"note": "Illustrative footage"
 },
 {
 "id": "17118520",
@@ -427,7 +436,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P1 FLYING DOCTOR",
-"t0": 208.249
+"t0": 208.249,
+"note": "Illustrative footage"
 },
 {
 "id": "40608128",
@@ -451,7 +461,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P1 FLYING DOCTOR",
-"t0": 221.567
+"t0": 221.567,
+"note": "Illustrative footage"
 },
 {
 "id": "35583997",
@@ -506,7 +517,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P1 SCHOOL",
-"t0": 247.964
+"t0": 247.964,
+"note": "Computer animation"
 },
 {
 "id": "40886248",
@@ -561,7 +573,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P1 STRAIGHT ROAD",
-"t0": 274.625
+"t0": 274.625,
+"note": "Illustrative footage"
 },
 {
 "id": "40701440",
@@ -585,7 +598,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P1 STRAIGHT ROAD",
-"t0": 288.211
+"t0": 288.211,
+"note": "Illustrative footage"
 },
 {
 "id": "31206652",
@@ -604,7 +618,8 @@
 "sub": "Esperance, 1979",
 "at": 0.5
 }
-]
+],
+"note": "Computer animation"
 },
 {
 "id": "8644889",
@@ -616,7 +631,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P1 SKYLAB",
-"t0": 301.618
+"t0": 301.618,
+"note": "Illustrative footage"
 },
 {
 "id": "34333825",
@@ -628,7 +644,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P1 SKYLAB",
-"t0": 308.234
+"t0": 308.234,
+"note": "Computer animation"
 },
 {
 "id": "16690353",
@@ -786,7 +803,8 @@
 "fps": 50,
 "speed": 0.8,
 "sec": "P1 THE FENCE",
-"t0": 389.419
+"t0": 389.419,
+"note": "Illustrative footage"
 },
 {
 "id": "37225676",
@@ -798,7 +816,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P1 THE FENCE",
-"t0": 396.288
+"t0": 396.288,
+"note": "Illustrative footage"
 },
 {
 "id": "29711042",
@@ -810,7 +829,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P1 THE FENCE",
-"t0": 403.157
+"t0": 403.157,
+"note": "Illustrative footage"
 },
 {
 "id": "27058882",
@@ -853,7 +873,8 @@
 "sub": "Cooper Creek, 1861",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "5977848",
@@ -865,7 +886,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P1 DIG TREE",
-"t0": 430.504
+"t0": 430.504,
+"note": "Illustrative footage"
 },
 {
 "id": "7490014",
@@ -877,7 +899,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P1 DIG TREE",
-"t0": 437.241
+"t0": 437.241,
+"note": "Illustrative footage"
 },
 {
 "id": "20614252",
@@ -949,7 +972,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P1 DIG TREE",
-"t0": 477.663
+"t0": 477.663,
+"note": "Illustrative footage"
 },
 {
 "id": "32773467",
@@ -961,7 +985,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P1 WRONG TURN",
-"t0": 484.399
+"t0": 484.399,
+"note": "Bungle Bungle domes, Western Australia"
 },
 {
 "id": "40688832",

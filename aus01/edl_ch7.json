@@ -5,9 +5,9 @@
 "audio": "audio_ch7.m4a",
 "shots": [
 {
-"id": "30803531",
-"key": "pinnacles_desert4",
-"url": "https://videos.pexels.com/video-files/30803531/13174931_3840_2160_60fps.mp4",
+"id": "31664744",
+"key": "western_australia23",
+"url": "https://videos.pexels.com/video-files/31664744/13491347_3840_2160_60fps.mp4",
 "start": 0.3,
 "dur": 6.171,
 "move": "none",
@@ -17,14 +17,14 @@
 "t0": 3094.345
 },
 {
-"id": "30803531",
-"key": "pinnacles_desert4",
-"url": "https://videos.pexels.com/video-files/30803531/13174931_3840_2160_60fps.mp4",
-"start": 5.74,
+"id": "41139828",
+"key": "karijini1",
+"url": "https://videos.pexels.com/video-files/41139828/17616194_1920_1080_30fps.mp4",
+"start": 0.3,
 "dur": 6.171,
-"move": "pan_r",
-"fps": 60,
-"speed": 0.8,
+"move": "none",
+"fps": 30,
+"speed": 1.0,
 "sec": "P7 COLD OPEN",
 "t0": 3100.516
 },
@@ -32,7 +32,7 @@
 "id": "30803531",
 "key": "pinnacles_desert4",
 "url": "https://videos.pexels.com/video-files/30803531/13174931_3840_2160_60fps.mp4",
-"start": 11.17,
+"start": 0.3,
 "dur": 6.172,
 "move": "none",
 "fps": 60,
@@ -175,10 +175,10 @@
 "t0": 3174.082
 },
 {
-"id": "30803553",
-"key": "pinnacles_desert8",
-"url": "https://videos.pexels.com/video-files/30803553/13175097_3840_2160_60fps.mp4",
-"start": 6.32,
+"id": "30803531",
+"key": "pinnacles_desert4",
+"url": "https://videos.pexels.com/video-files/30803531/13174931_3840_2160_60fps.mp4",
+"start": 5.74,
 "dur": 5.409,
 "move": "pan_l",
 "fps": 60,
@@ -194,9 +194,9 @@
 ]
 },
 {
-"id": "30803527",
-"key": "pinnacles_desert13",
-"url": "https://videos.pexels.com/video-files/30803527/13174995_3840_2160_60fps.mp4",
+"id": "30803553",
+"key": "pinnacles_desert8",
+"url": "https://videos.pexels.com/video-files/30803553/13175097_3840_2160_60fps.mp4",
 "start": 6.32,
 "dur": 5.409,
 "move": "rise",
@@ -206,10 +206,10 @@
 "t0": 3186.165
 },
 {
-"id": "30803553",
-"key": "pinnacles_desert8",
-"url": "https://videos.pexels.com/video-files/30803553/13175097_3840_2160_60fps.mp4",
-"start": 11.14,
+"id": "30803527",
+"key": "pinnacles_desert13",
+"url": "https://videos.pexels.com/video-files/30803527/13174995_3840_2160_60fps.mp4",
+"start": 6.32,
 "dur": 5.41,
 "move": "none",
 "fps": 60,
@@ -331,7 +331,7 @@
 "id": "41139828",
 "key": "karijini1",
 "url": "https://videos.pexels.com/video-files/41139828/17616194_1920_1080_30fps.mp4",
-"start": 0.3,
+"start": 6.97,
 "dur": 6.105,
 "move": "none",
 "fps": 30,
@@ -471,7 +471,8 @@
 "sub": "The Pilbara",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "38548897",
@@ -483,7 +484,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P7 ROBOT TRAINS",
-"t0": 3320.475
+"t0": 3320.475,
+"note": "Illustrative footage"
 },
 {
 "id": "30116754",
@@ -495,7 +497,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P7 ROBOT TRAINS",
-"t0": 3326.874
+"t0": 3326.874,
+"note": "Illustrative footage"
 },
 {
 "id": "29244932",
@@ -507,7 +510,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P7 ROBOT TRAINS",
-"t0": 3333.273
+"t0": 3333.273,
+"note": "Illustrative footage"
 },
 {
 "id": "30911545",
@@ -519,7 +523,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P7 ROBOT TRAINS",
-"t0": 3339.672
+"t0": 3339.672,
+"note": "Illustrative footage"
 },
 {
 "id": "17336280",
@@ -531,7 +536,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P7 ROBOT TRAINS",
-"t0": 3346.071
+"t0": 3346.071,
+"note": "Illustrative footage"
 },
 {
 "id": "33643223",
@@ -550,7 +556,8 @@
 "sub": "2019 to 2020",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "33643178",
@@ -562,7 +569,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P7 FIRE",
-"t0": 3358.799
+"t0": 3358.799,
+"note": "Illustrative footage"
 },
 {
 "id": "29961573",
@@ -574,7 +582,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P7 FIRE",
-"t0": 3365.125
+"t0": 3365.125,
+"note": "Illustrative footage"
 },
 {
 "id": "28689413",
@@ -586,7 +595,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P7 FIRE",
-"t0": 3371.451
+"t0": 3371.451,
+"note": "Illustrative footage"
 },
 {
 "id": "26629191",
@@ -598,7 +608,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P7 FIRE",
-"t0": 3377.777
+"t0": 3377.777,
+"note": "Illustrative footage"
 },
 {
 "id": "26628206",
@@ -610,7 +621,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P7 FIRE",
-"t0": 3384.103
+"t0": 3384.103,
+"note": "Illustrative footage"
 },
 {
 "id": "19483414",
@@ -634,7 +646,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P7 FIRE",
-"t0": 3396.755
+"t0": 3396.755,
+"note": "Illustrative footage"
 },
 {
 "id": "33638079",
@@ -646,7 +659,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P7 FIRE",
-"t0": 3403.081
+"t0": 3403.081,
+"note": "Illustrative footage"
 },
 {
 "id": "33643223",
@@ -658,7 +672,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P7 FIRE",
-"t0": 3409.407
+"t0": 3409.407,
+"note": "Illustrative footage"
 },
 {
 "id": "8949615",
@@ -713,7 +728,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P7 IN YOUR POCKET",
-"t0": 3434.209
+"t0": 3434.209,
+"note": "Illustrative footage"
 },
 {
 "id": "12495590",
@@ -725,7 +741,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P7 IN YOUR POCKET",
-"t0": 3440.369
+"t0": 3440.369,
+"note": "Illustrative footage"
 },
 {
 "id": "39808227",
@@ -737,7 +754,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P7 IN YOUR POCKET",
-"t0": 3446.529
+"t0": 3446.529,
+"note": "Illustrative footage"
 },
 {
 "id": "12495590",
@@ -749,7 +767,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P7 IN YOUR POCKET",
-"t0": 3452.689
+"t0": 3452.689,
+"note": "Illustrative footage"
 },
 {
 "id": "8949615",
@@ -847,7 +866,8 @@
 "sub": "1994 to 2020",
 "at": 0.5
 }
-]
+],
+"note": "Computer animation"
 },
 {
 "id": "27047979",
@@ -931,7 +951,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P7 WRONG PLACE",
-"t0": 3542.458
+"t0": 3542.458,
+"note": "Computer animation"
 },
 {
 "id": "31332724",
@@ -967,7 +988,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P7 WRONG PLACE",
-"t0": 3561.91
+"t0": 3561.91,
+"note": "Computer animation"
 },
 {
 "id": "40701376",
@@ -991,7 +1013,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P7 FINALE",
-"t0": 3574.38
+"t0": 3574.38,
+"note": "Illustrative footage"
 },
 {
 "id": "40701376",
@@ -1030,12 +1053,12 @@
 "t0": 3592.338
 },
 {
-"id": "16690349",
-"key": "western_australia4",
-"url": "https://videos.pexels.com/video-files/16690349/16690349-uhd_3840_2160_30fps.mp4",
-"start": 0.3,
+"id": "40452575",
+"key": "uluru1",
+"url": "https://videos.pexels.com/video-files/40452575/17286046_1920_1080_30fps.mp4",
+"start": 27.85,
 "dur": 6.089,
-"move": "rise",
+"move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P7 LAST",

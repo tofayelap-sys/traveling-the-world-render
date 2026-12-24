@@ -1,9 +1,9 @@
 P1 COLD OPEN||hebrides|ob1 ob12 emu7 emu13 ob4
 P1 PROMISE||hebrides|by9 rs3 brum11 gbr18 dt1 gor6
 P1 HOW EMPTY|THE EMPTY CONTINENT / Australia, from the air|hebrides|ob11 br13 ob3 nt15 au19 bb13 gc9 wa1
-P1 WHY EMPTY|WHY IS IT RED? / Hundreds of millions of years of rust|dvorak_largo|ob18 sl3 nt16 ds15 ob6 ob21
-P1 CATTLE STATION|ANNA CREEK STATION / South Australia|dvorak_largo|cattle5 windmill3 br13 ob9 windmill7
-P1 FLYING DOCTOR|THE FLYING DOCTOR / Since 1928|dvorak_largo|br8 plane3 br13 plane13 ob15 plane5
+P1 WHY EMPTY|WHY IS IT RED? / Hundreds of millions of years of rust|gymno|ob18 sl3 nt16 ds15 ob6 ob21
+P1 CATTLE STATION|ANNA CREEK STATION / South Australia|pastoral1|cattle5 windmill3 br13 ob9 windmill7
+P1 FLYING DOCTOR|THE FLYING DOCTOR / Since 1928|pastoral1|br8 plane3 br13 plane13 ob15 plane5
 P1 SCHOOL|SCHOOL OF THE AIR / Since 1951|mend_italian|ob20 dish5 sat5 ob5
 P1 STRAIGHT ROAD|THE STRAIGHTEST ROAD / Nullarbor Plain|mend_italian|ob18 ob12 br8 road_train13 ob8
 P1 SKYLAB|THE NIGHT SKYLAB FELL / Esperance, 1979|mozart_turca|sat3 mw4 sat4 wa1 wa9 wa7 wa12 wa13
@@ -12,17 +12,17 @@ P1 THE FENCE|THE DINGO FENCE / Nearly 3,500 miles|borodin_steppes|gor6 br12 ding
 P1 DIG TREE|THE DIG TREE / Cooper Creek, 1861|grieg_aase|gh15 camel9 ds15 nt14 ob7 nt17 br2 nt13 cp4
 P1 WRONG TURN||moldau|nt15 ob4 uluru1
 P1 END|NEXT: THE RED HEART / Part 2 of 7|moldau|uluru1 ob11
-P2 COLD OPEN||borodin_steppes|uluru1 ob17 uluru_px1 ay1 uluru1
+P2 COLD OPEN||borodin_steppes|uluru_px1 uluru1 ay1 ob17 uluru1
 P2 ULURU|ULURU / 1,142 feet high|borodin_steppes|ay1 nt12 kar14 uluru1 kal20 ob4 ob6
 P2 ULURU RAIN|WHEN THE DESERT RAINS / A sight few visitors ever see|borodin_steppes|kar11 kar15 kar13
 P2 ANANGU|THE ANANGU / Traditional owners of Uluru|dvorak_largo|flag1 nt16 cp11 kar14 uluru1 ay1 ob11 nt12
 P2 SORRY ROCKS|SORRY ROCKS / The stones that come back|dvorak_largo|ob6 ob14 kar9 ob20
 P2 AZARIA|A DINGO TOOK MY BABY / August 1980|grieg_aase|cp3 ob17 mw2 jail1 br12 jail3 nt7 eu9 br2
-P2 KATA TJUTA|KATA TJUTA / Many Heads|dvorak_largo|nt15 pin13 nt15 ob4 pin8
+P2 KATA TJUTA|KATA TJUTA / Many Heads|nocturne|nt15 pin13 nt15 ob4 pin8
 P2 CAMELS|WILD CAMELS / In Australia?|saintsaens_bacchanale|camel9 camel24 tship12 camel14 ds15 camel2 camel22 camel24
 P2 UNDERGROUND TOWN|COOBER PEDY / The town that lives underground|mend_italian|mining2 ds14 opal1 pin10 mining8 cave2 cave3 mining10 ob12 cave2 cave3 mining2
 P2 OPAL|OPAL / A rainbow made of sand|mend_italian|opal1 gem3 sl9 sb17
-P2 LAKE|KATI THANDA, LAKE EYRE / The sea that appears in a desert|moldau|sl3 sl2 nt9 nt6 pelican14 pelican1 pelican21
+P2 LAKE|KATI THANDA, LAKE EYRE / The sea that appears in a desert|gymno|sl3 sl2 nt9 nt6 pelican14 pelican1 pelican21
 P2 STARS|THE EMU IN THE SKY / Aboriginal astronomy|clair|mw6 mw4 mw2 mw7 mw1 cp4
 P2 END|NEXT: THE DEADLIEST ANIMALS / Part 3 of 7|clair|croc13 croc2
 P3 COLD OPEN||saintsaens_bacchanale|nt2 croc2 croc14 croc7
@@ -31,9 +31,9 @@ P3 THE LIST|INLAND TAIPAN / The world's most venomous snake|mozart_turca|snakeb2
 P3 SPIDERS|FUNNEL-WEB SPIDER / Sydney|mozart_turca|web1 web11 web6 web3 bb13 web4
 P3 IN THE WATER|BOX JELLYFISH / Northern waters|hebrides|jf12 jf9 jf16 gs2 mag2 mag1 jf11 by18 cairns8 by14 dar2
 P3 THE REAL KILLER|THE REAL KILLER / It is not what you think|mend_italian|croc12 gs4 brum11 gh3 brum7 brum17
-P3 KANGAROO|KANGAROO / 25 feet in one leap|grieg_morning|kangaroo7 roo2 ob2 kangaroo12 kangaroo20 kangaroo15 kangaroo5 kangaroo3 emu7 kangaroo11
-P3 KOALA|KOALA / Not a bear|clair|koala16 koalaeat1 koala10 koalaeat7 koala15 koala14 wombat4
-P3 PLATYPUS|PLATYPUS / The animal nobody believed|mozart_turca|water2 kakadu3 af16 water3 af2
+P3 KANGAROO|KANGAROO / 25 feet in one leap|pastoral1|kangaroo7 roo2 ob2 kangaroo12 kangaroo20 kangaroo15 kangaroo5 kangaroo3 emu7 kangaroo11
+P3 KOALA|KOALA / Not a bear|nocturne|koala16 koalaeat1 koala10 koalaeat7 koala15 koala14 wombat4
+P3 PLATYPUS|PLATYPUS / The animal nobody believed|gymno|water2 kakadu3 af16 water3 af2
 P3 CASSOWARY|CASSOWARY / A living dinosaur|borodin_steppes|cas7 cas1 dt1 cas3
 P3 MAGPIE|SWOOPING SEASON / Every spring|mountainking|kook8 magpie9 bb22 magpie16 magpie13
 P3 DROP BEAR|DROP BEAR / Beware of the gum trees|mend_italian|eu9 koala14 eu10 koalaeat7 af4 kook6 wombat4
@@ -42,21 +42,21 @@ P4 COLD OPEN||moldau|fr1 gbr23 gbr18 mag3 gbr5
 P4 THE BUILDERS|THE GREAT BARRIER REEF / 1,400 miles long|moldau|gbr11 gbr8 seat15 manta8 sb4
 P4 NEMO|CLOWNFISH / The part the movie left out|grieg_morning|cf1 gbr3 cf20 cf9
 P4 SPAWNING|THE NIGHT THE REEF EXPLODES / Once a year|clair|moon5 reef10 reef11 gbr19 reef14
-P4 TURTLES|RAINE ISLAND / Green turtle capital of the world|clair|seat16 hatch2 hatch7 hatch8 seat1
+P4 TURTLES|RAINE ISLAND / Green turtle capital of the world|nocturne|seat16 hatch2 hatch7 hatch8 seat1
 P4 BLEACHING|CORAL BLEACHING / The reef under pressure|brahms3|gbr15 gbr18 reef6 gbr22 gbr12 manta3
 P4 COOK|THE ENDEAVOUR / June 1770|hebrides|tship4 tship2 tship12 moon3 by13 tship8 dar17 gbr10
-P4 WHITSUNDAYS|WHITSUNDAYS / 98 percent pure silica|moldau|whitsundays8 wa14 wa13 by24 by19
+P4 WHITSUNDAYS|WHITSUNDAYS / 98 percent pure silica|pastoral1|whitsundays8 wa14 wa13 by24 by19
 P4 KGARI|K'GARI / The largest sand island on Earth|moldau|fr14 fr4 fr6 fr9 fr18 fr8 fr23 fr2
-P4 DAINTREE|DAINTREE RAINFOREST / Older than the Amazon|borodin_steppes|dt7 dt1 dt5 dt6 dt9
+P4 DAINTREE|DAINTREE RAINFOREST / Older than the Amazon|gymno|dt7 dt1 dt5 dt6 dt9
 P4 WHALES|HUMPBACK WHALES / A comeback story|dvorak_largo|hw4 hw13 hw5 hw6
 P4 PRIME MINISTER|THE PRIME MINISTER WHO VANISHED / December 17th, 1967|brahms3|gor10 big1 big12 by13 gor22 big16 gor11 big20 bb21 mel12 bb11 big22 bb17 fr21
 P4 END|NEXT: THE OLDEST CULTURE ON EARTH / Part 5 of 7|hebrides|kal13 kal10
-P5 COLD OPEN||dvorak_largo|kal8 kal16 nt12
+P5 COLD OPEN||dvorak_largo|kal8 kal6 kal16
 P5 FIRST PEOPLE|65,000 YEARS / The first Australians|dvorak_largo|nt15 cp11 kakadu5 cp4 nt7 flag1 ob4
-P5 ROCK ART|SONGLINES / A map you can sing|dvorak_largo|ay1 kar14 kangaroo15 ob11 nt14 br12 kal2 wa20 kal9
+P5 ROCK ART|SONGLINES / A map you can sing|gymno|ay1 kar14 kangaroo15 ob11 nt14 br12 kal2 wa20 kal9
 P5 CONVICTS|THE FIRST FLEET / January 1788|hebrides|tship8 tship2 jail4 tship12 jail2 jail1 bridge15 fre14 au5
 P5 THE COST|SORRY / February 13th, 2008|grieg_aase|nt17 cp3 nt6 ob23 flag1 nt9 kal20 br2
-P5 GOLD|GOLD RUSH / 1851|mend_italian|gp6 goldb1 gp7 gp3 eu10 goldb3 gp5
+P5 GOLD|GOLD RUSH / 1851|pastoral1|gp6 goldb1 gp7 gp3 eu10 goldb3 gp5
 P5 NED KELLY|NED KELLY / Glenrowan, June 1880|brahms3|gh3 cp4 af4 gh17 br2 eu9 bf6 armor1 mel18
 P5 RABBITS|THE RABBIT INVASION / 1859|mozart_turca|rabbit1 rabbit9 rabbit4 rabbit20 ds15 br13 rabbit8
 P5 TOADS|CANE TOADS / 1935|saintsaens_bacchanale|sc5 toadb4 sc16 toadb2 toadb6
@@ -65,28 +65,28 @@ P5 END|NEXT: THE GREAT CITIES / Part 6 of 7|moldau|opera28 opera29
 P6 COLD OPEN||moldau|opera18 au9 opera15 au15 opera12
 P6 OPERA HOUSE|SYDNEY OPERA HOUSE / Opened in 1973|moldau|opera29 opera23 opera8 syd3 opera19 au6 opera16 au2
 P6 HARBOUR BRIDGE|SYDNEY HARBOUR BRIDGE / The Coathanger|mend_italian|hbridge14 au23 bridge13 syd2 bridge15 au17 bridge3 au1
-P6 BONDI|BONDI BEACH / Black Sunday, 1938|hebrides|bb4 bb12 bb10 bb11 bb8 bb18 bb5
-P6 GOLD COAST|GOLD COAST / Queensland|saintsaens_bacchanale|gc9 goldc6 gc22 gs4 gor9 gs7 gc11
+P6 BONDI|BONDI BEACH / Black Sunday, 1938|pastoral1|bb4 bb12 bb10 bb11 bb8 bb18 bb5
+P6 GOLD COAST|GOLD COAST / Queensland|mozart_turca|gc9 goldc6 gc22 gs4 gor9 gs7 gc11
 P6 BLUE MOUNTAINS|BLUE MOUNTAINS / Why are they blue?|borodin_steppes|bm2 bm4 bm9 bm10 bm12 bm21 bm7 bm17
-P6 MELBOURNE|MELBOURNE / Almost called Batmania|mend_italian|mel1 mel7 mtram21 mtram6 mtram2 coffee11 mtram14 mel12 mel18
-P6 CAPITAL|CANBERRA / A capital born from an argument|mozart_turca|au22 mel2 ade22
+P6 MELBOURNE|MELBOURNE / Almost called Batmania|gymno|mel1 mel7 mtram21 mtram6 mtram2 coffee11 mtram14 mel12 mel18
+P6 CAPITAL|CANBERRA / A capital born from an argument|mend_italian|au22 mel2 ade22
 P6 GREAT OCEAN ROAD|THE GREAT OCEAN ROAD / The longest war memorial|hebrides|cliff5 ap15 cliff13 gor3 mel8
-P6 TWELVE APOSTLES|THE TWELVE APOSTLES / There were never twelve|hebrides|gor1 ap13 gor6 cliff7 ap13 tas19 kal3 gor10 kal8
-P6 TASMANIA|TASMANIA / The island at the bottom of the map|brahms3|tas2 tas9 tas19 tas17 af2 devil4 tas11
+P6 TWELVE APOSTLES|THE TWELVE APOSTLES / There were never twelve|brahms3|gor1 ap13 gor6 cliff7 ap13 tas19 kal3 gor10 kal8
+P6 TASMANIA|TASMANIA / The island at the bottom of the map|dvorak_largo|tas2 tas9 tas19 tas17 af2 devil4 tas11
 P6 TIGER|THE TASMANIAN TIGER / Last seen in 1936|grieg_aase|af14 af4 tas4 eu6 af6
-P6 WOMBAT|WOMBAT / The cube mystery|mozart_turca|af3 br5 af7 bm23 wa3
+P6 WOMBAT|WOMBAT / The cube mystery|nocturne|af3 br5 af7 bm23 wa3
 P6 END|NEXT: THE OLDEST PLACE ON EARTH / Part 7 of 7|moldau|pk8 pk14
-P7 COLD OPEN||moldau|kar9 pin4 pk10
+P7 COLD OPEN||moldau|wa23 kar1 pin4
 P7 PERTH|PERTH / The loneliest big city|clair|per8 per3 ade14 per4 per7
 P7 QUOKKA|ROTTNEST ISLAND / Home of the quokka|grieg_morning|wa11 wa7 wombat5 wa17 fre3
 P7 PINNACLES|THE PINNACLES / Once an ocean floor|borodin_steppes|pin4 pin8 pin13
-P7 PINK LAKE|HUTT LAGOON / The pink lake|borodin_steppes|pk5 pk1 pk14 pk11 pk7 pk4 pk8
+P7 PINK LAKE|HUTT LAGOON / The pink lake|gymno|pk5 pk1 pk14 pk11 pk7 pk4 pk8
 P7 KARIJINI|KARIJINI / 2.5 billion years old|dvorak_largo|ob19 kar1 kar3 kar11 kar13
 P7 OLDEST THING|THE OLDEST THING ON EARTH / 4.4 billion years|dvorak_largo|ob23 kal21 sb8 sb14 sb17 kal4
 P7 ROBOT TRAINS|THE BIGGEST ROBOTS IN THE WORLD / The Pilbara|saintsaens_bacchanale|mining4 it2 road_train2 it4 mining5 road_train13
 P7 FIRE|BLACK SUMMER / 2019 to 2020|grieg_aase|bf3 bf18 bf14 bf6 bt1 bt5 bt17 eu19 bf15 bf2
 P7 IN YOUR POCKET|MADE IN AUSTRALIA / Check your pocket|mend_italian|mel10 dish5 mw6 qld24 qld2 moon6 dish5 moon5
-P7 DAILY LIFE|G'DAY, MATE / Life at the edge|mozart_turca|bb16 by4 bare6 bb2 by19
+P7 DAILY LIFE|G'DAY, MATE / Life at the edge|pastoral1|bb16 by4 bare6 bb2 by19
 P7 WRONG PLACE|THE CONTINENT IN THE WRONG PLACE / 1994 to 2020|moldau|earth9 wa9 kal5 qld15 per18 per14 fre11 by5 earth6 bm18 wa21
 P7 FINALE||grieg_morning|nt15 bb16 ob3 mw5 emu13
 P7 LAST|THANK YOU FOR WATCHING / Subscribe for a new country every other day|grieg_morning|uluru_px1 uluru1 ob4

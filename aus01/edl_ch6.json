@@ -208,7 +208,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P6 HARBOUR BRIDGE",
-"t0": 2630.551
+"t0": 2630.551,
+"note": "Illustrative footage"
 },
 {
 "id": "36991190",
@@ -244,7 +245,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P6 HARBOUR BRIDGE",
-"t0": 2649.433
+"t0": 2649.433,
+"note": "Illustrative footage"
 },
 {
 "id": "18092659",
@@ -426,7 +428,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P6 GOLD COAST",
-"t0": 2740.111
+"t0": 2740.111,
+"note": "Illustrative footage"
 },
 {
 "id": "36162205",
@@ -632,7 +635,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P6 MELBOURNE",
-"t0": 2842.64
+"t0": 2842.64,
+"note": "Illustrative footage"
 },
 {
 "id": "38390642",

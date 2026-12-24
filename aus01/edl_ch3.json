@@ -148,7 +148,8 @@
 "sub": "The world's most venomous snake",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "6423035",
@@ -160,7 +161,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P3 THE LIST",
-"t0": 1098.104
+"t0": 1098.104,
+"note": "Illustrative footage"
 },
 {
 "id": "9973514",
@@ -172,7 +174,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P3 THE LIST",
-"t0": 1105.02
+"t0": 1105.02,
+"note": "Illustrative footage"
 },
 {
 "id": "40499525",
@@ -203,7 +206,8 @@
 "sub": "Sydney",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "5018910",
@@ -215,7 +219,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P3 SPIDERS",
-"t0": 1125.201
+"t0": 1125.201,
+"note": "Illustrative footage"
 },
 {
 "id": "28786781",
@@ -227,7 +232,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P3 SPIDERS",
-"t0": 1131.548
+"t0": 1131.548,
+"note": "Illustrative footage"
 },
 {
 "id": "33806178",
@@ -239,7 +245,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P3 SPIDERS",
-"t0": 1137.895
+"t0": 1137.895,
+"note": "Illustrative footage"
 },
 {
 "id": "40154048",
@@ -263,7 +270,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P3 SPIDERS",
-"t0": 1150.589
+"t0": 1150.589,
+"note": "Illustrative footage"
 },
 {
 "id": "5158731",
@@ -282,7 +290,8 @@
 "sub": "Northern waters",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "2863432",
@@ -294,7 +303,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P3 IN THE WATER",
-"t0": 1163.759
+"t0": 1163.759,
+"note": "Illustrative footage"
 },
 {
 "id": "27303010",
@@ -306,7 +316,8 @@
 "fps": 24,
 "speed": 1.0,
 "sec": "P3 IN THE WATER",
-"t0": 1170.584
+"t0": 1170.584,
+"note": "Illustrative footage"
 },
 {
 "id": "7997370",
@@ -318,7 +329,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P3 IN THE WATER",
-"t0": 1177.409
+"t0": 1177.409,
+"note": "Illustrative footage"
 },
 {
 "id": "10797155",
@@ -342,7 +354,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P3 IN THE WATER",
-"t0": 1191.059
+"t0": 1191.059,
+"note": "Illustrative footage"
 },
 {
 "id": "2851009",
@@ -421,7 +434,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P3 THE REAL KILLER",
-"t0": 1232.142
+"t0": 1232.142,
+"note": "Illustrative footage"
 },
 {
 "id": "27979947",
@@ -433,7 +447,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P3 THE REAL KILLER",
-"t0": 1239.101
+"t0": 1239.101,
+"note": "Illustrative footage"
 },
 {
 "id": "7030396",
@@ -445,7 +460,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P3 THE REAL KILLER",
-"t0": 1246.06
+"t0": 1246.06,
+"note": "Illustrative footage"
 },
 {
 "id": "27979831",
@@ -457,7 +473,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P3 THE REAL KILLER",
-"t0": 1253.019
+"t0": 1253.019,
+"note": "Illustrative footage"
 },
 {
 "id": "38532666",
@@ -694,7 +711,8 @@
 "sub": "The animal nobody believed",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "34525878",
@@ -742,7 +760,8 @@
 "fps": 50,
 "speed": 0.8,
 "sec": "P3 PLATYPUS",
-"t0": 1394.03
+"t0": 1394.03,
+"note": "Illustrative footage"
 },
 {
 "id": "38107189",
@@ -828,7 +847,8 @@
 "fps": 30,
 "speed": 1.0,
 "sec": "P3 MAGPIE",
-"t0": 1433.589
+"t0": 1433.589,
+"note": "Illustrative footage"
 },
 {
 "id": "40154054",
@@ -852,7 +872,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P3 MAGPIE",
-"t0": 1446.653
+"t0": 1446.653,
+"note": "Illustrative footage"
 },
 {
 "id": "39575832",
@@ -864,7 +885,8 @@
 "fps": 25,
 "speed": 1.0,
 "sec": "P3 MAGPIE",
-"t0": 1453.185
+"t0": 1453.185,
+"note": "Illustrative footage"
 },
 {
 "id": "29721496",
@@ -974,7 +996,8 @@
 "sub": "Part 4 of 7",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "35569887",
@@ -986,7 +1009,8 @@
 "fps": 60,
 "speed": 0.8,
 "sec": "P3 END",
-"t0": 1508.736
+"t0": 1508.736,
+"note": "Illustrative footage"
 }
 ]
 }

@@ -51,7 +51,7 @@
     "australian_outback6",
     "australian_outback21"
    ],
-   "music": "dvorak_largo",
+   "music": "gymno",
    "card": [
     "WHY IS IT RED?",
     "Hundreds of millions of years of rust"
@@ -65,7 +65,7 @@
     "australian_outback9",
     "windmill7"
    ],
-   "music": "dvorak_largo",
+   "music": "pastoral1",
    "card": [
     "ANNA CREEK STATION",
     "South Australia"
@@ -80,7 +80,7 @@
     "australian_outback15",
     "plane5"
    ],
-   "music": "dvorak_largo",
+   "music": "pastoral1",
    "card": [
     "THE FLYING DOCTOR",
     "Since 1928"
@@ -198,10 +198,10 @@
   },
   "P2 COLD OPEN": {
    "keys": [
-    "uluru1",
-    "australian_outback17",
     "uluru_px1",
+    "uluru1",
     "ayers_rock1",
+    "australian_outback17",
     "uluru1"
    ],
    "music": "borodin_steppes"
@@ -290,7 +290,7 @@
     "australian_outback4",
     "pinnacles_desert8"
    ],
-   "music": "dvorak_largo",
+   "music": "nocturne",
    "card": [
     "KATA TJUTA",
     "Many Heads"
@@ -357,7 +357,7 @@
     "pelican1",
     "pelican21"
    ],
-   "music": "moldau",
+   "music": "gymno",
    "card": [
     "KATI THANDA, LAKE EYRE",
     "The sea that appears in a desert"
@@ -489,7 +489,7 @@
     "emu7",
     "kangaroo11"
    ],
-   "music": "grieg_morning",
+   "music": "pastoral1",
    "card": [
     "KANGAROO",
     "25 feet in one leap"
@@ -505,7 +505,7 @@
     "koala14",
     "wombat4"
    ],
-   "music": "clair",
+   "music": "nocturne",
    "card": [
     "KOALA",
     "Not a bear"
@@ -519,7 +519,7 @@
     "water3",
     "australian_forest2"
    ],
-   "music": "mozart_turca",
+   "music": "gymno",
    "card": [
     "PLATYPUS",
     "The animal nobody believed"
@@ -638,7 +638,7 @@
     "hatch8",
     "seat1"
    ],
-   "music": "clair",
+   "music": "nocturne",
    "card": [
     "RAINE ISLAND",
     "Green turtle capital of the world"
@@ -684,7 +684,7 @@
     "byron_bay24",
     "byron_bay19"
    ],
-   "music": "moldau",
+   "music": "pastoral1",
    "card": [
     "WHITSUNDAYS",
     "98 percent pure silica"
@@ -715,7 +715,7 @@
     "daintree_rainforest6",
     "daintree_rainforest9"
    ],
-   "music": "borodin_steppes",
+   "music": "gymno",
    "card": [
     "DAINTREE RAINFOREST",
     "Older than the Amazon"
@@ -771,8 +771,8 @@
   "P5 COLD OPEN": {
    "keys": [
     "kalbarri8",
-    "kalbarri16",
-    "northern_territory_australia12"
+    "kalbarri6",
+    "kalbarri16"
    ],
    "music": "dvorak_largo"
   },
@@ -804,7 +804,7 @@
     "western_australia20",
     "kalbarri9"
    ],
-   "music": "dvorak_largo",
+   "music": "gymno",
    "card": [
     "SONGLINES",
     "A map you can sing"
@@ -855,7 +855,7 @@
     "goldb3",
     "goldpan5"
    ],
-   "music": "mend_italian",
+   "music": "pastoral1",
    "card": [
     "GOLD RUSH",
     "1851"
@@ -1001,7 +1001,7 @@
     "bondi_beach18",
     "bondi_beach5"
    ],
-   "music": "hebrides",
+   "music": "pastoral1",
    "card": [
     "BONDI BEACH",
     "Black Sunday, 1938"
@@ -1017,7 +1017,7 @@
     "great_white_shark7",
     "gold_coast11"
    ],
-   "music": "saintsaens_bacchanale",
+   "music": "mozart_turca",
    "card": [
     "GOLD COAST",
     "Queensland"
@@ -1052,7 +1052,7 @@
     "melbourne12",
     "melbourne18"
    ],
-   "music": "mend_italian",
+   "music": "gymno",
    "card": [
     "MELBOURNE",
     "Almost called Batmania"
@@ -1064,7 +1064,7 @@
     "melbourne2",
     "adelaide22"
    ],
-   "music": "mozart_turca",
+   "music": "mend_italian",
    "card": [
     "CANBERRA",
     "A capital born from an argument"
@@ -1096,7 +1096,7 @@
     "great_ocean_road10",
     "kalbarri8"
    ],
-   "music": "hebrides",
+   "music": "brahms3",
    "card": [
     "THE TWELVE APOSTLES",
     "There were never twelve"
@@ -1112,7 +1112,7 @@
     "devil4",
     "tasmania11"
    ],
-   "music": "brahms3",
+   "music": "dvorak_largo",
    "card": [
     "TASMANIA",
     "The island at the bottom of the map"
@@ -1140,7 +1140,7 @@
     "blue_mountains_australia23",
     "western_australia3"
    ],
-   "music": "mozart_turca",
+   "music": "nocturne",
    "card": [
     "WOMBAT",
     "The cube mystery"
@@ -1159,9 +1159,9 @@
   },
   "P7 COLD OPEN": {
    "keys": [
-    "karijini9",
-    "pinnacles_desert4",
-    "pink_lake10"
+    "western_australia23",
+    "karijini1",
+    "pinnacles_desert4"
    ],
    "music": "moldau"
   },
@@ -1215,7 +1215,7 @@
     "pink_lake4",
     "pink_lake8"
    ],
-   "music": "borodin_steppes",
+   "music": "gymno",
    "card": [
     "HUTT LAGOON",
     "The pink lake"
@@ -1309,7 +1309,7 @@
     "bondi_beach2",
     "byron_bay19"
    ],
-   "music": "mozart_turca",
+   "music": "pastoral1",
    "card": [
     "G'DAY, MATE",
     "Life at the edge"
@@ -1507,7 +1507,151 @@
   "wheat_field23",
   "wombat5"
  ],
- "notes": {},
+ "notes": {
+  "sat3": "Computer animation",
+  "sat4": "Computer animation",
+  "sat5": "Computer animation",
+  "earth6": "Computer animation",
+  "earth9": "Computer animation",
+  "tship2": "Illustrative footage: modern replica ships",
+  "tship4": "Illustrative footage: modern replica ships",
+  "tship8": "Illustrative footage: modern replica ships",
+  "tship12": "Illustrative footage: modern replica ships",
+  "armor1": "Illustrative footage",
+  "big_wave_surfing1": "Illustrative footage",
+  "big_wave_surfing12": "Illustrative footage",
+  "big_wave_surfing16": "Illustrative footage",
+  "big_wave_surfing20": "Illustrative footage",
+  "big_wave_surfing22": "Illustrative footage",
+  "bridge13": "Illustrative footage",
+  "bridge15": "Illustrative footage",
+  "bridge3": "Illustrative footage",
+  "brumby11": "Illustrative footage",
+  "brumby7": "Illustrative footage",
+  "burnt_forest1": "Illustrative footage",
+  "burnt_forest17": "Illustrative footage",
+  "burnt_forest5": "Illustrative footage",
+  "bushfire14": "Illustrative footage",
+  "bushfire15": "Illustrative footage",
+  "bushfire18": "Illustrative footage",
+  "bushfire2": "Illustrative footage",
+  "bushfire3": "Illustrative footage",
+  "bushfire6": "Illustrative footage",
+  "camel14": "Illustrative footage",
+  "camel2": "Illustrative footage",
+  "camel22": "Illustrative footage",
+  "camel24": "Illustrative footage",
+  "camel9": "Illustrative footage",
+  "campfire_night11": "Illustrative footage",
+  "campfire_night3": "Illustrative footage",
+  "campfire_night4": "Illustrative footage",
+  "cattle5": "Illustrative footage",
+  "cave2": "Illustrative footage",
+  "cave3": "Illustrative footage",
+  "clownfish1": "Illustrative footage",
+  "clownfish20": "Illustrative footage",
+  "clownfish9": "Illustrative footage",
+  "coffee11": "Illustrative footage",
+  "dingo10": "Illustrative footage",
+  "dust_storm14": "Illustrative footage",
+  "dust_storm15": "Illustrative footage",
+  "dust_storm6": "Illustrative footage",
+  "galloping_horse15": "Illustrative footage",
+  "galloping_horse17": "Illustrative footage",
+  "galloping_horse3": "Illustrative footage",
+  "gem3": "Illustrative footage",
+  "goldb1": "Illustrative footage",
+  "goldb3": "Illustrative footage",
+  "goldpan3": "Illustrative footage",
+  "goldpan5": "Illustrative footage",
+  "goldpan6": "Illustrative footage",
+  "goldpan7": "Illustrative footage",
+  "great_white_shark2": "Illustrative footage",
+  "great_white_shark4": "Illustrative footage",
+  "great_white_shark7": "Illustrative footage",
+  "hatch2": "Illustrative footage",
+  "hatch7": "Illustrative footage",
+  "hatch8": "Illustrative footage",
+  "iron_ore_train2": "Illustrative footage",
+  "iron_ore_train4": "Illustrative footage",
+  "jail1": "Illustrative footage",
+  "jail2": "Illustrative footage",
+  "jail3": "Illustrative footage",
+  "jail4": "Illustrative footage",
+  "jellyfish11": "Illustrative footage",
+  "jellyfish12": "Illustrative footage",
+  "jellyfish16": "Illustrative footage",
+  "jellyfish9": "Illustrative footage",
+  "magpie13": "Illustrative footage",
+  "magpie16": "Illustrative footage",
+  "magpie9": "Illustrative footage",
+  "manta10": "Illustrative footage",
+  "manta3": "Illustrative footage",
+  "manta8": "Illustrative footage",
+  "milky_way1": "Illustrative footage",
+  "milky_way2": "Illustrative footage",
+  "milky_way4": "Illustrative footage",
+  "milky_way5": "Illustrative footage",
+  "milky_way6": "Illustrative footage",
+  "milky_way7": "Illustrative footage",
+  "mining10": "Illustrative footage",
+  "mining2": "Illustrative footage",
+  "mining4": "Illustrative footage",
+  "mining5": "Illustrative footage",
+  "mining8": "Illustrative footage",
+  "moon3": "Illustrative footage",
+  "moon5": "Illustrative footage",
+  "moon6": "Illustrative footage",
+  "opal1": "Illustrative footage",
+  "pelican1": "Illustrative footage",
+  "pelican14": "Illustrative footage",
+  "pelican21": "Illustrative footage",
+  "plane13": "Illustrative footage",
+  "plane3": "Illustrative footage",
+  "plane5": "Illustrative footage",
+  "rabbit1": "Illustrative footage",
+  "rabbit20": "Illustrative footage",
+  "rabbit4": "Illustrative footage",
+  "rabbit8": "Illustrative footage",
+  "rabbit9": "Illustrative footage",
+  "redback_spider3": "Illustrative footage",
+  "reef10": "Illustrative footage",
+  "reef11": "Illustrative footage",
+  "reef14": "Illustrative footage",
+  "reef6": "Illustrative footage",
+  "road_train13": "Illustrative footage",
+  "road_train2": "Illustrative footage",
+  "salt_lake2": "Illustrative footage",
+  "salt_lake3": "Illustrative footage",
+  "salt_lake9": "Illustrative footage",
+  "seat1": "Illustrative footage",
+  "seat15": "Illustrative footage",
+  "seat16": "Illustrative footage",
+  "seat2": "Illustrative footage",
+  "sheep_farm4": "Illustrative footage",
+  "sheep_farm6": "Illustrative footage",
+  "snakeb2": "Illustrative footage",
+  "snakeb3": "Illustrative footage",
+  "snakeb7": "Illustrative footage",
+  "sugar_cane_field16": "Illustrative footage",
+  "sugar_cane_field5": "Illustrative footage",
+  "toadb2": "Illustrative footage",
+  "toadb4": "Illustrative footage",
+  "toadb6": "Illustrative footage",
+  "water2": "Illustrative footage",
+  "web1": "Illustrative footage",
+  "web11": "Illustrative footage",
+  "web3": "Illustrative footage",
+  "web4": "Illustrative footage",
+  "web6": "Illustrative footage",
+  "wheat_field12": "Illustrative footage",
+  "wheat_field16": "Illustrative footage",
+  "wheat_field17": "Illustrative footage",
+  "wheat_field23": "Illustrative footage",
+  "windmill3": "Illustrative footage",
+  "windmill7": "Illustrative footage",
+  "northern_territory_australia15": "Bungle Bungle domes, Western Australia"
+ },
  "chapters": [
   [
    "P1 COLD OPEN",
