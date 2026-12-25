@@ -22,3 +22,6 @@ chn01/music/*.ogg
 chn01f/tts
 chn01/.m*
 musiclib/mp3/
+prt*/tts/
+prt*/amb/
+__pycache__/

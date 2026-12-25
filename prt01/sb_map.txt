@@ -1,0 +1,54 @@
+P1 COLD OPEN|victor-lux|15
+P1 NAZARE|vanguard|30
+P1 EDGE|white-dawn|45
+P1 LISBON|golden-hour|30
+P1 ALFAMA|cicadas|15
+P2 COLD OPEN|balefire|15
+P2 EARTHQUAKE|balefire|180
+P2 POMBAL|inbound|15
+P2 BELEM|rites-of-passage|105
+P2 RHINO|three-sheets-to-the-wind|0
+P2 TARTS|effervescence|60
+P2 FADO|a-dragons-lullaby-2023|0
+P2 DICTATOR|shadows-and-dust|30
+P2 CARNATIONS|reawakening|75
+P2 BRIDGE|cirrus|30
+P3 COLD OPEN|golden-hour|165
+P3 REGALEIRA|inflection|0
+P3 ESTORIL|shadows-and-dust|165
+P3 THE CONSUL|within-our-nature|30
+P3 OBIDOS|effervescence|150
+P3 DEAD QUEEN|cicadas|120
+P3 TEMPLARS|sentinel|0
+P4 COLD OPEN|rites-of-passage|0
+P4 DOURO|cirrus|165
+P4 GUIMARAES|ignis|60
+P4 BRAGA|three-sheets-to-the-wind|75
+P4 GERES|white-dawn|180
+P4 COIMBRA|cicadas|225
+P4 AVEIRO|effervescence|270
+P4 MONSANTO|inbound|90
+P4 SERRA|golden-hour|255
+P5 COLD OPEN|balefire|45
+P5 CORK|cirrus|255
+P5 STORKS|escape-velocity|30
+P5 ALGARVE|within-our-nature|210
+P5 LAGOS|a-dragons-lullaby-2023|45
+P5 SAGRES|the-rise|15
+P6 COLD OPEN|ignis|0
+P6 LEVADAS|adrift-among-infinite-stars|30
+P6 MADEIRA LIFE|three-sheets-to-the-wind|120
+P6 COLUMBUS|inflection|90
+P6 AZORES|golden-hour|60
+P6 WHALES|adrift-among-infinite-stars|165
+P6 THE GLIDER|sentinel|90
+P6 PICO|vanguard|105
+P7 COLD OPEN|victor-lux|75
+P7 EVERY KITCHEN|effervescence|210
+P7 LOST KING|shadows-and-dust|270
+P7 RIO|escape-velocity|105
+P7 LAST EMPIRE|reawakening|0
+P7 TABLE|the-rise|60
+P7 TODAY|rites-of-passage|195
+P7 WIDOWS|within-our-nature|285
+P7 FINALE|white-dawn|210
