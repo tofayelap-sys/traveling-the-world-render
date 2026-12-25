@@ -55,7 +55,7 @@ def fetch(u):
     f='cache/'+hashlib.md5(u.encode()).hexdigest()+'.mp4'
     for a in range(6):
         if os.path.exists(f+'.ok') and dur(f)>1: return u,f
-        r=subprocess.run(['curl','-sSfL','--retry','5','--retry-all-errors','-A','Mozilla/5.0 (X11; Linux x86_64)','-o',f,u])
+        r=subprocess.run(['curl','-sSfL','--retry','5','--retry-all-errors','-A','StockMediaFetcher/1.0','-o',f,u])
         if r.returncode==0 and dur(f)>1: open(f+'.ok','w').close(); return u,f
         print('fetch retry',a,r.returncode,u,flush=True); time.sleep(5+5*a)
     print('FETCH FAILED',u,flush=True); return u,u

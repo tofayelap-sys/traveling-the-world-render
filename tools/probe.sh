@@ -2,7 +2,7 @@
 # probe.sh EPDIR : reads EPDIR/candidates.txt (one Pexels id per line, # comments ok)
 # writes EPDIR/probe/probe.tsv (id W H fps dur url) and EPDIR/probe/sheet_NN.jpg contact sheets for landscape >=3840 files
 E=$1; mkdir -p $E/probe/f; T=$E/probe/probe.tsv; touch $T
-UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+UA="StockMediaFetcher/1.0"
 grep -v '^#' $E/candidates.txt | awk '$1 ~ /^(px)?[0-9]+$/ {print $1, ($3 ~ /^http/ ? $3 : "-")}' | sort -u -k1,1 > /tmp/cand_pairs
 while read id url; do
   grep -q "^$id	" $T && continue
