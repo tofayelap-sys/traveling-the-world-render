@@ -1,0 +1,46 @@
+{
+ "name": "PORTUGAL_FULL_4K",
+ "tag": "prt01-4k",
+ "order": [
+  [
+   1,
+   "P1 COLD OPEN",
+   "P1 END"
+  ],
+  [
+   2,
+   "P2 COLD OPEN",
+   "P2 END"
+  ],
+  [
+   3,
+   "P3 COLD OPEN",
+   "P3 END"
+  ],
+  [
+   4,
+   "P4 COLD OPEN",
+   "P4 END"
+  ],
+  [
+   5,
+   "P5 COLD OPEN",
+   "P5 END"
+  ],
+  [
+   6,
+   "P6 COLD OPEN",
+   "P6 END"
+  ],
+  [
+   7,
+   "P7 COLD OPEN",
+   "P7 LAST"
+  ]
+ ],
+ "block": 9999,
+ "music": [
+  "/tmp/sb/victor-lux.mp3"
+ ],
+ "music_map": {}
+}

@@ -3,7 +3,7 @@
  "intro": "How did tiny Portugal end up owning half the world? This is a country the size of Indiana with the biggest waves on Earth, a library guarded by bats, a village under giant boulders, a queen who was crowned after her death, and a dictator nobody dared to tell he had lost his power.\n\nThis full 4K travel documentary crosses the wonders of Portugal: the giant waves of Nazaré, Lisbon and the great earthquake of 1755, Belém, Sintra and Pena Palace, Óbidos, Tomar and the Knights Templar, Porto and the Douro Valley, Coimbra, Monsanto, Évora and the Chapel of Bones, the Algarve and the Benagil cave, Madeira, and the Azores.",
  "outro": "Which place in Portugal would you go to first? And which country should we cross next?",
  "hashtags": "#Portugal #TravelDocumentary #4K",
- "credits": "FOOTAGE: licensed stock video from Pexels and Pixabay creators. Some scenes are shown with illustrative footage and are marked on screen.\nMUSIC: @MUSIC@\nNARRATION: AI-generated voice reading an original, researched script.",
+ "credits": "FOOTAGE: licensed video from Pexels and Pixabay creators. Some scenes use illustrative footage, marked on screen. Also, via Wikimedia Commons, CC BY 3.0 (creativecommons.org/licenses/by/3.0), trimmed: \"Aterragem na Madeira\" and \"Aterrar no Funchal\" by António Medeiros Correia; \"Levada Nova PR7\" and \"Levada do Rei PR18\" by Little Discoveries; \"Viagem à Madeira\" by R&S Rec and Share.\nMUSIC: Victor Lux, Vanguard, White Dawn, Golden Hour, Cicadas, Balefire, Inbound, Rites of Passage, Three Sheets to the Wind, Effervescence, A Dragon's Lullaby (2023), Shadows and Dust, Reawakening, Cirrus, Inflection, Within Our Nature, Sentinel, Ignis, Escape Velocity, The Rise, Adrift Among Infinite Stars by Scott Buckley - released under CC-BY 4.0 (edited). www.scottbuckley.com.au\nNARRATION: AI-generated voice reading an original, researched script.",
  "tags": [
   "portugal",
   "portugal documentary",
@@ -97,6 +97,13 @@
  },
  "skip": [
   "P1 PROMISE",
-  "P7 LAST"
+  "P7 LAST",
+  "P1 END",
+  "P2 END",
+  "P3 END",
+  "P4 END",
+  "P5 END",
+  "P6 END",
+  "P7 END"
  ]
 }

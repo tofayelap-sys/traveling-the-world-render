@@ -1,0 +1,56 @@
+{
+ "name": "PORTUGAL_FULL_4K",
+ "tag": "prt01-4k",
+ "total": 3757.16,
+ "segs": [
+  {
+   "ch": 1,
+   "file": "PORTUGAL_4K_ch1.mp4",
+   "f0": 0,
+   "f1": 10517,
+   "t": 0.0
+  },
+  {
+   "ch": 2,
+   "file": "PORTUGAL_4K_ch2.mp4",
+   "f0": 0,
+   "f1": 15630,
+   "t": 420.68
+  },
+  {
+   "ch": 3,
+   "file": "PORTUGAL_4K_ch3.mp4",
+   "f0": 0,
+   "f1": 13417,
+   "t": 1045.88
+  },
+  {
+   "ch": 4,
+   "file": "PORTUGAL_4K_ch4.mp4",
+   "f0": 0,
+   "f1": 13590,
+   "t": 1582.56
+  },
+  {
+   "ch": 5,
+   "file": "PORTUGAL_4K_ch5.mp4",
+   "f0": 0,
+   "f1": 10810,
+   "t": 2126.16
+  },
+  {
+   "ch": 6,
+   "file": "PORTUGAL_4K_ch6.mp4",
+   "f0": 0,
+   "f1": 13148,
+   "t": 2558.56
+  },
+  {
+   "ch": 7,
+   "file": "PORTUGAL_4K_ch7.mp4",
+   "f0": 0,
+   "f1": 16817,
+   "t": 3084.48
+  }
+ ]
+}
