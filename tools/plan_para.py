@@ -62,6 +62,7 @@ for bi,b in enumerate(beats):
     row=TB.get(b['id'],dict(card=None,keys=[])); keys=row['keys']; span=t1-t0
     n=min(max(1,len(keys)),max(1,int(span/4.6)))
     while span/n>7.8: n+=1
+    n=P.get('n',{}).get(b['id'],n)
     base=span/n; t=t0; pool=list(keys); FB=P['fallback'].get(b['sec'][:2],'').split()
     for j in range(n):
         d=round(base,3) if j<n-1 else round(t1-t,3); prev=shots[-1]['id'] if shots else None
