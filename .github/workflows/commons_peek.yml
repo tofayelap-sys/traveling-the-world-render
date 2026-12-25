@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg imagemagick >/dev/null
-      - run: python3 tools/commons_peek.py ${{ inputs.ep || 'chn01c' }}
+      - run: python3 tools/commons_peek.py ${{ inputs.ep || 'prt01c' }}
       - run: |
           git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
-          git add ${{ inputs.ep || 'chn01c' }} && git commit -qm "peek ${{ inputs.ep || 'chn01c' }}" && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
+          git add ${{ inputs.ep || 'prt01c' }} && git commit -qm "peek ${{ inputs.ep || 'prt01c' }}" && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
