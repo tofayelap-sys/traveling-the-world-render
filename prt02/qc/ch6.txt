@@ -1,0 +1,24 @@
+ch6 plan 630.56 file 630.360000,1992249478
+INCUT P216 stew6 shot@503.9 cut+5.04 of 5.187 start 17.01
+INCUT P217 town16 shot@509.1 cut+5.32 of 5.498 start 0.3
+INCUT P217 pxlis21 shot@514.6 cut+5.32 of 5.498 start 5.67
+INCUT P217 port8 shot@520.1 cut+5.32 of 5.498 start 0.3
+INCUT P217 lis9 shot@525.6 cut+5.32 of 5.498 start 0.3
+INCUT P217 lisair18 shot@531.0 cut+5.32 of 5.498 start 0.3
+INCUT P218 lisair15 shot@536.5 cut+4.76 of 4.909 start 0.3
+INCUT P218 pxport46 shot@541.4 cut+4.76 of 4.909 start 0.3
+INCUT P218 coim9 shot@546.4 cut+4.76 of 4.909 start 0.3
+INCUT P218 pxlis37 shot@551.3 cut+4.76 of 4.909 start 0.3
+INCUT P218 globe1 shot@556.2 cut+4.76 of 4.91 start 10.63
+INCUT P219 roost4 shot@561.1 cut+5.28 of 5.422 start 0.3
+INCUT P219 roost13 shot@566.6 cut+5.28 of 5.422 start 0.3
+INCUT P219 roost9 shot@572.0 cut+5.28 of 5.422 start 0.3
+INCUT P219 roost8 shot@577.4 cut+5.28 of 5.422 start 0.3
+INCUT P220 roca20 shot@582.9 cut+4.24 of 4.405 start 0.3
+INCUT P220 roost1 shot@587.3 cut+4.24 of 4.405 start 0.3
+INCUT P553 rio9 shot@591.7 cut+4.96 of 5.159 start 5.55
+INCUT P553 pxlis28 shot@596.8 cut+4.96 of 5.159 start 6.17
+INCUT P553 belem16 shot@602.0 cut+4.96 of 5.159 start 0.3
+INCUT P553 rio9 shot@607.2 cut+4.96 of 5.159 start 11.21
+INCUT P554 bridge7 shot@612.3 cut+5.88 of 6.098 start 0.3
+INCUT P554 pxlis19 shot@618.4 cut+5.88 of 6.098 start 7.57
