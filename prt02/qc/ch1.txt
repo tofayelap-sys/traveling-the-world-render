@@ -1,0 +1,16 @@
+ch1 plan 605.32 file 605.040000,2044263994
+INCUT P148 pieda4 shot@522.2 cut+5.12 of 5.262 start 0.3
+INCUT P148 alg14 shot@527.5 cut+5.12 of 5.262 start 0.3
+INCUT P148 pied17 shot@532.8 cut+5.12 of 5.262 start 0.3
+INCUT P148 alg18 shot@538.1 cut+5.08 of 5.262 start 0.3
+INCUT P149 benag6 shot@543.4 cut+4.40 of 4.633 start 0.3
+INCUT P149 benag7 shot@548.0 cut+4.40 of 4.633 start 0.3
+INCUT P149 benag18 shot@552.6 cut+4.40 of 4.634 start 0.3
+INCUT P150 benag8 shot@557.3 cut+5.68 of 5.93 start 0.3
+INCUT P150 benag5 shot@563.2 cut+5.68 of 5.931 start 0.3
+INCUT P503 fboat2 shot@569.1 cut+5.48 of 5.712 start 0.3
+INCUT P503 alg21 shot@574.8 cut+5.48 of 5.712 start 0.3
+INCUT P503 fboat2 shot@580.6 cut+5.44 of 5.713 start 6.51
+INCUT P504 naz20 shot@586.3 cut+4.48 of 4.769 start 5.66
+INCUT P504 wave17 shot@591.0 cut+4.48 of 4.769 start 9.65
+INCUT P504 roca18 shot@595.8 cut+4.48 of 4.769 start 0.3
