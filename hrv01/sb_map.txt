@@ -1,0 +1,66 @@
+P1 COLD OPEN|vanguard|45
+P1 DUBROVNIK|golden-hour|15
+P1 THIRTY DAYS|chronicle|30
+P1 FREEDOM|cirrus|30
+P1 QUARANTINE|the-long-dark|60
+P1 EARTHQUAKE|shadows-and-dust|60
+P1 BETRAYAL|inflection|45
+P2 COLD OPEN|penumbra|30
+P2 THE SIEGE|within-our-nature|45
+P2 STON|path-through-the-mountains|30
+P2 OYSTERS|cicadas|45
+P2 THE BRIDGE|inbound|30
+P2 MLJET|sanctuary|30
+P2 LASTOVO|eyes-in-the-void|15
+P2 KORCULA|clear-skies|15
+P3 COLD OPEN|moonlight|30
+P3 DIOCLETIAN|victor-lux|60
+P3 THE TWIST|memories-of-stone|30
+P3 THE SPHINX|discovery|45
+P3 THE LAST EMPEROR|passage-of-time|45
+P3 TROGIR|simplicity|15
+P3 OMIS|balefire|45
+P3 MAKARSKA|bring-me-the-sky|30
+P3 BRAC|the-great-sea|30
+P3 HVAR|escape-velocity|30
+P3 STARI GRAD|artemis|60
+P3 VIS|freedom|30
+P4 COLD OPEN|sanctum|30
+P4 THE FLYING BISHOP|age-of-wonder|30
+P4 KRKA|jul|45
+P4 PRIMOSTEN|golden-hour|120
+P4 KORNATI|adrift-among-infinite-stars|60
+P4 HEART|a-dragons-lullaby-2023|45
+P4 ZADAR|shadows-and-dust|150
+P4 SEA ORGAN|aphelion|45
+P4 PAG|utopia|45
+P4 GOLI OTOK|midvinter|30
+P5 COLD OPEN|white-dawn|30
+P5 DON'T SWIM|cirrus|150
+P5 BLOODY EASTER|decoherence|45
+P5 COWBOYS|three-sheets-to-the-wind|30
+P5 VELEBIT|hyperion|60
+P5 THE OLM|phase-shift|60
+P5 TESLA|starfire|30
+P5 END|rise-above|60
+P6 COLD OPEN|titan|75
+P6 PULA|goliath|45
+P6 ROVINJ|cicadas|150
+P6 ISTRIA HILLS|first-snow|30
+P6 TRUFFLES|three-sheets-to-the-wind|120
+P6 HUM|discovery|150
+P6 DALMATIAN|effervescence|45
+P6 OPATIJA|moonlight|120
+P6 RIJEKA|chronicle|150
+P6 END|clarion|30
+P7 COLD OPEN|ignis|30
+P7 ZAGREB|escape-velocity|120
+P7 EARTHQUAKES|sentinel|45
+P7 BROKEN HEARTS|simplicity|90
+P7 PENKALA|inflection|120
+P7 THE TIE|effervescence|180
+P7 THE KNIGHTS|song-of-the-forge|45
+P7 VUKOVAR|within-our-nature|150
+P7 A SMALL COUNTRY|the-rise|30
+P7 THE EAGLE|penumbra|150
+P7 END|reawakening|45

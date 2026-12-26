@@ -1,0 +1,48 @@
+{
+ "name": "CROATIA_4K",
+ "gap": 1.25,
+ "max_reuse": 2,
+ "fade_in": 0.5,
+ "fallback": {
+  "P1": "dubrovnik20 dubrovnik1 croatia13 dubrovnik9 dubrovnik22 croatia1 dubrovnik21 dubrovnik5 dubrovnik6 pxcroatia90",
+  "P2": "pxadriatic13 croatia40 pxcroatia125 kornati18 pxcroatia64 korcula1 dubrovnik20 pxcroatia104 sailboat2",
+  "P3": "croatia35 croatia51 split1 split2 split14 split18 croatia29 croatia8 brac10 brac5 vineyard10 brac9 croatia40",
+  "P4": "zadar18 zadar16 zadar14 krka8 krka3 kornati18 croatia37 pxcroatia104 pag5 sibenikp10",
+  "P5": "velebit14 pxcroatia70 pxcroatia86 plitvice20 krka8 pxcroatia88 winter14 brown20 brown23 tesla16",
+  "P6": "dalmatian15 dalmatian24 dalmatian17 pula1 rovinj4 rovinj3 rovinj5 opatija4 vineyard10 rovinj2 truffle2 dalmatian15",
+  "P7": "zagreb4 extra10 extra7 fountain11 pxcroatia122 rovinj4 zadar18 croatia40 split1"
+ },
+ "notes": [
+  [
+   "zagreb32 island1 island2 island3 island4 island5 island6 island7 island8 island9 island10 island11 island12 island13 island14 island15 island16 island17 island18 island19 sailboat1 sailboat2 sailboat3 sailboat4 sailboat5 sailboat6 sailboat7 sailboat8 sailboat9 sailboat10 sailboat11 sailboat12 sailboat13 sailboat14 sailboat15 sailboat16 sailboat17 sailboat18 sailboat19 sailboat20 sailboat21 sailboat22 sailboat23 sailboat24 olive1 olive2 olive3 olive4 olive5 olive6 olive7 olive8 olive9 olive10 olive11 olive12 olive13 olive14 olive15 olive16 olive17 olive18 olive19 olive20 olive21 vineyard1 vineyard2 vineyard3 vineyard4 vineyard5 vineyard6 vineyard7 vineyard8 vineyard9 vineyard10 vineyard11 vineyard12 vineyard13 vineyard14 brown1 brown2 brown3 brown4 brown5 brown6 brown7 brown8 brown9 brown10 brown11 brown12 brown13 brown14 brown15 brown16 brown17 brown18 brown19 brown20 brown21 brown22 brown23 brown24 amphitheat1 amphitheat2 amphitheat3 amphitheat4 amphitheat5 amphitheat6 amphitheat7 amphitheat8 amphitheat9 amphitheat11 amphitheat12 amphitheat13 amphitheat14 amphitheat15 amphitheat16 amphitheat17 amphitheat18 amphitheat19 amphitheat20 velebit1 velebit2 velebit3 velebit4 velebit5 velebit6 velebit7 velebit8 velebit9 velebit10 velebit11 velebit12 velebit13 velebit14 velebit15 velebit16 velebit17 motovun3 motovun7 motovun8 motovun11 motovun12 motovun13 motovun14 motovun15 kornati3 kornati4 kornati10 kornati11 kornati13 kornati17 kornati19 lavender1 lavender2 lavender3 lavender4 lavender5 lavender6 lavender7 lavender8 lavender9 lavender10 lavender11 lavender12 lavender13 lavender14 lavender15 lavender16 lavender17 lavender18 lavender19 lavender20 lavender21 lavender22 lavender23 lavender24 truffle1 truffle2 truffle3 truffle4 truffle5 truffle6 truffle7 truffle8 truffle9 truffle10 truffle11 truffle12 truffle13 truffle14 truffle15 truffle16 truffle17 truffle18 truffle19 truffle20 truffle21 truffle22 truffle23 truffle24 oysters1 oysters2 oysters3 oysters4 oysters5 oysters6 oysters7 oysters8 oysters9 oysters10 oysters11 oysters12 oysters13 oysters14 oysters15 oysters16 oysters17 oysters18 oysters19 oysters20 oysters21 oysters22 oysters23 oysters24 pxadriatic10 pxadriatic12 pxadriatic21 plitvicep1 plitvicep2 plitvicep3 plitvicep4 plitvicep5 plitvicep6 plitvicep7 plitvicep8 plitvicep9 plitvicep10 plitvicep11 plitvicep12 plitvicep13 plitvicep14 plitvicep15 plitvicep16 plitvicep17 krkap15 tall1 tall2 skydiving2 skydiving3 skydiving4 skydiving5 skydiving6 skydiving7 skydiving8 skydiving9 skydiving10 skydiving12 skydiving14 skydiving15 skydiving16 skydiving17 skydiving18 skydiving20 fisherman1 fisherman2 fisherman3 fisherman4 fisherman5 fisherman6 fisherman7 fisherman8 fisherman9 fisherman10 fisherman11 fisherman12 fisherman13 fisherman14 fisherman15 fisherman16 fisherman17 fisherman19 mountain1 mountain2 mountain3 mountain4 mountain5 mountain6 mountain7 mountain8 mountain9 mountain10 mountain11 mountain12 mountain13 mountain14 mountain15 mountain16 mountain17 mountain18 winter1 winter2 winter3 winter4 winter5 winter6 winter7 winter8 winter9 winter10 winter11 winter12 winter13 winter14 winter15 winter16 winter17 winter18 winter19 winter20 winter21 winter22 winter23 winter24 cannon1 cannon2 cannon3 cannon4 cannon5 cannon7 cannon8 cannon10 cannon11 cannon12 cannon15 cannon16 cannon17 cannon18 cannon20 cannon21 cannon22 cannon23 wind1 wind2 wind3 wind4 wind5 wind6 wind7 wind8 wind9 wind10 wind11 wind12 wind13 wind14 wind15 wind16 wind17 wind18 wind19 wind20 wind21 wind22 wind23 wind24 cave4 cave5 cave6 cave8 cave10 cave11 salt1 salt2 salt4 salt5 salt6 salt7 salt10 salt11 salt12 salt13 salt14 salt15 salt16 salt17 salt18 salt19 salt20 salt22 storm1 storm2 storm3 storm4 storm5 storm6 storm7 storm8 storm9 storm10 storm11 storm12 storm13 storm14 storm15 storm16 storm17 storm18 storm19 storm20 storm21 storm22 storm23 horse1 horse2 horse3 horse4 horse5 horse6 football1 football2 football3 football4 football5 football6 football7 football8 football9 football10 football11 football12 football13 football14 football15 wolf4 wolf5 wolf6 wolf7 wolf8 wolf9 wolf11 wolf12 wolf13 wolf15 wolf17 wolf19 wolf21 lynx1 lynx2 lynx3 lynx4 lynx5 lynx6 lynx7 lynx8 lynx9 lynx10 lynx11 lynx12 lynx13 lynx14 lynx15 lynx16 lynx18 lynx19 lynx20 lynx22 lynx23 pigeons1 pigeons2 pigeons3 pigeons4 pigeons5 pigeons6 pigeons7 pigeons8 pigeons9 pigeons10 pigeons11 pigeons12 pigeons13 pigeons14 pigeons15 pigeons16 pigeons17 pigeons18 pigeons19 pigeons20 pigeons21 pigeons22 pigeons23 pigeons24 mausoleum1 mausoleum3 mausoleum4 mausoleum5 mausoleum8 mausoleum11 mausoleum12 mausoleum17 mausoleum19 mausoleum24 extra1 extra2 extra3 extra4 extra10 extra11 extra12 extra13 extra14 extra15 extra16",
+   "Illustrative footage"
+  ],
+  [
+   "niagara1 niagara2 niagara3 niagara4 niagara5 niagara7 niagara8 niagara9 niagara10 niagara11 niagara12 niagara13 niagara14 niagara15 niagara16 niagara17 niagara18 niagara19 niagara20 niagara21 niagara22 niagara23 niagara24",
+   "Niagara Falls"
+  ],
+  [
+   "krka9",
+   "Šibenik Bridge shown"
+  ],
+  [
+   "pxdubrovnik34",
+   "Bridge at Dubrovnik shown"
+  ],
+  [
+   "extra6 extra7 extra8 extra9",
+   "Osijek, eastern Croatia"
+  ],
+  [
+   "eagle1 eagle2 eagle4 eagle5 eagle6 eagle7 eagle8 eagle9 eagle10 eagle11 eagle12 eagle13 eagle14 eagle15 eagle16 eagle17 eagle18 eagle19 eagle20 eagle21 eagle22 eagle23",
+   "Illustrative footage"
+  ],
+  [
+   "rovinj7 rovinj10 rovinj14",
+   "Novigrad, Istria"
+  ]
+ ],
+ "start": {},
+ "n": {},
+ "cy": {}
+}

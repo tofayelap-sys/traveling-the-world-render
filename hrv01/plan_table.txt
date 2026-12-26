@@ -1,0 +1,224 @@
+# P1
+P001||croatia13 dubrovnik20 cannon11
+P002||dubrovnik1 croatia50 dubrovnik25 storm8
+P003||dubrovnik3 dubrovnik24 dubrovnik11
+P004|CROATIA|pxcroatia99 croatia44 hvar21
+P005||split21 zadar12 pxcroatia118 brac7
+P006||cave6 motovun11 tesla20 lightning3
+P007||eagle17 cave8 plitvice2
+P008|DUBROVNIK / The Republic of Ragusa|dubrovnik14 pxadriatic18 dubrovnik12
+P009||dubrovnik16 dubrovnik5 dubrovnik1
+P010||dubrovnik20 dubrovnik24 cannon17 croatia10
+P011|THIRTY DAYS / Fort Lovrijenac|croatia50 dubrovnik15 storm14
+P012||cannon11 croatia10 dubrovnik22
+P013||dubrovnik21 dubrovnik18 dubrovnik25
+P014||dubrovnik19 dubrovnik28 dubrovnik30
+P015|1416|dubrovnik13 tall1 dubrovnik10
+P016|"NOT FOR ALL THE GOLD" / Over the gate|croatia50 gold6 dubrovnik3
+P017|12,500 GOLD COINS / Every year|gold3 cannon8 croatia17
+P018||dubrovnik2 dubrovnik17 sailboat4
+P019|1377 / The first quarantine|storm1 dubrovnik9 croatia13
+P020||fountain23 dubrovnik23 pxcroatia64
+P021||dubrovnik11 fountain7 zagreb32 
+P022||dubrovnik10 dubrovnik1 pxcroatia59
+P023|APRIL 1667 / The earthquake|dubrovnik15 dubrovnik16 dubrovnik5
+P024||storm6 dubrovnik28 dubrovnik12
+P025||dubrovnik19 dubrovnik25 dubrovnik17
+P026|1806 / The open gate|cannon17 dubrovnik21 dubrovnik18
+P027||fountain10 gold1 dubrovnik14
+P028||fountain19 croatia1 pxcroatia124
+P029||dubrovnik20 pxcroatia90 croatia13
+# P2
+P030||dubrovnik28 dubrovnik12 dubrovnik15
+P031|1991 / The siege|dubrovnik9 pxcroatia88 dubrovnik22
+P032||storm3 dubrovnik1 pxcroatia124 storm7
+P033|LIBERTAS|hvar17 fisherman2 dubrovnik6 croatia1
+P034|DECEMBER 6|croatia31 dubrovnik16 storm18
+P035||fountain24 dubrovnik11 croatia50
+P036||dubrovnik14 dubrovnik30 dubrovnik3
+P037|STON / Europe's great wall|pxcroatia137 hvar3 pxcroatia130
+P038||pxcroatia129 olive4 salt6
+P039||salt4 salt12 fisherman11
+P040||salt15 salt6 pxcroatia55
+P041|OYSTERS|oysters16 oysters7 oysters10
+P042||oysters2 oysters14 oysters4
+P043|A COUNTRY CUT IN HALF|pxcroatia86 pxcroatia60 pxcroatia70
+P044||pxcroatia137 pxcroatia104 croatia40
+P045|2022 / The Pelješac Bridge|pxdubrovnik34 zadar18 krka9
+P046||pxdubrovnik34 pxcroatia94 pxcroatia86
+P047|MLJET / An island, in a lake, on an island|pxadriatic13 pxcroatia64 pxcroatia116
+P048||pxcroatia106 pxadriatic13 sailboat7
+P049||storm14 pxcroatia64 storm15
+P050||pxcroatia96 olive14 pxadriatic13
+P051|LASTOVO / 1737|pxcroatia125 dalmatia3 kornati18
+P052||mausoleum17 mausoleum24 fountain23
+P053||dalmatia3 pxcroatia125 dubrovnik25
+P054|KORČULA|hvar21 croatia28 pxcroatia120
+P055||croatia28 pxcroatia120 croatiap10
+P056||hvar21 cannon8 korcula1
+P057||cabbage17 split2 cabbage4
+# P3
+P058||split6 split17 splitcroat6 split3
+P059|SPLIT / A palace full of people|split4 split21 split6
+P060||split13 splitcroat1 split1
+P061|MAY 1, 305 / The emperor quits|split5 split12 croatia36
+P062||cabbage24 cabbage1 cabbage17
+P063||split20 mausoleum17 split7
+P064||split21 split10 dalmatia5
+P065||split17 split13 split8
+P066|THE SPHINX|split6 splitcroat6 split21
+P067||splitcroat2 split19 split2
+P068|475 / The last emperor|storm8 split14 croatia29
+P069||split12 croatia11 splitcroat4
+P070|TROGIR|pxadriatic21 croatia46 splitcroat10
+P071||hvar13 pxadriatic21 croatia5
+P072|OMIŠ / The perfect place for pirates|pxcroatia92 krka13 pxcroatia92
+P073||croatia17 storm15 pxcroatia92
+P074||cannon11 cannon22 sailboat3
+P075|MAKARSKA / Mount Biokovo|croatia38 pxcroatia123 croatia40
+P076|THE BURA|storm20 storm2 prosciutto11 prosciutto12
+P077|BRAČ / The Golden Horn|brac7 brac4 brac2
+P078||brac8 storm15 brac3 brac7
+P079||brac10 brac5 brac1
+P080|HVAR|hvar1 hvar2 croatia17
+P081|1868|hvar8 hvar13 hvar1
+P082||lavender11 lavender4 lavender24
+P083|FINGERPRINTS|hvar17 fingerprin22 fingerprin1 fingerprin11
+P084|STARI GRAD PLAIN / 2,400 years old|vineyard11 olive12 olive9
+P085||vineyard10 vineyard13 olive19
+P086||vineyard3 olive18 vineyard4
+P087|VIS|pxcroatia63 pxcroatia126 island4
+P088||pxcroatia63 pxcroatia119 pxcroatia126
+P089||zadar19 croatia37 sibenikp4
+# P4
+P090||croatia37 pag8 sibenikp9
+P091|ŠIBENIK / A cathedral with no bricks|croatia37 pag8 croatia21
+P092||pag5 croatia32 rijeka13
+P093||sibenikp13 sibenik1 pag2
+P094||pag8 croatia31 krka12
+P095|THE FLYING BISHOP|sibenik9 fountain19 fountain7
+P096||fountain21 wind18 wind12
+P097||skydiving16 skydiving12 pag2
+P098||skydiving14 fountain23 gold6
+P099|KRKA|krka1 krka8 krka7
+P100||krka6 krka13 krka14
+P101|1895 / Alternating current|krka17 krkap2 krka11 sibenikp5
+P102||krka3 lightning2 krka8
+P103|PRIMOŠTEN|pxcroatia127 hvar18 pxcroatia127
+P104||primosten4 olive8 kornati10
+P105|KORNATI|kornati18 pxcroatia104 kornati17
+P106||pxcroatia105 pxcroatia99 island1
+P107||kornati10 pxcroatia56 kornati12
+P108|GALEŠNJAK / The heart|pxcroatia104 kornati11 pxcroatia114
+P109||pxcroatia118 pxcroatia99 fingerprin24
+P110||pxcroatia119 pxcroatia116 pxcroatia118
+P111|ZADAR|zadar14 zadar3 zadar19
+P112||zadar6 cannon8 zadar14
+P113||storm18 zadar16 storm14
+P114||croatiap12 zadar4 zadar18
+P115|THE SEA ORGAN / Sound recreated for this film|zadar12 croatiap12 zadar17
+P116||zadar19 zadar6 storm1
+P117||zadar2 zadar11 zadar5
+P118||zadar17 zadar16 zadar15
+P119|PAG|pxcroatia72 kornati17 pxcroatia75
+P120||mountain3 pxcroatia94 mountain18
+P121|GOLI OTOK / 1949|kornati12 island4 storm3
+P122||pxcroatia123 kornati10 storm6
+P123||island4 pxcroatia94 opatija9
+P124||pxcroatia98 velebit16 plitvice14
+# P5
+P125||krka13 krka7 plitvice1
+P126|PLITVICE / Sixteen lakes|plitvice17 plitvice3 plitvice5 plitvice20
+P127||plitvice2 plitvice20 plitvice1
+P128||plitvice14 plitvice3 plitvicep7
+P129||plitvice17 plitvice5 plitvice2
+P130|LOOK, DON'T TOUCH|plitvice1 pxcroatia85 plitvice20
+P131||plitvice5 dubrovnik5 plitvice3
+P132||mountain4 wolf6 winter16
+P133|EASTER 1991|winter10 winter6 winter2
+P134||winter13 plitvice14 pxcroatia87 
+P135|WINNETOU|plitvice17 pxcroatia56 horse6
+P136||pxcroatia56 pxcroatia98 horse3
+P137||pxcroatia123 plitvice20 plitvice2
+P138|VELEBIT|velebit16 pxcroatia98 winter24 pxcroatia70
+P139||wolf15 lynx4 brown3
+P140||brown6 brown16 brown20
+P141|THE OLM|pxcroatia88 cave11 cave5
+P142||pxcroatia87 cave6 cave8
+P143||cave5 cave6 cave11
+P144||cave6 winter19 cave5
+P145|SMILJAN, 1856 / Nikola Tesla|pxcroatia74 lightning3 lightning2
+P146||lightning6 tesla15 tesla21
+P147||pxcroatia108 tesla20 pxcroatia74
+P148||tesla16 fountain11 tesla15
+P149||krka17 krkap15 tesla20
+P150||niagara21 niagara7 tesla21
+P151||fountain24 niagara10 dubrovnik1 zadar5
+P152|1943|pigeons5 pigeons12 pigeons13 tesla1
+P153||pxcroatia71 truffle5 pula1
+# P6
+P154||pula3 pula7 amphitheat10
+P155|PULA|pula4 pula1 pula5
+P156||pula9 pxcroatia89 pula1
+P157||pula7 pula5 pula3
+P158||pxcroatia89 winter19 pula4
+P159|ROVINJ|rovinj4 rovinj5 rovinj3
+P160||rovinj1 rovinj5 fisherman6
+P161||storm7 rovinj3 rovinj2
+P162||rovinj7 rovinj10 rovinj14
+P163||rovinj9 rovinj4 rovinj16
+P164|THE HILLS OF ISTRIA|vineyard11 motovun14 motovun3
+P165|MOTOVUN|motovun8 olive18 motovun14
+P166||vineyard13 vineyard4 motovun3
+P167|WHITE TRUFFLES|truffle1 winter3 truffle24
+P168||truffle5 truffle2 truffle5
+P169||truffle1 truffle4 truffle17
+P170|HUM / The smallest town in the world|motovun11 olive13 motovun8
+P171||motovun11 motovun3 olive4
+P172||fountain4 motovun8 olive12
+P173||fountain7 cave8 fountain20
+P174|THE DALMATIAN|dalmatian3 croatia44 dalmatian2
+P175||dalmatian6 dalmatian14 dalmatian18 dalmatian1
+P176||dalmatian5 dalmatian15 dalmatian17
+P177||horse6 dalmatian13 dalmatian24 dalmatian2
+P178|OPATIJA|opatija4 opatija1 opatija14
+P179||opatija4 winter16 opatija1
+P180|RIJEKA|rijeka2 zagreb20 opatija14 
+P181||zagreb19 rijeka2 pxcroatia109
+P182||pxadriatic13 cannon22 storm20
+P183||pigeons2 pxcroatia131 cannon2
+# P7
+P184||pxcroatia131 cannon17 pigeons2 pigeons16
+P185|ZAGREB|pxcroatia131 zagreb3 zagreb4
+P186||pxcroatia136 zagreb26 pxcroatia135
+P187||zagreb26 zagreb4 pxcroatia131
+P188|ST MARK'S|pxcroatia136 pxcroatia81 pxcroatia145
+P189|MARCH 22, 2020 / 5.3|zagreb4 pxcroatia131 pxcroatia122
+P190||winter9 pxcroatia135 winter22 zagreb3
+P191|BROKEN RELATIONSHIPS|fingerprin24 fingerprin23 zagreb3
+P192||necktie14 fingerprin23 fountain10
+P193||fountain21 winter3 mausoleum11
+P194||fingerprin24 pxcroatia145 fingerprin3
+P195|PENKALA|fountain11 fountain4 fountain24
+P196||fountain21 skydiving17 fountain7
+P197|THE TIE|necktie14 cannon23 necktie1
+P198||necktie16 fountain20 necktie14
+P199||pula1 necktie2 necktie16
+P200|SINJ, 1715|motovun19 motovun14 cannon2
+P201|THE ALKA|horse6 horse3 pxcroatia69
+P202||horse3 cannon17 pxcroatia69
+P203|VUKOVAR|extra12 extra13 wind24
+P204||extra9 extra11 storm18
+P205||wind4 extra10 extra6
+P206|THE WATER TOWER|extra13 extra10 extra12
+P207|A SMALL COUNTRY|pxcroatia69 football10 football7
+P208||football8 football4 pxcroatia69
+P209|KRAPINA, 1899|cave11 olive13 cave8
+P210||cave8 eagle17 eagle11
+P211||eagle10 fingerprin12 eagle13
+P212|130,000 YEARS OLD|eagle17 cave11 winter7
+P213||winter1 cave8 fingerprin23
+P214||croatia50 cabbage4 vineyard10 zadar12
+P215||salt12 vineyard3 croatia37 lavender12
+P216||zadar17 croatiap12 zadar11
+P217|TELL ME IN THE COMMENTS / Which one would you choose?|split21 hvar1 pxcroatia118 croatia13
