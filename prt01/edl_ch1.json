@@ -269,7 +269,7 @@
 "t0": 102.959,
 "text": [
 {
-"t": "NAZAR\u00c9",
+"t": "NAZARÉ",
 "sub": "Portugal's Silver Coast",
 "at": 0.5
 }
@@ -437,7 +437,7 @@
 "id": "px13773",
 "key": "pxport31",
 "url": "https://cdn.pixabay.com/video/2018/01/10/13773-251867990_large.mp4",
-"start": 0.3,
+"start": 1.0,
 "dur": 5.724,
 "move": "pan_r",
 "fps": 30,

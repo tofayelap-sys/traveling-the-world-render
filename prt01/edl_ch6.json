@@ -1403,12 +1403,12 @@
 "t0": 3074.439
 },
 {
-"id": "C905",
-"key": "cara1",
+"id": "C906",
+"key": "cara2",
 "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Viagem_%C3%A0_MADEIRA_1%C2%AA_parte.webm",
-"start": 83.45,
+"start": 230.4,
 "dur": 4.839,
-"move": "pan_l",
+"move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P6 END",

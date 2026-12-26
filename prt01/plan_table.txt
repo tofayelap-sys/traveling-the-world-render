@@ -192,7 +192,7 @@ P185||storm17 plane10 pxaz2 az13
 P186|PICO / 7,713 feet, straight out of the sea|az10 az19 isl7 pxport19 az18
 P187|CAPELINHOS / Thirteen months of fire|steam2 furn1 az12 storm9 az4
 P188||az8 az17
-P189||pxaz10 cara1
+P189||pxaz10 cara2
 # P7
 P190||globe13 map3 castle16 map2
 P191|TORDESILLAS / June 7, 1494|globe2 map1
