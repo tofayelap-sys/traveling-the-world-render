@@ -1,0 +1,64 @@
+P1 HOOK|vanguard|45
+P1 DUBROVNIK|golden-hour|15
+P1 THIRTY DAYS|chronicle|30
+P1 FREEDOM|cirrus|30
+P1 QUARANTINE|the-long-dark|60
+P1 EARTHQUAKE|shadows-and-dust|60
+P1 BETRAYAL|inflection|45
+P1 THE SIEGE|within-our-nature|45
+P1 STON|path-through-the-mountains|30
+P1 OYSTERS|cicadas|45
+P1 THE BRIDGE|inbound|30
+P1 LASTOVO|eyes-in-the-void|15
+P1 END|reawakening|45
+P2 HOOK|ignis|30
+P2 DIOCLETIAN|victor-lux|60
+P2 THE TWIST|memories-of-stone|30
+P2 THE SPHINX|discovery|45
+P2 THE LAST EMPEROR|passage-of-time|45
+P2 TROGIR|simplicity|15
+P2 OMIS|balefire|45
+P2 MAKARSKA|bring-me-the-sky|30
+P2 SIBENIK|sanctum|30
+P2 THE FLYING BISHOP|age-of-wonder|30
+P2 ZADAR|shadows-and-dust|150
+P2 SEA ORGAN|aphelion|45
+P2 END|moonlight|30
+P3 HOOK|age-of-wonder|30
+P3 BRAC|the-great-sea|30
+P3 HVAR|escape-velocity|30
+P3 STARI GRAD|artemis|60
+P3 KORCULA|clear-skies|15
+P3 MLJET|sanctuary|30
+P3 VIS|freedom|30
+P3 KORNATI|adrift-among-infinite-stars|60
+P3 HEART|a-dragons-lullaby-2023|45
+P3 PRIMOSTEN|golden-hour|120
+P3 PAG|utopia|45
+P3 GOLI OTOK|midvinter|30
+P3 END|clear-skies|15
+P4 HOOK|jul|45
+P4 PLITVICE|white-dawn|30
+P4 DON'T SWIM|cirrus|150
+P4 BLOODY EASTER|decoherence|45
+P4 VELEBIT|hyperion|60
+P4 THE OLM|phase-shift|60
+P4 COWBOYS|three-sheets-to-the-wind|30
+P4 KRKA|jul|45
+P4 TESLA|starfire|30
+P4 THE EAGLE|penumbra|150
+P4 END|freedom|120
+P5 HOOK|clarion|30
+P5 PULA|titan|75
+P5 ROVINJ|cicadas|150
+P5 ISTRIA HILLS|first-snow|30
+P5 TRUFFLES|three-sheets-to-the-wind|120
+P5 HUM|discovery|150
+P5 DALMATIAN|effervescence|45
+P5 RIJEKA|chronicle|150
+P5 ZAGREB|escape-velocity|120
+P5 EARTHQUAKES|sentinel|45
+P5 BROKEN HEARTS|simplicity|90
+P5 THE TIE|effervescence|180
+P5 VUKOVAR|within-our-nature|150
+P5 END|the-rise|30

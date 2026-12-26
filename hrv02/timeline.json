@@ -1,0 +1,1623 @@
+{
+ "total": 3757.085,
+ "beats": [
+  {
+   "id": "P301",
+   "sec": "P1 HOOK",
+   "start": 2.5,
+   "dur": 14.677
+  },
+  {
+   "id": "P302",
+   "sec": "P1 HOOK",
+   "start": 18.427,
+   "dur": 13.056
+  },
+  {
+   "id": "P303",
+   "sec": "P1 HOOK",
+   "start": 32.733,
+   "dur": 18.688
+  },
+  {
+   "id": "P304",
+   "sec": "P1 HOOK",
+   "start": 52.671,
+   "dur": 9.792
+  },
+  {
+   "id": "P008",
+   "sec": "P1 DUBROVNIK",
+   "start": 64.163,
+   "dur": 12.117
+  },
+  {
+   "id": "P009",
+   "sec": "P1 DUBROVNIK",
+   "start": 77.531,
+   "dur": 15.851
+  },
+  {
+   "id": "P010",
+   "sec": "P1 DUBROVNIK",
+   "start": 94.631,
+   "dur": 12.459
+  },
+  {
+   "id": "P011",
+   "sec": "P1 THIRTY DAYS",
+   "start": 108.79,
+   "dur": 14.827
+  },
+  {
+   "id": "P012",
+   "sec": "P1 THIRTY DAYS",
+   "start": 124.867,
+   "dur": 15.061
+  },
+  {
+   "id": "P013",
+   "sec": "P1 THIRTY DAYS",
+   "start": 141.178,
+   "dur": 15.317
+  },
+  {
+   "id": "P014",
+   "sec": "P1 THIRTY DAYS",
+   "start": 157.745,
+   "dur": 14.251
+  },
+  {
+   "id": "P015",
+   "sec": "P1 THIRTY DAYS",
+   "start": 173.246,
+   "dur": 19.221
+  },
+  {
+   "id": "P016",
+   "sec": "P1 FREEDOM",
+   "start": 194.167,
+   "dur": 13.952
+  },
+  {
+   "id": "P017",
+   "sec": "P1 FREEDOM",
+   "start": 209.369,
+   "dur": 14.997
+  },
+  {
+   "id": "P018",
+   "sec": "P1 FREEDOM",
+   "start": 225.617,
+   "dur": 16.555
+  },
+  {
+   "id": "P019",
+   "sec": "P1 QUARANTINE",
+   "start": 243.871,
+   "dur": 15.915
+  },
+  {
+   "id": "P020",
+   "sec": "P1 QUARANTINE",
+   "start": 261.036,
+   "dur": 16.576
+  },
+  {
+   "id": "P021",
+   "sec": "P1 QUARANTINE",
+   "start": 278.862,
+   "dur": 17.451
+  },
+  {
+   "id": "P022",
+   "sec": "P1 QUARANTINE",
+   "start": 297.563,
+   "dur": 11.285
+  },
+  {
+   "id": "P023",
+   "sec": "P1 EARTHQUAKE",
+   "start": 310.548,
+   "dur": 16.192
+  },
+  {
+   "id": "P024",
+   "sec": "P1 EARTHQUAKE",
+   "start": 327.99,
+   "dur": 17.429
+  },
+  {
+   "id": "P025",
+   "sec": "P1 EARTHQUAKE",
+   "start": 346.669,
+   "dur": 12.608
+  },
+  {
+   "id": "P026",
+   "sec": "P1 BETRAYAL",
+   "start": 360.977,
+   "dur": 13.909
+  },
+  {
+   "id": "P027",
+   "sec": "P1 BETRAYAL",
+   "start": 376.137,
+   "dur": 15.552
+  },
+  {
+   "id": "P028",
+   "sec": "P1 BETRAYAL",
+   "start": 392.939,
+   "dur": 13.995
+  },
+  {
+   "id": "P029",
+   "sec": "P1 THE SIEGE",
+   "start": 408.633,
+   "dur": 14.208
+  },
+  {
+   "id": "P030",
+   "sec": "P1 THE SIEGE",
+   "start": 424.091,
+   "dur": 13.867
+  },
+  {
+   "id": "P031",
+   "sec": "P1 THE SIEGE",
+   "start": 439.208,
+   "dur": 20.459
+  },
+  {
+   "id": "P032",
+   "sec": "P1 THE SIEGE",
+   "start": 460.917,
+   "dur": 12.501
+  },
+  {
+   "id": "P033",
+   "sec": "P1 THE SIEGE",
+   "start": 474.668,
+   "dur": 17.6
+  },
+  {
+   "id": "P034",
+   "sec": "P1 THE SIEGE",
+   "start": 493.518,
+   "dur": 16.192
+  },
+  {
+   "id": "P035",
+   "sec": "P1 THE SIEGE",
+   "start": 510.96,
+   "dur": 17.131
+  },
+  {
+   "id": "P036",
+   "sec": "P1 THE SIEGE",
+   "start": 529.341,
+   "dur": 12.629
+  },
+  {
+   "id": "P037",
+   "sec": "P1 STON",
+   "start": 543.67,
+   "dur": 12.864
+  },
+  {
+   "id": "P038",
+   "sec": "P1 STON",
+   "start": 557.784,
+   "dur": 14.208
+  },
+  {
+   "id": "P039",
+   "sec": "P1 STON",
+   "start": 573.242,
+   "dur": 17.963
+  },
+  {
+   "id": "P040",
+   "sec": "P1 STON",
+   "start": 592.455,
+   "dur": 13.099
+  },
+  {
+   "id": "P041",
+   "sec": "P1 OYSTERS",
+   "start": 607.253,
+   "dur": 14.144
+  },
+  {
+   "id": "P042",
+   "sec": "P1 OYSTERS",
+   "start": 622.647,
+   "dur": 16.789
+  },
+  {
+   "id": "P043",
+   "sec": "P1 THE BRIDGE",
+   "start": 641.137,
+   "dur": 16.363
+  },
+  {
+   "id": "P044",
+   "sec": "P1 THE BRIDGE",
+   "start": 658.749,
+   "dur": 15.893
+  },
+  {
+   "id": "P045",
+   "sec": "P1 THE BRIDGE",
+   "start": 675.893,
+   "dur": 18.176
+  },
+  {
+   "id": "P046",
+   "sec": "P1 THE BRIDGE",
+   "start": 695.319,
+   "dur": 12.8
+  },
+  {
+   "id": "P051",
+   "sec": "P1 LASTOVO",
+   "start": 709.819,
+   "dur": 15.765
+  },
+  {
+   "id": "P052",
+   "sec": "P1 LASTOVO",
+   "start": 726.834,
+   "dur": 21.589
+  },
+  {
+   "id": "P053",
+   "sec": "P1 LASTOVO",
+   "start": 749.673,
+   "dur": 12.437
+  },
+  {
+   "id": "P305",
+   "sec": "P1 END",
+   "start": 763.811,
+   "dur": 17.344
+  },
+  {
+   "id": "P306",
+   "sec": "P1 END",
+   "start": 782.405,
+   "dur": 15.339
+  },
+  {
+   "id": "P001",
+   "sec": "P2 HOOK",
+   "start": 806.443,
+   "dur": 16.448
+  },
+  {
+   "id": "P002",
+   "sec": "P2 HOOK",
+   "start": 824.141,
+   "dur": 10.496
+  },
+  {
+   "id": "P003",
+   "sec": "P2 HOOK",
+   "start": 835.887,
+   "dur": 15.445
+  },
+  {
+   "id": "P311",
+   "sec": "P2 HOOK",
+   "start": 852.583,
+   "dur": 19.755
+  },
+  {
+   "id": "P059",
+   "sec": "P2 DIOCLETIAN",
+   "start": 874.037,
+   "dur": 15.467
+  },
+  {
+   "id": "P060",
+   "sec": "P2 DIOCLETIAN",
+   "start": 890.754,
+   "dur": 14.635
+  },
+  {
+   "id": "P061",
+   "sec": "P2 DIOCLETIAN",
+   "start": 906.639,
+   "dur": 14.827
+  },
+  {
+   "id": "P062",
+   "sec": "P2 DIOCLETIAN",
+   "start": 922.715,
+   "dur": 17.28
+  },
+  {
+   "id": "P063",
+   "sec": "P2 THE TWIST",
+   "start": 941.695,
+   "dur": 16.469
+  },
+  {
+   "id": "P064",
+   "sec": "P2 THE TWIST",
+   "start": 959.415,
+   "dur": 17.493
+  },
+  {
+   "id": "P065",
+   "sec": "P2 THE TWIST",
+   "start": 978.158,
+   "dur": 12.587
+  },
+  {
+   "id": "P066",
+   "sec": "P2 THE SPHINX",
+   "start": 992.445,
+   "dur": 16.128
+  },
+  {
+   "id": "P067",
+   "sec": "P2 THE SPHINX",
+   "start": 1009.823,
+   "dur": 11.648
+  },
+  {
+   "id": "P068",
+   "sec": "P2 THE LAST EMPEROR",
+   "start": 1023.171,
+   "dur": 14.464
+  },
+  {
+   "id": "P069",
+   "sec": "P2 THE LAST EMPEROR",
+   "start": 1038.885,
+   "dur": 20.288
+  },
+  {
+   "id": "P070",
+   "sec": "P2 TROGIR",
+   "start": 1060.873,
+   "dur": 14.784
+  },
+  {
+   "id": "P071",
+   "sec": "P2 TROGIR",
+   "start": 1076.907,
+   "dur": 15.915
+  },
+  {
+   "id": "P072",
+   "sec": "P2 OMIS",
+   "start": 1094.521,
+   "dur": 16.277
+  },
+  {
+   "id": "P073",
+   "sec": "P2 OMIS",
+   "start": 1112.049,
+   "dur": 16.853
+  },
+  {
+   "id": "P074",
+   "sec": "P2 OMIS",
+   "start": 1130.152,
+   "dur": 12.053
+  },
+  {
+   "id": "P075",
+   "sec": "P2 MAKARSKA",
+   "start": 1143.905,
+   "dur": 14.891
+  },
+  {
+   "id": "P076",
+   "sec": "P2 MAKARSKA",
+   "start": 1160.046,
+   "dur": 17.664
+  },
+  {
+   "id": "P090",
+   "sec": "P2 SIBENIK",
+   "start": 1179.41,
+   "dur": 20.416
+  },
+  {
+   "id": "P091",
+   "sec": "P2 SIBENIK",
+   "start": 1201.076,
+   "dur": 16.384
+  },
+  {
+   "id": "P092",
+   "sec": "P2 SIBENIK",
+   "start": 1218.71,
+   "dur": 16.405
+  },
+  {
+   "id": "P093",
+   "sec": "P2 SIBENIK",
+   "start": 1236.365,
+   "dur": 13.355
+  },
+  {
+   "id": "P094",
+   "sec": "P2 SIBENIK",
+   "start": 1250.97,
+   "dur": 19.136
+  },
+  {
+   "id": "P095",
+   "sec": "P2 THE FLYING BISHOP",
+   "start": 1271.806,
+   "dur": 15.275
+  },
+  {
+   "id": "P096",
+   "sec": "P2 THE FLYING BISHOP",
+   "start": 1288.331,
+   "dur": 16.704
+  },
+  {
+   "id": "P097",
+   "sec": "P2 THE FLYING BISHOP",
+   "start": 1306.285,
+   "dur": 18.901
+  },
+  {
+   "id": "P098",
+   "sec": "P2 THE FLYING BISHOP",
+   "start": 1326.436,
+   "dur": 15.979
+  },
+  {
+   "id": "P111",
+   "sec": "P2 ZADAR",
+   "start": 1344.115,
+   "dur": 10.731
+  },
+  {
+   "id": "P112",
+   "sec": "P2 ZADAR",
+   "start": 1356.095,
+   "dur": 21.675
+  },
+  {
+   "id": "P113",
+   "sec": "P2 ZADAR",
+   "start": 1379.02,
+   "dur": 21.355
+  },
+  {
+   "id": "P114",
+   "sec": "P2 ZADAR",
+   "start": 1401.625,
+   "dur": 13.355
+  },
+  {
+   "id": "P115",
+   "sec": "P2 SEA ORGAN",
+   "start": 1416.679,
+   "dur": 12.949
+  },
+  {
+   "id": "P116",
+   "sec": "P2 SEA ORGAN",
+   "start": 1430.879,
+   "dur": 14.763
+  },
+  {
+   "id": "P117",
+   "sec": "P2 SEA ORGAN",
+   "start": 1446.891,
+   "dur": 14.464
+  },
+  {
+   "id": "P118",
+   "sec": "P2 SEA ORGAN",
+   "start": 1462.605,
+   "dur": 10.923
+  },
+  {
+   "id": "P312",
+   "sec": "P2 END",
+   "start": 1475.228,
+   "dur": 19.115
+  },
+  {
+   "id": "P313",
+   "sec": "P2 END",
+   "start": 1495.593,
+   "dur": 12.203
+  },
+  {
+   "id": "P321",
+   "sec": "P3 HOOK",
+   "start": 1516.495,
+   "dur": 13.291
+  },
+  {
+   "id": "P322",
+   "sec": "P3 HOOK",
+   "start": 1531.036,
+   "dur": 15.467
+  },
+  {
+   "id": "P323",
+   "sec": "P3 HOOK",
+   "start": 1547.753,
+   "dur": 12.949
+  },
+  {
+   "id": "P077",
+   "sec": "P3 BRAC",
+   "start": 1562.402,
+   "dur": 12.949
+  },
+  {
+   "id": "P078",
+   "sec": "P3 BRAC",
+   "start": 1576.601,
+   "dur": 16.853
+  },
+  {
+   "id": "P079",
+   "sec": "P3 BRAC",
+   "start": 1594.705,
+   "dur": 16.555
+  },
+  {
+   "id": "P080",
+   "sec": "P3 HVAR",
+   "start": 1612.959,
+   "dur": 15.083
+  },
+  {
+   "id": "P081",
+   "sec": "P3 HVAR",
+   "start": 1629.292,
+   "dur": 19.819
+  },
+  {
+   "id": "P082",
+   "sec": "P3 HVAR",
+   "start": 1650.361,
+   "dur": 16.171
+  },
+  {
+   "id": "P083",
+   "sec": "P3 HVAR",
+   "start": 1667.781,
+   "dur": 21.717
+  },
+  {
+   "id": "P084",
+   "sec": "P3 STARI GRAD",
+   "start": 1691.199,
+   "dur": 15.68
+  },
+  {
+   "id": "P085",
+   "sec": "P3 STARI GRAD",
+   "start": 1708.129,
+   "dur": 20.331
+  },
+  {
+   "id": "P086",
+   "sec": "P3 STARI GRAD",
+   "start": 1729.709,
+   "dur": 12.864
+  },
+  {
+   "id": "P054",
+   "sec": "P3 KORCULA",
+   "start": 1744.273,
+   "dur": 14.251
+  },
+  {
+   "id": "P055",
+   "sec": "P3 KORCULA",
+   "start": 1759.774,
+   "dur": 15.189
+  },
+  {
+   "id": "P056",
+   "sec": "P3 KORCULA",
+   "start": 1776.213,
+   "dur": 16.661
+  },
+  {
+   "id": "P047",
+   "sec": "P3 MLJET",
+   "start": 1794.575,
+   "dur": 15.147
+  },
+  {
+   "id": "P048",
+   "sec": "P3 MLJET",
+   "start": 1810.971,
+   "dur": 11.755
+  },
+  {
+   "id": "P049",
+   "sec": "P3 MLJET",
+   "start": 1823.976,
+   "dur": 19.115
+  },
+  {
+   "id": "P050",
+   "sec": "P3 MLJET",
+   "start": 1844.341,
+   "dur": 17.323
+  },
+  {
+   "id": "P087",
+   "sec": "P3 VIS",
+   "start": 1863.363,
+   "dur": 17.579
+  },
+  {
+   "id": "P088",
+   "sec": "P3 VIS",
+   "start": 1882.192,
+   "dur": 21.077
+  },
+  {
+   "id": "P105",
+   "sec": "P3 KORNATI",
+   "start": 1904.969,
+   "dur": 15.424
+  },
+  {
+   "id": "P106",
+   "sec": "P3 KORNATI",
+   "start": 1921.643,
+   "dur": 14.443
+  },
+  {
+   "id": "P107",
+   "sec": "P3 KORNATI",
+   "start": 1937.336,
+   "dur": 17.749
+  },
+  {
+   "id": "P108",
+   "sec": "P3 HEART",
+   "start": 1956.785,
+   "dur": 16.32
+  },
+  {
+   "id": "P109",
+   "sec": "P3 HEART",
+   "start": 1974.355,
+   "dur": 21.141
+  },
+  {
+   "id": "P110",
+   "sec": "P3 HEART",
+   "start": 1996.747,
+   "dur": 14.677
+  },
+  {
+   "id": "P103",
+   "sec": "P3 PRIMOSTEN",
+   "start": 2013.124,
+   "dur": 17.621
+  },
+  {
+   "id": "P104",
+   "sec": "P3 PRIMOSTEN",
+   "start": 2031.995,
+   "dur": 15.723
+  },
+  {
+   "id": "P119",
+   "sec": "P3 PAG",
+   "start": 2049.418,
+   "dur": 14.933
+  },
+  {
+   "id": "P120",
+   "sec": "P3 PAG",
+   "start": 2065.601,
+   "dur": 13.739
+  },
+  {
+   "id": "P121",
+   "sec": "P3 GOLI OTOK",
+   "start": 2081.04,
+   "dur": 16.661
+  },
+  {
+   "id": "P122",
+   "sec": "P3 GOLI OTOK",
+   "start": 2098.951,
+   "dur": 18.176
+  },
+  {
+   "id": "P123",
+   "sec": "P3 GOLI OTOK",
+   "start": 2118.377,
+   "dur": 17.493
+  },
+  {
+   "id": "P324",
+   "sec": "P3 END",
+   "start": 2137.571,
+   "dur": 17.877
+  },
+  {
+   "id": "P325",
+   "sec": "P3 END",
+   "start": 2156.698,
+   "dur": 10.411
+  },
+  {
+   "id": "P125",
+   "sec": "P4 HOOK",
+   "start": 2175.809,
+   "dur": 13.44
+  },
+  {
+   "id": "P331",
+   "sec": "P4 HOOK",
+   "start": 2190.499,
+   "dur": 17.28
+  },
+  {
+   "id": "P332",
+   "sec": "P4 HOOK",
+   "start": 2209.029,
+   "dur": 18.56
+  },
+  {
+   "id": "P126",
+   "sec": "P4 PLITVICE",
+   "start": 2229.289,
+   "dur": 15.147
+  },
+  {
+   "id": "P127",
+   "sec": "P4 PLITVICE",
+   "start": 2245.685,
+   "dur": 15.467
+  },
+  {
+   "id": "P128",
+   "sec": "P4 PLITVICE",
+   "start": 2262.402,
+   "dur": 14.485
+  },
+  {
+   "id": "P129",
+   "sec": "P4 PLITVICE",
+   "start": 2278.137,
+   "dur": 14.059
+  },
+  {
+   "id": "P130",
+   "sec": "P4 DON'T SWIM",
+   "start": 2293.896,
+   "dur": 15.381
+  },
+  {
+   "id": "P131",
+   "sec": "P4 DON'T SWIM",
+   "start": 2310.527,
+   "dur": 21.504
+  },
+  {
+   "id": "P132",
+   "sec": "P4 DON'T SWIM",
+   "start": 2333.281,
+   "dur": 17.771
+  },
+  {
+   "id": "P133",
+   "sec": "P4 BLOODY EASTER",
+   "start": 2352.752,
+   "dur": 19.691
+  },
+  {
+   "id": "P134",
+   "sec": "P4 BLOODY EASTER",
+   "start": 2373.693,
+   "dur": 14.677
+  },
+  {
+   "id": "P138",
+   "sec": "P4 VELEBIT",
+   "start": 2390.07,
+   "dur": 18.219
+  },
+  {
+   "id": "P139",
+   "sec": "P4 VELEBIT",
+   "start": 2409.539,
+   "dur": 14.976
+  },
+  {
+   "id": "P140",
+   "sec": "P4 VELEBIT",
+   "start": 2425.765,
+   "dur": 12.373
+  },
+  {
+   "id": "P141",
+   "sec": "P4 THE OLM",
+   "start": 2439.838,
+   "dur": 17.323
+  },
+  {
+   "id": "P142",
+   "sec": "P4 THE OLM",
+   "start": 2458.411,
+   "dur": 18.197
+  },
+  {
+   "id": "P143",
+   "sec": "P4 THE OLM",
+   "start": 2477.858,
+   "dur": 14.123
+  },
+  {
+   "id": "P144",
+   "sec": "P4 THE OLM",
+   "start": 2493.231,
+   "dur": 14.4
+  },
+  {
+   "id": "P135",
+   "sec": "P4 COWBOYS",
+   "start": 2509.331,
+   "dur": 18.24
+  },
+  {
+   "id": "P136",
+   "sec": "P4 COWBOYS",
+   "start": 2528.821,
+   "dur": 17.323
+  },
+  {
+   "id": "P137",
+   "sec": "P4 COWBOYS",
+   "start": 2547.393,
+   "dur": 9.941
+  },
+  {
+   "id": "P099",
+   "sec": "P4 KRKA",
+   "start": 2559.035,
+   "dur": 19.243
+  },
+  {
+   "id": "P100",
+   "sec": "P4 KRKA",
+   "start": 2579.527,
+   "dur": 18.581
+  },
+  {
+   "id": "P101",
+   "sec": "P4 KRKA",
+   "start": 2599.359,
+   "dur": 19.051
+  },
+  {
+   "id": "P102",
+   "sec": "P4 KRKA",
+   "start": 2619.659,
+   "dur": 11.733
+  },
+  {
+   "id": "P145",
+   "sec": "P4 TESLA",
+   "start": 2633.093,
+   "dur": 17.152
+  },
+  {
+   "id": "P146",
+   "sec": "P4 TESLA",
+   "start": 2651.495,
+   "dur": 10.773
+  },
+  {
+   "id": "P147",
+   "sec": "P4 TESLA",
+   "start": 2663.518,
+   "dur": 14.848
+  },
+  {
+   "id": "P148",
+   "sec": "P4 TESLA",
+   "start": 2679.616,
+   "dur": 15.915
+  },
+  {
+   "id": "P149",
+   "sec": "P4 TESLA",
+   "start": 2696.781,
+   "dur": 16.875
+  },
+  {
+   "id": "P150",
+   "sec": "P4 TESLA",
+   "start": 2714.905,
+   "dur": 14.891
+  },
+  {
+   "id": "P151",
+   "sec": "P4 TESLA",
+   "start": 2731.046,
+   "dur": 16.363
+  },
+  {
+   "id": "P152",
+   "sec": "P4 TESLA",
+   "start": 2748.659,
+   "dur": 16.277
+  },
+  {
+   "id": "P209",
+   "sec": "P4 THE EAGLE",
+   "start": 2766.636,
+   "dur": 20.032
+  },
+  {
+   "id": "P210",
+   "sec": "P4 THE EAGLE",
+   "start": 2787.918,
+   "dur": 17.877
+  },
+  {
+   "id": "P211",
+   "sec": "P4 THE EAGLE",
+   "start": 2807.045,
+   "dur": 12.843
+  },
+  {
+   "id": "P212",
+   "sec": "P4 THE EAGLE",
+   "start": 2821.138,
+   "dur": 18.005
+  },
+  {
+   "id": "P213",
+   "sec": "P4 THE EAGLE",
+   "start": 2840.393,
+   "dur": 12.992
+  },
+  {
+   "id": "P333",
+   "sec": "P4 END",
+   "start": 2855.085,
+   "dur": 15.765
+  },
+  {
+   "id": "P334",
+   "sec": "P4 END",
+   "start": 2872.101,
+   "dur": 13.696
+  },
+  {
+   "id": "P341",
+   "sec": "P5 HOOK",
+   "start": 2894.497,
+   "dur": 13.611
+  },
+  {
+   "id": "P342",
+   "sec": "P5 HOOK",
+   "start": 2909.357,
+   "dur": 18.261
+  },
+  {
+   "id": "P343",
+   "sec": "P5 HOOK",
+   "start": 2928.869,
+   "dur": 12.693
+  },
+  {
+   "id": "P154",
+   "sec": "P5 PULA",
+   "start": 2943.262,
+   "dur": 14.549
+  },
+  {
+   "id": "P155",
+   "sec": "P5 PULA",
+   "start": 2959.061,
+   "dur": 16.683
+  },
+  {
+   "id": "P156",
+   "sec": "P5 PULA",
+   "start": 2976.994,
+   "dur": 18.091
+  },
+  {
+   "id": "P157",
+   "sec": "P5 PULA",
+   "start": 2996.335,
+   "dur": 16.448
+  },
+  {
+   "id": "P158",
+   "sec": "P5 PULA",
+   "start": 3014.033,
+   "dur": 16.256
+  },
+  {
+   "id": "P159",
+   "sec": "P5 ROVINJ",
+   "start": 3031.989,
+   "dur": 17.237
+  },
+  {
+   "id": "P160",
+   "sec": "P5 ROVINJ",
+   "start": 3050.476,
+   "dur": 16.875
+  },
+  {
+   "id": "P161",
+   "sec": "P5 ROVINJ",
+   "start": 3068.601,
+   "dur": 16.299
+  },
+  {
+   "id": "P162",
+   "sec": "P5 ROVINJ",
+   "start": 3086.149,
+   "dur": 18.88
+  },
+  {
+   "id": "P163",
+   "sec": "P5 ROVINJ",
+   "start": 3106.279,
+   "dur": 15.147
+  },
+  {
+   "id": "P164",
+   "sec": "P5 ISTRIA HILLS",
+   "start": 3123.126,
+   "dur": 16.661
+  },
+  {
+   "id": "P165",
+   "sec": "P5 ISTRIA HILLS",
+   "start": 3141.037,
+   "dur": 16.512
+  },
+  {
+   "id": "P166",
+   "sec": "P5 ISTRIA HILLS",
+   "start": 3158.799,
+   "dur": 13.035
+  },
+  {
+   "id": "P167",
+   "sec": "P5 TRUFFLES",
+   "start": 3173.534,
+   "dur": 17.024
+  },
+  {
+   "id": "P168",
+   "sec": "P5 TRUFFLES",
+   "start": 3191.808,
+   "dur": 13.717
+  },
+  {
+   "id": "P169",
+   "sec": "P5 TRUFFLES",
+   "start": 3206.775,
+   "dur": 18.197
+  },
+  {
+   "id": "P170",
+   "sec": "P5 HUM",
+   "start": 3226.673,
+   "dur": 11.029
+  },
+  {
+   "id": "P171",
+   "sec": "P5 HUM",
+   "start": 3238.952,
+   "dur": 13.12
+  },
+  {
+   "id": "P172",
+   "sec": "P5 HUM",
+   "start": 3253.322,
+   "dur": 16.149
+  },
+  {
+   "id": "P173",
+   "sec": "P5 HUM",
+   "start": 3270.721,
+   "dur": 19.819
+  },
+  {
+   "id": "P174",
+   "sec": "P5 DALMATIAN",
+   "start": 3292.24,
+   "dur": 19.691
+  },
+  {
+   "id": "P175",
+   "sec": "P5 DALMATIAN",
+   "start": 3313.181,
+   "dur": 11.989
+  },
+  {
+   "id": "P176",
+   "sec": "P5 DALMATIAN",
+   "start": 3326.42,
+   "dur": 16.704
+  },
+  {
+   "id": "P177",
+   "sec": "P5 DALMATIAN",
+   "start": 3344.374,
+   "dur": 18.539
+  },
+  {
+   "id": "P180",
+   "sec": "P5 RIJEKA",
+   "start": 3364.613,
+   "dur": 16.555
+  },
+  {
+   "id": "P181",
+   "sec": "P5 RIJEKA",
+   "start": 3382.417,
+   "dur": 17.344
+  },
+  {
+   "id": "P182",
+   "sec": "P5 RIJEKA",
+   "start": 3401.011,
+   "dur": 20.779
+  },
+  {
+   "id": "P184",
+   "sec": "P5 ZAGREB",
+   "start": 3423.49,
+   "dur": 18.112
+  },
+  {
+   "id": "P185",
+   "sec": "P5 ZAGREB",
+   "start": 3442.852,
+   "dur": 12.544
+  },
+  {
+   "id": "P186",
+   "sec": "P5 ZAGREB",
+   "start": 3456.646,
+   "dur": 15.317
+  },
+  {
+   "id": "P187",
+   "sec": "P5 ZAGREB",
+   "start": 3473.213,
+   "dur": 17.152
+  },
+  {
+   "id": "P189",
+   "sec": "P5 EARTHQUAKES",
+   "start": 3492.065,
+   "dur": 19.456
+  },
+  {
+   "id": "P190",
+   "sec": "P5 EARTHQUAKES",
+   "start": 3512.771,
+   "dur": 18.304
+  },
+  {
+   "id": "P191",
+   "sec": "P5 BROKEN HEARTS",
+   "start": 3532.775,
+   "dur": 13.099
+  },
+  {
+   "id": "P192",
+   "sec": "P5 BROKEN HEARTS",
+   "start": 3547.124,
+   "dur": 13.312
+  },
+  {
+   "id": "P193",
+   "sec": "P5 BROKEN HEARTS",
+   "start": 3561.686,
+   "dur": 19.051
+  },
+  {
+   "id": "P194",
+   "sec": "P5 BROKEN HEARTS",
+   "start": 3581.987,
+   "dur": 6.635
+  },
+  {
+   "id": "P197",
+   "sec": "P5 THE TIE",
+   "start": 3590.321,
+   "dur": 15.872
+  },
+  {
+   "id": "P198",
+   "sec": "P5 THE TIE",
+   "start": 3607.443,
+   "dur": 18.389
+  },
+  {
+   "id": "P199",
+   "sec": "P5 THE TIE",
+   "start": 3627.083,
+   "dur": 18.923
+  },
+  {
+   "id": "P203",
+   "sec": "P5 VUKOVAR",
+   "start": 3647.705,
+   "dur": 15.189
+  },
+  {
+   "id": "P204",
+   "sec": "P5 VUKOVAR",
+   "start": 3664.145,
+   "dur": 19.733
+  },
+  {
+   "id": "P205",
+   "sec": "P5 VUKOVAR",
+   "start": 3685.128,
+   "dur": 16.896
+  },
+  {
+   "id": "P206",
+   "sec": "P5 VUKOVAR",
+   "start": 3703.274,
+   "dur": 16.128
+  },
+  {
+   "id": "P344",
+   "sec": "P5 END",
+   "start": 3721.102,
+   "dur": 17.152
+  },
+  {
+   "id": "P345",
+   "sec": "P5 END",
+   "start": 3739.504,
+   "dur": 10.581
+  }
+ ],
+ "sections": [
+  {
+   "sec": "P1 HOOK",
+   "t0": 0,
+   "t1": 63.563
+  },
+  {
+   "sec": "P1 DUBROVNIK",
+   "t0": 63.563,
+   "t1": 108.19
+  },
+  {
+   "sec": "P1 THIRTY DAYS",
+   "t0": 108.19,
+   "t1": 193.567
+  },
+  {
+   "sec": "P1 FREEDOM",
+   "t0": 193.567,
+   "t1": 243.271
+  },
+  {
+   "sec": "P1 QUARANTINE",
+   "t0": 243.271,
+   "t1": 309.948
+  },
+  {
+   "sec": "P1 EARTHQUAKE",
+   "t0": 309.948,
+   "t1": 360.377
+  },
+  {
+   "sec": "P1 BETRAYAL",
+   "t0": 360.377,
+   "t1": 408.033
+  },
+  {
+   "sec": "P1 THE SIEGE",
+   "t0": 408.033,
+   "t1": 543.07
+  },
+  {
+   "sec": "P1 STON",
+   "t0": 543.07,
+   "t1": 606.653
+  },
+  {
+   "sec": "P1 OYSTERS",
+   "t0": 606.653,
+   "t1": 640.537
+  },
+  {
+   "sec": "P1 THE BRIDGE",
+   "t0": 640.537,
+   "t1": 709.219
+  },
+  {
+   "sec": "P1 LASTOVO",
+   "t0": 709.219,
+   "t1": 763.211
+  },
+  {
+   "sec": "P1 END",
+   "t0": 763.211,
+   "t1": 805.843
+  },
+  {
+   "sec": "P2 HOOK",
+   "t0": 805.843,
+   "t1": 873.437
+  },
+  {
+   "sec": "P2 DIOCLETIAN",
+   "t0": 873.437,
+   "t1": 941.095
+  },
+  {
+   "sec": "P2 THE TWIST",
+   "t0": 941.095,
+   "t1": 991.845
+  },
+  {
+   "sec": "P2 THE SPHINX",
+   "t0": 991.845,
+   "t1": 1022.571
+  },
+  {
+   "sec": "P2 THE LAST EMPEROR",
+   "t0": 1022.571,
+   "t1": 1060.273
+  },
+  {
+   "sec": "P2 TROGIR",
+   "t0": 1060.273,
+   "t1": 1093.921
+  },
+  {
+   "sec": "P2 OMIS",
+   "t0": 1093.921,
+   "t1": 1143.305
+  },
+  {
+   "sec": "P2 MAKARSKA",
+   "t0": 1143.305,
+   "t1": 1178.81
+  },
+  {
+   "sec": "P2 SIBENIK",
+   "t0": 1178.81,
+   "t1": 1271.206
+  },
+  {
+   "sec": "P2 THE FLYING BISHOP",
+   "t0": 1271.206,
+   "t1": 1343.515
+  },
+  {
+   "sec": "P2 ZADAR",
+   "t0": 1343.515,
+   "t1": 1416.079
+  },
+  {
+   "sec": "P2 SEA ORGAN",
+   "t0": 1416.079,
+   "t1": 1474.628
+  },
+  {
+   "sec": "P2 END",
+   "t0": 1474.628,
+   "t1": 1515.895
+  },
+  {
+   "sec": "P3 HOOK",
+   "t0": 1515.895,
+   "t1": 1561.802
+  },
+  {
+   "sec": "P3 BRAC",
+   "t0": 1561.802,
+   "t1": 1612.359
+  },
+  {
+   "sec": "P3 HVAR",
+   "t0": 1612.359,
+   "t1": 1690.599
+  },
+  {
+   "sec": "P3 STARI GRAD",
+   "t0": 1690.599,
+   "t1": 1743.673
+  },
+  {
+   "sec": "P3 KORCULA",
+   "t0": 1743.673,
+   "t1": 1793.975
+  },
+  {
+   "sec": "P3 MLJET",
+   "t0": 1793.975,
+   "t1": 1862.763
+  },
+  {
+   "sec": "P3 VIS",
+   "t0": 1862.763,
+   "t1": 1904.369
+  },
+  {
+   "sec": "P3 KORNATI",
+   "t0": 1904.369,
+   "t1": 1956.185
+  },
+  {
+   "sec": "P3 HEART",
+   "t0": 1956.185,
+   "t1": 2012.524
+  },
+  {
+   "sec": "P3 PRIMOSTEN",
+   "t0": 2012.524,
+   "t1": 2048.818
+  },
+  {
+   "sec": "P3 PAG",
+   "t0": 2048.818,
+   "t1": 2080.44
+  },
+  {
+   "sec": "P3 GOLI OTOK",
+   "t0": 2080.44,
+   "t1": 2136.971
+  },
+  {
+   "sec": "P3 END",
+   "t0": 2136.971,
+   "t1": 2175.209
+  },
+  {
+   "sec": "P4 HOOK",
+   "t0": 2175.209,
+   "t1": 2228.689
+  },
+  {
+   "sec": "P4 PLITVICE",
+   "t0": 2228.689,
+   "t1": 2293.296
+  },
+  {
+   "sec": "P4 DON'T SWIM",
+   "t0": 2293.296,
+   "t1": 2352.152
+  },
+  {
+   "sec": "P4 BLOODY EASTER",
+   "t0": 2352.152,
+   "t1": 2389.47
+  },
+  {
+   "sec": "P4 VELEBIT",
+   "t0": 2389.47,
+   "t1": 2439.238
+  },
+  {
+   "sec": "P4 THE OLM",
+   "t0": 2439.238,
+   "t1": 2508.731
+  },
+  {
+   "sec": "P4 COWBOYS",
+   "t0": 2508.731,
+   "t1": 2558.435
+  },
+  {
+   "sec": "P4 KRKA",
+   "t0": 2558.435,
+   "t1": 2632.493
+  },
+  {
+   "sec": "P4 TESLA",
+   "t0": 2632.493,
+   "t1": 2766.036
+  },
+  {
+   "sec": "P4 THE EAGLE",
+   "t0": 2766.036,
+   "t1": 2854.485
+  },
+  {
+   "sec": "P4 END",
+   "t0": 2854.485,
+   "t1": 2893.897
+  },
+  {
+   "sec": "P5 HOOK",
+   "t0": 2893.897,
+   "t1": 2942.662
+  },
+  {
+   "sec": "P5 PULA",
+   "t0": 2942.662,
+   "t1": 3031.389
+  },
+  {
+   "sec": "P5 ROVINJ",
+   "t0": 3031.389,
+   "t1": 3122.526
+  },
+  {
+   "sec": "P5 ISTRIA HILLS",
+   "t0": 3122.526,
+   "t1": 3172.934
+  },
+  {
+   "sec": "P5 TRUFFLES",
+   "t0": 3172.934,
+   "t1": 3226.073
+  },
+  {
+   "sec": "P5 HUM",
+   "t0": 3226.073,
+   "t1": 3291.64
+  },
+  {
+   "sec": "P5 DALMATIAN",
+   "t0": 3291.64,
+   "t1": 3364.013
+  },
+  {
+   "sec": "P5 RIJEKA",
+   "t0": 3364.013,
+   "t1": 3422.89
+  },
+  {
+   "sec": "P5 ZAGREB",
+   "t0": 3422.89,
+   "t1": 3491.465
+  },
+  {
+   "sec": "P5 EARTHQUAKES",
+   "t0": 3491.465,
+   "t1": 3532.175
+  },
+  {
+   "sec": "P5 BROKEN HEARTS",
+   "t0": 3532.175,
+   "t1": 3589.721
+  },
+  {
+   "sec": "P5 THE TIE",
+   "t0": 3589.721,
+   "t1": 3647.105
+  },
+  {
+   "sec": "P5 VUKOVAR",
+   "t0": 3647.105,
+   "t1": 3720.502
+  },
+  {
+   "sec": "P5 END",
+   "t0": 3720.502,
+   "t1": 3757.085
+  }
+ ]
+}
