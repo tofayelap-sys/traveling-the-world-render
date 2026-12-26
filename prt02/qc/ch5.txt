@@ -1,0 +1,4 @@
+ch5 plan 602.72 file 602.520000,1971193991
+INCUT P165 lvi shot@123.5 cut+5.48 of 5.736 start 12.7
+INCUT P545 lvc2 shot@164.9 cut+0.80 of 5.536 start 16.44
+INCUT P544 az15 shot@591.2 cut+5.60 of 5.747 start 6.45
