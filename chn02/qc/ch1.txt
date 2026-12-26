@@ -1,0 +1,95 @@
+ch1 plan 772.48 file 772.458000,2108263250
+INCUT P019 beijing2 shot@298.2 cut+0.16 of 5.293 start 0.3
+INCUT P020 tianjin5 shot@303.5 cut+0.16 of 6.076 start 0.3
+INCUT P020 cmount2 shot@309.6 cut+0.16 of 6.075 start 0.3
+INCUT P021 tianjin9 shot@315.6 cut+0.16 of 5.984 start 0.3
+INCUT P021 chongqing4 shot@321.6 cut+0.16 of 5.984 start 5.02
+INCUT P022 shenzhen11 shot@327.6 cut+0.16 of 3.992 start 0.3
+INCUT P022 shenzhen12 shot@331.6 cut+0.16 of 3.993 start 0.3
+INCUT P023 shenzhen13 shot@335.6 cut+0.16 of 5.039 start 0.3
+INCUT P023 shenzhen17 shot@345.7 cut+0.16 of 5.039 start 0.3
+INCUT P024 village2 shot@350.8 cut+0.16 of 6.897 start 0.3
+INCUT P024 shenzhen2 shot@357.6 cut+0.16 of 6.897 start 0.3
+INCUT P025 shenzhen21 shot@364.5 cut+0.16 of 5.16 start 0.3
+INCUT P025 shenzhen22 shot@369.7 cut+0.16 of 5.16 start 0.3
+INCUT P025 shenzhen20 shot@374.8 cut+0.16 of 5.159 start 0.3
+INCUT P026 shenzhen2 shot@380.0 cut+0.16 of 5.864 start 7.7
+INCUT P026 cdrone15 shot@385.9 cut+0.16 of 5.864 start 0.3
+INCUT P026 shenzhen18 shot@391.8 cut+0.16 of 5.863 start 0.3
+INCUT P027 liriver6 shot@397.6 cut+0.16 of 5.653 start 0.3
+INCUT P027 shenzhen8 shot@403.3 cut+0.16 of 5.653 start 0.3
+INCUT P027 ebus3 shot@408.9 cut+0.16 of 5.654 start 0.3
+INCUT P028 fujian9 shot@414.6 cut+0.16 of 5.791 start 0.3
+INCUT P028 concrete2 shot@420.4 cut+0.16 of 5.791 start 0.3
+INCUT P028 macau4 shot@426.2 cut+0.16 of 5.79 start 0.3
+INCUT P029 ccrane10 shot@432.0 cut+0.16 of 5.649 start 0.3
+INCUT P029 tianjin15 shot@437.6 cut+0.16 of 5.649 start 0.3
+INCUT P030 macau6 shot@443.2 cut+0.20 of 5.802 start 0.3
+INCUT P030 macau5 shot@449.0 cut+0.20 of 5.802 start 0.3
+INCUT P030 fujian9 shot@454.8 cut+0.20 of 5.803 start 6.59
+INCUT P031 shsky5 shot@460.6 cut+0.20 of 4.056 start 0.3
+INCUT P031 shanghai7 shot@464.7 cut+0.20 of 4.057 start 0.3
+INCUT P032 shanghai12 shot@468.7 cut+0.24 of 6.662 start 0.3
+INCUT P032 shanghai5 shot@475.4 cut+0.20 of 6.663 start 0.3
+INCUT P033 shanghai1 shot@482.1 cut+0.20 of 5.212 start 0.3
+INCUT P033 shanghai10 shot@487.3 cut+0.24 of 5.211 start 0.3
+INCUT P034 shanghai16 shot@492.5 cut+0.24 of 5.131 start 0.3
+INCUT P034 shsky12 shot@497.6 cut+0.28 of 5.131 start 0.3
+INCUT P034 shsky5 shot@502.7 cut+0.28 of 5.131 start 4.86
+INCUT P034 shsky7 shot@507.8 cut+0.28 of 5.129 start 0.3
+INCUT P250 elev2 shot@513.0 cut+0.28 of 6.308 start 0.3
+INCUT P250 cdrone5 shot@519.3 cut+0.28 of 6.307 start 0.3
+INCUT P251 fireworks3 shot@525.6 cut+0.28 of 6.431 start 0.3
+INCUT P251 fireworks3 shot@525.6 cut+0.36 of 6.431 start 0.3
+INCUT P251 fireworks3 shot@525.6 cut+2.56 of 6.431 start 0.3
+INCUT P252 taichi1 shot@538.5 cut+0.28 of 4.625 start 0.3
+INCUT P252 taichi6 shot@543.1 cut+0.28 of 4.625 start 0.3
+INCUT P252 taichi20 shot@547.8 cut+0.28 of 4.624 start 0.3
+INCUT P253 taichi5 shot@552.4 cut+0.28 of 5.781 start 0.3
+INCUT P253 taichi4 shot@558.2 cut+0.28 of 5.781 start 0.3
+INCUT P253 taichi17 shot@564.0 cut+0.28 of 5.781 start 0.3
+INCUT P254 lantern2 shot@569.8 cut+0.28 of 6.18 start 0.3
+INCUT P254 tianjin17 shot@576.0 cut+0.32 of 6.179 start 0.3
+INCUT P255 market12 shot@582.1 cut+0.32 of 5.83 start 0.3
+INCUT P255 lantern15 shot@588.0 cut+0.32 of 5.83 start 0.3
+INCUT P256 village6 shot@593.8 cut+0.32 of 5.006 start 0.3
+INCUT P256 lantern20 shot@598.8 cut+0.36 of 5.006 start 0.3
+INCUT P256 ccrane10 shot@603.8 cut+0.36 of 5.006 start 6.45
+INCUT P256 lantern8 shot@608.8 cut+0.36 of 5.006 start 0.3
+INCUT P257 dragon4 shot@613.8 cut+0.40 of 5.778 start 0.3
+INCUT P257 dragon7 shot@619.6 cut+0.40 of 5.778 start 0.3
+INCUT P257 fireworks13 shot@625.3 cut+0.36 of 5.779 start 7.23
+INCUT P257 fireworks13 shot@625.3 cut+0.44 of 5.779 start 7.23
+INCUT P258 fireworks22 shot@631.1 cut+0.44 of 5.482 start 0.3
+INCUT P258 dragon19 shot@636.6 cut+0.44 of 5.482 start 0.3
+INCUT P258 lantern16 shot@642.0 cut+0.44 of 5.483 start 0.3
+INCUT P259 baby5 shot@647.5 cut+0.48 of 4.356 start 0.3
+INCUT P259 market10 shot@651.9 cut+0.48 of 4.355 start 0.3
+INCUT P260 baby3 shot@656.2 cut+0.48 of 5.43 start 0.3
+INCUT P260 playg4 shot@661.7 cut+0.44 of 5.43 start 0.3
+INCUT P260 beijing7 shot@667.1 cut+0.44 of 5.43 start 0.3
+INCUT P261 luoyang2 shot@672.6 cut+0.44 of 5.992 start 0.3
+INCUT P261 playg6 shot@678.6 cut+0.44 of 5.992 start 0.3
+INCUT P261 beijing6 shot@684.6 cut+0.40 of 5.991 start 0.3
+INCUT P262 granny4 shot@690.6 cut+0.40 of 6.831 start 0.3
+INCUT P262 robot1 shot@697.4 cut+0.40 of 6.831 start 0.3
+INCUT P262 robot2 shot@704.2 cut+0.40 of 6.831 start 0.3
+INCUT P263 luoyang8 shot@711.1 cut+0.40 of 6.688 start 0.3
+INCUT P263 baby5 shot@717.8 cut+0.44 of 6.687 start 5.16
+INCUT P267 chongqing5 shot@724.4 cut+0.44 of 5.321 start 10.25
+INCUT P267 monorail5 shot@729.8 cut+0.44 of 5.321 start 13.98
+INCUT P267 market5 shot@735.1 cut+0.44 of 5.322 start 0.3
+INCUT P268 chongqing20 shot@740.4 cut+0.48 of 5.404 start 5.21
+INCUT P268 chongqing4 shot@745.8 cut+0.48 of 5.404 start 10.31
+INCUT P403 chongqing20 shot@751.2 cut+0.48 of 5.318 start 10.03
+INCUT P403 chongqing4 shot@756.5 cut+0.48 of 5.318 start 15.13
+INCUT P403 chongqing2 shot@761.8 cut+0.48 of 5.318 start 0.3
+INCUT P403 chongqing1 shot@767.2 cut+0.48 of 5.317 start 0.3
+BLACK black_start:199.8 black_end:200 black_duration:0.2
+BLACK black_start:200.04 black_end:200.68 black_duration:0.64
+BLACK black_start:200.92 black_end:201.88 black_duration:0.96
+BLACK black_start:201.92 black_end:204.16 black_duration:2.24
+BLACK black_start:531.52 black_end:531.72 black_duration:0.2
+BLACK black_start:533.72 black_end:533.96 black_duration:0.24
+BLACK black_start:537.56 black_end:538.36 black_duration:0.8
+BLACK black_start:629.16 black_end:629.76 black_duration:0.6
