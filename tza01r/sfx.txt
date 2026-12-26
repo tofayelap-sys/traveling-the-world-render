@@ -1,0 +1,39 @@
+lionroar	lion roar	lion
+lionroar2	Panthera leo	leo|lion
+hyena	hyena	hyena|crocuta
+hippo	hippopotamus	hippo
+zebra	zebra sound	zebra|quagga
+gnu	wildebeest	wildebeest|gnu|connochaetes
+cattle	cows mooing	cow|cattle|moo
+goat	goat bleating	goat
+flamingo	flamingo	flamingo|phoenico
+savanna	savanna ambience birds	savann|kenya|tanzania|serengeti|africa
+kenya	Kenya birds dawn	kenya|dawn|bird
+fisheagle	fish eagle	eagle
+chimp	chimpanzee	chimp|troglodytes
+baboon	baboon	baboon|papio
+beesw	bees buzzing	bee
+crocodile	crocodile	crocod|alligator
+whistleman	human whistling	whistl
+djembe	djembe	djembe
+africandrum	african drums	drum
+morse	morse code	morse
+siren	police siren	siren
+cannonf	cannon fire	cannon|artillery
+rifle	rifle shot	rifle|gun|shot
+steamship	steam ship whistle	steam|ship|whistle
+trainel	electric train passing	train
+crowdst	stadium crowd cheering	crowd|stadium|cheer|applause
+applause	applause	applause|clap
+callprayer	adhan	adhan|azan|call to prayer
+market	african market ambience	market
+motorcycle	motorcycle passing	motorcycle|motorbike
+footsteps	footsteps gravel	footstep|walking
+snowsteps	walking in snow	snow
+digging	digging shovel	dig|shovel|pickaxe
+rat	rat squeak	rat|rodent|mouse
+hooves	horses galloping	hoov|gallop|horse
+volcano	volcano eruption	volcan|erupt
+typewriter	typewriter	typewriter
+frogsn	frogs chorus	frog
+crickets2	crickets night	cricket|night

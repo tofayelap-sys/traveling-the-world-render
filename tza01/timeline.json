@@ -1,0 +1,1647 @@
+{
+ "total": 3642.552,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "P1 COLD OPEN",
+   "start": 2.5,
+   "dur": 16.32
+  },
+  {
+   "id": "P002",
+   "sec": "P1 COLD OPEN",
+   "start": 20.07,
+   "dur": 13.013
+  },
+  {
+   "id": "P003",
+   "sec": "P1 COLD OPEN",
+   "start": 34.333,
+   "dur": 14.485
+  },
+  {
+   "id": "P004",
+   "sec": "P1 PROMISE",
+   "start": 50.519,
+   "dur": 14.891
+  },
+  {
+   "id": "P005",
+   "sec": "P1 PROMISE",
+   "start": 66.659,
+   "dur": 18.24
+  },
+  {
+   "id": "P006",
+   "sec": "P1 PROMISE",
+   "start": 86.149,
+   "dur": 12.8
+  },
+  {
+   "id": "P007",
+   "sec": "P1 PROMISE",
+   "start": 100.199,
+   "dur": 13.589
+  },
+  {
+   "id": "P008",
+   "sec": "P1 SERENGETI",
+   "start": 115.489,
+   "dur": 12.16
+  },
+  {
+   "id": "P009",
+   "sec": "P1 SERENGETI",
+   "start": 128.899,
+   "dur": 17.984
+  },
+  {
+   "id": "P010",
+   "sec": "P1 SERENGETI",
+   "start": 148.133,
+   "dur": 18.816
+  },
+  {
+   "id": "P011",
+   "sec": "P1 BIRTHDAY",
+   "start": 168.649,
+   "dur": 11.691
+  },
+  {
+   "id": "P012",
+   "sec": "P1 BIRTHDAY",
+   "start": 181.589,
+   "dur": 12.587
+  },
+  {
+   "id": "P013",
+   "sec": "P1 BIRTHDAY",
+   "start": 195.426,
+   "dur": 15.872
+  },
+  {
+   "id": "P014",
+   "sec": "P1 WHY THEY RUN",
+   "start": 212.998,
+   "dur": 18.091
+  },
+  {
+   "id": "P015",
+   "sec": "P1 WHY THEY RUN",
+   "start": 232.339,
+   "dur": 9.664
+  },
+  {
+   "id": "P016",
+   "sec": "P1 RIVER",
+   "start": 243.703,
+   "dur": 9.323
+  },
+  {
+   "id": "P017",
+   "sec": "P1 RIVER",
+   "start": 254.275,
+   "dur": 11.477
+  },
+  {
+   "id": "P018",
+   "sec": "P1 RIVER",
+   "start": 267.003,
+   "dur": 16.768
+  },
+  {
+   "id": "P019",
+   "sec": "P1 RIVER",
+   "start": 285.021,
+   "dur": 11.243
+  },
+  {
+   "id": "P020",
+   "sec": "P1 ALMOST GONE",
+   "start": 297.963,
+   "dur": 16.597
+  },
+  {
+   "id": "P021",
+   "sec": "P1 ALMOST GONE",
+   "start": 315.811,
+   "dur": 22.016
+  },
+  {
+   "id": "P022",
+   "sec": "P1 ALMOST GONE",
+   "start": 339.077,
+   "dur": 16.171
+  },
+  {
+   "id": "P023",
+   "sec": "P1 ZEBRA PLANE",
+   "start": 356.947,
+   "dur": 19.691
+  },
+  {
+   "id": "P024",
+   "sec": "P1 ZEBRA PLANE",
+   "start": 377.888,
+   "dur": 19.541
+  },
+  {
+   "id": "P025",
+   "sec": "P1 ZEBRA PLANE",
+   "start": 398.679,
+   "dur": 10.944
+  },
+  {
+   "id": "P026",
+   "sec": "P1 THE FLY",
+   "start": 411.323,
+   "dur": 16.021
+  },
+  {
+   "id": "P027",
+   "sec": "P1 THE FLY",
+   "start": 428.595,
+   "dur": 9.984
+  },
+  {
+   "id": "P028",
+   "sec": "P1 END",
+   "start": 440.279,
+   "dur": 7.787
+  },
+  {
+   "id": "P029",
+   "sec": "P2 COLD OPEN",
+   "start": 449.765,
+   "dur": 12.928
+  },
+  {
+   "id": "P030",
+   "sec": "P2 NGORONGORO",
+   "start": 464.393,
+   "dur": 18.048
+  },
+  {
+   "id": "P031",
+   "sec": "P2 NGORONGORO",
+   "start": 483.691,
+   "dur": 15.083
+  },
+  {
+   "id": "P032",
+   "sec": "P2 NGORONGORO",
+   "start": 500.024,
+   "dur": 12.501
+  },
+  {
+   "id": "P033",
+   "sec": "P2 NGORONGORO",
+   "start": 513.775,
+   "dur": 13.76
+  },
+  {
+   "id": "P034",
+   "sec": "P2 LIONS IN A BOWL",
+   "start": 529.235,
+   "dur": 18.923
+  },
+  {
+   "id": "P035",
+   "sec": "P2 LIONS IN A BOWL",
+   "start": 549.408,
+   "dur": 17.536
+  },
+  {
+   "id": "P036",
+   "sec": "P2 LION",
+   "start": 568.644,
+   "dur": 16.939
+  },
+  {
+   "id": "P037",
+   "sec": "P2 LION",
+   "start": 586.833,
+   "dur": 14.229
+  },
+  {
+   "id": "P038",
+   "sec": "P2 HYENA",
+   "start": 602.762,
+   "dur": 18.304
+  },
+  {
+   "id": "P039",
+   "sec": "P2 HYENA",
+   "start": 622.316,
+   "dur": 15.211
+  },
+  {
+   "id": "P040",
+   "sec": "P2 RHINO",
+   "start": 639.227,
+   "dur": 14.379
+  },
+  {
+   "id": "P041",
+   "sec": "P2 RHINO",
+   "start": 654.855,
+   "dur": 21.803
+  },
+  {
+   "id": "P042",
+   "sec": "P2 ELEPHANT",
+   "start": 678.358,
+   "dur": 21.589
+  },
+  {
+   "id": "P043",
+   "sec": "P2 ELEPHANT",
+   "start": 701.197,
+   "dur": 15.829
+  },
+  {
+   "id": "P044",
+   "sec": "P2 ELEPHANT",
+   "start": 718.277,
+   "dur": 22.613
+  },
+  {
+   "id": "P045",
+   "sec": "P2 BAOBAB",
+   "start": 742.59,
+   "dur": 18.048
+  },
+  {
+   "id": "P046",
+   "sec": "P2 BAOBAB",
+   "start": 761.888,
+   "dur": 14.976
+  },
+  {
+   "id": "P047",
+   "sec": "P2 TREE LIONS",
+   "start": 778.564,
+   "dur": 15.104
+  },
+  {
+   "id": "P048",
+   "sec": "P2 TREE LIONS",
+   "start": 794.918,
+   "dur": 18.027
+  },
+  {
+   "id": "P049",
+   "sec": "P2 DUNG BEETLE",
+   "start": 814.645,
+   "dur": 16.683
+  },
+  {
+   "id": "P050",
+   "sec": "P2 DUNG BEETLE",
+   "start": 832.577,
+   "dur": 18.219
+  },
+  {
+   "id": "P051",
+   "sec": "P2 LEOPARD CHEETAH",
+   "start": 852.496,
+   "dur": 18.773
+  },
+  {
+   "id": "P052",
+   "sec": "P2 LEOPARD CHEETAH",
+   "start": 872.519,
+   "dur": 11.563
+  },
+  {
+   "id": "P053",
+   "sec": "P2 LEOPARD CHEETAH",
+   "start": 885.332,
+   "dur": 20.629
+  },
+  {
+   "id": "P054",
+   "sec": "P2 WARTHOG",
+   "start": 907.661,
+   "dur": 14.165
+  },
+  {
+   "id": "P055",
+   "sec": "P2 WARTHOG",
+   "start": 923.077,
+   "dur": 15.275
+  },
+  {
+   "id": "P056",
+   "sec": "P2 HIPPO",
+   "start": 940.051,
+   "dur": 20.864
+  },
+  {
+   "id": "P057",
+   "sec": "P2 END",
+   "start": 962.615,
+   "dur": 19.264
+  },
+  {
+   "id": "P058",
+   "sec": "P3 COLD OPEN",
+   "start": 983.579,
+   "dur": 16.811
+  },
+  {
+   "id": "P059",
+   "sec": "P3 NATRON",
+   "start": 1002.09,
+   "dur": 14.08
+  },
+  {
+   "id": "P060",
+   "sec": "P3 NATRON",
+   "start": 1017.42,
+   "dur": 17.259
+  },
+  {
+   "id": "P061",
+   "sec": "P3 NATRON",
+   "start": 1035.929,
+   "dur": 12.885
+  },
+  {
+   "id": "P062",
+   "sec": "P3 FLAMINGO",
+   "start": 1050.514,
+   "dur": 15.915
+  },
+  {
+   "id": "P063",
+   "sec": "P3 FLAMINGO",
+   "start": 1067.679,
+   "dur": 12.011
+  },
+  {
+   "id": "P064",
+   "sec": "P3 FLAMINGO",
+   "start": 1080.939,
+   "dur": 9.963
+  },
+  {
+   "id": "P065",
+   "sec": "P3 LENGAI",
+   "start": 1092.602,
+   "dur": 14.997
+  },
+  {
+   "id": "P066",
+   "sec": "P3 LENGAI",
+   "start": 1108.849,
+   "dur": 21.611
+  },
+  {
+   "id": "P067",
+   "sec": "P3 LENGAI",
+   "start": 1131.71,
+   "dur": 18.432
+  },
+  {
+   "id": "P068",
+   "sec": "P3 SANDS",
+   "start": 1151.842,
+   "dur": 22.933
+  },
+  {
+   "id": "P069",
+   "sec": "P3 MAASAI",
+   "start": 1176.475,
+   "dur": 22.315
+  },
+  {
+   "id": "P070",
+   "sec": "P3 MAASAI",
+   "start": 1200.04,
+   "dur": 15.211
+  },
+  {
+   "id": "P071",
+   "sec": "P3 MAASAI",
+   "start": 1216.501,
+   "dur": 25.195
+  },
+  {
+   "id": "P072",
+   "sec": "P3 HADZA",
+   "start": 1243.395,
+   "dur": 19.349
+  },
+  {
+   "id": "P073",
+   "sec": "P3 HADZA",
+   "start": 1263.995,
+   "dur": 16.704
+  },
+  {
+   "id": "P074",
+   "sec": "P3 HADZA",
+   "start": 1281.949,
+   "dur": 13.675
+  },
+  {
+   "id": "P075",
+   "sec": "P3 HADZA",
+   "start": 1296.873,
+   "dur": 20.437
+  },
+  {
+   "id": "P076",
+   "sec": "P3 TIME",
+   "start": 1319.011,
+   "dur": 18.624
+  },
+  {
+   "id": "P077",
+   "sec": "P3 TIME",
+   "start": 1338.885,
+   "dur": 13.952
+  },
+  {
+   "id": "P078",
+   "sec": "P3 TANZANITE",
+   "start": 1354.537,
+   "dur": 17.792
+  },
+  {
+   "id": "P079",
+   "sec": "P3 TANZANITE",
+   "start": 1373.579,
+   "dur": 13.931
+  },
+  {
+   "id": "P080",
+   "sec": "P3 TANZANITE",
+   "start": 1388.759,
+   "dur": 13.952
+  },
+  {
+   "id": "P081",
+   "sec": "P3 TANZANITE",
+   "start": 1403.961,
+   "dur": 23.659
+  },
+  {
+   "id": "P082",
+   "sec": "P3 END",
+   "start": 1429.32,
+   "dur": 12.245
+  },
+  {
+   "id": "P083",
+   "sec": "P4 COLD OPEN",
+   "start": 1443.265,
+   "dur": 20.075
+  },
+  {
+   "id": "P084",
+   "sec": "P4 KILIMANJARO",
+   "start": 1465.04,
+   "dur": 14.357
+  },
+  {
+   "id": "P085",
+   "sec": "P4 KILIMANJARO",
+   "start": 1480.647,
+   "dur": 9.515
+  },
+  {
+   "id": "P086",
+   "sec": "P4 KILIMANJARO",
+   "start": 1491.412,
+   "dur": 10.624
+  },
+  {
+   "id": "P087",
+   "sec": "P4 FIVE WORLDS",
+   "start": 1503.736,
+   "dur": 14.997
+  },
+  {
+   "id": "P088",
+   "sec": "P4 FIVE WORLDS",
+   "start": 1519.983,
+   "dur": 16.107
+  },
+  {
+   "id": "P089",
+   "sec": "P4 FIVE WORLDS",
+   "start": 1537.34,
+   "dur": 17.6
+  },
+  {
+   "id": "P090",
+   "sec": "P4 FIVE WORLDS",
+   "start": 1556.19,
+   "dur": 4.864
+  },
+  {
+   "id": "P091",
+   "sec": "P4 SUMMIT NIGHT",
+   "start": 1562.754,
+   "dur": 18.069
+  },
+  {
+   "id": "P092",
+   "sec": "P4 SUMMIT NIGHT",
+   "start": 1582.073,
+   "dur": 18.027
+  },
+  {
+   "id": "P093",
+   "sec": "P4 SUMMIT NIGHT",
+   "start": 1601.35,
+   "dur": 8.107
+  },
+  {
+   "id": "P094",
+   "sec": "P4 PORTERS",
+   "start": 1611.157,
+   "dur": 17.728
+  },
+  {
+   "id": "P095",
+   "sec": "P4 PORTERS",
+   "start": 1630.135,
+   "dur": 11.883
+  },
+  {
+   "id": "P096",
+   "sec": "P4 LEOPARD",
+   "start": 1643.717,
+   "dur": 13.099
+  },
+  {
+   "id": "P097",
+   "sec": "P4 LEOPARD",
+   "start": 1658.066,
+   "dur": 22.699
+  },
+  {
+   "id": "P098",
+   "sec": "P4 FIRST UP",
+   "start": 1682.465,
+   "dur": 18.432
+  },
+  {
+   "id": "P099",
+   "sec": "P4 FIRST UP",
+   "start": 1702.147,
+   "dur": 24.576
+  },
+  {
+   "id": "P100",
+   "sec": "P4 CANDLE",
+   "start": 1728.423,
+   "dur": 20.117
+  },
+  {
+   "id": "P101",
+   "sec": "P4 CANDLE",
+   "start": 1749.79,
+   "dur": 14.144
+  },
+  {
+   "id": "P102",
+   "sec": "P4 ICE",
+   "start": 1765.634,
+   "dur": 15.701
+  },
+  {
+   "id": "P103",
+   "sec": "P4 ICE",
+   "start": 1782.585,
+   "dur": 9.237
+  },
+  {
+   "id": "P104",
+   "sec": "P4 COFFEE",
+   "start": 1793.523,
+   "dur": 23.467
+  },
+  {
+   "id": "P105",
+   "sec": "P4 RATS",
+   "start": 1818.689,
+   "dur": 11.861
+  },
+  {
+   "id": "P106",
+   "sec": "P4 RATS",
+   "start": 1831.801,
+   "dur": 15.509
+  },
+  {
+   "id": "P107",
+   "sec": "P4 RATS",
+   "start": 1848.56,
+   "dur": 23.211
+  },
+  {
+   "id": "P108",
+   "sec": "P4 END",
+   "start": 1873.471,
+   "dur": 16.704
+  },
+  {
+   "id": "P109",
+   "sec": "P5 COLD OPEN",
+   "start": 1891.875,
+   "dur": 18.88
+  },
+  {
+   "id": "P110",
+   "sec": "P5 GOODALL",
+   "start": 1912.455,
+   "dur": 19.243
+  },
+  {
+   "id": "P111",
+   "sec": "P5 GOODALL",
+   "start": 1932.947,
+   "dur": 13.504
+  },
+  {
+   "id": "P112",
+   "sec": "P5 GOODALL",
+   "start": 1947.701,
+   "dur": 19.712
+  },
+  {
+   "id": "P113",
+   "sec": "P5 CHIMP WAR",
+   "start": 1969.113,
+   "dur": 20.267
+  },
+  {
+   "id": "P114",
+   "sec": "P5 CHIMP WAR",
+   "start": 1990.63,
+   "dur": 17.493
+  },
+  {
+   "id": "P115",
+   "sec": "P5 TANGANYIKA",
+   "start": 2009.823,
+   "dur": 21.589
+  },
+  {
+   "id": "P116",
+   "sec": "P5 TANGANYIKA",
+   "start": 2032.663,
+   "dur": 20.459
+  },
+  {
+   "id": "P117",
+   "sec": "P5 PRESUME",
+   "start": 2054.821,
+   "dur": 23.339
+  },
+  {
+   "id": "P118",
+   "sec": "P5 PRESUME",
+   "start": 2079.41,
+   "dur": 18.475
+  },
+  {
+   "id": "P119",
+   "sec": "P5 PRESUME",
+   "start": 2099.135,
+   "dur": 12.096
+  },
+  {
+   "id": "P120",
+   "sec": "P5 LIEMBA",
+   "start": 2112.931,
+   "dur": 21.653
+  },
+  {
+   "id": "P121",
+   "sec": "P5 LIEMBA",
+   "start": 2135.834,
+   "dur": 14.976
+  },
+  {
+   "id": "P122",
+   "sec": "P5 LIEMBA",
+   "start": 2152.06,
+   "dur": 23.701
+  },
+  {
+   "id": "P123",
+   "sec": "P5 BATTLE LAKE",
+   "start": 2177.461,
+   "dur": 16.704
+  },
+  {
+   "id": "P124",
+   "sec": "P5 BATTLE LAKE",
+   "start": 2195.415,
+   "dur": 19.712
+  },
+  {
+   "id": "P125",
+   "sec": "P5 BEES",
+   "start": 2216.827,
+   "dur": 18.88
+  },
+  {
+   "id": "P126",
+   "sec": "P5 BEES",
+   "start": 2236.957,
+   "dur": 18.027
+  },
+  {
+   "id": "P127",
+   "sec": "P5 BEES",
+   "start": 2256.234,
+   "dur": 22.656
+  },
+  {
+   "id": "P128",
+   "sec": "P5 WARSHIP IN THE JUNGLE",
+   "start": 2280.59,
+   "dur": 20.117
+  },
+  {
+   "id": "P129",
+   "sec": "P5 WARSHIP IN THE JUNGLE",
+   "start": 2301.957,
+   "dur": 16.341
+  },
+  {
+   "id": "P130",
+   "sec": "P5 WARSHIP IN THE JUNGLE",
+   "start": 2319.549,
+   "dur": 14.037
+  },
+  {
+   "id": "P131",
+   "sec": "P5 PEANUTS",
+   "start": 2335.286,
+   "dur": 18.197
+  },
+  {
+   "id": "P132",
+   "sec": "P5 PEANUTS",
+   "start": 2354.733,
+   "dur": 20.48
+  },
+  {
+   "id": "P133",
+   "sec": "P5 PEANUTS",
+   "start": 2376.463,
+   "dur": 14.421
+  },
+  {
+   "id": "P134",
+   "sec": "P5 WILD SOUTH",
+   "start": 2392.585,
+   "dur": 16.021
+  },
+  {
+   "id": "P135",
+   "sec": "P5 WILD SOUTH",
+   "start": 2409.856,
+   "dur": 20.992
+  },
+  {
+   "id": "P136",
+   "sec": "P5 WILD SOUTH",
+   "start": 2432.098,
+   "dur": 6.4
+  },
+  {
+   "id": "P137",
+   "sec": "P5 KATAVI",
+   "start": 2440.198,
+   "dur": 19.648
+  },
+  {
+   "id": "P138",
+   "sec": "P5 KATAVI",
+   "start": 2461.096,
+   "dur": 17.515
+  },
+  {
+   "id": "P139",
+   "sec": "P5 END",
+   "start": 2480.311,
+   "dur": 15.531
+  },
+  {
+   "id": "P140",
+   "sec": "P6 COLD OPEN",
+   "start": 2497.541,
+   "dur": 14.485
+  },
+  {
+   "id": "P141",
+   "sec": "P6 SHORTEST WAR",
+   "start": 2513.727,
+   "dur": 18.048
+  },
+  {
+   "id": "P142",
+   "sec": "P6 SHORTEST WAR",
+   "start": 2533.025,
+   "dur": 18.176
+  },
+  {
+   "id": "P143",
+   "sec": "P6 SHORTEST WAR",
+   "start": 2552.451,
+   "dur": 14.485
+  },
+  {
+   "id": "P144",
+   "sec": "P6 STONE TOWN",
+   "start": 2568.636,
+   "dur": 16.405
+  },
+  {
+   "id": "P145",
+   "sec": "P6 STONE TOWN",
+   "start": 2586.291,
+   "dur": 21.397
+  },
+  {
+   "id": "P146",
+   "sec": "P6 DOORS",
+   "start": 2609.389,
+   "dur": 21.099
+  },
+  {
+   "id": "P147",
+   "sec": "P6 FREDDIE",
+   "start": 2632.187,
+   "dur": 22.059
+  },
+  {
+   "id": "P148",
+   "sec": "P6 FREDDIE",
+   "start": 2655.496,
+   "dur": 3.008
+  },
+  {
+   "id": "P149",
+   "sec": "P6 PRINCESS",
+   "start": 2660.204,
+   "dur": 17.109
+  },
+  {
+   "id": "P150",
+   "sec": "P6 PRINCESS",
+   "start": 2678.563,
+   "dur": 23.424
+  },
+  {
+   "id": "P151",
+   "sec": "P6 HOUSE OF WONDERS",
+   "start": 2703.687,
+   "dur": 16.725
+  },
+  {
+   "id": "P152",
+   "sec": "P6 HOUSE OF WONDERS",
+   "start": 2721.663,
+   "dur": 15.872
+  },
+  {
+   "id": "P153",
+   "sec": "P6 SLAVES",
+   "start": 2739.235,
+   "dur": 20.821
+  },
+  {
+   "id": "P154",
+   "sec": "P6 SLAVES",
+   "start": 2761.306,
+   "dur": 14.699
+  },
+  {
+   "id": "P155",
+   "sec": "P6 SLAVES",
+   "start": 2777.255,
+   "dur": 10.667
+  },
+  {
+   "id": "P156",
+   "sec": "P6 CLOVES",
+   "start": 2789.621,
+   "dur": 21.184
+  },
+  {
+   "id": "P157",
+   "sec": "P6 BEACH",
+   "start": 2812.505,
+   "dur": 17.749
+  },
+  {
+   "id": "P158",
+   "sec": "P6 BEACH",
+   "start": 2831.505,
+   "dur": 20.117
+  },
+  {
+   "id": "P159",
+   "sec": "P6 BEACH",
+   "start": 2852.872,
+   "dur": 11.84
+  },
+  {
+   "id": "P160",
+   "sec": "P6 TORTOISE",
+   "start": 2866.412,
+   "dur": 16.235
+  },
+  {
+   "id": "P161",
+   "sec": "P6 TORTOISE",
+   "start": 2883.897,
+   "dur": 25.067
+  },
+  {
+   "id": "P162",
+   "sec": "P6 MONKEY",
+   "start": 2910.663,
+   "dur": 14.912
+  },
+  {
+   "id": "P163",
+   "sec": "P6 MONKEY",
+   "start": 2926.825,
+   "dur": 14.229
+  },
+  {
+   "id": "P164",
+   "sec": "P6 WHALE SHARK",
+   "start": 2942.755,
+   "dur": 19.819
+  },
+  {
+   "id": "P165",
+   "sec": "P6 KILWA",
+   "start": 2964.273,
+   "dur": 20.587
+  },
+  {
+   "id": "P166",
+   "sec": "P6 KILWA",
+   "start": 2986.11,
+   "dur": 25.024
+  },
+  {
+   "id": "P167",
+   "sec": "P6 END",
+   "start": 3012.834,
+   "dur": 14.805
+  },
+  {
+   "id": "P168",
+   "sec": "P7 COLD OPEN",
+   "start": 3029.339,
+   "dur": 19.392
+  },
+  {
+   "id": "P169",
+   "sec": "P7 NAME",
+   "start": 3050.431,
+   "dur": 12.672
+  },
+  {
+   "id": "P170",
+   "sec": "P7 NAME",
+   "start": 3064.353,
+   "dur": 17.045
+  },
+  {
+   "id": "P171",
+   "sec": "P7 NAME",
+   "start": 3082.649,
+   "dur": 9.963
+  },
+  {
+   "id": "P172",
+   "sec": "P7 SWAHILI",
+   "start": 3094.311,
+   "dur": 17.792
+  },
+  {
+   "id": "P173",
+   "sec": "P7 SWAHILI",
+   "start": 3113.353,
+   "dur": 7.147
+  },
+  {
+   "id": "P174",
+   "sec": "P7 HONEST",
+   "start": 3122.2,
+   "dur": 21.376
+  },
+  {
+   "id": "P175",
+   "sec": "P7 HONEST",
+   "start": 3144.826,
+   "dur": 17.643
+  },
+  {
+   "id": "P176",
+   "sec": "P7 FREEDOM",
+   "start": 3164.169,
+   "dur": 28.736
+  },
+  {
+   "id": "P177",
+   "sec": "P7 LAST PLACE",
+   "start": 3194.605,
+   "dur": 17.152
+  },
+  {
+   "id": "P178",
+   "sec": "P7 LAST PLACE",
+   "start": 3213.007,
+   "dur": 17.387
+  },
+  {
+   "id": "P179",
+   "sec": "P7 LAST PLACE",
+   "start": 3231.643,
+   "dur": 16.341
+  },
+  {
+   "id": "P180",
+   "sec": "P7 LAST PLACE",
+   "start": 3249.235,
+   "dur": 9.387
+  },
+  {
+   "id": "P181",
+   "sec": "P7 DAR",
+   "start": 3260.321,
+   "dur": 19.435
+  },
+  {
+   "id": "P182",
+   "sec": "P7 DAR",
+   "start": 3281.006,
+   "dur": 20.331
+  },
+  {
+   "id": "P183",
+   "sec": "P7 DAR",
+   "start": 3302.587,
+   "dur": 8.299
+  },
+  {
+   "id": "P184",
+   "sec": "P7 TRAIN",
+   "start": 3312.585,
+   "dur": 22.699
+  },
+  {
+   "id": "P185",
+   "sec": "P7 FOOD",
+   "start": 3336.984,
+   "dur": 23.509
+  },
+  {
+   "id": "P186",
+   "sec": "P7 FOOD",
+   "start": 3361.743,
+   "dur": 15.936
+  },
+  {
+   "id": "P187",
+   "sec": "P7 IS IT SAFE",
+   "start": 3379.379,
+   "dur": 24.533
+  },
+  {
+   "id": "P188",
+   "sec": "P7 OLDUVAI",
+   "start": 3405.613,
+   "dur": 20.117
+  },
+  {
+   "id": "P189",
+   "sec": "P7 OLDUVAI",
+   "start": 3426.98,
+   "dur": 20.779
+  },
+  {
+   "id": "P190",
+   "sec": "P7 OLDUVAI",
+   "start": 3449.009,
+   "dur": 15.872
+  },
+  {
+   "id": "P191",
+   "sec": "P7 DUNG",
+   "start": 3466.581,
+   "dur": 23.701
+  },
+  {
+   "id": "P192",
+   "sec": "P7 DUNG",
+   "start": 3491.532,
+   "dur": 15.445
+  },
+  {
+   "id": "P193",
+   "sec": "P7 FOOTPRINTS",
+   "start": 3508.677,
+   "dur": 15.893
+  },
+  {
+   "id": "P194",
+   "sec": "P7 FOOTPRINTS",
+   "start": 3525.821,
+   "dur": 16.853
+  },
+  {
+   "id": "P195",
+   "sec": "P7 FOOTPRINTS",
+   "start": 3543.924,
+   "dur": 16.533
+  },
+  {
+   "id": "P196",
+   "sec": "P7 FOOTPRINTS",
+   "start": 3561.707,
+   "dur": 19.328
+  },
+  {
+   "id": "P197",
+   "sec": "P7 FINALE",
+   "start": 3582.735,
+   "dur": 14.464
+  },
+  {
+   "id": "P198",
+   "sec": "P7 FINALE",
+   "start": 3598.449,
+   "dur": 10.432
+  },
+  {
+   "id": "P199",
+   "sec": "P7 FINALE",
+   "start": 3610.131,
+   "dur": 21.803
+  },
+  {
+   "id": "P200",
+   "sec": "P7 FINALE",
+   "start": 3633.184,
+   "dur": 2.368
+  }
+ ],
+ "sections": [
+  {
+   "sec": "P1 COLD OPEN",
+   "t0": 0,
+   "t1": 49.919
+  },
+  {
+   "sec": "P1 PROMISE",
+   "t0": 49.919,
+   "t1": 114.889
+  },
+  {
+   "sec": "P1 SERENGETI",
+   "t0": 114.889,
+   "t1": 168.049
+  },
+  {
+   "sec": "P1 BIRTHDAY",
+   "t0": 168.049,
+   "t1": 212.398
+  },
+  {
+   "sec": "P1 WHY THEY RUN",
+   "t0": 212.398,
+   "t1": 243.103
+  },
+  {
+   "sec": "P1 RIVER",
+   "t0": 243.103,
+   "t1": 297.363
+  },
+  {
+   "sec": "P1 ALMOST GONE",
+   "t0": 297.363,
+   "t1": 356.347
+  },
+  {
+   "sec": "P1 ZEBRA PLANE",
+   "t0": 356.347,
+   "t1": 410.723
+  },
+  {
+   "sec": "P1 THE FLY",
+   "t0": 410.723,
+   "t1": 439.679
+  },
+  {
+   "sec": "P1 END",
+   "t0": 439.679,
+   "t1": 449.165
+  },
+  {
+   "sec": "P2 COLD OPEN",
+   "t0": 449.165,
+   "t1": 463.793
+  },
+  {
+   "sec": "P2 NGORONGORO",
+   "t0": 463.793,
+   "t1": 528.635
+  },
+  {
+   "sec": "P2 LIONS IN A BOWL",
+   "t0": 528.635,
+   "t1": 568.044
+  },
+  {
+   "sec": "P2 LION",
+   "t0": 568.044,
+   "t1": 602.162
+  },
+  {
+   "sec": "P2 HYENA",
+   "t0": 602.162,
+   "t1": 638.627
+  },
+  {
+   "sec": "P2 RHINO",
+   "t0": 638.627,
+   "t1": 677.758
+  },
+  {
+   "sec": "P2 ELEPHANT",
+   "t0": 677.758,
+   "t1": 741.99
+  },
+  {
+   "sec": "P2 BAOBAB",
+   "t0": 741.99,
+   "t1": 777.964
+  },
+  {
+   "sec": "P2 TREE LIONS",
+   "t0": 777.964,
+   "t1": 814.045
+  },
+  {
+   "sec": "P2 DUNG BEETLE",
+   "t0": 814.045,
+   "t1": 851.896
+  },
+  {
+   "sec": "P2 LEOPARD CHEETAH",
+   "t0": 851.896,
+   "t1": 907.061
+  },
+  {
+   "sec": "P2 WARTHOG",
+   "t0": 907.061,
+   "t1": 939.451
+  },
+  {
+   "sec": "P2 HIPPO",
+   "t0": 939.451,
+   "t1": 962.015
+  },
+  {
+   "sec": "P2 END",
+   "t0": 962.015,
+   "t1": 982.979
+  },
+  {
+   "sec": "P3 COLD OPEN",
+   "t0": 982.979,
+   "t1": 1001.49
+  },
+  {
+   "sec": "P3 NATRON",
+   "t0": 1001.49,
+   "t1": 1049.914
+  },
+  {
+   "sec": "P3 FLAMINGO",
+   "t0": 1049.914,
+   "t1": 1092.002
+  },
+  {
+   "sec": "P3 LENGAI",
+   "t0": 1092.002,
+   "t1": 1151.242
+  },
+  {
+   "sec": "P3 SANDS",
+   "t0": 1151.242,
+   "t1": 1175.875
+  },
+  {
+   "sec": "P3 MAASAI",
+   "t0": 1175.875,
+   "t1": 1242.795
+  },
+  {
+   "sec": "P3 HADZA",
+   "t0": 1242.795,
+   "t1": 1318.411
+  },
+  {
+   "sec": "P3 TIME",
+   "t0": 1318.411,
+   "t1": 1353.937
+  },
+  {
+   "sec": "P3 TANZANITE",
+   "t0": 1353.937,
+   "t1": 1428.72
+  },
+  {
+   "sec": "P3 END",
+   "t0": 1428.72,
+   "t1": 1442.665
+  },
+  {
+   "sec": "P4 COLD OPEN",
+   "t0": 1442.665,
+   "t1": 1464.44
+  },
+  {
+   "sec": "P4 KILIMANJARO",
+   "t0": 1464.44,
+   "t1": 1503.136
+  },
+  {
+   "sec": "P4 FIVE WORLDS",
+   "t0": 1503.136,
+   "t1": 1562.154
+  },
+  {
+   "sec": "P4 SUMMIT NIGHT",
+   "t0": 1562.154,
+   "t1": 1610.557
+  },
+  {
+   "sec": "P4 PORTERS",
+   "t0": 1610.557,
+   "t1": 1643.117
+  },
+  {
+   "sec": "P4 LEOPARD",
+   "t0": 1643.117,
+   "t1": 1681.865
+  },
+  {
+   "sec": "P4 FIRST UP",
+   "t0": 1681.865,
+   "t1": 1727.823
+  },
+  {
+   "sec": "P4 CANDLE",
+   "t0": 1727.823,
+   "t1": 1765.034
+  },
+  {
+   "sec": "P4 ICE",
+   "t0": 1765.034,
+   "t1": 1792.923
+  },
+  {
+   "sec": "P4 COFFEE",
+   "t0": 1792.923,
+   "t1": 1818.089
+  },
+  {
+   "sec": "P4 RATS",
+   "t0": 1818.089,
+   "t1": 1872.871
+  },
+  {
+   "sec": "P4 END",
+   "t0": 1872.871,
+   "t1": 1891.275
+  },
+  {
+   "sec": "P5 COLD OPEN",
+   "t0": 1891.275,
+   "t1": 1911.855
+  },
+  {
+   "sec": "P5 GOODALL",
+   "t0": 1911.855,
+   "t1": 1968.513
+  },
+  {
+   "sec": "P5 CHIMP WAR",
+   "t0": 1968.513,
+   "t1": 2009.223
+  },
+  {
+   "sec": "P5 TANGANYIKA",
+   "t0": 2009.223,
+   "t1": 2054.221
+  },
+  {
+   "sec": "P5 PRESUME",
+   "t0": 2054.221,
+   "t1": 2112.331
+  },
+  {
+   "sec": "P5 LIEMBA",
+   "t0": 2112.331,
+   "t1": 2176.861
+  },
+  {
+   "sec": "P5 BATTLE LAKE",
+   "t0": 2176.861,
+   "t1": 2216.227
+  },
+  {
+   "sec": "P5 BEES",
+   "t0": 2216.227,
+   "t1": 2279.99
+  },
+  {
+   "sec": "P5 WARSHIP IN THE JUNGLE",
+   "t0": 2279.99,
+   "t1": 2334.686
+  },
+  {
+   "sec": "P5 PEANUTS",
+   "t0": 2334.686,
+   "t1": 2391.985
+  },
+  {
+   "sec": "P5 WILD SOUTH",
+   "t0": 2391.985,
+   "t1": 2439.598
+  },
+  {
+   "sec": "P5 KATAVI",
+   "t0": 2439.598,
+   "t1": 2479.711
+  },
+  {
+   "sec": "P5 END",
+   "t0": 2479.711,
+   "t1": 2496.941
+  },
+  {
+   "sec": "P6 COLD OPEN",
+   "t0": 2496.941,
+   "t1": 2513.127
+  },
+  {
+   "sec": "P6 SHORTEST WAR",
+   "t0": 2513.127,
+   "t1": 2568.036
+  },
+  {
+   "sec": "P6 STONE TOWN",
+   "t0": 2568.036,
+   "t1": 2608.789
+  },
+  {
+   "sec": "P6 DOORS",
+   "t0": 2608.789,
+   "t1": 2631.587
+  },
+  {
+   "sec": "P6 FREDDIE",
+   "t0": 2631.587,
+   "t1": 2659.604
+  },
+  {
+   "sec": "P6 PRINCESS",
+   "t0": 2659.604,
+   "t1": 2703.087
+  },
+  {
+   "sec": "P6 HOUSE OF WONDERS",
+   "t0": 2703.087,
+   "t1": 2738.635
+  },
+  {
+   "sec": "P6 SLAVES",
+   "t0": 2738.635,
+   "t1": 2789.021
+  },
+  {
+   "sec": "P6 CLOVES",
+   "t0": 2789.021,
+   "t1": 2811.905
+  },
+  {
+   "sec": "P6 BEACH",
+   "t0": 2811.905,
+   "t1": 2865.812
+  },
+  {
+   "sec": "P6 TORTOISE",
+   "t0": 2865.812,
+   "t1": 2910.063
+  },
+  {
+   "sec": "P6 MONKEY",
+   "t0": 2910.063,
+   "t1": 2942.155
+  },
+  {
+   "sec": "P6 WHALE SHARK",
+   "t0": 2942.155,
+   "t1": 2963.673
+  },
+  {
+   "sec": "P6 KILWA",
+   "t0": 2963.673,
+   "t1": 3012.234
+  },
+  {
+   "sec": "P6 END",
+   "t0": 3012.234,
+   "t1": 3028.739
+  },
+  {
+   "sec": "P7 COLD OPEN",
+   "t0": 3028.739,
+   "t1": 3049.831
+  },
+  {
+   "sec": "P7 NAME",
+   "t0": 3049.831,
+   "t1": 3093.711
+  },
+  {
+   "sec": "P7 SWAHILI",
+   "t0": 3093.711,
+   "t1": 3121.6
+  },
+  {
+   "sec": "P7 HONEST",
+   "t0": 3121.6,
+   "t1": 3163.569
+  },
+  {
+   "sec": "P7 FREEDOM",
+   "t0": 3163.569,
+   "t1": 3194.005
+  },
+  {
+   "sec": "P7 LAST PLACE",
+   "t0": 3194.005,
+   "t1": 3259.721
+  },
+  {
+   "sec": "P7 DAR",
+   "t0": 3259.721,
+   "t1": 3311.985
+  },
+  {
+   "sec": "P7 TRAIN",
+   "t0": 3311.985,
+   "t1": 3336.384
+  },
+  {
+   "sec": "P7 FOOD",
+   "t0": 3336.384,
+   "t1": 3378.779
+  },
+  {
+   "sec": "P7 IS IT SAFE",
+   "t0": 3378.779,
+   "t1": 3405.013
+  },
+  {
+   "sec": "P7 OLDUVAI",
+   "t0": 3405.013,
+   "t1": 3465.981
+  },
+  {
+   "sec": "P7 DUNG",
+   "t0": 3465.981,
+   "t1": 3508.077
+  },
+  {
+   "sec": "P7 FOOTPRINTS",
+   "t0": 3508.077,
+   "t1": 3582.135
+  },
+  {
+   "sec": "P7 FINALE",
+   "t0": 3582.135,
+   "t1": 3642.552
+  }
+ ]
+}

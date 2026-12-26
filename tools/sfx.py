@@ -19,22 +19,17 @@ out=open(f'{E}/sfx/licences.tsv','a')
 for line in open(f'{E}/sfx.txt'):
     line=line.strip()
     if not line or line.startswith('#'): continue
-    slug,q=line.split('|',1)
+    slug,q,*m=line.split('\t') if '\t' in line else line.split('|'); must=m[0] if m else ''   # optional 3rd field: a pattern the file title must hold
     import glob
     if glob.glob(f'{E}/sfx/{slug}.*'): continue
-    rr=api(action='query',list='search',srnamespace=6,srsearch=q+' filetype:audio',srlimit=15); res=rr.get('query',{}).get('search',[])
-    if not res: print('no results',q,str(rr)[:300]); continue
     ok=None
-    for r in res:
-        t=r['title']
-        ii=api(action='query',titles=t,prop='imageinfo',iiprop='url|size|extmetadata').get('query',{}).get('pages',{})
-        if not ii: continue
-        info=list(ii.values())[0]['imageinfo'][0]; md=info.get('extmetadata',{})
-        lic=md.get('LicenseShortName',{}).get('value','')
-        art=re.sub('<[^>]+>','',md.get('Artist',{}).get('value',''))
-        print(slug,'|',t,'|',lic,'|',art[:60])
-        if re.search(r'public domain|^pd|cc0|cc by(-sa)? ?[234]',lic,re.I) and not re.search(r'-nc|-nd',lic,re.I):
-            ok=(t,lic,art,info['url'],info['descriptionurl']); break
+    pg=api(action='query',generator='search',gsrnamespace=6,gsrsearch=q+' filetype:audio',gsrlimit=30,prop='imageinfo',iiprop='url|size|extmetadata').get('query',{}).get('pages',{})
+    for r in sorted(pg.values(),key=lambda x:x.get('index',99)):
+        t=r['title']; info=(r.get('imageinfo') or [{}])[0]; md=info.get('extmetadata',{})
+        lic=md.get('LicenseShortName',{}).get('value',''); art=re.sub('<[^>]+>','',md.get('Artist',{}).get('value','')).strip().replace('\n',' ')
+        print(slug,'|',t,'|',lic,'|',art[:50],'|',info.get('size'))
+        if ok or (must and not re.search(must,t,re.I)) or re.search(r'LL-Q|\bstory\b',t): continue
+        if re.search(r'public domain|^pd|cc0|cc by ?[234]',lic,re.I) and not re.search(r'-sa|-nc|-nd',lic,re.I) and 20000<info.get('size',0)<40e6: ok=(t,lic,art,info['url'],info['descriptionurl'])
     if not ok: print('NO PD FILE for',slug); continue
     dst=f'{E}/sfx/{slug}'+os.path.splitext(ok[3].split('?')[0])[1]
     for i in range(6):
