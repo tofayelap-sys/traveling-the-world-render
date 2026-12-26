@@ -24,7 +24,7 @@ def one(i,s):
     if s.get('note'):
         vf+=f",drawtext=fontfile={FONT}:text='{esc(s['note'])}':fontsize=34:fontcolor=white@0.78:shadowcolor=black@0.7:shadowx=2:shadowy=2:x=w-tw-90:y=h-110"
     cmd=['ffmpeg','-v','error','-y','-ss',str(s['start']),'-t',str(round(d*sp+0.5,3)),'-i',s['url'],'-an','-vf',vf,'-t',str(d),'-r','25',
-         '-c:v','libx264','-preset','fast','-crf','18','-maxrate',MAXR,'-bufsize','54M','-pix_fmt','yuv420p','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-profile:v','high','-level','5.1',
+         '-c:v','libx264','-preset','fast','-crf','18','-maxrate',MAXR,'-bufsize',BUF,'-pix_fmt','yuv420p','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-profile:v','high','-level','5.1',
          '-x264-params','keyint=50:min-keyint=25','-movflags','+faststart',out+'.tmp.mp4']
     for a in range(6):
         r=subprocess.run(cmd)
@@ -35,7 +35,8 @@ def one(i,s):
             os.rename(out+'.tmp.mp4',out); print('ok',i,s['id'],d,round(got,2),flush=True); return out
     raise SystemExit(f'segment {i} failed {s}')
 # keep the whole file under GitHub's 2 GiB asset limit, however long the chapter is
-MAXR=os.environ.get('MAXRATE') or f"{min(24.0,2.0e9*8/sum(x['dur'] for x in J['shots'])/1e6/1.1-0.3):.1f}M"; print('maxrate',MAXR)
+LONG=sum(x['dur'] for x in J['shots'])>770  # every shot starts with a full buffer: a big one pushes long videos over GitHub's 2 GB file limit
+MAXR=os.environ.get('MAXRATE') or f"{min(24.0,2.0e9*8/sum(x['dur'] for x in J['shots'])/1e6/1.1-0.3-(1.5 if LONG else 0)):.1f}M"; BUF='20M' if LONG else '54M'; print('maxrate',MAXR,BUF)
 # Wikimedia refuses many parallel range requests (429): fetch each Commons file once, slowly, then read it locally
 import hashlib,time
 os.makedirs('cache',exist_ok=True)
