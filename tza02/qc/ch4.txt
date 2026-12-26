@@ -1,0 +1,27 @@
+ch4 plan 673.28 file 673.496000,2093006397
+INCUT P133 xpeanuts6 shot@540.5 cut+0.16 of 5.291 start 0.3
+INCUT P134 xsafari3 shot@545.8 cut+0.20 of 5.841 start 6.44
+INCUT P134 xelephant5 shot@551.6 cut+0.24 of 5.841 start 5.42
+INCUT P134 hippo14 shot@557.5 cut+0.24 of 5.84 start 0.3
+INCUT P135 africanwi1 shot@563.3 cut+0.24 of 5.561 start 0.3
+INCUT P135 africanwi3 shot@568.9 cut+0.24 of 5.561 start 0.3
+INCUT P135 africanwi4 shot@574.4 cut+0.24 of 5.561 start 0.3
+INCUT P135 africanwi5 shot@580.0 cut+0.24 of 5.559 start 0.3
+INCUT P136 africanwi8 shot@585.6 cut+0.20 of 3.925 start 0.3
+INCUT P136 africanwi11 shot@589.5 cut+0.20 of 3.925 start 0.3
+INCUT P137 hippo15 shot@593.4 cut+0.20 of 5.287 start 0.3
+INCUT P137 xsafari3 shot@598.7 cut+0.20 of 5.287 start 12.78
+INCUT P137 hippo16 shot@604.0 cut+0.24 of 5.287 start 0.3
+INCUT P137 hippo17 shot@609.2 cut+0.24 of 5.287 start 0.3
+INCUT P138 crocodile6 shot@614.5 cut+0.24 of 4.741 start 0.3
+INCUT P138 crocodile8 shot@619.3 cut+0.24 of 4.741 start 0.3
+INCUT P138 xthunderst14 shot@624.0 cut+0.24 of 4.741 start 0.3
+INCUT P138 xthunderst14 shot@624.0 cut+3.36 of 4.741 start 0.3
+INCUT P138 xthunderst20 shot@628.8 cut+0.24 of 4.741 start 0.3
+INCUT P634 lakevicto10 shot@633.6 cut+0.24 of 5.394 start 0.3
+INCUT P634 laketanga1 shot@639.0 cut+0.24 of 5.394 start 6.28
+INCUT P634 laketanga13 shot@644.4 cut+0.24 of 5.394 start 0.3
+INCUT P634 lakevicto10 shot@649.8 cut+0.20 of 5.393 start 6.19
+INCUT P635 lakevicto7 shot@655.2 cut+0.20 of 6.045 start 0.3
+INCUT P635 lakevicto13 shot@661.2 cut+0.20 of 6.045 start 0.3
+INCUT P635 laketanga17 shot@667.2 cut+0.20 of 6.045 start 0.3
