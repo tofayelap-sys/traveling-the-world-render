@@ -6,6 +6,7 @@ on:
       fresh: {description: "1 = delete old release assets first", required: false, default: "0"}
       only: {description: "optional JSON list of chapters, e.g. [2,3]", required: false, default: ""}
       suffix: {description: "optional: join only, upload as BASE_<suffix>*.mp4 (never overwrites the released film)", required: false, default: ""}
+      qc: {description: "1 = only check finished files (sheets and cuts inside shots into EP/qc)", required: false, default: "0"}
 permissions:
   contents: write
 jobs:
@@ -23,7 +24,7 @@ jobs:
           gh release view "${{ inputs.ep }}-4k" >/dev/null 2>&1 || gh release create "${{ inputs.ep }}-4k" --title "${{ inputs.ep }}-4k" --notes "4K chapters"
   render:
     needs: prep
-    if: ${{ inputs.suffix == '' }}
+    if: ${{ inputs.suffix == '' && inputs.qc != '1' }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
@@ -54,9 +55,28 @@ jobs:
           git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
           git add "${{ inputs.ep }}/qc"; git commit -qm "qc ch${{ matrix.ch }}" || true
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((RANDOM%20+5)); done
+  check:
+    needs: [prep, render]
+    if: ${{ inputs.suffix == '' && !cancelled() && needs.prep.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        ch: ${{ fromJSON(needs.prep.outputs.chs) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core python3-pil >/dev/null
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          E="${{ inputs.ep }}"; C="${{ matrix.ch }}"; mkdir -p dl; gh release download "$E-4k" -p "*_ch$C.mp4" -D dl
+          /usr/bin/python3 tools/qc.py $E $C dl/*.mp4
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add -A "$E/qc"; git commit -qm "qc $E ch$C" || true
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && break; sleep $((RANDOM%20+5)); done
   join:
     needs: [prep, render]
-    if: ${{ needs.prep.result == 'success' && (needs.render.result == 'success' || inputs.suffix != '') && !cancelled() }}
+    if: ${{ needs.prep.result == 'success' && inputs.qc != '1' && (needs.render.result == 'success' || inputs.suffix != '') && !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
