@@ -1,7 +1,7 @@
 {
 "name": "CROATIA_4K_ch5",
-"a0": 2119.525,
-"a1": 2612.369,
+"a0": 2168.662,
+"a1": 2715.178,
 "audio": "audio_ch5.m4a",
 "shots": [
 {
@@ -9,52 +9,184 @@
 "key": "krka13",
 "url": "https://videos.pexels.com/video-files/5322395/5322395-uhd_3840_2160_30fps.mp4",
 "start": 13.84,
-"dur": 5.011,
-"move": "pan_r",
+"dur": 5.047,
+"move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 COLD OPEN",
 "pid": "P125",
-"t0": 2119.525
+"t0": 2168.662,
+"fade_in": 0.5
 },
 {
 "id": "5322405",
 "key": "krka7",
 "url": "https://videos.pexels.com/video-files/5322405/5322405-uhd_3840_2160_30fps.mp4",
 "start": 7.06,
-"dur": 5.011,
-"move": "none",
+"dur": 5.047,
+"move": "pan_l",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 COLD OPEN",
 "pid": "P125",
-"t0": 2124.536
+"t0": 2173.709
 },
 {
 "id": "32322137",
 "key": "plitvice1",
 "url": "https://videos.pexels.com/video-files/32322137/13786904_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 5.011,
-"move": "pan_l",
+"dur": 5.046,
+"move": "rise",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 COLD OPEN",
 "pid": "P125",
-"t0": 2129.547
+"t0": 2178.756
+},
+{
+"id": "10516493",
+"key": "motovun11",
+"url": "https://videos.pexels.com/video-files/10516493/10516493-uhd_4096_2160_25fps.mp4",
+"start": 5.49,
+"dur": 5.435,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P5 PROMISE",
+"pid": "P125B",
+"t0": 2183.802,
+"note": "Illustrative footage"
+},
+{
+"id": "29615502",
+"key": "olive18",
+"url": "https://videos.pexels.com/video-files/29615502/12744669_3840_2160_60fps.mp4",
+"start": 4.62,
+"dur": 5.435,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P5 PROMISE",
+"pid": "P125B",
+"t0": 2189.237,
+"note": "Illustrative footage"
+},
+{
+"id": "5738905",
+"key": "motovun8",
+"url": "https://videos.pexels.com/video-files/5738905/5738905-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 5.435,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P5 PROMISE",
+"pid": "P125B",
+"t0": 2194.672,
+"note": "Illustrative footage"
+},
+{
+"id": "8346429",
+"key": "velebit16",
+"url": "https://videos.pexels.com/video-files/8346429/8346429-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 5.48,
+"move": "pan_l",
+"fps": 25,
+"speed": 1.0,
+"sec": "P5 PROMISE",
+"pid": "P125C",
+"t0": 2200.107,
+"text": [
+{
+"t": "CROATIA",
+"sub": "Part 2: the mountains",
+"at": 0.5
+}
+],
+"note": "Illustrative footage"
+},
+{
+"id": "30076538",
+"key": "winter16",
+"url": "https://videos.pexels.com/video-files/30076538/12900084_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 5.48,
+"move": "rise",
+"fps": 25,
+"speed": 1.0,
+"sec": "P5 PROMISE",
+"pid": "P125C",
+"t0": 2205.587,
+"note": "Illustrative footage"
+},
+{
+"id": "18856748",
+"key": "brown3",
+"url": "https://videos.pexels.com/video-files/18856748/18856748-uhd_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 5.48,
+"move": "none",
+"fps": 60,
+"speed": 0.8,
+"sec": "P5 PROMISE",
+"pid": "P125C",
+"t0": 2211.067,
+"note": "Illustrative footage"
+},
+{
+"id": "32943917",
+"key": "lightning3",
+"url": "https://videos.pexels.com/video-files/32943917/14040736_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.471,
+"move": "pan_r",
+"fps": 60,
+"speed": 0.8,
+"sec": "P5 PROMISE",
+"pid": "P125D",
+"t0": 2216.547
+},
+{
+"id": "6738901",
+"key": "tesla20",
+"url": "https://videos.pexels.com/video-files/6738901/6738901-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
+"dur": 6.471,
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P5 PROMISE",
+"pid": "P125D",
+"t0": 2223.018
+},
+{
+"id": "32818784",
+"key": "cave11",
+"url": "https://videos.pexels.com/video-files/32818784/13989556_3840_2160_60fps.mp4",
+"start": 0.3,
+"dur": 6.47,
+"move": "pan_l",
+"fps": 60,
+"speed": 0.8,
+"sec": "P5 PROMISE",
+"pid": "P125D",
+"t0": 2229.489,
+"note": "Illustrative footage"
 },
 {
 "id": "32322139",
 "key": "plitvice17",
 "url": "https://videos.pexels.com/video-files/32322139/13786934_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 5.08,
+"dur": 5.549,
 "move": "rise",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 PLITVICE",
 "pid": "P126",
-"t0": 2134.558,
+"t0": 2235.959,
 "text": [
 {
 "t": "PLITVICE",
@@ -68,39 +200,39 @@
 "key": "plitvice3",
 "url": "https://videos.pexels.com/video-files/32322138/13786910_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 5.08,
+"dur": 5.549,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 PLITVICE",
 "pid": "P126",
-"t0": 2139.638
+"t0": 2241.508
 },
 {
 "id": "32322296",
 "key": "plitvice5",
 "url": "https://videos.pexels.com/video-files/32322296/13787009_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 5.079,
+"dur": 5.549,
 "move": "pan_r",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 PLITVICE",
 "pid": "P126",
-"t0": 2144.718
+"t0": 2247.057
 },
 {
 "id": "32321347",
 "key": "plitvice2",
 "url": "https://videos.pexels.com/video-files/32321347/13786533_3840_2160_30fps.mp4",
-"start": 5.94,
+"start": 0.3,
 "dur": 5.572,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 PLITVICE",
 "pid": "P127",
-"t0": 2149.797
+"t0": 2252.606
 },
 {
 "id": "12009020",
@@ -113,86 +245,60 @@
 "speed": 1.0,
 "sec": "P5 PLITVICE",
 "pid": "P127",
-"t0": 2155.369
+"t0": 2258.178
 },
 {
 "id": "32321347",
 "key": "plitvice2",
 "url": "https://videos.pexels.com/video-files/32321347/13786533_3840_2160_30fps.mp4",
-"start": 2.82,
-"dur": 5.572,
+"start": 6.37,
+"dur": 5.573,
 "move": "rise",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 PLITVICE",
 "pid": "P127",
-"t0": 2160.941
+"t0": 2263.75
 },
 {
-"id": "32321965",
-"key": "plitvice14",
-"url": "https://videos.pexels.com/video-files/32321965/13786844_3840_2160_30fps.mp4",
-"start": 0.3,
+"id": "32322138",
+"key": "plitvice3",
+"url": "https://videos.pexels.com/video-files/32322138/13786910_3840_2160_30fps.mp4",
+"start": 6.35,
 "dur": 5.245,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 PLITVICE",
 "pid": "P128",
-"t0": 2166.513
-},
-{
-"id": "32322138",
-"key": "plitvice3",
-"url": "https://videos.pexels.com/video-files/32322138/13786910_3840_2160_30fps.mp4",
-"start": 5.88,
-"dur": 5.245,
-"move": "pan_r",
-"fps": 30,
-"speed": 1.0,
-"sec": "P5 PLITVICE",
-"pid": "P128",
-"t0": 2171.758
+"t0": 2269.323
 },
 {
 "id": "38284508",
 "key": "plitvicep7",
 "url": "https://videos.pexels.com/video-files/38284508/16258262_3840_2160_25fps.mp4",
 "start": 0.3,
-"dur": 5.246,
-"move": "none",
+"dur": 5.245,
+"move": "pan_r",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 PLITVICE",
 "pid": "P128",
-"t0": 2177.003,
+"t0": 2274.568,
 "note": "Illustrative footage"
 },
 {
-"id": "32322139",
-"key": "plitvice17",
-"url": "https://videos.pexels.com/video-files/32322139/13786934_3840_2160_30fps.mp4",
-"start": 5.88,
-"dur": 5.169,
-"move": "pan_l",
+"id": "32321965",
+"key": "plitvice14",
+"url": "https://videos.pexels.com/video-files/32321965/13786844_3840_2160_30fps.mp4",
+"start": 2.06,
+"dur": 5.245,
+"move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 PLITVICE",
-"pid": "P129",
-"t0": 2182.249
-},
-{
-"id": "32322296",
-"key": "plitvice5",
-"url": "https://videos.pexels.com/video-files/32322296/13787009_3840_2160_30fps.mp4",
-"start": 2.16,
-"dur": 5.169,
-"move": "rise",
-"fps": 30,
-"speed": 1.0,
-"sec": "P5 PLITVICE",
-"pid": "P129",
-"t0": 2187.418
+"pid": "P128",
+"t0": 2279.813
 },
 {
 "id": "32322139",
@@ -200,12 +306,38 @@
 "url": "https://videos.pexels.com/video-files/32322139/13786934_3840_2160_30fps.mp4",
 "start": 2.22,
 "dur": 5.17,
+"move": "pan_l",
+"fps": 30,
+"speed": 1.0,
+"sec": "P5 PLITVICE",
+"pid": "P129",
+"t0": 2285.058
+},
+{
+"id": "32322296",
+"key": "plitvice5",
+"url": "https://videos.pexels.com/video-files/32322296/13787009_3840_2160_30fps.mp4",
+"start": 2.16,
+"dur": 5.17,
+"move": "rise",
+"fps": 30,
+"speed": 1.0,
+"sec": "P5 PLITVICE",
+"pid": "P129",
+"t0": 2290.228
+},
+{
+"id": "32321347",
+"key": "plitvice2",
+"url": "https://videos.pexels.com/video-files/32321347/13786533_3840_2160_30fps.mp4",
+"start": 2.97,
+"dur": 5.169,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 PLITVICE",
 "pid": "P129",
-"t0": 2192.587
+"t0": 2295.398
 },
 {
 "id": "px224821",
@@ -218,7 +350,7 @@
 "speed": 1.0,
 "sec": "P5 DON'T SWIM",
 "pid": "P130",
-"t0": 2197.757,
+"t0": 2300.567,
 "text": [
 {
 "t": "LOOK, DON'T TOUCH",
@@ -238,20 +370,20 @@
 "speed": 1.0,
 "sec": "P5 DON'T SWIM",
 "pid": "P130",
-"t0": 2203.384
+"t0": 2306.194
 },
 {
 "id": "32322137",
 "key": "plitvice1",
 "url": "https://videos.pexels.com/video-files/32322137/13786904_3840_2160_30fps.mp4",
 "start": 1.77,
-"dur": 5.628,
+"dur": 5.627,
 "move": "pan_l",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 DON'T SWIM",
 "pid": "P130",
-"t0": 2209.011
+"t0": 2311.821
 },
 {
 "id": "39221415",
@@ -264,7 +396,7 @@
 "speed": 0.8,
 "sec": "P5 DON'T SWIM",
 "pid": "P131",
-"t0": 2214.639
+"t0": 2317.448
 },
 {
 "id": "32322138",
@@ -277,7 +409,7 @@
 "speed": 1.0,
 "sec": "P5 DON'T SWIM",
 "pid": "P131",
-"t0": 2222.224
+"t0": 2325.033
 },
 {
 "id": "32322296",
@@ -290,7 +422,7 @@
 "speed": 1.0,
 "sec": "P5 DON'T SWIM",
 "pid": "P131",
-"t0": 2229.809
+"t0": 2332.618
 },
 {
 "id": "11100644",
@@ -303,7 +435,7 @@
 "speed": 1.0,
 "sec": "P5 DON'T SWIM",
 "pid": "P132",
-"t0": 2237.393,
+"t0": 2340.202,
 "note": "Illustrative footage"
 },
 {
@@ -317,21 +449,21 @@
 "speed": 1.0,
 "sec": "P5 DON'T SWIM",
 "pid": "P132",
-"t0": 2243.8,
+"t0": 2346.609,
 "note": "Illustrative footage"
 },
 {
-"id": "30076538",
-"key": "winter16",
-"url": "https://videos.pexels.com/video-files/30076538/12900084_3840_2160_25fps.mp4",
-"start": 0.3,
-"dur": 6.406,
+"id": "11100644",
+"key": "mountain4",
+"url": "https://videos.pexels.com/video-files/11100644/11100644-uhd_3840_2160_25fps.mp4",
+"start": 7.21,
+"dur": 6.407,
 "move": "rise",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 DON'T SWIM",
 "pid": "P132",
-"t0": 2250.207,
+"t0": 2353.016,
 "note": "Illustrative footage"
 },
 {
@@ -339,13 +471,13 @@
 "key": "winter10",
 "url": "https://videos.pexels.com/video-files/6376331/6376331-uhd_3840_2160_25fps.mp4",
 "start": 0.3,
-"dur": 7.064,
+"dur": 7.063,
 "move": "none",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 BLOODY EASTER",
 "pid": "P133",
-"t0": 2256.613,
+"t0": 2359.423,
 "text": [
 {
 "t": "EASTER 1991",
@@ -360,13 +492,13 @@
 "key": "winter6",
 "url": "https://videos.pexels.com/video-files/30223849/12958403_3840_2160_60fps.mp4",
 "start": 0.3,
-"dur": 7.064,
+"dur": 7.063,
 "move": "pan_r",
 "fps": 60,
 "speed": 0.8,
 "sec": "P5 BLOODY EASTER",
 "pid": "P133",
-"t0": 2263.677,
+"t0": 2366.486,
 "note": "Illustrative footage"
 },
 {
@@ -374,13 +506,13 @@
 "key": "winter2",
 "url": "https://videos.pexels.com/video-files/28651202/12443642_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 7.063,
+"dur": 7.064,
 "move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "P5 BLOODY EASTER",
 "pid": "P133",
-"t0": 2270.741,
+"t0": 2373.549,
 "note": "Illustrative footage"
 },
 {
@@ -394,7 +526,7 @@
 "speed": 1.0,
 "sec": "P5 BLOODY EASTER",
 "pid": "P134",
-"t0": 2277.804,
+"t0": 2380.613,
 "note": "Illustrative footage"
 },
 {
@@ -408,20 +540,20 @@
 "speed": 1.0,
 "sec": "P5 BLOODY EASTER",
 "pid": "P134",
-"t0": 2283.18
+"t0": 2385.989
 },
 {
 "id": "11566745",
 "key": "winter13",
 "url": "https://videos.pexels.com/video-files/11566745/11566745-uhd_3840_2160_24fps.mp4",
 "start": 6.18,
-"dur": 5.375,
+"dur": 5.376,
 "move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "P5 BLOODY EASTER",
 "pid": "P134",
-"t0": 2288.556,
+"t0": 2391.365,
 "note": "Illustrative footage"
 },
 {
@@ -435,7 +567,7 @@
 "speed": 1.0,
 "sec": "P5 COWBOYS",
 "pid": "P135",
-"t0": 2293.931,
+"t0": 2396.741,
 "text": [
 {
 "t": "WINNETOU",
@@ -455,7 +587,7 @@
 "speed": 1.0,
 "sec": "P5 COWBOYS",
 "pid": "P135",
-"t0": 2300.511,
+"t0": 2403.321,
 "note": "Illustrative footage"
 },
 {
@@ -469,7 +601,20 @@
 "speed": 1.0,
 "sec": "P5 COWBOYS",
 "pid": "P135",
-"t0": 2307.091
+"t0": 2409.901
+},
+{
+"id": "px171013",
+"key": "pxcroatia98",
+"url": "https://cdn.pixabay.com/video/2023/07/10/171013-844433283_large.mp4",
+"start": 5.49,
+"dur": 6.191,
+"move": "rise",
+"fps": 48,
+"speed": 1.0,
+"sec": "P5 COWBOYS",
+"pid": "P136",
+"t0": 2416.481
 },
 {
 "id": "40175498",
@@ -477,12 +622,12 @@
 "url": "https://videos.pexels.com/video-files/40175498/17160679_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 6.191,
-"move": "rise",
+"move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 COWBOYS",
 "pid": "P136",
-"t0": 2313.671,
+"t0": 2422.672,
 "note": "Illustrative footage"
 },
 {
@@ -490,27 +635,13 @@
 "key": "pxcroatia98",
 "url": "https://cdn.pixabay.com/video/2023/07/10/171013-844433283_large.mp4",
 "start": 2.35,
-"dur": 6.191,
-"move": "none",
+"dur": 6.19,
+"move": "pan_r",
 "fps": 48,
 "speed": 1.0,
 "sec": "P5 COWBOYS",
 "pid": "P136",
-"t0": 2319.862
-},
-{
-"id": "40175498",
-"key": "horse3",
-"url": "https://videos.pexels.com/video-files/40175498/17160679_3840_2160_30fps.mp4",
-"start": 2.2,
-"dur": 6.191,
-"move": "pan_r",
-"fps": 30,
-"speed": 1.0,
-"sec": "P5 COWBOYS",
-"pid": "P136",
-"t0": 2326.053,
-"note": "Illustrative footage"
+"t0": 2428.863
 },
 {
 "id": "px23422",
@@ -523,33 +654,33 @@
 "speed": 1.0,
 "sec": "P5 COWBOYS",
 "pid": "P137",
-"t0": 2332.244
+"t0": 2435.053
 },
 {
 "id": "12009020",
 "key": "plitvice20",
 "url": "https://videos.pexels.com/video-files/12009020/12009020-hd_1920_1080_30fps.mp4",
 "start": 12.5,
-"dur": 5.695,
+"dur": 5.696,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 COWBOYS",
 "pid": "P137",
-"t0": 2337.94
+"t0": 2440.749
 },
 {
 "id": "8346429",
 "key": "velebit16",
 "url": "https://videos.pexels.com/video-files/8346429/8346429-uhd_3840_2160_25fps.mp4",
-"start": 7.14,
-"dur": 4.93,
+"start": 6.28,
+"dur": 4.929,
 "move": "rise",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 VELEBIT",
 "pid": "P138",
-"t0": 2343.635,
+"t0": 2446.445,
 "text": [
 {
 "t": "VELEBIT",
@@ -560,30 +691,17 @@
 "note": "Illustrative footage"
 },
 {
-"id": "px171013",
-"key": "pxcroatia98",
-"url": "https://cdn.pixabay.com/video/2023/07/10/171013-844433283_large.mp4",
-"start": 7.14,
-"dur": 4.93,
-"move": "none",
-"fps": 48,
-"speed": 1.0,
-"sec": "P5 VELEBIT",
-"pid": "P138",
-"t0": 2348.565
-},
-{
 "id": "20660739",
 "key": "winter24",
 "url": "https://videos.pexels.com/video-files/20660739/20660739-uhd_3840_2160_24fps.mp4",
 "start": 0.3,
-"dur": 4.93,
-"move": "pan_r",
+"dur": 4.929,
+"move": "none",
 "fps": 24,
 "speed": 1.0,
 "sec": "P5 VELEBIT",
 "pid": "P138",
-"t0": 2353.495,
+"t0": 2451.374,
 "note": "Illustrative footage"
 },
 {
@@ -592,12 +710,26 @@
 "url": "https://cdn.pixabay.com/video/2023/07/21/172592-847860523_large.mp4",
 "start": 6.75,
 "dur": 4.929,
+"move": "pan_r",
+"fps": 25,
+"speed": 1.0,
+"sec": "P5 VELEBIT",
+"pid": "P138",
+"t0": 2456.303
+},
+{
+"id": "8346429",
+"key": "velebit16",
+"url": "https://videos.pexels.com/video-files/8346429/8346429-uhd_3840_2160_25fps.mp4",
+"start": 11.71,
+"dur": 4.931,
 "move": "none",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 VELEBIT",
 "pid": "P138",
-"t0": 2358.425
+"t0": 2461.232,
+"note": "Illustrative footage"
 },
 {
 "id": "16871503",
@@ -610,7 +742,7 @@
 "speed": 1.0,
 "sec": "P5 VELEBIT",
 "pid": "P139",
-"t0": 2363.354,
+"t0": 2466.163,
 "note": "Illustrative footage"
 },
 {
@@ -624,21 +756,21 @@
 "speed": 1.0,
 "sec": "P5 VELEBIT",
 "pid": "P139",
-"t0": 2368.763,
+"t0": 2471.572,
 "note": "Illustrative footage"
 },
 {
 "id": "18856748",
 "key": "brown3",
 "url": "https://videos.pexels.com/video-files/18856748/18856748-uhd_3840_2160_60fps.mp4",
-"start": 0.3,
+"start": 5.18,
 "dur": 5.408,
 "move": "none",
 "fps": 60,
 "speed": 0.8,
 "sec": "P5 VELEBIT",
 "pid": "P139",
-"t0": 2374.172,
+"t0": 2476.981,
 "note": "Illustrative footage"
 },
 {
@@ -652,7 +784,7 @@
 "speed": 1.0,
 "sec": "P5 VELEBIT",
 "pid": "P140",
-"t0": 2379.58,
+"t0": 2482.389,
 "note": "Illustrative footage"
 },
 {
@@ -666,7 +798,7 @@
 "speed": 0.8,
 "sec": "P5 VELEBIT",
 "pid": "P140",
-"t0": 2384.188,
+"t0": 2486.997,
 "note": "Illustrative footage"
 },
 {
@@ -674,27 +806,27 @@
 "key": "brown20",
 "url": "https://videos.pexels.com/video-files/37622795/15947089_4096_2160_60fps.mp4",
 "start": 0.3,
-"dur": 4.607,
+"dur": 4.608,
 "move": "pan_l",
 "fps": 60,
 "speed": 0.8,
 "sec": "P5 VELEBIT",
 "pid": "P140",
-"t0": 2388.796,
+"t0": 2491.605,
 "note": "Illustrative footage"
 },
 {
 "id": "32818784",
 "key": "cave11",
 "url": "https://videos.pexels.com/video-files/32818784/13989556_3840_2160_60fps.mp4",
-"start": 0.3,
+"start": 5.98,
 "dur": 6.274,
 "move": "rise",
 "fps": 60,
 "speed": 0.8,
 "sec": "P5 THE OLM",
 "pid": "P141",
-"t0": 2393.403,
+"t0": 2496.213,
 "text": [
 {
 "t": "THE OLM",
@@ -715,62 +847,61 @@
 "speed": 1.0,
 "sec": "P5 THE OLM",
 "pid": "P141",
-"t0": 2399.677,
+"t0": 2502.487,
 "note": "Illustrative footage"
 },
 {
-"id": "32818784",
-"key": "cave11",
-"url": "https://videos.pexels.com/video-files/32818784/13989556_3840_2160_60fps.mp4",
-"start": 5.82,
-"dur": 6.275,
+"id": "px180215",
+"key": "pxcroatia88",
+"url": "https://cdn.pixabay.com/video/2023/09/12/180215-863760430_large.mp4",
+"start": 4.24,
+"dur": 6.274,
 "move": "pan_r",
-"fps": 60,
-"speed": 0.8,
+"fps": 25,
+"speed": 1.0,
 "sec": "P5 THE OLM",
 "pid": "P141",
-"t0": 2405.951,
-"note": "Illustrative footage"
+"t0": 2508.761
 },
 {
 "id": "px177596",
 "key": "pxcroatia87",
 "url": "https://cdn.pixabay.com/video/2023/08/24/177596-857741644_large.mp4",
 "start": 6.18,
-"dur": 6.482,
+"dur": 6.483,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 THE OLM",
 "pid": "P142",
-"t0": 2412.226
+"t0": 2515.035
 },
 {
 "id": "33145330",
 "key": "cave6",
 "url": "https://videos.pexels.com/video-files/33145330/14125819_3840_2160_25fps.mp4",
-"start": 5.99,
-"dur": 6.482,
+"start": 5.49,
+"dur": 6.483,
 "move": "pan_l",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 THE OLM",
 "pid": "P142",
-"t0": 2418.708,
+"t0": 2521.518,
 "note": "Illustrative footage"
 },
 {
 "id": "32818754",
 "key": "cave8",
 "url": "https://videos.pexels.com/video-files/32818754/13989520_3840_2160_60fps.mp4",
-"start": 4.91,
-"dur": 6.483,
+"start": 0.3,
+"dur": 6.482,
 "move": "rise",
 "fps": 60,
 "speed": 0.8,
 "sec": "P5 THE OLM",
 "pid": "P142",
-"t0": 2425.19,
+"t0": 2528.001,
 "note": "Illustrative footage"
 },
 {
@@ -784,35 +915,35 @@
 "speed": 1.0,
 "sec": "P5 THE OLM",
 "pid": "P143",
-"t0": 2431.673,
+"t0": 2534.483,
 "note": "Illustrative footage"
 },
 {
 "id": "33145330",
 "key": "cave6",
 "url": "https://videos.pexels.com/video-files/33145330/14125819_3840_2160_25fps.mp4",
-"start": 12.97,
+"start": 12.47,
 "dur": 5.124,
 "move": "pan_r",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 THE OLM",
 "pid": "P143",
-"t0": 2436.797,
+"t0": 2539.607,
 "note": "Illustrative footage"
 },
 {
 "id": "32818784",
 "key": "cave11",
 "url": "https://videos.pexels.com/video-files/32818784/13989556_3840_2160_60fps.mp4",
-"start": 11.34,
-"dur": 5.125,
+"start": 11.5,
+"dur": 5.124,
 "move": "none",
 "fps": 60,
 "speed": 0.8,
 "sec": "P5 THE OLM",
 "pid": "P143",
-"t0": 2441.921,
+"t0": 2544.731,
 "note": "Illustrative footage"
 },
 {
@@ -826,7 +957,7 @@
 "speed": 0.8,
 "sec": "P5 THE OLM",
 "pid": "P144",
-"t0": 2447.046,
+"t0": 2549.855,
 "note": "Illustrative footage"
 },
 {
@@ -840,7 +971,7 @@
 "speed": 1.0,
 "sec": "P5 THE OLM",
 "pid": "P144",
-"t0": 2452.329,
+"t0": 2555.138,
 "note": "Illustrative footage"
 },
 {
@@ -854,7 +985,7 @@
 "speed": 0.8,
 "sec": "P5 THE OLM",
 "pid": "P144",
-"t0": 2457.612,
+"t0": 2560.421,
 "note": "Illustrative footage"
 },
 {
@@ -868,7 +999,7 @@
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P145",
-"t0": 2462.896,
+"t0": 2565.705,
 "text": [
 {
 "t": "SMILJAN, 1856",
@@ -881,14 +1012,14 @@
 "id": "32943917",
 "key": "lightning3",
 "url": "https://videos.pexels.com/video-files/32943917/14040736_3840_2160_60fps.mp4",
-"start": 0.3,
+"start": 1.07,
 "dur": 6.217,
 "move": "none",
 "fps": 60,
 "speed": 0.8,
 "sec": "P5 TESLA",
 "pid": "P145",
-"t0": 2469.113
+"t0": 2571.922
 },
 {
 "id": "px171010",
@@ -901,7 +1032,7 @@
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P145",
-"t0": 2475.33
+"t0": 2578.139
 },
 {
 "id": "28054732",
@@ -914,20 +1045,20 @@
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P146",
-"t0": 2481.548
+"t0": 2584.357
 },
 {
 "id": "10186781",
 "key": "tesla15",
 "url": "https://videos.pexels.com/video-files/10186781/10186781-uhd_4096_2160_25fps.mp4",
 "start": 0.3,
-"dur": 6.011,
+"dur": 6.012,
 "move": "none",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P146",
-"t0": 2487.56
+"t0": 2590.369
 },
 {
 "id": "px45139",
@@ -940,20 +1071,20 @@
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P147",
-"t0": 2493.571
+"t0": 2596.381
 },
 {
 "id": "6738901",
 "key": "tesla20",
 "url": "https://videos.pexels.com/video-files/6738901/6738901-uhd_3840_2160_25fps.mp4",
-"start": 5.99,
+"start": 7.27,
 "dur": 5.366,
 "move": "none",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P147",
-"t0": 2498.937
+"t0": 2601.747
 },
 {
 "id": "px171010",
@@ -966,46 +1097,46 @@
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P147",
-"t0": 2504.303
+"t0": 2607.113
 },
 {
 "id": "10186779",
 "key": "tesla16",
 "url": "https://videos.pexels.com/video-files/10186779/10186779-uhd_4096_2160_25fps.mp4",
 "start": 0.3,
-"dur": 5.722,
+"dur": 5.721,
 "move": "rise",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P148",
-"t0": 2509.669
+"t0": 2612.479
 },
 {
 "id": "6918039",
 "key": "fountain11",
 "url": "https://videos.pexels.com/video-files/6918039/6918039-uhd_4096_2160_25fps.mp4",
 "start": 0.3,
-"dur": 5.722,
+"dur": 5.721,
 "move": "none",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P148",
-"t0": 2515.391
+"t0": 2618.2
 },
 {
 "id": "10186781",
 "key": "tesla15",
 "url": "https://videos.pexels.com/video-files/10186781/10186781-uhd_4096_2160_25fps.mp4",
 "start": 6.81,
-"dur": 5.721,
+"dur": 5.722,
 "move": "pan_r",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P148",
-"t0": 2521.113
+"t0": 2623.921
 },
 {
 "id": "28531648",
@@ -1018,7 +1149,7 @@
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P149",
-"t0": 2526.834,
+"t0": 2629.643,
 "note": "Illustrative footage"
 },
 {
@@ -1032,7 +1163,7 @@
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P149",
-"t0": 2532.876
+"t0": 2635.685
 },
 {
 "id": "28531648",
@@ -1045,7 +1176,7 @@
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P149",
-"t0": 2538.918,
+"t0": 2641.727,
 "note": "Illustrative footage"
 },
 {
@@ -1059,7 +1190,7 @@
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P150",
-"t0": 2544.959,
+"t0": 2647.768,
 "note": "Niagara Falls"
 },
 {
@@ -1073,7 +1204,7 @@
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P150",
-"t0": 2550.339,
+"t0": 2653.148,
 "note": "Niagara Falls"
 },
 {
@@ -1081,13 +1212,13 @@
 "key": "tesla21",
 "url": "https://videos.pexels.com/video-files/6815528/6815528-uhd_3840_2160_25fps.mp4",
 "start": 0.3,
-"dur": 5.38,
+"dur": 5.381,
 "move": "none",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P150",
-"t0": 2555.719
+"t0": 2658.528
 },
 {
 "id": "7612016",
@@ -1100,7 +1231,7 @@
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P151",
-"t0": 2561.099
+"t0": 2663.909
 },
 {
 "id": "34926064",
@@ -1113,7 +1244,7 @@
 "speed": 0.8,
 "sec": "P5 TESLA",
 "pid": "P151",
-"t0": 2566.97,
+"t0": 2669.78,
 "note": "Niagara Falls"
 },
 {
@@ -1121,13 +1252,13 @@
 "key": "zadar5",
 "url": "https://videos.pexels.com/video-files/26645719/11982132_3840_2160_30fps.mp4",
 "start": 6.04,
-"dur": 5.871,
+"dur": 5.87,
 "move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P151",
-"t0": 2572.841
+"t0": 2675.651
 },
 {
 "id": "4216719",
@@ -1140,7 +1271,7 @@
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P152",
-"t0": 2578.712,
+"t0": 2681.521,
 "text": [
 {
 "t": "1943",
@@ -1161,7 +1292,7 @@
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P152",
-"t0": 2584.621,
+"t0": 2687.43,
 "note": "Illustrative footage"
 },
 {
@@ -1169,13 +1300,13 @@
 "key": "pigeons13",
 "url": "https://videos.pexels.com/video-files/30799321/13173290_3840_2160_25fps.mp4",
 "start": 0.3,
-"dur": 5.909,
+"dur": 5.91,
 "move": "pan_l",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 TESLA",
 "pid": "P152",
-"t0": 2590.53,
+"t0": 2693.339,
 "note": "Illustrative footage"
 },
 {
@@ -1189,7 +1320,7 @@
 "speed": 1.0,
 "sec": "P5 END",
 "pid": "P153",
-"t0": 2596.439
+"t0": 2699.249
 },
 {
 "id": "38045750",
@@ -1202,7 +1333,7 @@
 "speed": 1.0,
 "sec": "P5 END",
 "pid": "P153",
-"t0": 2601.749,
+"t0": 2704.559,
 "note": "Illustrative footage"
 },
 {
@@ -1210,13 +1341,13 @@
 "key": "pula1",
 "url": "https://videos.pexels.com/video-files/35341918/14975085_3840_2160_30fps.mp4",
 "start": 0.3,
-"dur": 5.31,
+"dur": 5.309,
 "move": "pan_r",
 "fps": 30,
 "speed": 1.0,
 "sec": "P5 END",
 "pid": "P153",
-"t0": 2607.059
+"t0": 2709.869
 }
 ]
 }

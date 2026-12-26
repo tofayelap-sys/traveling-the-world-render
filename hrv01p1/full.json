@@ -1,0 +1,35 @@
+{
+ "name": "CROATIA_PART1_4K",
+ "tag": "hrv01-4k",
+ "total": 2168.28,
+ "segs": [
+  {
+   "ch": 1,
+   "file": "CROATIA_4K_ch1.mp4",
+   "f0": 0,
+   "f1": 11729,
+   "t": 0.0
+  },
+  {
+   "ch": 2,
+   "file": "CROATIA_4K_ch2.mp4",
+   "f0": 0,
+   "f1": 11848,
+   "t": 469.16
+  },
+  {
+   "ch": 3,
+   "file": "CROATIA_4K_ch3.mp4",
+   "f0": 0,
+   "f1": 14302,
+   "t": 943.08
+  },
+  {
+   "ch": 4,
+   "file": "CROATIA_4K_ch4.mp4",
+   "f0": 0,
+   "f1": 16328,
+   "t": 1515.16
+  }
+ ]
+}

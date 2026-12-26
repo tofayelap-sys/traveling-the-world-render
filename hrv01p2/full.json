@@ -1,0 +1,28 @@
+{
+ "name": "CROATIA_PART2_4K",
+ "tag": "hrv01-4k",
+ "total": 1680.48,
+ "segs": [
+  {
+   "ch": 5,
+   "file": "CROATIA_4K_ch5.mp4",
+   "f0": 0,
+   "f1": 13659,
+   "t": 0.0
+  },
+  {
+   "ch": 6,
+   "file": "CROATIA_4K_ch6.mp4",
+   "f0": 0,
+   "f1": 13194,
+   "t": 546.36
+  },
+  {
+   "ch": 7,
+   "file": "CROATIA_4K_ch7.mp4",
+   "f0": 0,
+   "f1": 15159,
+   "t": 1074.12
+  }
+ ]
+}
