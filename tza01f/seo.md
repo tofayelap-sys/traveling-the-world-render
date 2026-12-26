@@ -17,18 +17,18 @@ CHAPTERS
 0:05:56 The Zebra Plane
 0:06:50 Saved by a Fly
 0:07:43 Ngorongoro Crater
-0:09:28 The Lazy King
+0:09:27 The Lazy King
 0:10:02 The Truth About Hyenas
 0:10:38 The Last Rhinos
 0:11:17 Tarangire Elephants
 0:12:21 The Upside-Down Tree
 0:12:57 Lake Manyara: Lions in Trees
-0:13:34 The Beetle That Reads the Stars
+0:13:33 The Beetle That Reads the Stars
 0:14:11 Cheetah, Leopard, Giraffe
-0:15:07 Warthog and Hippo
+0:15:06 Warthog and Hippo
 0:16:41 Lake Natron, the Stone Birds
 0:17:29 The Flamingo Nursery
-0:18:12 The Volcano with Black Lava
+0:18:11 The Volcano with Black Lava
 0:19:11 The Walking Dune
 0:19:35 The Maasai
 0:20:42 The Hadza and the Honey Bird
@@ -56,29 +56,29 @@ CHAPTERS
 0:39:51 Wild Dogs of the South
 0:40:39 Katavi
 0:41:36 Zanzibar: The Shortest War in History
-0:42:48 Stone Town
+0:42:47 Stone Town
 0:43:28 The Doors
 0:43:51 Freddie Mercury
 0:44:19 The Runaway Princess
-0:45:03 House of Wonders
+0:45:02 House of Wonders
 0:45:38 The Slave Market
-0:46:29 Cloves
+0:46:28 Cloves
 0:46:51 The Beaches
 0:47:45 Prison Island
-0:48:30 The Charcoal Monkey
+0:48:29 The Charcoal Monkey
 0:49:02 Whale Sharks
 0:49:23 Kilwa and the Coins
 0:50:28 120 Peoples, One Country
 0:51:33 Swahili
 0:52:01 The President Who Gave Up Power
-0:53:14 The Man Who Came Last
+0:53:13 The Man Who Came Last
 0:54:19 Dar es Salaam
 0:55:36 Food and Greetings
 0:56:18 Is Tanzania Safe?
-0:56:45 Olduvai Gorge
+0:56:44 Olduvai Gorge
 0:57:45 The Joke at Laetoli
-0:58:28 The First Footprints
-0:59:42 Coming Home
+0:58:27 The First Footprints
+0:59:41 Coming Home
 
 Which place in Tanzania would you see first? And which country should we cross next?
 
