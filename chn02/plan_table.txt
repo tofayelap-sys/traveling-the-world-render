@@ -1,0 +1,270 @@
+P001||chongqing13 monorail5 chongqing19
+P002||monorail2 chongqing24
+P401||chongqing14 chongqing22 tunnel9 lantern2 chongqing6
+P402||chongqing21 chongqing17 chongqing5
+P007|CHONGQING / The 8D city|chongqing5 chongqing7
+P008||yang6 yang9
+P009||chongqing21 chongqing23 monorail5 chongqing14
+P010||chongqing22 village19
+P011||chongqing12 market9 market14 monorail11
+P012||chongqing9 chongqing10
+P013|HONGYADONG / Eleven stories on a cliff|chongqing16 chongqing11 chongqing17 liriver11
+P014||chongqing18 chongqing3 market11
+P015|FOG CITY / Chongqing, 1938-1943|yang2 huangshan14
+P016||chongqing20 yang10 yang13
+P017||tunnel9 tunnel3 candle5
+P018||hotpot10 chongqing4 yang11
+P246|THERE IS NO CHINESE FOOD / Dozens of kitchens|food11 dump12 food2
+P247||dump1 hotpot10 food7 hotpot6
+P248||hotpot5 hotpot10 food13 food5
+P249||food23 food20 food8
+P019|ONE TIME ZONE / 32 million people in one city|chongqing15 aerial2 beijing2
+P020||tianjin5 cmount2 tianjin16
+P021||tianjin9 chongqing4 tianjin6
+P022|SHENZHEN / 30,000 people in 1980|shenzhen11 shenzhen12
+P023||shenzhen13 cdrone12 shenzhen17
+P024||village2 shenzhen2 shenzhen4
+P025||shenzhen21 shenzhen22 shenzhen20
+P026||shenzhen2 cdrone15 shenzhen18
+P027||liriver6 shenzhen8 ebus3
+P028|THREE YEARS OF CEMENT / 2011-2013|fujian9 concrete2 macau4
+P029||ccrane10 tianjin15
+P030||macau6 macau5 fujian9 nanjing16
+P031|SHANGHAI / Pudong was mostly farmland in 1990|shsky5 shanghai7
+P032||shanghai12 shanghai5 shsky3
+P033||shanghai1 shanghai10 shanghai2
+P034||shanghai16 shsky12 shsky5 shsky7
+P250|NO FOURTH FLOOR / Unlucky 4, lucky 8|elev2 cdrone5 chengdu22
+P251||fireworks3 fireworks13 shanghai13
+P252|SIX IN THE MORNING / A park in China|taichi1 taichi6 taichi20
+P253||taichi5 taichi4 taichi17 taichi22
+P254|LUNAR NEW YEAR / The world's largest human migration|lantern2 tianjin17
+P255||market12 lantern15
+P256||village6 lantern20 ccrane10 lantern8
+P257||dragon4 dragon7 fireworks13 dragon2
+P258||fireworks22 dragon19 lantern16
+P259|THE NUMBER / 7.9 million births, 11.3 million deaths|baby5 market10
+P260||baby3 playg4 beijing7
+P261||luoyang2 playg6 beijing6 chengdu4
+P262||granny4 robot1 robot2
+P263||luoyang8 baby5 beijing12
+P267||chongqing5 monorail5 market5
+P268||chongqing20 chongqing4
+P403|TELL ME IN THE COMMENTS / Could you live here?|chongqing20 chongqing4 chongqing2 chongqing1
+P411||forb12 forb16 forb15 suzhou15
+P412||forb2 forbb1 forb5 gwall2
+P040|THE GREAT WALL / Three things everybody knows|gwall7 gwall10
+P041||gwall1
+P042||gwall12
+P043|MANY WALLS / More than 13,000 miles|gwall8 gwall9
+P044||gwall13 danxia9
+P045||dunhuang12 danxia17
+P046||gwall14 gwall6 gwall3
+P047|HELD TOGETHER BY RICE / Ming mortar|gwall12 harv4
+P048||harv5 gwall5
+P049||gwall6 gwall8 gwall12
+P050|FROM SPACE? / Yang Liwei, 2003|astro7 astro4
+P051||gwall9 orbit3
+P052|THE GENERAL WHO OPENED THE GATE / 1644|china23
+P053||ember8 forb11
+P054||pingyao8 gwall13 horse3
+P055||china23
+P056||forb2 gwall2
+P057|THE FORBIDDEN CITY / Beijing|forb2 forbb1 gwall18
+P058||beijing1 forb5 china5
+P059|THE ROAD MADE OF ICE / 1557|forb7 gwall16
+P060||forb13 ice11 ice13 forb10
+P061||ice2 forbb7
+P062|9,999 AND A HALF ROOMS? / A palace legend|forb4 china1
+P063||beijing11 forb14
+P064||forbb5 gwall15
+P065||beijing23 forb9 forb4
+P066|PUYI / The last emperor of China|forb12 forb16 gwall20
+P067||gwall22 forb15 suzhou10
+P068||dress10 china18 forb6 gwall21
+P069||forb17 bars4 candle19 suzhou13
+P070||bars4 suzhou15 hangzhou16
+P071|TEMPLE OF HEAVEN / Beijing|toh2 toh5 beijing13
+P072||toh11 toh4 beijing20
+P073||toh15 toh16 toh8 toh17 beijing5
+P074||taichi9 taichi7
+P075|TIANANMEN / The Gate of Heavenly Peace|beijing16 beijing21
+P076||beijing19 china8 candle2
+P077||beijing24 candle8 beijing18
+P078||beijing4
+P413||gwall6 gwall3 forb9 forb17 hangzhou16
+P414|TELL ME IN THE COMMENTS / Would you walk through that gate?|forb11 china5 forb4 beijing1
+P081||cdrone12 buff4 army4
+P082||terracotta22 army19
+P083||army26
+P421||army8 terracotta10 zhangjiajie6 army21
+P422||terracotta8 candle12 army26
+P084|THE TERRACOTTA ARMY / Xi'an|army2 army6 terracotta9
+P085||army3 army13 army22 army1
+P086||army14 terracotta16
+P087||army16 army23 army5 terracotta17 army12
+P088||army27 terracotta10 army20
+P089|40,000 WEAPONS / Bronze, and still sharp|terracotta18 army7 army24
+P090||xian7
+P091|QIN SHI HUANG / The first emperor|terracotta4 terracotta8 gwall9 terracotta5
+P092||calli14 gwall13 ember9
+P093||gwall9
+P094|THE PILL OF IMMORTALITY / Islands in the eastern sea|candle12 qingdao8 ship1 suzhou8
+P095||qingdao6
+P096||fujian1 merc7 merc4
+P097|THE EMPEROR'S LAST RIDE / 210 BC|gorge5 huangshan15
+P098||candle10 fish8 huangshan12
+P099||gorge5
+P100|THE SEALED TOMB / Never opened|zhangjiajie6
+P101||tunnel4 star5 merc4 cave7
+P102||merc5 terracotta10
+P103||calli6 zhangjiajie6 star5
+P104||zhangjiajie6
+P105|THE WRONG RECIPE / 9th century|smoke6 ember2
+P106||smoke8 ember5
+P107||fireworks5
+P108|CHANG'AN / Once the largest city on Earth|xian10 xian18 xian11 xian5
+P109||xian8 xian22 hanfu7 xian1
+P110||hanfu12 hanfu9 xian18 hanfu11
+P111|THE MONK WHO BROKE THE LAW / 629|xian21 xian9 xian17
+P112||dunhuang12 camel8 calli3 xian12
+P113||xian21 opera20 xian2
+P114|THE SILK SECRET / About 552|tea13 hanfu17
+P115||silkw3 silkw2 hanfu14
+P116||silkf11 camel4 hanfu3
+P117||candle20 silkf2 silkw3
+P118|THE LIBRARY CAVE / Dunhuang, 1900|dunhuang12 cave9 cave6 xian20
+P119||candle11 tunnel8 calli1
+P120||calli11 calli6
+P121||calli7 press3 calli3
+P423||army5 terracotta21 terracotta4 army2
+P424|TELL ME IN THE COMMENTS / Would you open the tomb?|army25 xian18 army19 xian10
+P124||danxia14
+P125||danxia4 danxia16 danxia20
+P431||yangshuo8 liriver4 sichuan16 emei9 danxia22
+P432||danxia16 danxia2 tibet9
+P126|ZHANGYE DANXIA / Gansu|danxia2 danxia10
+P127||danxia3 danxia5 danxia7 danxia19
+P128||danxia11 danxia13 danxia1 danxia8
+P129||danxia14 danxia18
+P130|THE LI RIVER / Guilin|yangshuo8
+P131||yangshuo7 liriver4 liriver5
+P132||guilin2 yangshuo9 liriver8 liriver3
+P133||guilin7 guilin10 guilin8 guilin3
+P134||yangshuo4 buff6 village15
+P135|LESHAN GIANT BUDDHA / 233 feet tall|gorge3 gorge13 yang5
+P136||sichuan16 sichuan5 sichuan1
+P137||candle6 sichuan5 sichuan10
+P138||sichuan2 sichuan16
+P139||sichuan5 gorge14
+P140||sichuan16
+P141||huangshan14 sichuan5
+P142|MOUNT EMEI / 10,000 feet|emei1 emei2 emei6
+P143||pagoda17 emei9 emei14
+P144||emei4 emei3 emei11 emei7
+P145||emei1 emei10
+P213|USNISA PALACE / Nanjing, opened 2015|nanjing7 dunhuang4 nanjing10
+P214||dunhuang13 dunhuang14 nanjing1
+P215||dunhuang15 dunhuang18 nanjing13
+P146|DALI / Yunnan|dali4 dalib2 dali3
+P147||dali2 dalib6 pagoda14 cmount4 dali7 dali12
+P148||dali1 dali8 dalib8 dalib5
+P149||dali10 dali14 dali15
+P150|THE ROOF OF THE WORLD / Tibetan Plateau|tibet9 flags10 tibet4
+P151||yak6 cmount2
+P152||tibet6 tibet7 twin2 lhasa14 tibet8
+P153||tibet7 lhasa6 lhasa10 tibet3 lhasa5
+P154||flags4 dunhuang12 camel8 candle10 tibet5
+P155||cmount2
+P433||danxia14 yangshuo9 sichuan5 emei1
+P434|TELL ME IN THE COMMENTS / Which place would you choose?|danxia12 guilin2 tibet6 dali1
+P158||huangshan2 panda10
+P159||panda1 panda4
+P160||panda16
+P441||panda5 sparrow7 deer10 yang1
+P442||crane8 sparrow15 panda13
+P161|GIANT PANDA / Sichuan|panda10 panda3 panda6
+P162||panda14 panda19
+P163||panda2 panda22 panda10
+P164||panda9 panda18 panda23
+P165|OFF THE ENDANGERED LIST / 2016|bamb5 panda24
+P166||huangshan2 panda15 panda17
+P167||panda20 panda11 panda12
+P168|ONE DOG, $20 / Ruth Harkness, 1936|ship5 emei3 bamb20
+P169||panda8 panda21 ship1
+P170||panda10
+P171|CHENGDU / 21 million people, no hurry|chengdu12 chengdu24 chengdu10
+P172||chengdu11 tea11 chengdu23 chengdu21
+P173||sichuan15 sichuan7 sichuan6
+P174|RED PANDA / The first panda|redp7 redp5
+P175||redp1 redp7
+P176|SNOW LEOPARD / Ghost of the mountains|cmount4 snl3 snl6
+P177||snl4
+P178|THE WAR ON SPARROWS / 1958|sparrow15 village8
+P179||sparrow10 sparrow7 harv5
+P180||tianjin17 sparrow15 sparrow2 sparrow12
+P181||sparrow14 sparrow4
+P182||sparrow1 sparrow18 sparrow6 wuhan10
+P183|THE GREAT FAMINE / 1959-1961|sparrow11 village14
+P184||loc1 loc6 sparrow5
+P185||steel1 buff4 harv9 buff8 village16
+P186||candle18 sparrow19
+P187|PERE DAVID'S DEER / Extinct at home, saved abroad|deer10 deer6
+P188||deer11 deer1
+P189||deer14 deer4 deer9
+P190||deer17 deer20
+P191||deer21 deer10 deer6
+P192||deer11 deer10
+P204|THE LOST DOLPHIN / Last searched for in 2006|baiji6 yang1 village9 nanjing3
+P205||gorge7 yang12
+P206||gorge10 baiji3 fujian15 baiji6
+P443||sparrow10 deer11 panda14 panda9
+P444|TELL ME IN THE COMMENTS / Which one would you save?|panda24 redp7 snl3 panda16
+P195||tibet9 shanghai3 gorge8 zhu21
+P196||yang8
+P451||gorge4 nanjing17 ship6 teap9 zhu18
+P452||gorge6 yang8 shanghai3
+P197|THE THREE GORGES / Yangtze River|gorge1 gorge5
+P198||gorge14 yang7 gorge13
+P199||gorge5
+P200|THE THREE GORGES DAM / A mile and a half long|dam6 dam11
+P201||gorge4 gorge5
+P202||village13 orbit1 dam1
+P203||dam6
+P207|WUHAN / 11 million people|wuhan18 wuhan11 wuhan3
+P208||luoyang8 wuhan15 wuhan1
+P209||wuhan6 wuhan2 wuhan17
+P210|NANJING / The southern capital|nanjing17 nanjing8 nanjing18
+P211||nanjing11 nanjing12 nanjing4
+P212||nanjing5 candle17 candle4 nanjing6
+P216|THE TREASURE FLEET / 1405-1433|yang7 ship6 suzhou7
+P217||ship5 ship1
+P218||dali1 forb10 ship6
+P219||ship5 giraffe7
+P220||giraffe2 giraffe5
+P221||forb3 ship1 xiamen8
+P222||ship6 qingdao9
+P223|THE GRAND CANAL / 1,100 miles|suzhou17 suzhou5 suzhou14
+P224||suzhou1 suzhou5 suzhou16 zhu1
+P225||suzhou17
+P226|WATER TOWNS / Zhujiajiao, Shanghai|zhu4 zhu8 zhu2
+P227||zhu15 zhu20 zhu22 zhu5
+P228|WEST LAKE / Hangzhou|hangzhou2 hangzhou7 hangzhou8
+P229||pagoda5 hangzhou11 hangzhou9
+P230||china12 hangzhou14
+P231|THE TEA THIEF / Robert Fortune, 1848|teap9
+P232||teap20 ship5 teap21
+P233||teap18 tea2
+P234||teap13 teap17 ship5
+P235||qingdao3 hkwild5
+P237||hk18 hk12 hk4
+P238||hk1
+P239|THE OPIUM WAR / 1839-1842|ship1 tea16
+P240||poppy7 smoke3 qingdao11
+P241||ship5 ship1 hkwild1
+P242|HONG KONG / More skyscrapers than any other city|hk7 hkwild1 hk20
+P243||hkst18 hk4 hk21 hkst20
+P244||tram13 hkst3
+P245||hkwild3 hkwild8
+P453||gorge1 yang7 zhu4 shsky5
+P454|TELL ME IN THE COMMENTS / Where would you get off the boat?|hangzhou2 zhu8 gorge8 hk1

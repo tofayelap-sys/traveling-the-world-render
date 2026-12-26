@@ -1,0 +1,63 @@
+P1 HOOK|titan|20
+P1 CHONGQING|starfire|30
+P1 FOG|phase-shift|15
+P1 FOOD|path-through-the-mountains|190
+P1 HOW BIG|clear-skies|30
+P1 CEMENT|song-of-the-forge|30
+P1 SHANGHAI|within-our-nature|30
+P1 LUCKY NUMBERS|simplicity|60
+P1 PARKS|golden-hour|30
+P1 NEW YEAR|aphelion|195
+P1 THE NUMBER|penumbra|15
+P1 END|artemis|30
+P2 HOOK|hyperion|60
+P2 THREE MYTHS|vanguard|30
+P2 NOT ONE WALL|goliath|45
+P2 STICKY RICE|cirrus|30
+P2 THE GATE|passage-of-time|30
+P2 ICE ROAD|first-snow|15
+P2 LAST EMPEROR|moonlight|0
+P2 TEMPLE OF HEAVEN|white-dawn|30
+P2 THE SQUARE|the-long-dark|30
+P2 END|moonlight|60
+P3 HOOK|eyes-in-the-void|0
+P3 FIRST EMPEROR|hyperion|90
+P3 THE TOMB|decoherence|15
+P3 GUNPOWDER|inflection|30
+P3 XIAN|path-through-the-mountains|30
+P3 SILK|the-great-sea|45
+P3 LIBRARY CAVE|sanctuary|0
+P3 END|artemis|60
+P4 HOOK|age-of-wonder|0
+P4 DANXIA|golden-hour|30
+P4 GUILIN|cirrus|30
+P4 STONE GIANT|reawakening|30
+P4 EMEI|midvinter|0
+P4 THE PALACE IN THE MINE|utopia|15
+P4 DALI|jul|0
+P4 HIGH COUNTRY|rise-above|45
+P4 END|clear-skies|30
+P5 HOOK|three-sheets-to-the-wind|15
+P5 PANDAS|effervescence|45
+P5 PANDA COMEBACK|bring-me-the-sky|0
+P5 ONE DOG|within-our-nature|60
+P5 CHENGDU|jul|0
+P5 SNOW LEOPARD|white-dawn|30
+P5 SPARROW WAR|passage-of-time|150
+P5 THE FAMINE|penumbra|15
+P5 THE DEER|discovery|0
+P5 THE LOST DOLPHIN|memories-of-stone|0
+P5 END|discovery|60
+P6 HOOK|the-rise|15
+P6 GORGES|aphelion|75
+P6 THE DAM|escape-velocity|45
+P6 WUHAN|freedom|45
+P6 NANJING|phase-shift|195
+P6 TREASURE FLEET|the-great-sea|75
+P6 GRAND CANAL|freedom|15
+P6 WATER TOWNS|golden-hour|60
+P6 TEA THIEF|chronicle|45
+P6 HONG KONG|starfire|180
+P6 OPIUM|the-long-dark|60
+P6 HANDOVER|sentinel|30
+P6 END|aphelion|75

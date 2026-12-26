@@ -1,0 +1,2002 @@
+{
+ "total": 4088.162,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "P1 HOOK",
+   "start": 2.5,
+   "dur": 11.691
+  },
+  {
+   "id": "P002",
+   "sec": "P1 HOOK",
+   "start": 15.441,
+   "dur": 8.085
+  },
+  {
+   "id": "P401",
+   "sec": "P1 HOOK",
+   "start": 24.776,
+   "dur": 16.896
+  },
+  {
+   "id": "P402",
+   "sec": "P1 HOOK",
+   "start": 42.922,
+   "dur": 12.416
+  },
+  {
+   "id": "P007",
+   "sec": "P1 CHONGQING",
+   "start": 57.038,
+   "dur": 7.147
+  },
+  {
+   "id": "P008",
+   "sec": "P1 CHONGQING",
+   "start": 65.435,
+   "dur": 8.405
+  },
+  {
+   "id": "P009",
+   "sec": "P1 CHONGQING",
+   "start": 75.09,
+   "dur": 19.136
+  },
+  {
+   "id": "P010",
+   "sec": "P1 CHONGQING",
+   "start": 95.476,
+   "dur": 6.592
+  },
+  {
+   "id": "P011",
+   "sec": "P1 CHONGQING",
+   "start": 103.318,
+   "dur": 15.616
+  },
+  {
+   "id": "P012",
+   "sec": "P1 CHONGQING",
+   "start": 120.184,
+   "dur": 9.835
+  },
+  {
+   "id": "P013",
+   "sec": "P1 HONGYADONG",
+   "start": 131.719,
+   "dur": 17.749
+  },
+  {
+   "id": "P014",
+   "sec": "P1 HONGYADONG",
+   "start": 150.718,
+   "dur": 14.443
+  },
+  {
+   "id": "P015",
+   "sec": "P1 FOG",
+   "start": 166.861,
+   "dur": 10.197
+  },
+  {
+   "id": "P016",
+   "sec": "P1 FOG",
+   "start": 178.308,
+   "dur": 15.275
+  },
+  {
+   "id": "P017",
+   "sec": "P1 FOG",
+   "start": 194.833,
+   "dur": 14.592
+  },
+  {
+   "id": "P018",
+   "sec": "P1 FOG",
+   "start": 210.675,
+   "dur": 14.379
+  },
+  {
+   "id": "P246",
+   "sec": "P1 FOOD",
+   "start": 226.753,
+   "dur": 10.197
+  },
+  {
+   "id": "P247",
+   "sec": "P1 FOOD",
+   "start": 238.201,
+   "dur": 15.915
+  },
+  {
+   "id": "P248",
+   "sec": "P1 FOOD",
+   "start": 255.365,
+   "dur": 15.637
+  },
+  {
+   "id": "P249",
+   "sec": "P1 FOOD",
+   "start": 272.253,
+   "dur": 14.315
+  },
+  {
+   "id": "P019",
+   "sec": "P1 HOW BIG",
+   "start": 288.267,
+   "dur": 14.379
+  },
+  {
+   "id": "P020",
+   "sec": "P1 HOW BIG",
+   "start": 303.896,
+   "dur": 10.901
+  },
+  {
+   "id": "P021",
+   "sec": "P1 HOW BIG",
+   "start": 316.047,
+   "dur": 10.517
+  },
+  {
+   "id": "P022",
+   "sec": "P1 SHENZHEN",
+   "start": 328.265,
+   "dur": 6.485
+  },
+  {
+   "id": "P023",
+   "sec": "P1 SHENZHEN",
+   "start": 336.0,
+   "dur": 13.867
+  },
+  {
+   "id": "P024",
+   "sec": "P1 SHENZHEN",
+   "start": 351.117,
+   "dur": 12.544
+  },
+  {
+   "id": "P025",
+   "sec": "P1 SHENZHEN",
+   "start": 364.911,
+   "dur": 14.229
+  },
+  {
+   "id": "P026",
+   "sec": "P1 SHENZHEN",
+   "start": 380.39,
+   "dur": 16.341
+  },
+  {
+   "id": "P027",
+   "sec": "P1 SHENZHEN",
+   "start": 397.981,
+   "dur": 15.509
+  },
+  {
+   "id": "P028",
+   "sec": "P1 CEMENT",
+   "start": 415.191,
+   "dur": 15.872
+  },
+  {
+   "id": "P029",
+   "sec": "P1 CEMENT",
+   "start": 432.313,
+   "dur": 10.048
+  },
+  {
+   "id": "P030",
+   "sec": "P1 CEMENT",
+   "start": 443.611,
+   "dur": 15.957
+  },
+  {
+   "id": "P031",
+   "sec": "P1 SHANGHAI",
+   "start": 461.268,
+   "dur": 6.613
+  },
+  {
+   "id": "P032",
+   "sec": "P1 SHANGHAI",
+   "start": 469.131,
+   "dur": 12.075
+  },
+  {
+   "id": "P033",
+   "sec": "P1 SHANGHAI",
+   "start": 482.456,
+   "dur": 9.173
+  },
+  {
+   "id": "P034",
+   "sec": "P1 SHANGHAI",
+   "start": 492.879,
+   "dur": 19.072
+  },
+  {
+   "id": "P250",
+   "sec": "P1 LUCKY NUMBERS",
+   "start": 513.651,
+   "dur": 11.115
+  },
+  {
+   "id": "P251",
+   "sec": "P1 LUCKY NUMBERS",
+   "start": 526.016,
+   "dur": 11.413
+  },
+  {
+   "id": "P252",
+   "sec": "P1 PARKS",
+   "start": 539.129,
+   "dur": 12.373
+  },
+  {
+   "id": "P253",
+   "sec": "P1 PARKS",
+   "start": 552.753,
+   "dur": 15.893
+  },
+  {
+   "id": "P254",
+   "sec": "P1 NEW YEAR",
+   "start": 570.346,
+   "dur": 10.859
+  },
+  {
+   "id": "P255",
+   "sec": "P1 NEW YEAR",
+   "start": 582.455,
+   "dur": 10.411
+  },
+  {
+   "id": "P256",
+   "sec": "P1 NEW YEAR",
+   "start": 594.115,
+   "dur": 18.773
+  },
+  {
+   "id": "P257",
+   "sec": "P1 NEW YEAR",
+   "start": 614.139,
+   "dur": 16.085
+  },
+  {
+   "id": "P258",
+   "sec": "P1 NEW YEAR",
+   "start": 631.474,
+   "dur": 14.997
+  },
+  {
+   "id": "P259",
+   "sec": "P1 THE NUMBER",
+   "start": 648.171,
+   "dur": 7.211
+  },
+  {
+   "id": "P260",
+   "sec": "P1 THE NUMBER",
+   "start": 656.632,
+   "dur": 15.04
+  },
+  {
+   "id": "P261",
+   "sec": "P1 THE NUMBER",
+   "start": 672.922,
+   "dur": 16.725
+  },
+  {
+   "id": "P262",
+   "sec": "P1 THE NUMBER",
+   "start": 690.897,
+   "dur": 19.243
+  },
+  {
+   "id": "P263",
+   "sec": "P1 THE NUMBER",
+   "start": 711.39,
+   "dur": 11.925
+  },
+  {
+   "id": "P267",
+   "sec": "P1 END",
+   "start": 725.015,
+   "dur": 14.464
+  },
+  {
+   "id": "P268",
+   "sec": "P1 END",
+   "start": 740.729,
+   "dur": 9.557
+  },
+  {
+   "id": "P403",
+   "sec": "P1 END",
+   "start": 751.537,
+   "dur": 12.821
+  },
+  {
+   "id": "P411",
+   "sec": "P2 HOOK",
+   "start": 773.058,
+   "dur": 17.792
+  },
+  {
+   "id": "P412",
+   "sec": "P2 HOOK",
+   "start": 792.1,
+   "dur": 17.195
+  },
+  {
+   "id": "P040",
+   "sec": "P2 THREE MYTHS",
+   "start": 810.995,
+   "dur": 9.301
+  },
+  {
+   "id": "P041",
+   "sec": "P2 THREE MYTHS",
+   "start": 821.546,
+   "dur": 1.6
+  },
+  {
+   "id": "P042",
+   "sec": "P2 THREE MYTHS",
+   "start": 824.396,
+   "dur": 7.403
+  },
+  {
+   "id": "P043",
+   "sec": "P2 NOT ONE WALL",
+   "start": 833.499,
+   "dur": 13.696
+  },
+  {
+   "id": "P044",
+   "sec": "P2 NOT ONE WALL",
+   "start": 848.445,
+   "dur": 12.715
+  },
+  {
+   "id": "P045",
+   "sec": "P2 NOT ONE WALL",
+   "start": 862.409,
+   "dur": 11.136
+  },
+  {
+   "id": "P046",
+   "sec": "P2 NOT ONE WALL",
+   "start": 874.795,
+   "dur": 16.683
+  },
+  {
+   "id": "P047",
+   "sec": "P2 STICKY RICE",
+   "start": 893.178,
+   "dur": 8.811
+  },
+  {
+   "id": "P048",
+   "sec": "P2 STICKY RICE",
+   "start": 903.239,
+   "dur": 16.811
+  },
+  {
+   "id": "P049",
+   "sec": "P2 STICKY RICE",
+   "start": 921.299,
+   "dur": 14.933
+  },
+  {
+   "id": "P050",
+   "sec": "P2 SPACE",
+   "start": 937.933,
+   "dur": 12.523
+  },
+  {
+   "id": "P051",
+   "sec": "P2 SPACE",
+   "start": 951.705,
+   "dur": 12.224
+  },
+  {
+   "id": "P052",
+   "sec": "P2 THE GATE",
+   "start": 965.629,
+   "dur": 4.309
+  },
+  {
+   "id": "P053",
+   "sec": "P2 THE GATE",
+   "start": 971.189,
+   "dur": 15.36
+  },
+  {
+   "id": "P054",
+   "sec": "P2 THE GATE",
+   "start": 987.799,
+   "dur": 16.704
+  },
+  {
+   "id": "P055",
+   "sec": "P2 THE GATE",
+   "start": 1005.753,
+   "dur": 2.539
+  },
+  {
+   "id": "P056",
+   "sec": "P2 THE GATE",
+   "start": 1009.541,
+   "dur": 12.352
+  },
+  {
+   "id": "P057",
+   "sec": "P2 FORBIDDEN CITY",
+   "start": 1023.593,
+   "dur": 9.792
+  },
+  {
+   "id": "P058",
+   "sec": "P2 FORBIDDEN CITY",
+   "start": 1034.635,
+   "dur": 20.651
+  },
+  {
+   "id": "P059",
+   "sec": "P2 ICE ROAD",
+   "start": 1056.986,
+   "dur": 14.229
+  },
+  {
+   "id": "P060",
+   "sec": "P2 ICE ROAD",
+   "start": 1072.465,
+   "dur": 18.688
+  },
+  {
+   "id": "P061",
+   "sec": "P2 ICE ROAD",
+   "start": 1092.403,
+   "dur": 13.653
+  },
+  {
+   "id": "P062",
+   "sec": "P2 THE NUMBER",
+   "start": 1107.757,
+   "dur": 14.229
+  },
+  {
+   "id": "P063",
+   "sec": "P2 THE NUMBER",
+   "start": 1123.236,
+   "dur": 9.813
+  },
+  {
+   "id": "P064",
+   "sec": "P2 THE NUMBER",
+   "start": 1134.299,
+   "dur": 14.123
+  },
+  {
+   "id": "P065",
+   "sec": "P2 THE NUMBER",
+   "start": 1149.672,
+   "dur": 16.32
+  },
+  {
+   "id": "P066",
+   "sec": "P2 LAST EMPEROR",
+   "start": 1167.692,
+   "dur": 9.941
+  },
+  {
+   "id": "P067",
+   "sec": "P2 LAST EMPEROR",
+   "start": 1178.883,
+   "dur": 14.336
+  },
+  {
+   "id": "P068",
+   "sec": "P2 LAST EMPEROR",
+   "start": 1194.469,
+   "dur": 17.429
+  },
+  {
+   "id": "P069",
+   "sec": "P2 LAST EMPEROR",
+   "start": 1213.149,
+   "dur": 19.861
+  },
+  {
+   "id": "P070",
+   "sec": "P2 LAST EMPEROR",
+   "start": 1234.26,
+   "dur": 17.173
+  },
+  {
+   "id": "P071",
+   "sec": "P2 TEMPLE OF HEAVEN",
+   "start": 1253.133,
+   "dur": 12.779
+  },
+  {
+   "id": "P072",
+   "sec": "P2 TEMPLE OF HEAVEN",
+   "start": 1267.162,
+   "dur": 12.544
+  },
+  {
+   "id": "P073",
+   "sec": "P2 TEMPLE OF HEAVEN",
+   "start": 1280.956,
+   "dur": 20.928
+  },
+  {
+   "id": "P074",
+   "sec": "P2 TEMPLE OF HEAVEN",
+   "start": 1303.134,
+   "dur": 14.571
+  },
+  {
+   "id": "P075",
+   "sec": "P2 THE SQUARE",
+   "start": 1319.405,
+   "dur": 13.525
+  },
+  {
+   "id": "P076",
+   "sec": "P2 THE SQUARE",
+   "start": 1334.18,
+   "dur": 14.421
+  },
+  {
+   "id": "P077",
+   "sec": "P2 THE SQUARE",
+   "start": 1349.851,
+   "dur": 17.685
+  },
+  {
+   "id": "P078",
+   "sec": "P2 THE SQUARE",
+   "start": 1368.787,
+   "dur": 6.293
+  },
+  {
+   "id": "P413",
+   "sec": "P2 END",
+   "start": 1376.78,
+   "dur": 18.773
+  },
+  {
+   "id": "P414",
+   "sec": "P2 END",
+   "start": 1396.803,
+   "dur": 14.549
+  },
+  {
+   "id": "P081",
+   "sec": "P3 HOOK",
+   "start": 1420.053,
+   "dur": 10.923
+  },
+  {
+   "id": "P082",
+   "sec": "P3 HOOK",
+   "start": 1432.225,
+   "dur": 9.216
+  },
+  {
+   "id": "P083",
+   "sec": "P3 HOOK",
+   "start": 1442.691,
+   "dur": 2.837
+  },
+  {
+   "id": "P421",
+   "sec": "P3 HOOK",
+   "start": 1446.779,
+   "dur": 13.973
+  },
+  {
+   "id": "P422",
+   "sec": "P3 HOOK",
+   "start": 1462.002,
+   "dur": 16.0
+  },
+  {
+   "id": "P084",
+   "sec": "P3 THE ARMY",
+   "start": 1479.702,
+   "dur": 16.107
+  },
+  {
+   "id": "P085",
+   "sec": "P3 THE ARMY",
+   "start": 1497.059,
+   "dur": 16.597
+  },
+  {
+   "id": "P086",
+   "sec": "P3 THE ARMY",
+   "start": 1514.906,
+   "dur": 11.029
+  },
+  {
+   "id": "P087",
+   "sec": "P3 THE ARMY",
+   "start": 1527.185,
+   "dur": 19.925
+  },
+  {
+   "id": "P088",
+   "sec": "P3 THE ARMY",
+   "start": 1548.361,
+   "dur": 9.835
+  },
+  {
+   "id": "P089",
+   "sec": "P3 WEAPONS",
+   "start": 1559.895,
+   "dur": 14.955
+  },
+  {
+   "id": "P090",
+   "sec": "P3 WEAPONS",
+   "start": 1576.1,
+   "dur": 6.635
+  },
+  {
+   "id": "P091",
+   "sec": "P3 FIRST EMPEROR",
+   "start": 1584.435,
+   "dur": 17.195
+  },
+  {
+   "id": "P092",
+   "sec": "P3 FIRST EMPEROR",
+   "start": 1602.879,
+   "dur": 18.325
+  },
+  {
+   "id": "P093",
+   "sec": "P3 FIRST EMPEROR",
+   "start": 1622.455,
+   "dur": 5.248
+  },
+  {
+   "id": "P094",
+   "sec": "P3 IMMORTALITY",
+   "start": 1629.403,
+   "dur": 17.749
+  },
+  {
+   "id": "P095",
+   "sec": "P3 IMMORTALITY",
+   "start": 1648.402,
+   "dur": 8.192
+  },
+  {
+   "id": "P096",
+   "sec": "P3 IMMORTALITY",
+   "start": 1657.844,
+   "dur": 16.533
+  },
+  {
+   "id": "P097",
+   "sec": "P3 ROTTEN FISH",
+   "start": 1676.077,
+   "dur": 11.84
+  },
+  {
+   "id": "P098",
+   "sec": "P3 ROTTEN FISH",
+   "start": 1689.167,
+   "dur": 17.301
+  },
+  {
+   "id": "P099",
+   "sec": "P3 ROTTEN FISH",
+   "start": 1707.719,
+   "dur": 5.909
+  },
+  {
+   "id": "P100",
+   "sec": "P3 THE TOMB",
+   "start": 1715.328,
+   "dur": 8.555
+  },
+  {
+   "id": "P101",
+   "sec": "P3 THE TOMB",
+   "start": 1725.133,
+   "dur": 23.317
+  },
+  {
+   "id": "P102",
+   "sec": "P3 THE TOMB",
+   "start": 1749.7,
+   "dur": 9.856
+  },
+  {
+   "id": "P103",
+   "sec": "P3 THE TOMB",
+   "start": 1760.806,
+   "dur": 16.299
+  },
+  {
+   "id": "P104",
+   "sec": "P3 THE TOMB",
+   "start": 1778.355,
+   "dur": 7.168
+  },
+  {
+   "id": "P105",
+   "sec": "P3 GUNPOWDER",
+   "start": 1787.223,
+   "dur": 12.907
+  },
+  {
+   "id": "P106",
+   "sec": "P3 GUNPOWDER",
+   "start": 1801.379,
+   "dur": 12.181
+  },
+  {
+   "id": "P107",
+   "sec": "P3 GUNPOWDER",
+   "start": 1814.811,
+   "dur": 4.843
+  },
+  {
+   "id": "P108",
+   "sec": "P3 XIAN",
+   "start": 1821.353,
+   "dur": 14.72
+  },
+  {
+   "id": "P109",
+   "sec": "P3 XIAN",
+   "start": 1837.323,
+   "dur": 18.347
+  },
+  {
+   "id": "P110",
+   "sec": "P3 XIAN",
+   "start": 1856.92,
+   "dur": 16.853
+  },
+  {
+   "id": "P111",
+   "sec": "P3 PAGODA",
+   "start": 1875.473,
+   "dur": 16.0
+  },
+  {
+   "id": "P112",
+   "sec": "P3 PAGODA",
+   "start": 1892.723,
+   "dur": 17.387
+  },
+  {
+   "id": "P113",
+   "sec": "P3 PAGODA",
+   "start": 1911.36,
+   "dur": 14.016
+  },
+  {
+   "id": "P114",
+   "sec": "P3 SILK",
+   "start": 1927.076,
+   "dur": 7.317
+  },
+  {
+   "id": "P115",
+   "sec": "P3 SILK",
+   "start": 1935.643,
+   "dur": 14.208
+  },
+  {
+   "id": "P116",
+   "sec": "P3 SILK",
+   "start": 1951.101,
+   "dur": 12.331
+  },
+  {
+   "id": "P117",
+   "sec": "P3 SILK",
+   "start": 1964.682,
+   "dur": 16.789
+  },
+  {
+   "id": "P118",
+   "sec": "P3 LIBRARY CAVE",
+   "start": 1983.171,
+   "dur": 18.368
+  },
+  {
+   "id": "P119",
+   "sec": "P3 LIBRARY CAVE",
+   "start": 2002.789,
+   "dur": 16.064
+  },
+  {
+   "id": "P120",
+   "sec": "P3 LIBRARY CAVE",
+   "start": 2020.103,
+   "dur": 14.635
+  },
+  {
+   "id": "P121",
+   "sec": "P3 LIBRARY CAVE",
+   "start": 2035.988,
+   "dur": 16.704
+  },
+  {
+   "id": "P423",
+   "sec": "P3 END",
+   "start": 2054.392,
+   "dur": 15.147
+  },
+  {
+   "id": "P424",
+   "sec": "P3 END",
+   "start": 2070.789,
+   "dur": 10.304
+  },
+  {
+   "id": "P124",
+   "sec": "P4 HOOK",
+   "start": 2089.793,
+   "dur": 5.824
+  },
+  {
+   "id": "P125",
+   "sec": "P4 HOOK",
+   "start": 2096.867,
+   "dur": 12.501
+  },
+  {
+   "id": "P431",
+   "sec": "P4 HOOK",
+   "start": 2110.618,
+   "dur": 18.901
+  },
+  {
+   "id": "P432",
+   "sec": "P4 HOOK",
+   "start": 2130.769,
+   "dur": 10.219
+  },
+  {
+   "id": "P126",
+   "sec": "P4 DANXIA",
+   "start": 2142.688,
+   "dur": 9.28
+  },
+  {
+   "id": "P127",
+   "sec": "P4 DANXIA",
+   "start": 2153.218,
+   "dur": 16.875
+  },
+  {
+   "id": "P128",
+   "sec": "P4 DANXIA",
+   "start": 2171.343,
+   "dur": 17.024
+  },
+  {
+   "id": "P129",
+   "sec": "P4 DANXIA",
+   "start": 2189.617,
+   "dur": 8.021
+  },
+  {
+   "id": "P130",
+   "sec": "P4 GUILIN",
+   "start": 2199.338,
+   "dur": 5.675
+  },
+  {
+   "id": "P131",
+   "sec": "P4 GUILIN",
+   "start": 2206.263,
+   "dur": 12.16
+  },
+  {
+   "id": "P132",
+   "sec": "P4 GUILIN",
+   "start": 2219.673,
+   "dur": 20.437
+  },
+  {
+   "id": "P133",
+   "sec": "P4 GUILIN",
+   "start": 2241.36,
+   "dur": 14.784
+  },
+  {
+   "id": "P134",
+   "sec": "P4 GUILIN",
+   "start": 2257.394,
+   "dur": 15.723
+  },
+  {
+   "id": "P135",
+   "sec": "P4 STONE GIANT",
+   "start": 2274.817,
+   "dur": 12.885
+  },
+  {
+   "id": "P136",
+   "sec": "P4 STONE GIANT",
+   "start": 2288.952,
+   "dur": 11.819
+  },
+  {
+   "id": "P137",
+   "sec": "P4 STONE GIANT",
+   "start": 2302.021,
+   "dur": 14.421
+  },
+  {
+   "id": "P138",
+   "sec": "P4 STONE GIANT",
+   "start": 2317.692,
+   "dur": 17.28
+  },
+  {
+   "id": "P139",
+   "sec": "P4 STONE GIANT",
+   "start": 2336.222,
+   "dur": 14.72
+  },
+  {
+   "id": "P140",
+   "sec": "P4 STONE GIANT",
+   "start": 2352.192,
+   "dur": 4.395
+  },
+  {
+   "id": "P141",
+   "sec": "P4 STONE GIANT",
+   "start": 2357.837,
+   "dur": 14.357
+  },
+  {
+   "id": "P142",
+   "sec": "P4 EMEI",
+   "start": 2373.894,
+   "dur": 12.544
+  },
+  {
+   "id": "P143",
+   "sec": "P4 EMEI",
+   "start": 2387.688,
+   "dur": 12.715
+  },
+  {
+   "id": "P144",
+   "sec": "P4 EMEI",
+   "start": 2401.653,
+   "dur": 16.256
+  },
+  {
+   "id": "P145",
+   "sec": "P4 EMEI",
+   "start": 2419.159,
+   "dur": 8.341
+  },
+  {
+   "id": "P213",
+   "sec": "P4 THE PALACE IN THE MINE",
+   "start": 2429.2,
+   "dur": 14.976
+  },
+  {
+   "id": "P214",
+   "sec": "P4 THE PALACE IN THE MINE",
+   "start": 2445.426,
+   "dur": 14.059
+  },
+  {
+   "id": "P215",
+   "sec": "P4 THE PALACE IN THE MINE",
+   "start": 2460.735,
+   "dur": 10.048
+  },
+  {
+   "id": "P146",
+   "sec": "P4 DALI",
+   "start": 2472.483,
+   "dur": 11.819
+  },
+  {
+   "id": "P147",
+   "sec": "P4 DALI",
+   "start": 2485.551,
+   "dur": 26.347
+  },
+  {
+   "id": "P148",
+   "sec": "P4 DALI",
+   "start": 2513.148,
+   "dur": 18.667
+  },
+  {
+   "id": "P149",
+   "sec": "P4 DALI",
+   "start": 2533.065,
+   "dur": 14.933
+  },
+  {
+   "id": "P150",
+   "sec": "P4 HIGH COUNTRY",
+   "start": 2549.698,
+   "dur": 12.821
+  },
+  {
+   "id": "P151",
+   "sec": "P4 HIGH COUNTRY",
+   "start": 2563.769,
+   "dur": 9.429
+  },
+  {
+   "id": "P152",
+   "sec": "P4 HIGH COUNTRY",
+   "start": 2574.449,
+   "dur": 24.384
+  },
+  {
+   "id": "P153",
+   "sec": "P4 HIGH COUNTRY",
+   "start": 2600.083,
+   "dur": 26.667
+  },
+  {
+   "id": "P154",
+   "sec": "P4 HIGH COUNTRY",
+   "start": 2627.999,
+   "dur": 23.787
+  },
+  {
+   "id": "P155",
+   "sec": "P4 HIGH COUNTRY",
+   "start": 2653.036,
+   "dur": 4.565
+  },
+  {
+   "id": "P433",
+   "sec": "P4 END",
+   "start": 2659.301,
+   "dur": 17.195
+  },
+  {
+   "id": "P434",
+   "sec": "P4 END",
+   "start": 2677.746,
+   "dur": 9.792
+  },
+  {
+   "id": "P158",
+   "sec": "P5 HOOK",
+   "start": 2696.238,
+   "dur": 9.6
+  },
+  {
+   "id": "P159",
+   "sec": "P5 HOOK",
+   "start": 2707.088,
+   "dur": 13.227
+  },
+  {
+   "id": "P160",
+   "sec": "P5 HOOK",
+   "start": 2721.565,
+   "dur": 3.243
+  },
+  {
+   "id": "P441",
+   "sec": "P5 HOOK",
+   "start": 2726.057,
+   "dur": 16.704
+  },
+  {
+   "id": "P442",
+   "sec": "P5 HOOK",
+   "start": 2744.011,
+   "dur": 14.208
+  },
+  {
+   "id": "P161",
+   "sec": "P5 PANDAS",
+   "start": 2759.919,
+   "dur": 13.269
+  },
+  {
+   "id": "P162",
+   "sec": "P5 PANDAS",
+   "start": 2774.439,
+   "dur": 10.197
+  },
+  {
+   "id": "P163",
+   "sec": "P5 PANDAS",
+   "start": 2785.886,
+   "dur": 17.941
+  },
+  {
+   "id": "P164",
+   "sec": "P5 PANDAS",
+   "start": 2805.077,
+   "dur": 18.667
+  },
+  {
+   "id": "P165",
+   "sec": "P5 PANDA COMEBACK",
+   "start": 2825.444,
+   "dur": 9.685
+  },
+  {
+   "id": "P166",
+   "sec": "P5 PANDA COMEBACK",
+   "start": 2836.379,
+   "dur": 21.163
+  },
+  {
+   "id": "P167",
+   "sec": "P5 PANDA COMEBACK",
+   "start": 2858.792,
+   "dur": 20.245
+  },
+  {
+   "id": "P168",
+   "sec": "P5 ONE DOG",
+   "start": 2880.737,
+   "dur": 19.648
+  },
+  {
+   "id": "P169",
+   "sec": "P5 ONE DOG",
+   "start": 2901.635,
+   "dur": 16.064
+  },
+  {
+   "id": "P170",
+   "sec": "P5 ONE DOG",
+   "start": 2918.949,
+   "dur": 8.555
+  },
+  {
+   "id": "P171",
+   "sec": "P5 CHENGDU",
+   "start": 2929.204,
+   "dur": 11.797
+  },
+  {
+   "id": "P172",
+   "sec": "P5 CHENGDU",
+   "start": 2942.251,
+   "dur": 16.235
+  },
+  {
+   "id": "P173",
+   "sec": "P5 CHENGDU",
+   "start": 2959.736,
+   "dur": 12.949
+  },
+  {
+   "id": "P174",
+   "sec": "P5 RED PANDA",
+   "start": 2974.385,
+   "dur": 15.339
+  },
+  {
+   "id": "P175",
+   "sec": "P5 RED PANDA",
+   "start": 2990.974,
+   "dur": 10.837
+  },
+  {
+   "id": "P176",
+   "sec": "P5 SNOW LEOPARD",
+   "start": 3003.511,
+   "dur": 16.96
+  },
+  {
+   "id": "P177",
+   "sec": "P5 SNOW LEOPARD",
+   "start": 3021.721,
+   "dur": 7.893
+  },
+  {
+   "id": "P178",
+   "sec": "P5 SPARROW WAR",
+   "start": 3031.315,
+   "dur": 5.76
+  },
+  {
+   "id": "P179",
+   "sec": "P5 SPARROW WAR",
+   "start": 3038.325,
+   "dur": 16.576
+  },
+  {
+   "id": "P180",
+   "sec": "P5 SPARROW WAR",
+   "start": 3056.151,
+   "dur": 19.029
+  },
+  {
+   "id": "P181",
+   "sec": "P5 SPARROW WAR",
+   "start": 3076.43,
+   "dur": 10.197
+  },
+  {
+   "id": "P182",
+   "sec": "P5 SPARROW WAR",
+   "start": 3087.877,
+   "dur": 19.456
+  },
+  {
+   "id": "P183",
+   "sec": "P5 THE FAMINE",
+   "start": 3109.033,
+   "dur": 8.341
+  },
+  {
+   "id": "P184",
+   "sec": "P5 THE FAMINE",
+   "start": 3118.625,
+   "dur": 15.509
+  },
+  {
+   "id": "P185",
+   "sec": "P5 THE FAMINE",
+   "start": 3135.384,
+   "dur": 24.555
+  },
+  {
+   "id": "P186",
+   "sec": "P5 THE FAMINE",
+   "start": 3161.189,
+   "dur": 10.645
+  },
+  {
+   "id": "P187",
+   "sec": "P5 THE DEER",
+   "start": 3173.534,
+   "dur": 9.685
+  },
+  {
+   "id": "P188",
+   "sec": "P5 THE DEER",
+   "start": 3184.469,
+   "dur": 14.784
+  },
+  {
+   "id": "P189",
+   "sec": "P5 THE DEER",
+   "start": 3200.503,
+   "dur": 18.133
+  },
+  {
+   "id": "P190",
+   "sec": "P5 THE DEER",
+   "start": 3219.887,
+   "dur": 14.848
+  },
+  {
+   "id": "P191",
+   "sec": "P5 THE DEER",
+   "start": 3235.985,
+   "dur": 14.891
+  },
+  {
+   "id": "P192",
+   "sec": "P5 THE DEER",
+   "start": 3252.125,
+   "dur": 14.699
+  },
+  {
+   "id": "P204",
+   "sec": "P5 THE LOST DOLPHIN",
+   "start": 3268.524,
+   "dur": 17.579
+  },
+  {
+   "id": "P205",
+   "sec": "P5 THE LOST DOLPHIN",
+   "start": 3287.353,
+   "dur": 12.779
+  },
+  {
+   "id": "P206",
+   "sec": "P5 THE LOST DOLPHIN",
+   "start": 3301.381,
+   "dur": 24.683
+  },
+  {
+   "id": "P443",
+   "sec": "P5 END",
+   "start": 3327.764,
+   "dur": 17.173
+  },
+  {
+   "id": "P444",
+   "sec": "P5 END",
+   "start": 3346.187,
+   "dur": 10.048
+  },
+  {
+   "id": "P195",
+   "sec": "P6 HOOK",
+   "start": 3364.935,
+   "dur": 16.235
+  },
+  {
+   "id": "P196",
+   "sec": "P6 HOOK",
+   "start": 3382.42,
+   "dur": 4.288
+  },
+  {
+   "id": "P451",
+   "sec": "P6 HOOK",
+   "start": 3387.958,
+   "dur": 19.52
+  },
+  {
+   "id": "P452",
+   "sec": "P6 HOOK",
+   "start": 3408.728,
+   "dur": 8.576
+  },
+  {
+   "id": "P197",
+   "sec": "P6 GORGES",
+   "start": 3419.004,
+   "dur": 9.365
+  },
+  {
+   "id": "P198",
+   "sec": "P6 GORGES",
+   "start": 3429.619,
+   "dur": 18.133
+  },
+  {
+   "id": "P199",
+   "sec": "P6 GORGES",
+   "start": 3449.003,
+   "dur": 5.909
+  },
+  {
+   "id": "P200",
+   "sec": "P6 THE DAM",
+   "start": 3456.612,
+   "dur": 12.821
+  },
+  {
+   "id": "P201",
+   "sec": "P6 THE DAM",
+   "start": 3470.683,
+   "dur": 15.637
+  },
+  {
+   "id": "P202",
+   "sec": "P6 THE DAM",
+   "start": 3487.571,
+   "dur": 15.04
+  },
+  {
+   "id": "P203",
+   "sec": "P6 THE DAM",
+   "start": 3503.861,
+   "dur": 6.208
+  },
+  {
+   "id": "P207",
+   "sec": "P6 WUHAN",
+   "start": 3511.769,
+   "dur": 16.192
+  },
+  {
+   "id": "P208",
+   "sec": "P6 WUHAN",
+   "start": 3529.211,
+   "dur": 13.312
+  },
+  {
+   "id": "P209",
+   "sec": "P6 WUHAN",
+   "start": 3543.773,
+   "dur": 10.304
+  },
+  {
+   "id": "P210",
+   "sec": "P6 NANJING",
+   "start": 3555.777,
+   "dur": 12.949
+  },
+  {
+   "id": "P211",
+   "sec": "P6 NANJING",
+   "start": 3569.976,
+   "dur": 17.451
+  },
+  {
+   "id": "P212",
+   "sec": "P6 NANJING",
+   "start": 3588.677,
+   "dur": 23.488
+  },
+  {
+   "id": "P216",
+   "sec": "P6 TREASURE FLEET",
+   "start": 3613.865,
+   "dur": 14.336
+  },
+  {
+   "id": "P217",
+   "sec": "P6 TREASURE FLEET",
+   "start": 3629.451,
+   "dur": 9.301
+  },
+  {
+   "id": "P218",
+   "sec": "P6 TREASURE FLEET",
+   "start": 3640.002,
+   "dur": 16.96
+  },
+  {
+   "id": "P219",
+   "sec": "P6 TREASURE FLEET",
+   "start": 3658.212,
+   "dur": 13.973
+  },
+  {
+   "id": "P220",
+   "sec": "P6 TREASURE FLEET",
+   "start": 3673.435,
+   "dur": 15.509
+  },
+  {
+   "id": "P221",
+   "sec": "P6 TREASURE FLEET",
+   "start": 3690.195,
+   "dur": 14.443
+  },
+  {
+   "id": "P222",
+   "sec": "P6 TREASURE FLEET",
+   "start": 3705.887,
+   "dur": 13.056
+  },
+  {
+   "id": "P223",
+   "sec": "P6 GRAND CANAL",
+   "start": 3720.643,
+   "dur": 12.267
+  },
+  {
+   "id": "P224",
+   "sec": "P6 GRAND CANAL",
+   "start": 3734.16,
+   "dur": 17.493
+  },
+  {
+   "id": "P225",
+   "sec": "P6 GRAND CANAL",
+   "start": 3752.903,
+   "dur": 5.995
+  },
+  {
+   "id": "P226",
+   "sec": "P6 WATER TOWNS",
+   "start": 3760.598,
+   "dur": 17.088
+  },
+  {
+   "id": "P227",
+   "sec": "P6 WATER TOWNS",
+   "start": 3778.936,
+   "dur": 15.957
+  },
+  {
+   "id": "P228",
+   "sec": "P6 HANGZHOU",
+   "start": 3796.593,
+   "dur": 14.912
+  },
+  {
+   "id": "P229",
+   "sec": "P6 HANGZHOU",
+   "start": 3812.755,
+   "dur": 13.099
+  },
+  {
+   "id": "P230",
+   "sec": "P6 HANGZHOU",
+   "start": 3827.104,
+   "dur": 10.624
+  },
+  {
+   "id": "P231",
+   "sec": "P6 TEA THIEF",
+   "start": 3839.428,
+   "dur": 4.736
+  },
+  {
+   "id": "P232",
+   "sec": "P6 TEA THIEF",
+   "start": 3845.414,
+   "dur": 13.568
+  },
+  {
+   "id": "P233",
+   "sec": "P6 TEA THIEF",
+   "start": 3860.232,
+   "dur": 15.531
+  },
+  {
+   "id": "P234",
+   "sec": "P6 TEA THIEF",
+   "start": 3877.013,
+   "dur": 18.325
+  },
+  {
+   "id": "P235",
+   "sec": "P6 TEA THIEF",
+   "start": 3896.588,
+   "dur": 8.171
+  },
+  {
+   "id": "P237",
+   "sec": "P6 HONG KONG",
+   "start": 3906.459,
+   "dur": 13.376
+  },
+  {
+   "id": "P238",
+   "sec": "P6 HONG KONG",
+   "start": 3921.085,
+   "dur": 4.011
+  },
+  {
+   "id": "P239",
+   "sec": "P6 OPIUM",
+   "start": 3926.795,
+   "dur": 11.2
+  },
+  {
+   "id": "P240",
+   "sec": "P6 OPIUM",
+   "start": 3939.245,
+   "dur": 18.389
+  },
+  {
+   "id": "P241",
+   "sec": "P6 OPIUM",
+   "start": 3958.885,
+   "dur": 17.088
+  },
+  {
+   "id": "P242",
+   "sec": "P6 HANDOVER",
+   "start": 3977.673,
+   "dur": 15.573
+  },
+  {
+   "id": "P243",
+   "sec": "P6 HANDOVER",
+   "start": 3994.496,
+   "dur": 25.792
+  },
+  {
+   "id": "P244",
+   "sec": "P6 HANDOVER",
+   "start": 4021.538,
+   "dur": 14.016
+  },
+  {
+   "id": "P245",
+   "sec": "P6 HANDOVER",
+   "start": 4036.804,
+   "dur": 12.288
+  },
+  {
+   "id": "P453",
+   "sec": "P6 END",
+   "start": 4050.792,
+   "dur": 15.509
+  },
+  {
+   "id": "P454",
+   "sec": "P6 END",
+   "start": 4067.551,
+   "dur": 13.611
+  }
+ ],
+ "sections": [
+  {
+   "sec": "P1 HOOK",
+   "t0": 0,
+   "t1": 56.438
+  },
+  {
+   "sec": "P1 CHONGQING",
+   "t0": 56.438,
+   "t1": 131.119
+  },
+  {
+   "sec": "P1 HONGYADONG",
+   "t0": 131.119,
+   "t1": 166.261
+  },
+  {
+   "sec": "P1 FOG",
+   "t0": 166.261,
+   "t1": 226.153
+  },
+  {
+   "sec": "P1 FOOD",
+   "t0": 226.153,
+   "t1": 287.667
+  },
+  {
+   "sec": "P1 HOW BIG",
+   "t0": 287.667,
+   "t1": 327.665
+  },
+  {
+   "sec": "P1 SHENZHEN",
+   "t0": 327.665,
+   "t1": 414.591
+  },
+  {
+   "sec": "P1 CEMENT",
+   "t0": 414.591,
+   "t1": 460.668
+  },
+  {
+   "sec": "P1 SHANGHAI",
+   "t0": 460.668,
+   "t1": 513.051
+  },
+  {
+   "sec": "P1 LUCKY NUMBERS",
+   "t0": 513.051,
+   "t1": 538.529
+  },
+  {
+   "sec": "P1 PARKS",
+   "t0": 538.529,
+   "t1": 569.746
+  },
+  {
+   "sec": "P1 NEW YEAR",
+   "t0": 569.746,
+   "t1": 647.571
+  },
+  {
+   "sec": "P1 THE NUMBER",
+   "t0": 647.571,
+   "t1": 724.415
+  },
+  {
+   "sec": "P1 END",
+   "t0": 724.415,
+   "t1": 772.458
+  },
+  {
+   "sec": "P2 HOOK",
+   "t0": 772.458,
+   "t1": 810.395
+  },
+  {
+   "sec": "P2 THREE MYTHS",
+   "t0": 810.395,
+   "t1": 832.899
+  },
+  {
+   "sec": "P2 NOT ONE WALL",
+   "t0": 832.899,
+   "t1": 892.578
+  },
+  {
+   "sec": "P2 STICKY RICE",
+   "t0": 892.578,
+   "t1": 937.333
+  },
+  {
+   "sec": "P2 SPACE",
+   "t0": 937.333,
+   "t1": 965.029
+  },
+  {
+   "sec": "P2 THE GATE",
+   "t0": 965.029,
+   "t1": 1022.993
+  },
+  {
+   "sec": "P2 FORBIDDEN CITY",
+   "t0": 1022.993,
+   "t1": 1056.386
+  },
+  {
+   "sec": "P2 ICE ROAD",
+   "t0": 1056.386,
+   "t1": 1107.157
+  },
+  {
+   "sec": "P2 THE NUMBER",
+   "t0": 1107.157,
+   "t1": 1167.092
+  },
+  {
+   "sec": "P2 LAST EMPEROR",
+   "t0": 1167.092,
+   "t1": 1252.533
+  },
+  {
+   "sec": "P2 TEMPLE OF HEAVEN",
+   "t0": 1252.533,
+   "t1": 1318.805
+  },
+  {
+   "sec": "P2 THE SQUARE",
+   "t0": 1318.805,
+   "t1": 1376.18
+  },
+  {
+   "sec": "P2 END",
+   "t0": 1376.18,
+   "t1": 1419.453
+  },
+  {
+   "sec": "P3 HOOK",
+   "t0": 1419.453,
+   "t1": 1479.102
+  },
+  {
+   "sec": "P3 THE ARMY",
+   "t0": 1479.102,
+   "t1": 1559.295
+  },
+  {
+   "sec": "P3 WEAPONS",
+   "t0": 1559.295,
+   "t1": 1583.835
+  },
+  {
+   "sec": "P3 FIRST EMPEROR",
+   "t0": 1583.835,
+   "t1": 1628.803
+  },
+  {
+   "sec": "P3 IMMORTALITY",
+   "t0": 1628.803,
+   "t1": 1675.477
+  },
+  {
+   "sec": "P3 ROTTEN FISH",
+   "t0": 1675.477,
+   "t1": 1714.728
+  },
+  {
+   "sec": "P3 THE TOMB",
+   "t0": 1714.728,
+   "t1": 1786.623
+  },
+  {
+   "sec": "P3 GUNPOWDER",
+   "t0": 1786.623,
+   "t1": 1820.753
+  },
+  {
+   "sec": "P3 XIAN",
+   "t0": 1820.753,
+   "t1": 1874.873
+  },
+  {
+   "sec": "P3 PAGODA",
+   "t0": 1874.873,
+   "t1": 1926.476
+  },
+  {
+   "sec": "P3 SILK",
+   "t0": 1926.476,
+   "t1": 1982.571
+  },
+  {
+   "sec": "P3 LIBRARY CAVE",
+   "t0": 1982.571,
+   "t1": 2053.792
+  },
+  {
+   "sec": "P3 END",
+   "t0": 2053.792,
+   "t1": 2089.193
+  },
+  {
+   "sec": "P4 HOOK",
+   "t0": 2089.193,
+   "t1": 2142.088
+  },
+  {
+   "sec": "P4 DANXIA",
+   "t0": 2142.088,
+   "t1": 2198.738
+  },
+  {
+   "sec": "P4 GUILIN",
+   "t0": 2198.738,
+   "t1": 2274.217
+  },
+  {
+   "sec": "P4 STONE GIANT",
+   "t0": 2274.217,
+   "t1": 2373.294
+  },
+  {
+   "sec": "P4 EMEI",
+   "t0": 2373.294,
+   "t1": 2428.6
+  },
+  {
+   "sec": "P4 THE PALACE IN THE MINE",
+   "t0": 2428.6,
+   "t1": 2471.883
+  },
+  {
+   "sec": "P4 DALI",
+   "t0": 2471.883,
+   "t1": 2549.098
+  },
+  {
+   "sec": "P4 HIGH COUNTRY",
+   "t0": 2549.098,
+   "t1": 2658.701
+  },
+  {
+   "sec": "P4 END",
+   "t0": 2658.701,
+   "t1": 2695.638
+  },
+  {
+   "sec": "P5 HOOK",
+   "t0": 2695.638,
+   "t1": 2759.319
+  },
+  {
+   "sec": "P5 PANDAS",
+   "t0": 2759.319,
+   "t1": 2824.844
+  },
+  {
+   "sec": "P5 PANDA COMEBACK",
+   "t0": 2824.844,
+   "t1": 2880.137
+  },
+  {
+   "sec": "P5 ONE DOG",
+   "t0": 2880.137,
+   "t1": 2928.604
+  },
+  {
+   "sec": "P5 CHENGDU",
+   "t0": 2928.604,
+   "t1": 2973.785
+  },
+  {
+   "sec": "P5 RED PANDA",
+   "t0": 2973.785,
+   "t1": 3002.911
+  },
+  {
+   "sec": "P5 SNOW LEOPARD",
+   "t0": 3002.911,
+   "t1": 3030.715
+  },
+  {
+   "sec": "P5 SPARROW WAR",
+   "t0": 3030.715,
+   "t1": 3108.433
+  },
+  {
+   "sec": "P5 THE FAMINE",
+   "t0": 3108.433,
+   "t1": 3172.934
+  },
+  {
+   "sec": "P5 THE DEER",
+   "t0": 3172.934,
+   "t1": 3267.924
+  },
+  {
+   "sec": "P5 THE LOST DOLPHIN",
+   "t0": 3267.924,
+   "t1": 3327.164
+  },
+  {
+   "sec": "P5 END",
+   "t0": 3327.164,
+   "t1": 3364.335
+  },
+  {
+   "sec": "P6 HOOK",
+   "t0": 3364.335,
+   "t1": 3418.404
+  },
+  {
+   "sec": "P6 GORGES",
+   "t0": 3418.404,
+   "t1": 3456.012
+  },
+  {
+   "sec": "P6 THE DAM",
+   "t0": 3456.012,
+   "t1": 3511.169
+  },
+  {
+   "sec": "P6 WUHAN",
+   "t0": 3511.169,
+   "t1": 3555.177
+  },
+  {
+   "sec": "P6 NANJING",
+   "t0": 3555.177,
+   "t1": 3613.265
+  },
+  {
+   "sec": "P6 TREASURE FLEET",
+   "t0": 3613.265,
+   "t1": 3720.043
+  },
+  {
+   "sec": "P6 GRAND CANAL",
+   "t0": 3720.043,
+   "t1": 3759.998
+  },
+  {
+   "sec": "P6 WATER TOWNS",
+   "t0": 3759.998,
+   "t1": 3795.993
+  },
+  {
+   "sec": "P6 HANGZHOU",
+   "t0": 3795.993,
+   "t1": 3838.828
+  },
+  {
+   "sec": "P6 TEA THIEF",
+   "t0": 3838.828,
+   "t1": 3905.859
+  },
+  {
+   "sec": "P6 HONG KONG",
+   "t0": 3905.859,
+   "t1": 3926.195
+  },
+  {
+   "sec": "P6 OPIUM",
+   "t0": 3926.195,
+   "t1": 3977.073
+  },
+  {
+   "sec": "P6 HANDOVER",
+   "t0": 3977.073,
+   "t1": 4050.192
+  },
+  {
+   "sec": "P6 END",
+   "t0": 4050.192,
+   "t1": 4088.162
+  }
+ ]
+}
