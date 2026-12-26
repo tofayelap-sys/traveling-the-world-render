@@ -467,10 +467,10 @@
 "t0": 612.064
 },
 {
-"id": "19314287",
-"key": "xnightskys7",
-"url": "https://videos.pexels.com/video-files/19314287/19314287-uhd_3840_2160_24fps.mp4",
-"start": 5.75,
+"id": "28112530",
+"key": "xmilkyway4",
+"url": "https://videos.pexels.com/video-files/28112530/12302204_3840_2160_24fps.mp4",
+"start": 0.3,
 "dur": 4.951,
 "move": "none",
 "fps": 24,
@@ -726,7 +726,8 @@
 "sub": "60 percent lost",
 "at": 0.5
 }
-]
+],
+"cy": 0.3
 },
 {
 "id": "px180699",
@@ -752,7 +753,8 @@
 "speed": 1.0,
 "sec": "P2 ELEPHANT",
 "pid": "P043",
-"t0": 712.233
+"t0": 712.233,
+"cy": 0.35
 },
 {
 "id": "29171868",
@@ -820,14 +822,14 @@
 "t0": 737.179
 },
 {
-"id": "37847349",
-"key": "baobab1",
-"url": "https://videos.pexels.com/video-files/37847349/16054829_3840_2160_60fps.mp4",
+"id": "px87717",
+"key": "pxafric43",
+"url": "https://cdn.pixabay.com/video/2021/09/07/87717-602317761_large.mp4",
 "start": 0.3,
 "dur": 4.887,
 "move": "none",
-"fps": 60,
-"speed": 0.8,
+"fps": 25,
+"speed": 1.0,
 "sec": "P2 BAOBAB",
 "pid": "P045",
 "t0": 741.99,
@@ -879,40 +881,40 @@
 "t0": 756.651
 },
 {
-"id": "px87717",
-"key": "pxafric43",
-"url": "https://cdn.pixabay.com/video/2021/09/07/87717-602317761_large.mp4",
+"id": "11760783",
+"key": "xsafari1",
+"url": "https://videos.pexels.com/video-files/11760783/11760783-uhd_4096_2160_30fps.mp4",
 "start": 0.3,
 "dur": 5.475,
-"move": "none",
-"fps": 25,
+"move": "pan_r",
+"fps": 30,
 "speed": 1.0,
 "sec": "P2 BAOBAB",
 "pid": "P046",
 "t0": 761.538
 },
 {
-"id": "11760783",
-"key": "xsafari1",
-"url": "https://videos.pexels.com/video-files/11760783/11760783-uhd_4096_2160_30fps.mp4",
-"start": 0.3,
+"id": "px87717",
+"key": "pxafric43",
+"url": "https://cdn.pixabay.com/video/2021/09/07/87717-602317761_large.mp4",
+"start": 5.69,
 "dur": 5.475,
 "move": "none",
-"fps": 30,
+"fps": 25,
 "speed": 1.0,
 "sec": "P2 BAOBAB",
 "pid": "P046",
 "t0": 767.013
 },
 {
-"id": "37847349",
-"key": "baobab1",
-"url": "https://videos.pexels.com/video-files/37847349/16054829_3840_2160_60fps.mp4",
-"start": 4.71,
+"id": "11760783",
+"key": "xsafari1",
+"url": "https://videos.pexels.com/video-files/11760783/11760783-uhd_4096_2160_30fps.mp4",
+"start": 6.27,
 "dur": 5.476,
 "move": "pan_l",
-"fps": 60,
-"speed": 0.8,
+"fps": 30,
+"speed": 1.0,
 "sec": "P2 BAOBAB",
 "pid": "P046",
 "t0": 772.488
@@ -1262,7 +1264,8 @@
 "speed": 1.0,
 "sec": "P2 LEOPARD CHEETAH",
 "pid": "P053",
-"t0": 901.542
+"t0": 901.542,
+"cy": 0.2
 },
 {
 "id": "30142900",

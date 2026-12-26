@@ -1,0 +1,59 @@
+P1 COLD OPEN|titan|45
+P1 SERENGETI|path-through-the-mountains|15
+P1 RIVER|eyes-in-the-void|45
+P1 ALMOST GONE|memories-of-stone|0
+P1 ZEBRA PLANE|passage-of-time|30
+P1 THE FLY|jul|15
+P2 COLD OPEN|sanctuary|15
+P2 LIONS IN A BOWL|penumbra|60
+P2 LION|utopia|15
+P2 RHINO|starfire|45
+P2 BAOBAB|phase-shift|180
+P2 TREE LIONS|discovery|15
+P2 LEOPARD CHEETAH|goliath|60
+P2 WARTHOG|three-sheets-to-the-wind|0
+P2 HIPPO|sentinel|30
+P3 COLD OPEN|the-long-dark|15
+P3 FLAMINGO|clear-skies|45
+P3 LENGAI|age-of-wonder|105
+P3 MAASAI|bring-me-the-sky|45
+P3 HADZA|artemis|30
+P3 TIME|effervescence|60
+P3 TANZANITE|aphelion|75
+P4 COLD OPEN|the-great-sea|60
+P4 FIVE WORLDS|adrift-among-infinite-stars|30
+P4 SUMMIT NIGHT|hyperion|30
+P4 LEOPARD|decoherence|30
+P4 CANDLE|freedom|45
+P4 ICE|first-snow|15
+P4 COFFEE|moonlight|15
+P4 RATS|discovery|75
+P5 COLD OPEN|golden-hour|30
+P5 CHIMP WAR|shadows-and-dust|30
+P5 TANGANYIKA|cirrus|45
+P5 LIEMBA|song-of-the-forge|30
+P5 BATTLE LAKE|chronicle|105
+P5 WARSHIP IN THE JUNGLE|balefire|30
+P5 PEANUTS|three-sheets-to-the-wind|75
+P5 WILD SOUTH|clarion|30
+P5 KATAVI|penumbra|210
+P6 COLD OPEN|vanguard|30
+P6 STONE TOWN|cicadas|30
+P6 PRINCESS|a-dragons-lullaby-2023|15
+P6 HOUSE OF WONDERS|inflection|30
+P6 SLAVES|within-our-nature|30
+P6 CLOVES|moonlight|90
+P6 BEACH|escape-velocity|45
+P6 TORTOISE|effervescence|150
+P6 WHALE SHARK|rise-above|90
+P7 COLD OPEN|goliath|210
+P7 SWAHILI|simplicity|45
+P7 HONEST|midvinter|0
+P7 LAST PLACE|the-rise|30
+P7 DAR|discovery|135
+P7 FOOD|effervescence|240
+P7 IS IT SAFE|the-long-dark|195
+P7 OLDUVAI|penumbra|60
+P7 DUNG|inbound|15
+P7 FOOTPRINTS|white-dawn|150
+P7 FINALE|age-of-wonder|270

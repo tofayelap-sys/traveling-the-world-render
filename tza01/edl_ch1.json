@@ -110,9 +110,9 @@
 "t0": 33.983
 },
 {
-"id": "19526511",
-"key": "volcano13",
-"url": "https://videos.pexels.com/video-files/19526511/19526511-uhd_3840_2160_60fps.mp4",
+"id": "16874088",
+"key": "volcano9",
+"url": "https://videos.pexels.com/video-files/16874088/16874088-uhd_3840_2160_60fps.mp4",
 "start": 0.3,
 "dur": 5.312,
 "move": "pan_l",
@@ -138,13 +138,13 @@
 "note": "Illustrative footage"
 },
 {
-"id": "8334114",
-"key": "kilimanja2",
-"url": "https://videos.pexels.com/video-files/8334114/8334114-uhd_4096_2160_24fps.mp4",
+"id": "35646306",
+"key": "kilimanja1",
+"url": "https://videos.pexels.com/video-files/35646306/15106052_1920_1080_30fps.mp4",
 "start": 0.3,
 "dur": 5.463,
 "move": "none",
-"fps": 24,
+"fps": 30,
 "speed": 1.0,
 "sec": "P1 PROMISE",
 "pid": "P004",
@@ -308,7 +308,8 @@
 "sec": "P1 PROMISE",
 "pid": "P007",
 "t0": 104.862,
-"note": "Illustrative footage"
+"note": "Illustrative footage",
+"cy": 0.6
 },
 {
 "id": "37251748",
@@ -517,7 +518,8 @@
 "speed": 1.0,
 "sec": "P1 BIRTHDAY",
 "pid": "P012",
-"t0": 185.851
+"t0": 185.851,
+"cy": 0.12
 },
 {
 "id": "px81456",
@@ -626,14 +628,14 @@
 "note": "Illustrative footage"
 },
 {
-"id": "19526511",
-"key": "volcano13",
-"url": "https://videos.pexels.com/video-files/19526511/19526511-uhd_3840_2160_60fps.mp4",
-"start": 5.05,
+"id": "15162425",
+"key": "volcano10",
+"url": "https://videos.pexels.com/video-files/15162425/15162425-hd_1920_1080_30fps.mp4",
+"start": 0.3,
 "dur": 5.557,
 "move": "none",
-"fps": 60,
-"speed": 0.8,
+"fps": 30,
+"speed": 1.0,
 "sec": "P1 WHY THEY RUN",
 "pid": "P015",
 "t0": 231.989,
@@ -755,14 +757,14 @@
 "note": "Illustrative footage"
 },
 {
-"id": "12259536",
-"key": "vulture2",
-"url": "https://videos.pexels.com/video-files/12259536/12259536-uhd_3840_2160_30fps.mp4",
+"id": "34854392",
+"key": "vulture4",
+"url": "https://videos.pexels.com/video-files/34854392/14772082_1920_1080_50fps.mp4",
 "start": 0.3,
 "dur": 6.346,
-"move": "rise",
-"fps": 30,
-"speed": 1.0,
+"move": "none",
+"fps": 50,
+"speed": 0.8,
 "sec": "P1 RIVER",
 "pid": "P019",
 "t0": 284.671
@@ -826,7 +828,8 @@
 "speed": 1.0,
 "sec": "P1 ALMOST GONE",
 "pid": "P020",
-"t0": 309.429
+"t0": 309.429,
+"cy": 0.12
 },
 {
 "id": "39158889",
