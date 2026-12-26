@@ -1,17 +1,17 @@
 # P1
 P001||tanzania2 ngorongor8 pxafric110 greatmigr14
-P002||wildebees10 crocodile2 greatmigr13 pxafric110
+P002||wildebees10 crocodile2 greatmigr13 crocodile3
 P003||serengeti6 volcano9 mountmeru18
 P004|TANZANIA|kilimanja1 laketanga5 ngorongor10 lioncubs13
-P005||xwarship3 lakenatro2 xgemstone20 xsteamship2 lakenatro1
+P005||xwarship14 lakenatro2 xgemstone20 xsteamship2 lakenatro1
 P006||xrat3 xmarathon9 xmountains11 daressala1
 P007||xcanyon12 xfootprint13 lionpride9 africanch3
 P008|SERENGETI / The land that runs on forever|serengeti2 africansa4 serengeti6 pxafric152
-P009||greatmigr2 greatmigr14 africansa7 masaimara2
+P009||greatmigr2 pxwilde133 pxwilde135 masaimara2
 P010||africansa7 zebraherd3 wildebees4 zebraherd5
-P011|HALF A MILLION BIRTHS / Every February|wildebees11 greatmigr14 wildebees17
+P011|HALF A MILLION BIRTHS / Every February|wildebees11 pxwilde134 pxwilde137
 P012||lioness10 lioness14 pxhyena39 lioness3
-P013||pxafric110 wildebees1 greatmigr2 masaimara5
+P013||wildebees1 pxwilde135 masaimara5
 P014||volcano3 wildebees3 wildebees16 volcano15
 P015||volcano10 volcano14 mountmeru2
 P016|THE MARA RIVER|wildebees11 xmuddyrive10 greatmigr2
@@ -19,11 +19,11 @@ P017||wildebees14 greatmigr13 wildebees10 greatmigr14
 P018||crocodile3 xmuddyrive22 xmuddyrive14 crocodile4
 P019||vulture4 baobab15 vulture8 xmuddyrive8
 P020|1890s / The cattle plague|xcattle22 xcattle7 lioness14 vulture10
-P021||wildebees17 xcattle12 xcattle11 greatmigr2 africansa7
+P021||wildebees17 xcattle12 xcattle11 pxwilde137 africansa7
 P022||xcattle20 tanzania2 xcattle5 ngorongor8
 P023|THE ZEBRA PLANE / 1959|xsmallplan2 zebraherd18 xsmallplan3 ngorongor18
 P024||xsmallplan10 xsmallplan6 vulture5 vulture16
-P025||xmountains2 ngorongor17 tarangire8 serengeti1
+P025||xmountains2 ngorongor17
 P026|THE TSETSE FLY|africansa13 xcattle9 africanvi3 xcattle13
 P027||serengeti12 africansa19 zebraherd6
 P028||arusha13 mountmeru18 xcrater4
@@ -45,33 +45,33 @@ P042|TARANGIRE|tarangire7 xelephant5 tarangire1 tarangire4 xelephanth1
 P043|2009-2014 / 60 percent lost|tarangire3 pxeleph55 xelephant2 tarangire12
 P044||tanzania9 xelephant1 tarangire5 pxeleph52 tarangire10
 P045|BAOBAB|pxafric43 baobab5 baobab11 baobab17
-P046||xsafari1 pxafric43 baobab11 baobab5
-P047|LAKE MANYARA / Lions in the trees|serengeti8 lioness1 serengeti8
-P048||serengeti8 lioness1 lionpride13 lioncubs19
+P046||xsafari1 pxafric43 baobab5 pxeleph7
+P047|LAKE MANYARA / Lions in the trees|serengeti8 lioness1 pxlion77 pxlion31
+P048||lioness1 lionpride13 lioncubs19 serengeti8
 P049|THE DUNG BEETLE|xdungbeetl2 xdungbeetl5 xdungbeetl3 xdungbeetl9
 P050||xmilkyway3 xdungbeetl17 xmilkyway8 xdungbeetl5 xnightskys17
-P051|CHEETAH|cheetah1 pxcheet238 cheetah3 hyena8 cheetah5
+P051|CHEETAH|hyena8 cheetah5 cheetah3 pxcheet221 cheetah1
 P052|LEOPARD|leopard10 leopard2 leopard10 leopard2
-P053|GIRAFFE|giraffe10 maasai1 pxgiraf175 maasai7 africansa15
+P053|GIRAFFE|giraffe10 maasai1 africansa15 maasai7 pxgiraf175
 P054|WARTHOG|tanzania3 xwarthog13 xwarthog17 xwarthog14
 P055||xwarthog4 xwarthog15 xwarthog20 wildebees5
 P056|HIPPO|xsafari3 hippo5 hippo8 hippo10 pxhippo287
 P057||pxzebra142 africansa2 lakenatro1 ngorongor7
 # P3
-P058||lakenatro2 lakenatro1 lakenatro8 lakenatro7
-P059|LAKE NATRON|lakenatro1 xsaltlake12 flamingo21 xsaltlake14
+P058||lakenatro2 lakenatro8 lakenatro7 xsaltlake3
+P059|LAKE NATRON|lakenatro1 xsaltlake12 xsaltlake14
 P060||xsaltlake10 xsaltlake7 xsaltlake13 xskull6
-P061||lakenatro1 xsaltlake3 lakenatro2 xsaltlake14
+P061||lakenatro1 xsaltlake3 xsaltlake4 lakenatro2
 P062|THE NURSERY|greatmigr7 flamingo1 flamingo3 flamingo4
 P063||flamingo5 lakenatro8 flamingo6
 P064||flamingo7 flamingo9 flamingo12
 P065|OL DOINYO LENGAI / Mountain of God|ngorongor7 mountmeru10 mountmeru14
 P066||volcano10 volcano14 xlava15 volcano4 mountmeru18
 P067||volcano9 volcano10 tanzania2 ngorongor8 mountmeru13
-P068|THE WALKING DUNE|xdunes3 xdunes7 xdunes5 xdunes15
+P068|THE WALKING DUNE|xdunes3 xdunes5 xdunes15 xdunes16
 P069|THE MAASAI|xkenya2 maasai3 africandr1 xcattle12
 P070||maasai12 xlion2 maasai13 lionpride10
-P071||ngorongor17 maasai15 xcattle8 serengeti10
+P071||ngorongor17 xcattle8 serengeti10 serengeti2
 P072|THE HADZA|lakenatro11 africansa13 xcampfire3 xcampfire4
 P073||xbees2 africansa5 xbees3 xbees4 xcampfire7
 P074||arusha12 xbees5 africansa13
@@ -80,13 +80,13 @@ P076|SWAHILI TIME|xmountains13 nungwi1 daressala2 xmountains10
 P077||daressala4 xnightskys8 xmountains11
 P078|TANZANITE / 1967|xcattle16 xcattle23 xcampfire14 xgemstone20
 P079||xgemstone8 xgemstone10 xgemstone20
-P080||xgemstone20 xcanyon15 xgemstone23
+P080||xcanyon15 xgemstone23 xcanyon13 xgemstone10
 P081|SANINIU LAIZER / 2020|xcanyon17 xgemstone8 africandr6 africanch5 africanch7
 P082||kilimanja1 arusha1 kilimanja2
 # P4
 P083||kilimanja10 xoldmap8 kilimanja11 xoldmap11
 P084|KILIMANJARO / 19,341 feet|kilimanja1 kilimanja2 kilimanja10
-P085||kilimanja17 kilimanja21 kilimanja16
+P085||kilimanja17 kilimanja21
 P086||kilimanja11 volcano7 kilimanja13
 P087|FIVE WORLDS|xbananapla7 xcoffeefar1 xrainfores2 arusha12 tanzania8
 P088||xrainfores5 arusha13 xrainfores9
@@ -97,8 +97,8 @@ P092||kilimanja22 kilimanja16 kilimanja14 kilimanja20
 P093||kilimanja6 kilimanja13 xmountains5
 P094|THE PORTERS|kilimanja17 kilimanja21 xcampfire15 kilimanja16
 P095||kilimanja17 kilimanja22 kilimanja13
-P096|THE FROZEN LEOPARD|leopard9 kilimanja11 leopard9
-P097||kilimanja13 leopard9 kilimanja11 kilimanja20
+P096|THE FROZEN LEOPARD|leopard9 kilimanja11 kilimanja13
+P097||kilimanja13 leopard9 kilimanja20 xglacier4
 P098|1889|xoldmap8 kilimanja15 kilimanja16 xoldmap13
 P099||xrainfores10 africanvi5 xrainfores11 africanvi7 kilimanja1
 P100|JULIUS NYERERE|kilimanja1 xcampfire16 kilimanja13 xmountains19
@@ -111,12 +111,12 @@ P106||xrat12 africansa19 xrat24 xrat5
 P107|MAGAWA|xrat5 xrat24 xbananapla21 africanvi9 xrat12
 P108||arusha4 tarangire9 xjungleriv6 laketanga7
 # P5
-P109||laketanga7 xfishermen20 xoldmap11 laketanga12
+P109||xfishermen20 laketanga12 laketanga7 laketanga5
 P110|GOMBE / Jane Goodall|xrainfores1 chimpanze1 chimpanze2 pxchimp1
 P111||pxchimp308 chimpanze1 chimpanze7
 P112||chimpanze2 pxchimp308 xoldmap12 pxchimp1
-P113|1974 / The chimpanzee war|chimpanze2 chimpanze7 xjungleriv7 pxchimp1
-P114||xnightskys11 pxchimp308 xrainfores9 chimpanze1
+P113|1974 / The chimpanzee war|chimpanze2 chimpanze7 xjungleriv7 xrainfores2
+P114||xnightskys11 pxchimp308 xrainfores9 laketanga9
 P115|LAKE TANGANYIKA|laketanga9 laketanga14 laketanga10 laketanga8 laketanga15
 P116||laketanga1 xcichlid2 xcichlid6 xcichlid7
 P117|1871|xoldmap13 xoldmap8 laketanga16 xoldmap12
@@ -132,7 +132,7 @@ P126||xbees7 xbees8 xbees9 xbees10
 P127||xjungleriv19 africanvi12 xmuddyrive24 africanvi2 xmountains8
 P128|A WARSHIP IN THE JUNGLE|xwarship21 xwarship1 xmangrove1 xmangrove5
 P129||xmangrove8 xsmallplan8 xmangrove10 xsmallplan9
-P130||xmangrove14 xwarship3 serengeti10
+P130||xmangrove14 xmangrove10 serengeti10 xmangrove8
 P131|THE PEANUT PLAN / 1947|xpeanuts1 xpeanuts2 pxafric152 xpeanuts4
 P132||baobab11 baobab17 xthunderst4 xelephanth6 xbees11
 P133||xpeanuts5 africansa13 xpeanuts6 africanvi14
@@ -141,39 +141,39 @@ P135|AFRICAN WILD DOG|africanwi1 africanwi3 africanwi4 africanwi5 africanwi7
 P136||africanwi8 africanwi11
 P137|KATAVI|hippo15 xsafari3 hippo16 hippo17
 P138||crocodile6 crocodile8 xthunderst14 xthunderst12 xthunderst20
-P139||xdhowboat6 spices3 xwoodendoo11 stonetown6
+P139||xdhowboat6 spices3 xwoodendoo11 nungwi9
 # P6
-P140|27 AUGUST 1896 / 9:00 a.m.|stonetown6 xwarship14 stonetown1
-P141||stonetown6 stonetown2 xwarship14 stonetown3
-P142||xwarship3 xcampfire4 xwarship21 xwarship1
-P143||stonetown5 xwarship14 stonetown9 stonetown1
-P144|STONE TOWN|stonetown1 xnarrowstr12 stonetown6 xnarrowstr3
+P140|27 AUGUST 1896 / 9:00 a.m.|stonetown6 xwarship14 zanzibar6 stonetown9
+P141||stonetown1 nungwi10 xwarship1 stonetown3
+P142||xwarship21 xcampfire4 xwarship1 xwarship14
+P143||stonetown5 xwarship14 nungwi17 zanzibar2
+P144|STONE TOWN|stonetown1 coralreef12 xnarrowstr12 stonetown6 xnarrowstr3
 P145||xdhowboat8 stonetown8 xdhowboat9 spices8 stonetown7
 P146|THE DOORS OF ZANZIBAR|xwoodendoo13 xwoodendoo18 xwoodendoo22 xwoodendoo2 xwoodendoo11
-P147|FARROKH BULSARA|stonetown9 stonetown6 xsteamship11 stonetown5
+P147|FARROKH BULSARA|stonetown6 nungwi19 xsteamship11 zanzibar7
 P148||xstadium4
-P149|PRINCESS SALME|stonetown6 xwoodendoo22 stonetown3 stonetown2
-P150||xnightskys8 xwarship1 xglacier1 stonetown8 stonetown5
-P151|HOUSE OF WONDERS|stonetown6 stonetown1 stonetown2
-P152||stonetown5 stonetown9 xthunderst10
-P153|THE SLAVE MARKET|stonetown1 xmangrove17 xdhowboat8 stonetown9
-P154|BAGAMOYO|nungwi18 xfootprint14 xdunes7
-P155||stonetown1 xcampfire7 stonetown6
+P149|PRINCESS SALME|stonetown2 xwoodendoo22 stonetown3 nungwi14
+P150||xnightskys8 xwarship1 xglacier1 pxdhow303 nungwi11
+P151|HOUSE OF WONDERS|stonetown6 xnightskys12 stonetown1
+P152||xthunderst10 stonetown5 stonetown9
+P153|THE SLAVE MARKET|stonetown1 xmangrove17 xdhowboat8 nungwi12 pxdhow303
+P154|BAGAMOYO|nungwi18 xfootprint14 nungwi19
+P155||stonetown6 xcampfire7
 P156|CLOVES|spices3 spices14 spices17 spices18 xdhowboat4
-P157|ZANZIBAR|tanzania5 nungwi1 zanzibar1 nungwi2 nungwi3
+P157|ZANZIBAR|tanzania5 zanzibar1 nungwi3 pxzanzi126 nungwi20
 P158||seaweedfa5 seaweedfa7 seaweedfa8 seaweedfa11 seaweedfa12
-P159||xdhowboat9 stonetown8 xdhowboat6
-P160|PRISON ISLAND|zanzibar4 nungwi5 pxdhow4 xmangrove20
+P159||xdhowboat9 xdhowboat6 pxdhow129
+P160|PRISON ISLAND|zanzibar4 stonetown4 pxdhow4 nungwi11
 P161||xtortoise8 xtortoise22 xtortoise10 xtortoise18 xtortoise8
 P162|THE LAST FOREST|xrainfores10 tanzania8 xmangrove5
-P163||tanzania8 xrainfores11 chimpanze9
+P163||xrainfores11 chimpanze9 xrainfores5
 P164|MAFIA ISLAND|whaleshar3 whaleshar4 whaleshar6 whaleshar7
-P165|KILWA|nungwi8 xmangrove6 xoldmap8 baobab5
-P166||xfootprint16 xdunes16 xoldmap13 coralreef6 xdhowboat8
+P165|KILWA|nungwi15 xmangrove6 xoldmap8 nungwi23
+P166||xfootprint16 xdunes16 xoldmap13 coralreef6 nungwi16 zanzibar2
 P167||nungwi24 stonetown7 daressala7
 # P7
 P168||africanch24 africanma1 africanvi15 africanma3 xoldmap11
-P169||xoldmap13 kilimanja1 nungwi6 nungwi24
+P169||kilimanja1 nungwi6 nungwi24
 P170||africanma5 xdhowboat4 africanma7 stonetown3
 P171||africanch8 africanch10 africanch12
 P172|SWAHILI|tarangire9 xlion3 africanch1 nungwi4 africanch9
@@ -181,7 +181,7 @@ P173||africanma9 daressala8
 P174||africanvi16 africanvi17 africanvi18 africanma12
 P175||xuganda5 xuganda10 africanvi19 xuganda11
 P176||xcampfire9 africanvi20 africanch18 xsmallplan12 nungwi24
-P177|MEXICO CITY / 1968|xstadium4 xmarathon5 xstadium5 xstadium6
+P177|MEXICO CITY / 1968|xmarathon5 xstadium5 xstadium6 xnightskys7
 P178|JOHN STEPHEN AKHWARI|xmarathon9 xmarathon10 xmarathon12 xmarathon14
 P179||xstadium7 xmarathon17 xmarathon19 xstadium8
 P180||xmarathon20 nungwi24
@@ -192,13 +192,13 @@ P184|THE NEW RAILWAY|xelectrict2 xelectrict3 xelectrict6 daressala10 xelectrict1
 P185|EAT|xafricanwo2 xcampfire22 spices8 xcampfire15 spices1 africanma17
 P186||xafricanwo8 africanma19 xafricanwo12 africanma21
 P187|IS IT SAFE?|arusha5 tarangire9 arusha7 daressala7 serengeti2
-P188|OLDUVAI GORGE|xcanyon12 xcanyon15 xcanyon17 xcanyon4
-P189|MARY LEAKEY / July 1959|xcampfire8 xcanyon13 xarchaeolo1 xarchaeolo6
-P190||xskull1 xskull6 xskull14 xcanyon15
-P191|LAETOLI / 1976|xelephanth6 xcanyon17 ngorongor13 xarchaeolo6
+P188|OLDUVAI GORGE|xcanyon15 xcanyon17 xcanyon4 xcanyon12
+P189|MARY LEAKEY / July 1959|xcampfire8 xarchaeolo1 xarchaeolo6 xcanyon13
+P190||xskull1 xskull14 xcanyon17
+P191|LAETOLI / 1976|xelephanth6 xcanyon12 ngorongor13 pxeleph7 xcanyon17
 P192||xfootprint17 volcano10 xthunderst17 xfootprint21
 P193|3.66 MILLION YEARS|xfootprint13 xfootprint14 xfootprint16
-P194||xdunes15 chimpanze2 xfootprint13 serengeti6
+P194||xdunes15 xfootprint13 serengeti6 tanzania9
 P195||volcano9 volcano10 xthunderst12 xfootprint10
 P196||xfootprint13 xmountains2 xfootprint14 xmountains4
 P197||volcano3 leopard10 xthunderst4 africansa19

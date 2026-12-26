@@ -47,10 +47,10 @@
 "note": "Illustrative footage"
 },
 {
-"id": "30553946",
-"key": "xfishermen20",
-"url": "https://videos.pexels.com/video-files/30553946/13086583_2160_3840_30fps.mp4",
-"start": 5.94,
+"id": "38182416",
+"key": "laketanga5",
+"url": "https://videos.pexels.com/video-files/38182416/16210035_3840_2160_30fps.mp4",
+"start": 6.26,
 "dur": 5.145,
 "move": "none",
 "fps": 30,
@@ -270,13 +270,13 @@
 "note": "Illustrative footage"
 },
 {
-"id": "19853889",
-"key": "chimpanze2",
-"url": "https://videos.pexels.com/video-files/19853889/19853889-uhd_3840_2160_60fps.mp4",
-"start": 14.53,
+"id": "11643791",
+"key": "xrainfores2",
+"url": "https://videos.pexels.com/video-files/11643791/11643791-hd_1920_1080_50fps.mp4",
+"start": 5.2,
 "dur": 5.441,
 "move": "none",
-"fps": 60,
+"fps": 50,
 "speed": 0.8,
 "sec": "P5 CHIMP WAR",
 "pid": "P113",
@@ -325,37 +325,17 @@
 "note": "Illustrative footage"
 },
 {
-"id": "31609259",
-"key": "xnightskys11",
-"url": "https://videos.pexels.com/video-files/31609259/13468002_3840_2160_25fps.mp4",
-"start": 5.54,
+"id": "7357610",
+"key": "laketanga9",
+"url": "https://videos.pexels.com/video-files/7357610/7357610-uhd_3840_2160_25fps.mp4",
+"start": 0.3,
 "dur": 4.735,
 "move": "rise",
 "fps": 25,
 "speed": 1.0,
 "sec": "P5 CHIMP WAR",
 "pid": "P114",
-"t0": 2004.488
-},
-{
-"id": "7357610",
-"key": "laketanga9",
-"url": "https://videos.pexels.com/video-files/7357610/7357610-uhd_3840_2160_25fps.mp4",
-"start": 0.3,
-"dur": 4.618,
-"move": "none",
-"fps": 25,
-"speed": 1.0,
-"sec": "P5 TANGANYIKA",
-"pid": "P115",
-"t0": 2009.223,
-"text": [
-{
-"t": "LAKE TANGANYIKA",
-"sub": "",
-"at": 0.5
-}
-],
+"t0": 2004.488,
 "note": "Illustrative footage"
 },
 {
@@ -369,7 +349,14 @@
 "speed": 0.8,
 "sec": "P5 TANGANYIKA",
 "pid": "P115",
-"t0": 2013.841,
+"t0": 2009.223,
+"text": [
+{
+"t": "LAKE TANGANYIKA",
+"sub": "",
+"at": 0.5
+}
+],
 "note": "Illustrative footage"
 },
 {
@@ -383,7 +370,7 @@
 "speed": 1.0,
 "sec": "P5 TANGANYIKA",
 "pid": "P115",
-"t0": 2018.459,
+"t0": 2013.841,
 "note": "Illustrative footage"
 },
 {
@@ -397,7 +384,7 @@
 "speed": 1.0,
 "sec": "P5 TANGANYIKA",
 "pid": "P115",
-"t0": 2023.077,
+"t0": 2018.459,
 "note": "Illustrative footage"
 },
 {
@@ -406,8 +393,22 @@
 "url": "https://videos.pexels.com/video-files/30201419/12949314_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 4.618,
-"move": "rise",
+"move": "pan_l",
 "fps": 30,
+"speed": 1.0,
+"sec": "P5 TANGANYIKA",
+"pid": "P115",
+"t0": 2023.077,
+"note": "Illustrative footage"
+},
+{
+"id": "7357610",
+"key": "laketanga9",
+"url": "https://videos.pexels.com/video-files/7357610/7357610-uhd_3840_2160_25fps.mp4",
+"start": 5.54,
+"dur": 4.618,
+"move": "rise",
+"fps": 25,
 "speed": 1.0,
 "sec": "P5 TANGANYIKA",
 "pid": "P115",
@@ -886,14 +887,14 @@
 "note": "Illustrative footage"
 },
 {
-"id": "26424369",
-"key": "xjungleriv18",
-"url": "https://videos.pexels.com/video-files/26424369/11951624_1920_1080_60fps.mp4",
-"start": 5.03,
+"id": "30553946",
+"key": "xfishermen20",
+"url": "https://videos.pexels.com/video-files/30553946/13086583_2160_3840_30fps.mp4",
+"start": 5.94,
 "dur": 5.292,
 "move": "none",
-"fps": 60,
-"speed": 0.8,
+"fps": 30,
+"speed": 1.0,
 "sec": "P5 BATTLE LAKE",
 "pid": "P124",
 "t0": 2210.935,
@@ -903,7 +904,7 @@
 "id": "16224045",
 "key": "xwarship14",
 "url": "https://videos.pexels.com/video-files/16224045/16224045-uhd_3840_2160_48fps.mp4",
-"start": 0.3,
+"start": 5.67,
 "dur": 5.095,
 "move": "pan_l",
 "fps": 48,
@@ -1207,28 +1208,28 @@
 "note": "Illustrative footage"
 },
 {
-"id": "4825305",
-"key": "xwarship3",
-"url": "https://videos.pexels.com/video-files/4825305/4825305-hd_1920_1080_30fps.mp4",
-"start": 0.94,
+"id": "31238897",
+"key": "xmangrove10",
+"url": "https://videos.pexels.com/video-files/31238897/13342240_3840_2160_60fps.mp4",
+"start": 5.49,
 "dur": 5.162,
-"move": "none",
-"fps": 30,
-"speed": 1.0,
+"move": "rise",
+"fps": 60,
+"speed": 0.8,
 "sec": "P5 WARSHIP IN THE JUNGLE",
 "pid": "P130",
 "t0": 2324.361,
 "note": "Illustrative footage"
 },
 {
-"id": "19722029",
-"key": "xmangrove14",
-"url": "https://videos.pexels.com/video-files/19722029/19722029-uhd_3840_2160_24fps.mp4",
-"start": 5.96,
+"id": "32255320",
+"key": "xmangrove8",
+"url": "https://videos.pexels.com/video-files/32255320/13756137_1920_1080_50fps.mp4",
+"start": 5.49,
 "dur": 5.163,
 "move": "none",
-"fps": 24,
-"speed": 1.0,
+"fps": 50,
+"speed": 0.8,
 "sec": "P5 WARSHIP IN THE JUNGLE",
 "pid": "P130",
 "t0": 2329.523,
