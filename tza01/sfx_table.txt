@@ -25,7 +25,6 @@ P028|6|boom|0.6|5
 P029|5|whoosh|0.6|3
 P030|9|boom|1.0|6
 P032|1|elephant|0.5|2
-P034|5|bees|0.4|6
 P037|6|heartbeat|0.5|6
 P040|6|impact|0.5|3
 P042|3|elephant|0.6|2
@@ -79,7 +78,6 @@ P122|5|ship_horn|0.8|5
 P123|7|train|0.7|6
 P125|4|march|0.7|7
 P126|0|machinegun|0.6|4
-P126|4|bees|0.6|7
 P127|4|march|0.6|7
 P128|2|ship_horn|0.6|4
 P129|4|propplane|0.6|6
@@ -135,3 +133,7 @@ P196|2|heartbeat|0.6|7
 P197|7|rain|0.5|7
 P198|5|gallop|0.6|7
 P200|0|impact|0.5|3
+P032|0|lionroar|0.7|2
+P036|4|lionroar|0.8|6
+P047|5|lionroar|0.4|5
+P172|3|lionroar|0.6|5

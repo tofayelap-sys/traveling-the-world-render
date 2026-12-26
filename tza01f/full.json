@@ -1,0 +1,56 @@
+{
+ "name": "TANZANIA_FULL_4K",
+ "tag": "tza01-4k",
+ "total": 3642.24,
+ "segs": [
+  {
+   "ch": 1,
+   "file": "TANZANIA_4K_ch1.mp4",
+   "f0": 0,
+   "f1": 11226,
+   "t": 0.0
+  },
+  {
+   "ch": 2,
+   "file": "TANZANIA_4K_ch2.mp4",
+   "f0": 0,
+   "f1": 13345,
+   "t": 449.04
+  },
+  {
+   "ch": 3,
+   "file": "TANZANIA_4K_ch3.mp4",
+   "f0": 0,
+   "f1": 11497,
+   "t": 982.84
+  },
+  {
+   "ch": 4,
+   "file": "TANZANIA_4K_ch4.mp4",
+   "f0": 0,
+   "f1": 11213,
+   "t": 1442.72
+  },
+  {
+   "ch": 5,
+   "file": "TANZANIA_4K_ch5.mp4",
+   "f0": 0,
+   "f1": 15140,
+   "t": 1891.24
+  },
+  {
+   "ch": 6,
+   "file": "TANZANIA_4K_ch6.mp4",
+   "f0": 0,
+   "f1": 13292,
+   "t": 2496.84
+  },
+  {
+   "ch": 7,
+   "file": "TANZANIA_4K_ch7.mp4",
+   "f0": 0,
+   "f1": 15343,
+   "t": 3028.52
+  }
+ ]
+}
