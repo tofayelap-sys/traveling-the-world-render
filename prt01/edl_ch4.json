@@ -34,7 +34,7 @@
 "id": "12128154",
 "key": "port12",
 "url": "https://videos.pexels.com/video-files/12128154/12128154-uhd_3840_2160_25fps.mp4",
-"start": 0.3,
+"start": 6.92,
 "dur": 4.692,
 "move": "pan_l",
 "fps": 25,
@@ -123,9 +123,9 @@
 "t0": 1623.799
 },
 {
-"id": "34490937",
-"key": "port14",
-"url": "https://videos.pexels.com/video-files/34490937/14614206_3840_2160_24fps.mp4",
+"id": "34396576",
+"key": "port17",
+"url": "https://videos.pexels.com/video-files/34396576/14572129_3840_2160_24fps.mp4",
 "start": 0.3,
 "dur": 5.404,
 "move": "rise",
@@ -183,9 +183,9 @@
 "t0": 1645.72
 },
 {
-"id": "34396576",
-"key": "port17",
-"url": "https://videos.pexels.com/video-files/34396576/14572129_3840_2160_24fps.mp4",
+"id": "34285858",
+"key": "port22",
+"url": "https://videos.pexels.com/video-files/34285858/14525824_3840_2160_24fps.mp4",
 "start": 0.3,
 "dur": 5.009,
 "move": "pan_l",
@@ -538,14 +538,14 @@
 "t0": 1773.471
 },
 {
-"id": "28529424",
-"key": "castle12",
-"url": "https://videos.pexels.com/video-files/28529424/12409887_3840_2160_25fps.mp4",
+"id": "40445602",
+"key": "castle17",
+"url": "https://videos.pexels.com/video-files/40445602/17283482_1920_1080_50fps.mp4",
 "start": 0.3,
 "dur": 5.887,
 "move": "none",
-"fps": 25,
-"speed": 1.0,
+"fps": 50,
+"speed": 0.8,
 "sec": "P4 GUIMARAES",
 "pid": "P111",
 "t0": 1778.939,
@@ -555,7 +555,8 @@
 "sub": "Portugal was born here",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "36902342",
@@ -588,7 +589,8 @@
 "sub": "A son against his mother",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
 "id": "11907390",
@@ -683,7 +685,7 @@
 "id": "28529424",
 "key": "castle12",
 "url": "https://videos.pexels.com/video-files/28529424/12409887_3840_2160_25fps.mp4",
-"start": 6.69,
+"start": 0.3,
 "dur": 6.108,
 "move": "pan_r",
 "fps": 25,
@@ -706,12 +708,12 @@
 "t0": 1832.503
 },
 {
-"id": "13558862",
-"key": "viana2",
-"url": "https://videos.pexels.com/video-files/13558862/13558862-uhd_3840_2160_30fps.mp4",
+"id": "18735965",
+"key": "mon17",
+"url": "https://videos.pexels.com/video-files/18735965/18735965-hd_1920_1080_30fps.mp4",
 "start": 0.3,
 "dur": 6.413,
-"move": "pan_l",
+"move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P4 BRAGA",
@@ -782,12 +784,12 @@
 "note": "Illustrative footage"
 },
 {
-"id": "13558862",
-"key": "viana2",
-"url": "https://videos.pexels.com/video-files/13558862/13558862-uhd_3840_2160_30fps.mp4",
+"id": "18735965",
+"key": "mon17",
+"url": "https://videos.pexels.com/video-files/18735965/18735965-hd_1920_1080_30fps.mp4",
 "start": 7.21,
 "dur": 5.546,
-"move": "pan_l",
+"move": "none",
 "fps": 30,
 "speed": 1.0,
 "sec": "P4 BRAGA",
@@ -845,9 +847,9 @@
 "note": "Illustrative footage"
 },
 {
-"id": "28557957",
-"key": "village14",
-"url": "https://videos.pexels.com/video-files/28557957/12420255_3840_2160_30fps.mp4",
+"id": "28543826",
+"key": "village4",
+"url": "https://videos.pexels.com/video-files/28543826/12417910_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 4.713,
 "move": "none",
@@ -855,8 +857,7 @@
 "speed": 1.0,
 "sec": "P4 GERES",
 "pid": "P117",
-"t0": 1889.466,
-"note": "Illustrative footage"
+"t0": 1889.466
 },
 {
 "id": "28557968",
@@ -894,18 +895,17 @@
 "note": "Illustrative footage"
 },
 {
-"id": "px205151",
-"key": "pxport79",
-"url": "https://cdn.pixabay.com/video/2024/03/22/205151-926552960_large.mp4",
+"id": "28557967",
+"key": "village5",
+"url": "https://videos.pexels.com/video-files/28557967/12422321_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 5.626,
 "move": "none",
-"fps": 24,
+"fps": 30,
 "speed": 1.0,
 "sec": "P4 GERES",
 "pid": "P118",
-"t0": 1905.431,
-"note": "Illustrative footage"
+"t0": 1905.431
 },
 {
 "id": "px127448",
@@ -1142,9 +1142,9 @@
 "t0": 1995.717
 },
 {
-"id": "28529411",
-"key": "naz13",
-"url": "https://videos.pexels.com/video-files/28529411/12409859_3840_2160_30fps.mp4",
+"id": "40812172",
+"key": "cnova6",
+"url": "https://videos.pexels.com/video-files/40812172/17437779_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 5.589,
 "move": "none",
@@ -1159,13 +1159,14 @@
 "sub": "Striped against the fog",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
-"id": "30810367",
-"key": "fboat2",
-"url": "https://videos.pexels.com/video-files/30810367/13177797_3840_2160_30fps.mp4",
-"start": 0.3,
+"id": "31384479",
+"key": "avei9",
+"url": "https://videos.pexels.com/video-files/31384479/13391783_3840_2160_30fps.mp4",
+"start": 5.23,
 "dur": 5.589,
 "move": "pan_l",
 "fps": 30,
@@ -1175,10 +1176,10 @@
 "t0": 2005.734
 },
 {
-"id": "31384480",
-"key": "avei6",
-"url": "https://videos.pexels.com/video-files/31384480/13391765_3840_2160_30fps.mp4",
-"start": 5.53,
+"id": "28529411",
+"key": "naz13",
+"url": "https://videos.pexels.com/video-files/28529411/12409859_3840_2160_30fps.mp4",
+"start": 0.3,
 "dur": 5.59,
 "move": "rise",
 "fps": 30,
@@ -1188,36 +1189,37 @@
 "t0": 2011.323
 },
 {
-"id": "33873879",
-"key": "serra15",
-"url": "https://videos.pexels.com/video-files/33873879/14376053_3840_2160_25fps.mp4",
-"start": 5.86,
+"id": "28557959",
+"key": "village1",
+"url": "https://videos.pexels.com/video-files/28557959/12420279_3840_2160_30fps.mp4",
+"start": 0.3,
 "dur": 4.543,
 "move": "none",
-"fps": 25,
+"fps": 30,
 "speed": 1.0,
 "sec": "P4 MONSANTO",
 "pid": "P126",
 "t0": 2016.913
 },
 {
-"id": "28557959",
-"key": "village1",
-"url": "https://videos.pexels.com/video-files/28557959/12420279_3840_2160_30fps.mp4",
-"start": 0.3,
+"id": "19540806",
+"key": "serra2",
+"url": "https://videos.pexels.com/video-files/19540806/19540806-uhd_3840_2160_25fps.mp4",
+"start": 1.48,
 "dur": 4.542,
 "move": "pan_r",
-"fps": 30,
+"fps": 25,
 "speed": 1.0,
 "sec": "P4 MONSANTO",
 "pid": "P126",
-"t0": 2021.456
+"t0": 2021.456,
+"note": "Illustrative footage"
 },
 {
 "id": "33873879",
 "key": "serra15",
 "url": "https://videos.pexels.com/video-files/33873879/14376053_3840_2160_25fps.mp4",
-"start": 10.91,
+"start": 5.86,
 "dur": 6.159,
 "move": "none",
 "fps": 25,
@@ -1231,13 +1233,14 @@
 "sub": "Under the boulders",
 "at": 0.5
 }
-]
+],
+"note": "Illustrative footage"
 },
 {
-"id": "28557959",
-"key": "village1",
-"url": "https://videos.pexels.com/video-files/28557959/12420279_3840_2160_30fps.mp4",
-"start": 5.34,
+"id": "28557966",
+"key": "village16",
+"url": "https://videos.pexels.com/video-files/28557966/12422315_3840_2160_30fps.mp4",
+"start": 0.3,
 "dur": 6.159,
 "move": "pan_l",
 "fps": 30,
@@ -1250,14 +1253,15 @@
 "id": "33873879",
 "key": "serra15",
 "url": "https://videos.pexels.com/video-files/33873879/14376053_3840_2160_25fps.mp4",
-"start": 17.56,
+"start": 12.52,
 "dur": 6.16,
 "move": "rise",
 "fps": 25,
 "speed": 1.0,
 "sec": "P4 MONSANTO",
 "pid": "P127",
-"t0": 2038.316
+"t0": 2038.316,
+"note": "Illustrative footage"
 },
 {
 "id": "28529423",
@@ -1290,27 +1294,29 @@
 "id": "33873879",
 "key": "serra15",
 "url": "https://videos.pexels.com/video-files/33873879/14376053_3840_2160_25fps.mp4",
-"start": 24.22,
+"start": 19.18,
 "dur": 5.125,
 "move": "none",
 "fps": 25,
 "speed": 1.0,
 "sec": "P4 MONSANTO",
 "pid": "P128",
-"t0": 2054.726
+"t0": 2054.726,
+"note": "Illustrative footage"
 },
 {
-"id": "28529423",
-"key": "village2",
-"url": "https://videos.pexels.com/video-files/28529423/12409939_3840_2160_25fps.mp4",
-"start": 18.45,
+"id": "28557965",
+"key": "village3",
+"url": "https://videos.pexels.com/video-files/28557965/12422327_3840_2160_30fps.mp4",
+"start": 6.43,
 "dur": 5.126,
 "move": "pan_l",
-"fps": 25,
+"fps": 30,
 "speed": 1.0,
 "sec": "P4 MONSANTO",
 "pid": "P128",
-"t0": 2059.851
+"t0": 2059.851,
+"note": "Illustrative footage"
 },
 {
 "id": "9823124",

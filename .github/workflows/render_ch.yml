@@ -41,7 +41,7 @@ jobs:
       - if: steps.have.outputs.skip != '1'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null; nproc; df -h .
       - if: steps.have.outputs.skip != '1'
-        run: EDL=edl_ch${{ matrix.ch }}.json MAXRATE=24M JOBS=$(nproc) python3 tools/render.py "${{ inputs.ep }}"
+        run: EDL=edl_ch${{ matrix.ch }}.json JOBS=$(nproc) python3 tools/render.py "${{ inputs.ep }}"
       - if: steps.have.outputs.skip != '1'
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |

@@ -80,7 +80,7 @@ for bi,b in enumerate(beats):
         if k in NOTE: sh['note']=NOTE[k]
         if k in P.get('cy',{}): sh['cy']=P['cy'][k]
         shots.append(sh); t+=d
-if shots: shots[0]['fade_in']=1.5; shots[-1]['fade_out']=2.5
+if shots: shots[0]['fade_in']=P.get('fade_in',1.5); shots[-1]['fade_out']=2.5
 # chapters
 chs=[[s['sec'] for s in secs if s['sec'].startswith(f'P{i} ')] for i in range(1,10)]; chs=[c for c in chs if c]; out=[]
 for ci,names in enumerate(chs,1):

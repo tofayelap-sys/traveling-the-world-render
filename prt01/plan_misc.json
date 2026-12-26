@@ -3,7 +3,7 @@
  "fallback": {
   "P1": "lisair9 pxlis12 alfa16 roca11 roca15 lis9 alfa14 wave15 pxnaz6",
   "P2": "lisair16 pxlis1 belem13 bridge18 pxlis25 bridge20 pxlis19 lisair18 belem9 pxlis42",
-  "P3": "sintra7 palace1 casc14 roca17 castle14 garden8 casc20 pxport69",
+  "P3": "sintra7 casc14 roca17 castle14 garden8 casc20 pxport69",
   "P4": "dluis13 port21 port22 port23 douro19 douro6 dluis15 serra16 coim10 village16",
   "P5": "alg19 benag6 pieda5 albu10 pxalg74 pxport13 alen8 coast8 coast10 faro3",
   "P6": "mad11 mad18 arieiro5 arieiro8 pxmad12 az9 sete11 mad28 pxaz12 arieiro10",
@@ -11,7 +11,7 @@
  },
  "notes": [
   [
-   "gorge1 gorge2 gorge3 gorge4 gorge5 gorge6 guitar1 guitar2 guitar3 guitar4 guitar5 guitar6 guitar7 guitar8 guitar9 guitar10 guitar11 guitar12 guitar13 guitar14 guitar15 guitar16 carn1 carn2 carn3 carn4 carn5 carn6 carn7 carn8 carn9 carn10 carn11 carn12 carn13 carn14 carn15 carn16 carn17 carn18 carn19 carn20 carn21 carn22 carn23 ship1 ship2 ship3 ship4 ship5 ship6 ship7 ship8 ship9 ship10 ship11 ship12 storm1 storm2 storm3 storm4 storm5 storm6 storm7 storm8 storm9 storm10 storm11 storm12 storm13 storm14 storm15 storm16 storm17 storm18 storm19 storm20 storm21 candle1 candle2 candle3 candle4 candle5 candle6 candle7 candle8 candle9 candle10 candle11 candle12 candle13 candle14 candle15 candle16 candle17 candle18 candle19 cod1 cod2 cod3 cod4 cod5 cod6 cod7 cod8 cod9 cod10 cod11 cod12 cinn1 cinn2 cinn3 cinn4 cinn5 cinn6 cinn7 cinn8 cinn9 cinn10 cinn11 cinn12 pepper1 pepper2 pepper3 pepper4 pepper5 pepper6 pepper7 pepper8 pepper9 pepper10 pepper11 gold1 gold2 gold3 gold4 gold5 gold6 gold7 gold8 gold9 gold10 gold11 gold12 gold13 crowd1 crowd2 crowd3 crowd4 crowd5 crowd6 crowd7 crowd8 crowd9 crowd10 crowd11 crowd12 crowd13 crowd14 crowd15 crowd16 crowd17 crowd18 crowd19 crowd20 crowd21 crowd22 crowd23 octo1 octo2 octo3 octo4 octo5 octo6 octo7 octo8 octo9 octo10 octo11 octo12 octo13 octo14 octo15 octo16 octo17 octo18 octo19 octo20 octo21 octo22 plane1 plane2 plane3 plane4 plane5 plane6 plane7 plane8 plane9 plane10 plane11 plane12 plane13 plane14 plane15 plane16 plane17 plane18 rhino1 rhino2 rhino3 rhino4 rhino5 rhino6 rhino7 rhino8 rhino9 rhino10 rhino11 rhino12 rhino13 eleph1 eleph2 eleph3 eleph4 eleph5 eleph6 eleph7 eleph8 roul1 roul2 roul3 roul4 roul5 roul6 roul7 roul8 roul9 roul11 roul12 roul13 roul14 roul15 roul16 roul17 roul18 roul19 roul20 roul21 spir1 spir2 spir3 spir4 spir5 spir6 spir7 spir8 spir9 spir10 spir11 spir12 radio1 radio2 radio3 radio4 radio5 radio6 radio7 radio8 radio9 radio10 radio11 radio12 typew2 typew3 typew5 typew6 typew8 typew9 stamp1 stamp2 stamp3 stamp4 stamp5 stamp6 stamp7 knight2 knight4 knight6 knight8 knight9 libr1 libr2 libr3 libr4 libr5 libr6 libr7 libr8 libr9 libr10 libr11 cobble1 cobble2 cobble3 cobble4 cobble5 cobble6 cobble7 cobble8 cobble9 fire1 fire2 fire3 fire4 fire5 fire6 fire7 fire8 fire9 fire10 fire11 fire12 fire13 fire14 fire15 fire16 glass1 glass2 glass3 glass4 glass5 glass6 glass7 glass8 horse1 horse2 horse5 horse8 horse9 horse12 horse13 wolf1 wolf7 wolf11 ball1 ball2 ball3 ball4 ball5 ball6 ball7 ball8 ball9 ball10 ball11 ball12 ball13 ball14 barrel8 barrel9 barrel10 barrel11 orang1 orang2 orang3 orang4 orang5 orang6 orang7 orang8 orang9 orang10 orang11 orang12 orang13 orang14 orang15 stew1 stew2 stew3 stew4 stew5 stew6 stew7 stew8 row7 teac1 teac2 teac3 teac4 teac5 teac6 cara1 cara2 pxport24 pxport56 pxport75 pxport27 viana2 furn4 tram11 tram17 stone3 stone4 village3 village8 village10 village14 village18 lb3 cork19 skull1 mon13 whale6 fboat8 castle16 pxport79",
+   "gorge1 gorge2 gorge3 gorge4 gorge5 gorge6 guitar1 guitar2 guitar3 guitar4 guitar5 guitar6 guitar7 guitar8 guitar9 guitar10 guitar11 guitar12 guitar13 guitar14 guitar15 guitar16 carn1 carn2 carn3 carn4 carn5 carn6 carn7 carn8 carn9 carn10 carn11 carn12 carn13 carn14 carn15 carn16 carn17 carn18 carn19 carn20 carn21 carn22 carn23 ship1 ship2 ship3 ship4 ship5 ship6 ship7 ship8 ship9 ship10 ship11 ship12 storm1 storm2 storm3 storm4 storm5 storm6 storm7 storm8 storm9 storm10 storm11 storm12 storm13 storm14 storm15 storm16 storm17 storm18 storm19 storm20 storm21 candle1 candle2 candle3 candle4 candle5 candle6 candle7 candle8 candle9 candle10 candle11 candle12 candle13 candle14 candle15 candle16 candle17 candle18 candle19 cod1 cod2 cod3 cod4 cod5 cod6 cod7 cod8 cod9 cod10 cod11 cod12 cinn1 cinn2 cinn3 cinn4 cinn5 cinn6 cinn7 cinn8 cinn9 cinn10 cinn11 cinn12 pepper1 pepper2 pepper3 pepper4 pepper5 pepper6 pepper7 pepper8 pepper9 pepper10 pepper11 gold1 gold2 gold3 gold4 gold5 gold6 gold7 gold8 gold9 gold10 gold11 gold12 gold13 crowd1 crowd2 crowd3 crowd4 crowd5 crowd6 crowd7 crowd8 crowd9 crowd10 crowd11 crowd12 crowd13 crowd14 crowd15 crowd16 crowd17 crowd18 crowd19 crowd20 crowd21 crowd22 crowd23 octo1 octo2 octo3 octo4 octo5 octo6 octo7 octo8 octo9 octo10 octo11 octo12 octo13 octo14 octo15 octo16 octo17 octo18 octo19 octo20 octo21 octo22 plane1 plane2 plane3 plane4 plane5 plane6 plane7 plane8 plane9 plane10 plane11 plane12 plane13 plane14 plane15 plane16 plane17 plane18 rhino1 rhino2 rhino3 rhino4 rhino5 rhino6 rhino7 rhino8 rhino9 rhino10 rhino11 rhino12 rhino13 eleph1 eleph2 eleph3 eleph4 eleph5 eleph6 eleph7 eleph8 roul1 roul2 roul3 roul4 roul5 roul6 roul7 roul8 roul9 roul11 roul12 roul13 roul14 roul15 roul16 roul17 roul18 roul19 roul20 roul21 spir1 spir2 spir3 spir4 spir5 spir6 spir7 spir8 spir9 spir10 spir11 spir12 radio1 radio2 radio3 radio4 radio5 radio6 radio7 radio8 radio9 radio10 radio11 radio12 typew2 typew3 typew5 typew6 typew8 typew9 stamp1 stamp2 stamp3 stamp4 stamp5 stamp6 stamp7 knight2 knight4 knight6 knight8 knight9 libr1 libr2 libr3 libr4 libr5 libr6 libr7 libr8 libr9 libr10 libr11 cobble1 cobble2 cobble3 cobble4 cobble5 cobble6 cobble7 cobble8 cobble9 fire1 fire2 fire3 fire4 fire5 fire6 fire7 fire8 fire9 fire10 fire11 fire12 fire13 fire14 fire15 fire16 glass1 glass2 glass3 glass4 glass5 glass6 glass7 glass8 horse1 horse2 horse5 horse8 horse9 horse12 horse13 wolf1 wolf7 wolf11 ball1 ball2 ball3 ball4 ball5 ball6 ball7 ball8 ball9 ball10 ball11 ball12 ball13 ball14 barrel8 barrel9 barrel10 barrel11 orang1 orang2 orang3 orang4 orang5 orang6 orang7 orang8 orang9 orang10 orang11 orang12 orang13 orang14 orang15 stew1 stew2 stew3 stew4 stew5 stew6 stew7 stew8 row7 teac1 teac2 teac3 teac4 teac5 teac6 cara1 cara2 pxport24 pxport56 pxport75 pxport27 viana2 furn4 tram11 tram17 stone3 stone4 village3 village8 village10 village14 village18 lb3 cork19 skull1 mon13 whale6 fboat8 castle16 pxport79 castle17 mon17 castle11 cnova6 serra15 serra2 nata16",
    "Illustrative footage"
   ]
  ],
@@ -33,12 +33,14 @@
   "lvg": 174.6,
   "lvh": 28.7,
   "lvi": 12.7,
-  "skull1": 0
+  "skull1": 0,
+  "pxport4": 5.6
  },
  "n": {
   "P133": 2,
   "P134": 3,
   "P141": 3,
   "P199": 3
- }
+ },
+ "fade_in": 0.5
 }

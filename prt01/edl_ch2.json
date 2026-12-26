@@ -101,17 +101,18 @@
 ]
 },
 {
-"id": "px127447",
-"key": "pxport26",
-"url": "https://cdn.pixabay.com/video/2022/08/10/127447-738829415_large.mp4",
+"id": "8674913",
+"key": "glass3",
+"url": "https://videos.pexels.com/video-files/8674913/8674913-hd_1920_1080_24fps.mp4",
 "start": 0.3,
 "dur": 6.804,
 "move": "none",
-"fps": 30,
+"fps": 24,
 "speed": 1.0,
 "sec": "P2 EARTHQUAKE",
 "pid": "P032",
-"t0": 451.256
+"t0": 451.256,
+"note": "Illustrative footage"
 },
 {
 "id": "px155477",
@@ -260,7 +261,7 @@
 "id": "8674913",
 "key": "glass3",
 "url": "https://videos.pexels.com/video-files/8674913/8674913-hd_1920_1080_24fps.mp4",
-"start": 0.3,
+"start": 7.6,
 "dur": 4.784,
 "move": "none",
 "fps": 24,
@@ -435,7 +436,7 @@
 "id": "19909754",
 "key": "lisair10",
 "url": "https://videos.pexels.com/video-files/19909754/19909754-uhd_3840_2160_30fps.mp4",
-"start": 10.68,
+"start": 0.3,
 "dur": 5.425,
 "move": "none",
 "fps": 30,
@@ -930,17 +931,18 @@
 "t0": 760.339
 },
 {
-"id": "20671585",
-"key": "nata9",
-"url": "https://videos.pexels.com/video-files/20671585/20671585-uhd_3840_2160_24fps.mp4",
+"id": "7525307",
+"key": "nata16",
+"url": "https://videos.pexels.com/video-files/7525307/7525307-hd_1920_1080_25fps.mp4",
 "start": 0.3,
 "dur": 4.979,
-"move": "rise",
-"fps": 24,
+"move": "none",
+"fps": 25,
 "speed": 1.0,
 "sec": "P2 TARTS",
 "pid": "P051",
-"t0": 765.318
+"t0": 765.318,
+"note": "Illustrative footage"
 },
 {
 "id": "34145048",
@@ -1217,20 +1219,6 @@
 "note": "Illustrative footage"
 },
 {
-"id": "2750099",
-"key": "typew5",
-"url": "https://videos.pexels.com/video-files/2750099/2750099-uhd_3840_2160_24fps.mp4",
-"start": 0.3,
-"dur": 5.034,
-"move": "rise",
-"fps": 24,
-"speed": 1.0,
-"sec": "P2 DICTATOR",
-"pid": "P058",
-"t0": 872.142,
-"note": "Illustrative footage"
-},
-{
 "id": "34579869",
 "key": "radio1",
 "url": "https://videos.pexels.com/video-files/34579869/14652890_1920_1080_50fps.mp4",
@@ -1241,7 +1229,7 @@
 "speed": 0.8,
 "sec": "P2 DICTATOR",
 "pid": "P058",
-"t0": 877.176,
+"t0": 872.142,
 "note": "Illustrative footage"
 },
 {
@@ -1250,7 +1238,21 @@
 "url": "https://videos.pexels.com/video-files/6979935/6979935-uhd_3840_2160_25fps.mp4",
 "start": 5.42,
 "dur": 5.034,
-"move": "pan_r",
+"move": "none",
+"fps": 25,
+"speed": 1.0,
+"sec": "P2 DICTATOR",
+"pid": "P058",
+"t0": 877.176,
+"note": "Illustrative footage"
+},
+{
+"id": "4747493",
+"key": "spir11",
+"url": "https://videos.pexels.com/video-files/4747493/4747493-uhd_2160_3840_25fps.mp4",
+"start": 0.3,
+"dur": 5.034,
+"move": "none",
 "fps": 25,
 "speed": 1.0,
 "sec": "P2 DICTATOR",
@@ -1259,23 +1261,23 @@
 "note": "Illustrative footage"
 },
 {
-"id": "4747493",
-"key": "spir11",
-"url": "https://videos.pexels.com/video-files/4747493/4747493-uhd_2160_3840_25fps.mp4",
-"start": 0.3,
+"id": "34579869",
+"key": "radio1",
+"url": "https://videos.pexels.com/video-files/34579869/14652890_1920_1080_50fps.mp4",
+"start": 4.83,
 "dur": 5.036,
 "move": "none",
-"fps": 25,
-"speed": 1.0,
+"fps": 50,
+"speed": 0.8,
 "sec": "P2 DICTATOR",
 "pid": "P058",
 "t0": 887.244,
 "note": "Illustrative footage"
 },
 {
-"id": "36268137",
-"key": "plane3",
-"url": "https://videos.pexels.com/video-files/36268137/15380256_3840_2160_30fps.mp4",
+"id": "36248432",
+"key": "plane9",
+"url": "https://videos.pexels.com/video-files/36248432/15372535_3840_2160_30fps.mp4",
 "start": 0.3,
 "dur": 4.719,
 "move": "pan_l",
@@ -1322,9 +1324,9 @@
 "note": "Illustrative footage"
 },
 {
-"id": "36268137",
-"key": "plane3",
-"url": "https://videos.pexels.com/video-files/36268137/15380256_3840_2160_30fps.mp4",
+"id": "36248432",
+"key": "plane9",
+"url": "https://videos.pexels.com/video-files/36248432/15372535_3840_2160_30fps.mp4",
 "start": 5.52,
 "dur": 4.72,
 "move": "pan_r",
@@ -1401,7 +1403,7 @@
 "id": "34579869",
 "key": "radio1",
 "url": "https://videos.pexels.com/video-files/34579869/14652890_1920_1080_50fps.mp4",
-"start": 4.83,
+"start": 9.36,
 "dur": 5.441,
 "move": "none",
 "fps": 50,
@@ -1501,9 +1503,9 @@
 "t0": 966.229
 },
 {
-"id": "2896140",
-"key": "carn16",
-"url": "https://videos.pexels.com/video-files/2896140/2896140-hd_1920_1080_24fps.mp4",
+"id": "6392247",
+"key": "carn5",
+"url": "https://videos.pexels.com/video-files/6392247/6392247-uhd_2732_1440_24fps.mp4",
 "start": 0.3,
 "dur": 5.482,
 "move": "none",
