@@ -1,0 +1,77 @@
+ch2 plan 647.52 file 646.995000,2010741917
+INCUT P058 forb5 shot@269.4 cut+0.16 of 7.367 start 5.46
+INCUT P058 china5 shot@276.8 cut+0.20 of 7.367 start 0.3
+INCUT P059 forb7 shot@284.1 cut+0.24 of 5.243 start 0.3
+INCUT P059 gwall16 shot@289.4 cut+0.28 of 5.243 start 0.3
+INCUT P059 forb7 shot@294.6 cut+0.32 of 5.243 start 6.04
+INCUT P060 forb13 shot@299.8 cut+0.32 of 4.985 start 0.3
+INCUT P060 ice11 shot@304.8 cut+0.32 of 4.985 start 0.3
+INCUT P060 ice13 shot@309.8 cut+0.32 of 4.985 start 0.3
+INCUT P060 forb10 shot@314.8 cut+0.32 of 4.983 start 0.3
+INCUT P061 ice2 shot@319.8 cut+0.32 of 7.552 start 0.3
+INCUT P061 forbb7 shot@327.4 cut+0.32 of 7.552 start 0.3
+INCUT P062 forb4 shot@335.0 cut+0.32 of 5.243 start 0.3
+INCUT P062 china1 shot@340.2 cut+0.32 of 5.243 start 0.3
+INCUT P062 forb4 shot@345.4 cut+0.36 of 5.243 start 6.04
+INCUT P063 beijing11 shot@350.7 cut+0.36 of 5.532 start 0.3
+INCUT P063 forb14 shot@356.2 cut+0.40 of 5.531 start 0.3
+INCUT P064 forbb5 shot@361.7 cut+0.44 of 7.686 start 0.3
+INCUT P064 gwall15 shot@369.4 cut+0.48 of 7.687 start 0.3
+INCUT P065 beijing23 shot@377.1 cut+0.48 of 5.923 start 0.3
+INCUT P065 forb9 shot@383.0 cut+0.52 of 5.923 start 0.3
+INCUT P065 forb4 shot@388.9 cut+0.56 of 5.924 start 11.79
+INCUT P066 gwall20 shot@394.8 cut+0.56 of 5.72 start 0.3
+INCUT P066 forb12 shot@400.6 cut+0.56 of 5.721 start 1.97
+INCUT P067 gwall22 shot@406.3 cut+0.60 of 5.195 start 0.3
+INCUT P067 forb15 shot@411.5 cut+0.60 of 5.195 start 5.62
+INCUT P067 suzhou10 shot@416.7 cut+0.60 of 5.196 start 0.3
+INCUT P068 dress10 shot@421.9 cut+0.60 of 4.67 start 0.3
+INCUT P068 china18 shot@426.6 cut+0.60 of 4.67 start 0.3
+INCUT P068 forb6 shot@431.2 cut+0.60 of 4.67 start 0.3
+INCUT P068 gwall21 shot@435.9 cut+0.60 of 4.67 start 0.3
+INCUT P069 forb17 shot@440.6 cut+0.60 of 5.278 start 0.3
+INCUT P069 bars4 shot@445.9 cut+0.60 of 5.278 start 0.3
+INCUT P069 candle19 shot@451.2 cut+0.60 of 5.278 start 0.3
+INCUT P069 suzhou13 shot@456.4 cut+0.60 of 5.277 start 0.3
+INCUT P070 bars4 shot@461.7 cut+0.60 of 6.208 start 6.08
+INCUT P070 hangzhou16 shot@467.9 cut+0.60 of 6.208 start 0.3
+INCUT P070 bars4 shot@474.1 cut+0.64 of 6.207 start 12.79
+INCUT P071 toh2 shot@480.3 cut+0.64 of 4.76 start 0.3
+INCUT P071 toh5 shot@485.1 cut+0.64 of 4.76 start 0.3
+INCUT P071 beijing13 shot@489.8 cut+0.64 of 4.759 start 0.3
+INCUT P072 toh11 shot@494.6 cut+0.64 of 6.897 start 0.3
+INCUT P072 toh4 shot@501.5 cut+0.68 of 6.897 start 0.3
+INCUT P073 toh15 shot@508.4 cut+0.72 of 5.545 start 0.3
+INCUT P073 toh16 shot@513.9 cut+0.72 of 5.545 start 0.3
+INCUT P073 toh8 shot@519.5 cut+0.72 of 5.545 start 0.3
+INCUT P073 toh17 shot@525.0 cut+0.72 of 5.543 start 0.3
+INCUT P074 taichi9 shot@530.6 cut+0.72 of 5.34 start 0.3
+INCUT P074 taichi7 shot@536.0 cut+0.72 of 5.34 start 0.3
+INCUT P074 taichi9 shot@541.3 cut+0.72 of 5.341 start 6.14
+INCUT P075 beijing16 shot@546.7 cut+0.72 of 7.512 start 0.3
+INCUT P075 beijing21 shot@554.2 cut+0.68 of 7.513 start 0.3
+INCUT P076 beijing19 shot@561.7 cut+0.68 of 5.224 start 0.3
+INCUT P076 china8 shot@567.0 cut+0.64 of 5.224 start 0.3
+INCUT P076 candle2 shot@572.2 cut+0.60 of 5.223 start 0.3
+INCUT P077 beijing24 shot@577.4 cut+0.60 of 6.312 start 0.3
+INCUT P077 candle8 shot@583.8 cut+0.56 of 6.312 start 0.3
+INCUT P077 beijing18 shot@590.1 cut+0.56 of 6.312 start 0.3
+INCUT P077 beijing18 shot@590.1 cut+0.96 of 6.312 start 0.3
+INCUT P077 beijing18 shot@590.1 cut+1.36 of 6.312 start 0.3
+INCUT P077 beijing18 shot@590.1 cut+2.28 of 6.312 start 0.3
+INCUT P077 beijing18 shot@590.1 cut+3.56 of 6.312 start 0.3
+INCUT P077 beijing18 shot@590.1 cut+3.72 of 6.312 start 0.3
+INCUT P078 beijing4 shot@596.4 cut+0.52 of 7.743 start 0.3
+INCUT P413 gwall6 shot@604.2 cut+0.52 of 5.068 start 10.5
+INCUT P413 gwall3 shot@609.2 cut+0.52 of 5.068 start 6.84
+INCUT P413 forb9 shot@614.3 cut+0.52 of 5.068 start 6.72
+INCUT P413 forb17 shot@619.4 cut+0.52 of 5.069 start 6.08
+INCUT P414 forb11 shot@624.5 cut+0.52 of 5.75 start 6.34
+INCUT P414 beijing1 shot@630.2 cut+0.52 of 5.75 start 8.17
+INCUT P414 forb11 shot@636.0 cut+0.52 of 5.75 start 2.85
+INCUT P414 beijing1 shot@641.8 cut+0.52 of 5.75 start 14.42
+BLACK black_start:198.96 black_end:199.24 black_duration:0.28
+BLACK black_start:199.28 black_end:199.6 black_duration:0.32
+BLACK black_start:572.8 black_end:575.32 black_duration:2.52
+BLACK black_start:575.96 black_end:576.2 black_duration:0.24
+BLACK black_start:576.44 black_end:578.04 black_duration:1.6
