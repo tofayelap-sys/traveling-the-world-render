@@ -60,7 +60,7 @@ P057||pxzebra142 africansa2 lakenatro1 ngorongor7
 # P3
 P058||lakenatro2 lakenatro8 lakenatro7 xsaltlake3
 P059|LAKE NATRON|lakenatro1 xsaltlake12 xsaltlake14
-P060||xsaltlake10 xsaltlake7 xsaltlake13 xskull6
+P060||xsaltlake10 xsaltlake12 xsaltlake13 xskull6
 P061||lakenatro1 xsaltlake3 xsaltlake4 lakenatro2
 P062|THE NURSERY|greatmigr7 flamingo1 flamingo3 flamingo4
 P063||flamingo5 lakenatro8 flamingo6
@@ -112,10 +112,10 @@ P107|MAGAWA|xrat5 xrat24 xbananapla21 africanvi9 xrat12
 P108||arusha4 tarangire9 xjungleriv6 laketanga7
 # P5
 P109||xfishermen20 laketanga12 laketanga7 laketanga5
-P110|GOMBE / Jane Goodall|xrainfores1 chimpanze1 chimpanze2 pxchimp1
-P111||pxchimp308 chimpanze1 chimpanze7
-P112||chimpanze2 pxchimp308 xoldmap12 pxchimp1
-P113|1974 / The chimpanzee war|chimpanze2 chimpanze7 xjungleriv7 xrainfores2
+P110|GOMBE / Jane Goodall|xrainfores1 pxchimp313 chimpanze4 pxchimp1
+P111||pxchimp308 chimpanze4 pxchimp308
+P112||chimpanze5 pxchimp308 xoldmap12 pxchimp1
+P113|1974 / The chimpanzee war|pxchimp308 chimpanze5 xjungleriv7 xrainfores2
 P114||xnightskys11 pxchimp308 xrainfores9 laketanga9
 P115|LAKE TANGANYIKA|laketanga9 laketanga14 laketanga10 laketanga8 laketanga15
 P116||laketanga1 xcichlid2 xcichlid6 xcichlid7
@@ -170,7 +170,7 @@ P163||xrainfores11 chimpanze9 xrainfores5
 P164|MAFIA ISLAND|whaleshar3 whaleshar4 whaleshar6 whaleshar7
 P165|KILWA|nungwi15 xmangrove6 xoldmap8 nungwi23
 P166||xfootprint16 xdunes16 xoldmap13 coralreef6 nungwi16 zanzibar2
-P167||nungwi24 stonetown7 daressala7
+P167||nungwi24 nungwi3 daressala7
 # P7
 P168||africanch24 africanma1 africanvi15 africanma3 xoldmap11
 P169||kilimanja1 nungwi6 nungwi24
@@ -188,12 +188,12 @@ P180||xmarathon20 nungwi24
 P181|DAR ES SALAAM|daressala1 daressala2 daressala4 daressala6 tanzania1
 P182||xnairobi10 africanma15 xafricanwo1 africanma20 xafricanwo3
 P183||africanch5 nungwi4 africanch7
-P184|THE NEW RAILWAY|xelectrict2 xelectrict3 xelectrict6 daressala10 xelectrict17
+P184|THE NEW RAILWAY|xelectrict2 xelectrict6 daressala10 xelectrict17
 P185|EAT|xafricanwo2 xcampfire22 spices8 xcampfire15 spices1 africanma17
 P186||xafricanwo8 africanma19 xafricanwo12 africanma21
 P187|IS IT SAFE?|arusha5 tarangire9 arusha7 daressala7 serengeti2
 P188|OLDUVAI GORGE|xcanyon15 xcanyon17 xcanyon4 xcanyon12
-P189|MARY LEAKEY / July 1959|xcampfire8 xarchaeolo1 xarchaeolo6 xcanyon13
+P189|MARY LEAKEY / July 1959|xcampfire8 xcanyon23 xarchaeolo6 xcanyon9
 P190||xskull1 xskull14 xcanyon17
 P191|LAETOLI / 1976|xelephanth6 xcanyon12 ngorongor13 pxeleph7 xcanyon17
 P192||xfootprint17 volcano10 xthunderst17 xfootprint21
