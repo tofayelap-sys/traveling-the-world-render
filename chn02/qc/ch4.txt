@@ -1,0 +1,14 @@
+ch4 plan 606.52 file 606.440000,1929362809
+INCUT P141 sichuan5 shot@273.6 cut+5.12 of 5.269 start 24.71
+INCUT P141 huangshan14 shot@278.9 cut+5.12 of 5.269 start 3.9
+INCUT P142 emei1 shot@284.2 cut+4.52 of 4.681 start 0.3
+INCUT P142 emei2 shot@288.9 cut+4.52 of 4.681 start 0.3
+INCUT P142 emei6 shot@293.6 cut+4.52 of 4.682 start 0.3
+INCUT P143 pagoda17 shot@298.2 cut+4.48 of 4.655 start 0.3
+INCUT P143 emei9 shot@302.9 cut+4.48 of 4.655 start 4.83
+INCUT P143 emei14 shot@307.5 cut+4.48 of 4.655 start 0.3
+INCUT P144 emei4 shot@312.2 cut+5.68 of 5.835 start 0.3
+INCUT P144 emei3 shot@318.0 cut+5.68 of 5.835 start 0.3
+INCUT P144 emei11 shot@323.8 cut+5.68 of 5.836 start 0.3
+INCUT P145 emei1 shot@329.7 cut+4.72 of 4.895 start 4.54
+INCUT P145 emei10 shot@334.6 cut+4.72 of 4.896 start 0.3
