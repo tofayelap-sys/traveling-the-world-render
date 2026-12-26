@@ -1,0 +1,24 @@
+ch5 plan 669.04 file 668.697000,2058356240
+INCUT P164 panda23 shot@122.5 cut+0.20 of 6.705 start 0.3
+INCUT P191 deer6 shot@551.1 cut+0.16 of 5.38 start 6.39
+INCUT P192 deer11 shot@556.4 cut+0.20 of 5.383 start 11.99
+INCUT P192 deer10 shot@561.8 cut+0.20 of 5.383 start 18.76
+INCUT P192 deer11 shot@567.2 cut+0.20 of 5.383 start 17.87
+INCUT P204 baiji6 shot@572.6 cut+0.20 of 4.77 start 0.3
+INCUT P204 yang1 shot@577.4 cut+0.20 of 4.77 start 0.3
+INCUT P204 village9 shot@582.2 cut+0.20 of 4.77 start 0.3
+INCUT P204 nanjing3 shot@586.9 cut+0.20 of 4.769 start 0.3
+INCUT P205 gorge7 shot@591.7 cut+0.20 of 7.014 start 0.3
+INCUT P205 yang12 shot@598.7 cut+0.20 of 7.014 start 0.3
+INCUT P206 gorge10 shot@605.7 cut+0.20 of 6.533 start 0.3
+INCUT P206 baiji3 shot@612.2 cut+0.20 of 6.533 start 0.3
+INCUT P206 fujian15 shot@618.7 cut+0.20 of 6.533 start 0.3
+INCUT P206 baiji6 shot@625.2 cut+0.20 of 6.534 start 5.57
+INCUT P443 sparrow10 shot@631.8 cut+0.20 of 4.668 start 6.74
+INCUT P443 deer11 shot@636.4 cut+0.20 of 4.668 start 23.75
+INCUT P443 panda14 shot@641.1 cut+0.20 of 4.668 start 6.52
+INCUT P443 panda9 shot@645.8 cut+0.20 of 4.669 start 6.16
+INCUT P444 panda24 shot@650.5 cut+0.20 of 4.625 start 5.27
+INCUT P444 redp7 shot@655.1 cut+0.20 of 4.625 start 19.17
+INCUT P444 snl3 shot@659.8 cut+0.20 of 4.625 start 6.95
+INCUT P444 panda16 shot@664.4 cut+0.20 of 4.623 start 4.39
