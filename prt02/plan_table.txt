@@ -1,0 +1,241 @@
+P001||pxport4 wave6 naz12 naz4
+P002||naz6 naz4
+P003||wave5 naz12 pxnaz7
+P501||pxstork14 cnova6 benag13 benag18
+P502||roca22 naz5
+P008|NAZARÉ / Portugal's Silver Coast|naz7 naz6 naz8
+P009|THE CANYON / Three miles deep|naz12 wave14 wave17 pxnaz5 coast13
+P010||storm6 wave10 wave2 pxport64
+P011|2011: 78 FEET / Garrett McNamara|naz2 wave5 pxport31 wave6 coast18
+P012|86 FEET / Sebastian Steudtner, 2020|wave4 pxport31
+P013||naz4 naz5
+P221|THE SEVEN SKIRTS / Nazaré|naz6 fboat16 cnova13
+P222||wave2 naz7 wave14 port3
+P223||fboat16 wave10 storm6 naz8
+P123|AVEIRO / The boats of the lagoon|avei2 avei10 avei6
+P124||avei10 avei9
+P125|COSTA NOVA / Striped against the fog|cnova6 avei9 naz13 fboat2 avei6
+P211|BACALHAU / 365 recipes|cod3 cod1 storm9 fboat10 row7 cod7
+P506||avei17 port3
+P014|CABO DA ROCA / The western edge of mainland Europe|roca7 roca6 roca4 sintra8
+P015||roca10 roca9 roca21
+P016||roca8 roca12
+P505||roca23 roca11 coast19 roca23
+P145|STORKS OF THE ATLANTIC / Only here|pxstork5 pied5 stork5 coast21
+P146||wave17 pxstork4 pxstork14 pied12
+P155|SAGRES / The last corner of Europe|coast21 pied16 pieda13
+P156||coast20 alg6 pied9
+P157|THE CARAVEL / It could sail against the wind|cara1 ship9 ship5 ship2
+P158|CAPE BOJADOR / 1434|storm6 storm5 pied13 cara2 roca13
+P151|LAGOS / A town with a secret|lagos12 lagos4 pieda11
+P152|AUGUST 1444 / 235 people|storm16 cara2 pieda12 pied13
+P153||storm5 lagos11 horse13 pied11
+P154||storm7 wave14 storm16 naz20 pied22
+P147|THE ALGARVE / Al-Gharb, the West|alg10 pxalg18 lagos4 evora4
+P148||pieda4 alg14 pied17 alg18 pieda8
+P149|BENAGIL / The cave with a skylight|benag6 benag7 benag18
+P150||benag8 benag5 benag13
+P503||naz12 fboat2 alg21 pxport4
+P504|TELL ME IN THE COMMENTS / Could you live here?|wave4 naz20 wave17 roca18
+P030||pxlis40 candle18 candle3
+P031||candle14 candle12
+P511||pxport91 wave12 fire2
+P512||rhino5 eleph3 carn15 lisair7 alfa4
+P018|LISBON / The city on the Sea of Straw|alfa1 pxlis12 belem19 lisair9
+P019||alfa15 alfa7 tram14
+P020|TRAM 28 / Running since the 1930s|lis18 tram1 lis19 laund6
+P021||elvas5 pxport54 funch3 cobble2
+P022||alfa12 lisair7 lisair6
+P023|AZULEJOS / Polished stone|town13 lisx6 sintra9
+P024||lisx6 port12 town8 alfa14 town4
+P025||alfa11 tilep2 town19
+P026|ALFAMA / The old Moorish quarter|alfa2 alfa15 castle9 alfa16
+P027||alfa11 castle9 alfa14 alfa5
+P028||lisair4 lisair9
+P032|THE EARTHQUAKE / 9:40 in the morning|candle18 pxport91 glass3 pxport56
+P033||pxlis43 belem15 ship1 naz20
+P034||wave12 wave17
+P035|THE FIRE / It burned for days|fire2 fire13 fire7 fire8 fire5
+P036||pxport91 pxport75 glass3 candle9
+P037|THE KING IN A TENT / Joseph I of Portugal|fire15 belem21 pxlis21 lisair12
+P038|MARQUIS OF POMBAL / The man who took over|lisair1 lisair19 lis10
+P039||typew9 globe6 lisair4 libr11
+P040|EARTHQUAKE-PROOF / The new Lisbon|lisair10 lisair13 alfa9 alfa5 lisx4 pxlis6
+P041||fati1 alfa10 alfa2
+P042|BELÉM / Where the ships left|belem1 pxlis30 belem12 belem16
+P043|VASCO DA GAMA / July 1497|ship12 cara1 ship3 belem5
+P044||pepper1 cinn12 pepper3
+P045|JERÓNIMOS MONASTERY / Paid for with pepper|lisair16 port5 fati7 lisair5 fati6
+P046|THE RHINO / May 1515|rhino5 rhino1
+P047||rhino9 eleph3 eleph1 eleph5
+P048||rhino12 ship10 rhino6 rhino8
+P049||belem1 pxlis40
+P050|PASTÉIS DE NATA / A monastery secret|nata5 nata6 nata11
+P051||belem11 nata2 nata16
+P052||nata4 nata6 nata2 nata9
+P053|FADO / Songs in the dark|bridge17 candle17 fado17
+P054||guitar15 fado19 bridge4 fado13
+P055||roca9 pxlis35 bridge10 fado18
+P056|THE DICTATORSHIP / 1926-1974|lisair12 belem21 typew6 radio7 spir11
+P057|SALAZAR / Prime minister for 36 years|spir3 lisair13 typew8 belem21
+P058||typew6 radio1 typew9 spir11
+P059|APRIL 1974 / A secret plan|plane9 lisair12 typew8 radio3
+P060|THE SIGNAL / Two songs on the radio|bridge17 radio5 radio2 radio12 radio6
+P061|APRIL 25 / The Carnation Revolution|radio1 lisair13 coim11 carn18
+P062||carn12 carn14 carn15 carn23
+P063||town20 carn5 lisx4 carn3
+P064|25 DE ABRIL BRIDGE / Once the Salazar Bridge|bridge11 pxlis28
+P065||bridge12 bridge21 bridge3 pxlis11 pxlis27
+P066|CRISTO REI / A promise kept|pxlis8 pxlis15 pxport34 pxlis20
+P513||lisair9 alfa12 carn12 pxlis12
+P514|TELL ME IN THE COMMENTS / The old Lisbon, or the new one?|bridge18 bridge20 belem9 lisair6
+P521||palace1 candle12 glass8 candle9
+P522||mon15 spir1 pxlis9 palace8
+P523||sintra14 sintra2
+P068||pxlis14 pxlis9 palace1
+P069|PENA PALACE / Sintra|pxlis24 sintra2 pxlis9
+P070||sintra9 pxlis24 pxlis14
+P071||pxlis24 sintra2 palace6 pxlis14
+P072|SINTRA / The mountain of palaces|lis12 palace6 sintra14 pxlis23
+P073|THE MOORISH CASTLE / More than 1,000 years old|sintra6 pxlis36 sintra7 pxlis23
+P074|QUINTA DA REGALEIRA / Monteiro the Millionaire|palace6 garden11 garden9
+P075|THE INITIATION WELL / A tower upside down|spir1 spir4 spir10 spir9
+P076||spir3 garden10 garden8 garden13
+P077|CASCAIS & ESTORIL / The spy coast|casc21 casc1 casc6
+P078|NEUTRAL PORTUGAL / 1939-1945|casc6 casc10 casc17 plane12
+P079|CASINO ESTORIL / Ian Fleming, 1941|roul18 roul4 roul16 roul12 roul13
+P080|WHY NOT PORTUGAL? / 1940|map3 village2 coast4 village17
+P081|TUNGSTEN / Sold to both sides|serra2 gold7 gold2 fire14
+P082|THE CONSUL / Bordeaux, June 1940|stamp7 cobble6 candle8 town11
+P083|ARISTIDES DE SOUSA MENDES / He said yes to everyone|spir5 glass5 candle19 evora12
+P084||typew9 stamp7 mon13
+P085||row7 candle10 casc18 pxlis12 alfa2
+P086|ÓBIDOS / The town of the queens|evora6 saraz3 village14
+P087||evora6 garden12 fado1
+P088||cork3 wine7
+P094|THE TEMPLARS / Tomar|castle5 knight8 castle2
+P095||fire15 castle10 candle17
+P096||castle14 mon10 castle2 mon11
+P097|HENRY THE NAVIGATOR / The Order of Christ|belem10 fati4 pxlis4 cara2 castle12
+P098|ALMOUROL CASTLE / On a rock in the Tagus|castle14 castle5 castle8 castle10
+P120|COIMBRA / A university since 1290|coim1 coim5 coim4 palace3
+P121|THE LIBRARY OF BATS / Biblioteca Joanina|palace8 libr11 mon9
+P122||libr11 palace3 libr9 coim12 coim8
+P089|PEDRO AND INÊS / A love story from the 1340s|coim1 garden2 garden6
+P090||coim7 storm2 garden13 candle14
+P091||fire9 castle7 storm17 mon12
+P092|THE DEAD QUEEN / Legend, or not?|candle12 mon15 glass8 candle9
+P093||mon15 glass4 pxch3 mon7 mon3
+P524||mon7 spir4 coim12 stamp7 castle8
+P525|TELL ME IN THE COMMENTS / Which secret would you visit?|pxlis14 sintra10 castle5 pxlis24
+P531||serra16 serra15 village1 village16
+P532||douro7 tram11 village10 skull1
+P533||serra13 dluis8
+P100|PORTO / Portus Cale|dluis3 port18 dluis17 dluis13
+P101||port12 dluis5
+P102|DOM LUÍS I BRIDGE / Opened in 1886|dluis4 dluis6 dluis9 dluis10 dluis1
+P103|MARCH 1809 / The bridge of boats|port17 port15 candle16 port16 candle13
+P104|THE TRIPE EATERS / A stew from 1415|port22 stew6 stew3 port19
+P105|LELLO / The Hogwarts that never was|town3 libr11 port20 town1
+P106|THE DOURO VALLEY / By boat, or not at all|douro9 douro1
+P107||douro14 douro15 douro5 douro7
+P108||douro10 alen3 douro3
+P109|PORT WINE / An accident of war|barrel9 wine4 barrel8 wine7 barrel11
+P110|THE BARON AND THE GOLD / 1861|gorge6 douro12 gold2 douro4 cork3 douro7
+P111|GUIMARÃES / Portugal was born here|castle17 evora7 viana14
+P112|1128 / A son against his mother|castle11 horse2 knight2 village12 mon14
+P113||horse13 castle16
+P114|THE SAME BORDERS / Since 1297|globe12 castle12 village2 town10
+P115|BOM JESUS DO MONTE / Almost 600 steps|mon17 furn4 garden10 viana2
+P116||tram11 tram17 mon17 viana15
+P117|PENEDA-GERÊS / Portugal's only national park|wolf11 horse12 village4
+P118|VILARINHO DA FURNA / The drowned village|village10 village3 village5 gorge3
+P119||pxport24 pxport56 pxport75
+P129|SERRA DA ESTRELA / Yes, it snows|serra5 serra3 serra17
+P130|TORRE / 1,993 meters. Almost.|serra5 serra1 serra7 serra8
+P131||serra9 chees4 serra10 chees7 serra13
+P126||serra2 village1
+P127|MONSANTO / Under the boulders|serra15 village16 serra2 village14
+P128||village2 fire5 serra15 village3
+P138|CORK / Half of the world's supply|cork10 cork19 cork1
+P139||cork20 cork9 cork4 cork3
+P140||cork2 cork5 cork4 alen9 cork10
+P141||cork18 cork3
+P133||candle12 skull1
+P134|ÉVORA / The Chapel of Bones|elvas1 skull1 candle9 candle16
+P135||candle17 elvas1 glass8 candle9
+P136|THE ROMAN TEMPLE / 2,000 years old|mon16 castle6 evora12 evora5
+P137|ALMENDRES / Older than Stonehenge|stone5 stone3 stone4 cork8
+P142|THE ALENTEJO / A third of the country|alen8 saraz1 alen5
+P143||alen4 saraz4 alen1
+P144|MARVÃO / The village above the birds|castle12 village12 castle4 alen6 alen5
+P534||douro11 douro6 cork10 serra2 serra15
+P535|TELL ME IN THE COMMENTS / Would you sleep under that rock?|serra14 serra18 village13 castle12
+P160||lb1 la1 mad5
+P541||steam3 pxport60 plane17 plane4
+P542||mad30 mad2
+P161|MADEIRA / The runway on legs|la1 plane14 mad13 lb2 la2
+P162|CRISTIANO RONALDO / The boy from Funchal|funch6 ball14 funch15 ball2
+P163|1419 / An island with no people|pxport28 lvc2 fire13 mad4
+P164|THE LAURISILVA / A forest from before the ice|pxport71 lvd pxmad1 lvc2 arieiro4
+P165|THE LEVADAS / 1,000 miles of water|lvi lvf lvg lva
+P166||lvb lvh arieiro3 lva
+P545||lvc2 lvg mad17
+P167|THE MONTE TOBOGGAN / Two hats, one sofa|funch12 funch8 pxport60 pxport77 funch7
+P168|MADEIRA WINE / Almost impossible to kill|mad25 barrel9 wine14 grape13 ship12
+P169|CHRISTOPHER COLUMBUS / Porto Santo|pxporto1 pxporto5 cara1 pxporto11
+P170||globe13 map1 globe2 globe8
+P171||globe1 map2 cara2 storm16
+P172|THE AZORES / Nine islands in the ocean|pxaz17 az9 sete3
+P173|SETE CIDADES / The green lake and the blue lake|pxaz1 az15 az7 pxaz10 az22
+P174||pxport51 az14 az2 pxaz2
+P175|FURNAS / The boiling ground|steam2 pxaz4 steam3
+P176||stew4 steam1 stew6
+P177|THE WHALE LOOKOUTS / Azores|az6 whale6 fboat8 storm9 isl13
+P178||whale2 az3 whale10 whale13
+P179||whale2 whale10 isl6
+P180|AIR TRANSAT FLIGHT 236 / August 24, 2001|plane2 plane12 lb2 plane3
+P181||plane17 plane12 storm4 storm6
+P182||plane4 storm17 lb2 plane5
+P183||plane7 lb3 plane8 isl4
+P184|THE OLDEST ALLIANCE / Since 1373|az23 pxaz12 az1 pxaz16
+P185||storm17 plane10 pxaz2 az13
+P186|PICO / 7,713 feet, straight out of the sea|az10 az19 isl7 pxport19 az18
+P187|CAPELINHOS / Thirteen months of fire|steam2 furn1 az12 storm9 az4
+P188||az8 az17 isl1
+P543||steam2 az10 hydra3 az7 pxaz17
+P544|TELL ME IN THE COMMENTS / Would you move here?|pxaz10 az15 mad28 arieiro1
+P190||globe13 map3 castle16 map2
+P551||roca2 globe13 pxlis30 fati6
+P552||pepper7 horse9 naz13 ship12 cara1
+P191|TORDESILLAS / June 7, 1494|globe2 map1 map9
+P192|HALF THE WORLD / The line in the ocean|globe8 roca14 ship12 ship10 rio4
+P193||rio3 rio12 globe5
+P194|AN EMPIRE OF HARBORS / Three continents|cara2 coast4 globe7 storm7 pepper4
+P195|1543: JAPAN / Tempura|ship3 octo3 cod1 fire14
+P196|CHILI AND VINDALOO / India|pepper7 cinn5 pepper2 stew4
+P197|THE WORD FOR ORANGE / Portokali, burtuqal, portakal|orang1 orang5 orang8 orang12
+P198|CATHERINE OF BRAGANZA / Tea and Bombay|teac3 teac1 teac6 glass7
+P199|KING SEBASTIAN / 1578|castle2 horse2 horse9 arieiro16
+P200||horse9 castle4 pxlis3 alg2
+P201|THE HIDDEN KING / He will return in the fog|naz13 pxlis27 wave10 sintra2
+P202||pxlis27 naz13
+P203|THE GREAT ESCAPE / November 1807|pxlis33 lisair17 pxlis30
+P204||libr11 ship12 belem12 ship9 bridge4
+P205|RIO DE JANEIRO / Capital of Portugal, 1808-1821|rio5 rio9 rio15
+P206||rio12 rio17
+P207|THE LAST EMPIRE / 1974-1975|lisair3 pxlis5 plane11 lisair8 globe4
+P208||storm7 bridge9 pxlis34 coast5
+P209|THE TORN PHOTOGRAPH / The 1960s|village8 village18 serra8 stamp7 village4
+P210||pxport27 village15 town2
+P212|SARDINES / Lisbon, June|avei19 fire15 alfa11 pxport60 cod4
+P213|EURO 2016 / Eleven million people and a ball|crowd6 crowd2 ball8 crowd3 ball11 crowd17 crowd9
+P214|PORTUGAL TODAY / The country people move to|pxlis19 coim11 bridge19
+P215||pxlis39 pxlis6 lis18 laund4 alfa11
+P216|LUNCH / Never a sandwich|stew6 nata16 grape18 stew3 fado1
+P217|JULY 2001 / A different answer to drugs|town16 pxlis21 port8 lis9 lisair18 lis10
+P218||lisair15 pxport46 coim9 pxlis37 globe1
+P219|THE ROOSTER OF BARCELOS / A legend|roost4 roost13 roost9 roost8 alfa16
+P220||roca20 roost1
+P553||rio9 orang5 pxlis28 roca7 belem16
+P554|TELL ME IN THE COMMENTS / What did you eat last night?|bridge7 belem5 pxlis19 roca21

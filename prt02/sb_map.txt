@@ -1,0 +1,63 @@
+P1 HOOK|victor-lux|15
+P1 NAZARE|vanguard|30
+P1 WIDOWS|within-our-nature|285
+P1 AVEIRO|effervescence|270
+P1 COD|adrift-among-infinite-stars|30
+P1 EDGE|white-dawn|45
+P1 STORKS|escape-velocity|30
+P1 SAGRES|the-rise|15
+P1 LAGOS|a-dragons-lullaby-2023|45
+P1 ALGARVE|within-our-nature|210
+P1 END|the-rise|60
+P2 HOOK|balefire|15
+P2 LISBON|golden-hour|30
+P2 ALFAMA|cicadas|15
+P2 EARTHQUAKE|balefire|180
+P2 POMBAL|inbound|15
+P2 BELEM|rites-of-passage|105
+P2 RHINO|three-sheets-to-the-wind|0
+P2 TARTS|effervescence|60
+P2 FADO|a-dragons-lullaby-2023|0
+P2 DICTATOR|shadows-and-dust|30
+P2 CARNATIONS|reawakening|75
+P2 BRIDGE|cirrus|30
+P2 END|golden-hour|60
+P3 HOOK|sentinel|0
+P3 PENA|golden-hour|165
+P3 REGALEIRA|inflection|0
+P3 ESTORIL|shadows-and-dust|165
+P3 THE CONSUL|within-our-nature|30
+P3 OBIDOS|effervescence|150
+P3 TEMPLARS|inbound|0
+P3 COIMBRA|cicadas|225
+P4 HOOK|eyes-in-the-void|0
+P4 PORTO|rites-of-passage|0
+P4 DOURO|cirrus|165
+P4 GUIMARAES|ignis|60
+P4 BRAGA|three-sheets-to-the-wind|75
+P4 GERES|white-dawn|180
+P4 SERRA|golden-hour|255
+P4 MONSANTO|inbound|90
+P4 CORK|cirrus|255
+P4 BONES|balefire|45
+P4 ALENTEJO|white-dawn|120
+P4 END|rites-of-passage|195
+P5 HOOK|ignis|0
+P5 MADEIRA|clear-skies|30
+P5 LEVADAS|adrift-among-infinite-stars|30
+P5 MADEIRA LIFE|three-sheets-to-the-wind|120
+P5 COLUMBUS|inflection|90
+P5 AZORES|golden-hour|60
+P5 WHALES|adrift-among-infinite-stars|165
+P5 THE GLIDER|sentinel|90
+P5 PICO|vanguard|105
+P5 END|golden-hour|165
+P6 HOOK|victor-lux|75
+P6 HALF THE WORLD|vanguard|60
+P6 EVERY KITCHEN|effervescence|210
+P6 LOST KING|shadows-and-dust|270
+P6 RIO|escape-velocity|105
+P6 LAST EMPIRE|reawakening|0
+P6 TABLE|the-rise|60
+P6 TODAY|rites-of-passage|195
+P6 END|the-rise|120
