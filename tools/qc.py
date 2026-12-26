@@ -22,7 +22,7 @@ r=subprocess.run(['ffmpeg','-nostats','-i',F,'-an','-vf',"scale=160:90,blackdete
 L=[]
 for x in map(float,re.findall(r'pts_time:([\d.]+)',r)):
     a,s=[(a,s) for a,s in B if a<=x+.02][-1]
-    if min(abs(x-a) for a,_ in B)>.15 and x<t-.2: L.append(f"INCUT {s['pid']} {s['key']} shot@{a:.1f} cut+{x-a:.2f} of {s['dur']} start {s['start']}")
+    if min(abs(x-a) for a,_ in B)>.4 and x<t-.4: L.append(f"INCUT {s['pid']} {s['key']} shot@{a:.1f} cut+{x-a:.2f} of {s['dur']} start {s['start']}")
 L+=['BLACK '+l.split('] ')[-1] for l in r.splitlines() if 'black_start' in l]
 D=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration,size','-of','csv=p=0',F],capture_output=True,text=True).stdout.strip()
 open(f'{e}/qc/ch{c}.txt','w').write('\n'.join([f'ch{c} plan {t:.2f} file {D}']+L)+'\n'); print('\n'.join(L))
