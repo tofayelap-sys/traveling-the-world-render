@@ -26,7 +26,7 @@ Would you live inside a palace with no elevator and no parking? Tell me in the c
 #Split #Croatia #Documentary
 
 FOOTAGE: licensed video from Pexels and Pixabay creators. Some scenes use illustrative footage, marked on screen. The sea organ's sound is recreated.
-MUSIC: Ignis, Victor Lux, Memories of Stone, Discovery, Passage of Time, Simplicity, Balefire, Bring me the Sky, Sanctum, Age of Wonder, Shadows And Dust, Aphelion, Moonlight by Scott Buckley - released under CC-BY 4.0 (edited). www.scottbuckley.com.au
+MUSIC: Ignis, Victor Lux, Memories of Stone, Discovery, Passage of Time, Simplicity, Balefire, Bring me the Sky, Sanctuary, Age of Wonder, Shadows And Dust, Aphelion, Moonlight by Scott Buckley - released under CC-BY 4.0 (edited). www.scottbuckley.com.au
 NARRATION: AI-generated voice reading an original, researched script.
 ```
 

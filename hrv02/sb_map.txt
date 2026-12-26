@@ -19,7 +19,7 @@ P2 THE LAST EMPEROR|passage-of-time|45
 P2 TROGIR|simplicity|15
 P2 OMIS|balefire|45
 P2 MAKARSKA|bring-me-the-sky|30
-P2 SIBENIK|sanctum|30
+P2 SIBENIK|sanctuary|30
 P2 THE FLYING BISHOP|age-of-wonder|30
 P2 ZADAR|shadows-and-dust|150
 P2 SEA ORGAN|aphelion|45
