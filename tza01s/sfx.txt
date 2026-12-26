@@ -1,0 +1,46 @@
+lionroar|lion roar
+hyena|spotted hyena whoop
+elephant|elephant trumpet
+hippo|hippopotamus grunt
+zebra|zebra bark
+gnu|wildebeest
+hooves|herd hooves gallop
+croc|crocodile hiss
+flamingo|flamingo colony
+vulture|vulture
+savannabirds|African savanna birds
+weaver|weaver bird
+frogs|African frogs night
+crickets|crickets night
+bees|bees swarm hive
+chimp|chimpanzee scream
+colobus|colobus monkey
+fisheagle|African fish eagle
+whistle|person whistling
+djembe|djembe
+maasaising|Maasai singing
+marketafrica|market Africa ambience
+callprayer|call to prayer Zanzibar
+motorcycle|motorcycle passing
+train|electric train passing
+propplane|propeller airplane flying
+steamwhistle|steam ship whistle
+cannon|cannon shot
+rifle|rifle shot
+machinegun|machine gun
+tank|tractor engine
+telegram|morse code telegraph
+typewriter|typewriter
+stadium|stadium crowd applause
+siren|police siren
+footsteps|footsteps gravel
+snowsteps|footsteps snow
+paddle|paddle boat water
+sail|sail boat creaking
+pickaxe|pickaxe rock
+rat|rat squeak
+cowbell|cow bell cattle
+goat|goat bleating
+rooster|rooster crow
+dig|digging shovel
+steelsaw|bulldozer
