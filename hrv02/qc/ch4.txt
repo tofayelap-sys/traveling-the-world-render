@@ -1,0 +1,14 @@
+ch4 plan 718.24 file 718.360000,2054080908
+INCUT P331 lightning3 shot@27.3 cut+1.28 of 6.176 start 0.3
+INCUT P331 lightning3 shot@27.3 cut+1.32 of 6.176 start 0.3
+INCUT P331 lightning3 shot@27.3 cut+1.60 of 6.176 start 0.3
+INCUT P331 lightning3 shot@27.3 cut+3.36 of 6.176 start 0.3
+INCUT P331 lightning3 shot@27.3 cut+3.44 of 6.176 start 0.3
+INCUT P145 lightning3 shot@463.4 cut+0.40 of 6.217 start 1.07
+INCUT P145 lightning3 shot@463.4 cut+0.44 of 6.217 start 1.07
+INCUT P145 lightning3 shot@463.4 cut+0.72 of 6.217 start 1.07
+INCUT P145 lightning3 shot@463.4 cut+2.48 of 6.217 start 1.07
+INCUT P145 lightning3 shot@463.4 cut+2.56 of 6.217 start 1.07
+BLACK black_start:27.32 black_end:27.52 black_duration:0.2
+BLACK black_start:469.32 black_end:469.68 black_duration:0.36
+BLACK black_start:475.88 black_end:477.2 black_duration:1.32
