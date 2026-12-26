@@ -28,7 +28,7 @@ for l in open(f'{E}/script.txt'):
     pid,sec,_=l.rstrip('\n').split('|',2)
     if prev and sec!=prev: t+=SECGAP-GAP
     d=sf.info(f'{E}/tts/{pid}.wav').duration
-    beats.append(dict(id=pid,sec=sec,start=round(t,3),dur=round(d,3))); t+=d+GAP; prev=sec
+    beats.append(dict(id=pid,sec=sec,start=round(t,3),dur=round(d,3))); t+=d+GAP+P.get('after',{}).get(pid,0); prev=sec
 total=round(t-GAP+TAIL,3)
 secs=[];
 for b in beats:

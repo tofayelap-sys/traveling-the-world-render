@@ -5,7 +5,7 @@ P003||dubrovnik3 dubrovnik24 dubrovnik11
 P004|CROATIA|pxcroatia99 croatia44 hvar21
 P005||split21 zadar12 pxcroatia118 brac7
 P006||cave6 motovun11 tesla20 lightning3
-P007||eagle17 cave8 plitvice2
+P007||dubrovnik20 cabbage4 croatia37
 P008|DUBROVNIK / The Republic of Ragusa|dubrovnik14 pxadriatic18 dubrovnik12
 P009||dubrovnik16 dubrovnik5 dubrovnik1
 P010||dubrovnik20 dubrovnik24 cannon17 croatia10
@@ -125,9 +125,14 @@ P120||mountain3 pxcroatia94 mountain18
 P121|GOLI OTOK / 1949|kornati12 island4 storm3
 P122||pxcroatia123 kornati10 storm6
 P123||island4 pxcroatia94 opatija9
-P124||pxcroatia98 velebit16 plitvice14
+P124||dubrovnik1 cabbage17 brac7 zadar12
+P124B||pxcroatia98 plitvice14 cave6 lightning3
+P124C|PART 2 / Plitvice, the olm, Tesla and the Neanderthal necklace|hvar1 hvar21 croatia44 croatia13
 # P5
 P125||krka13 krka7 plitvice1
+P125B|CROATIA / Part 2|pxcroatia99 island4 velebit16
+P125C||cave6 motovun11 dalmatian6
+P125D||lightning3 tesla20 eagle17
 P126|PLITVICE / Sixteen lakes|plitvice17 plitvice3 plitvice5 plitvice20
 P127||plitvice2 plitvice20 plitvice1
 P128||plitvice14 plitvice3 plitvicep7
@@ -218,7 +223,7 @@ P210||cave8 eagle17 eagle11
 P211||eagle10 fingerprin12 eagle13
 P212|130,000 YEARS OLD|eagle17 cave11 winter7
 P213||winter1 cave8 fingerprin23
-P214||croatia50 cabbage4 vineyard10 zadar12
+P214||croatia50 cabbage4 zadar12 plitvice3 eagle17
 P215||salt12 vineyard3 croatia37 lavender12
 P216||zadar17 croatiap12 zadar11
-P217|TELL ME IN THE COMMENTS / Which one would you choose?|split21 hvar1 pxcroatia118 croatia13
+P217|TELL ME IN THE COMMENTS / Which one would you choose?|plitvice17 motovun11 pxcroatia118 croatia13
