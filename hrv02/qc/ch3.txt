@@ -1,0 +1,2 @@
+ch3 plan 659.20 file 658.960000,2070383337
+BLACK black_start:658.72 black_end:658.92 black_duration:0.2
