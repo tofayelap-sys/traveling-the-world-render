@@ -25,3 +25,5 @@ musiclib/mp3/
 prt*/tts/
 prt*/amb/
 __pycache__/
+*/tts/*.wav
+tza*/amb/
