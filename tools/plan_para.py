@@ -21,7 +21,7 @@ probe={}
 for l in open(f'{E}/probe/probe.tsv'):
     a=l.rstrip('\n').split('\t')
     if len(a)>=6 and int(a[1])>=1920 and int(a[2])>=1080 and a[5].startswith('http') and float(a[4] or 0)>=4.8: probe[a[0]]=dict(w=int(a[1]),fps=int(a[3]) or 25,dur=float(a[4]),url=a[5])
-LEAD,GAP,SECGAP,TAIL=2.5,0.75,1.7,7.0
+LEAD,GAP,SECGAP,TAIL=2.5,P.get('gap',0.75),P.get('secgap',1.7),7.0
 beats=[];t=LEAD;prev=None
 for l in open(f'{E}/script.txt'):
     if not l.startswith('P'): continue
