@@ -1,0 +1,70 @@
+P001|P1 HOOK|Imagine this. It's six in the evening. Your boat is gone. Your phone is dead. And in about twenty minutes, the Amazon is going to turn completely black.
+P002|P1 HOOK|You have twelve hours until sunrise.
+P003|P1 HOOK|This is not a film about how to build a fire. It's about who is awake. Because at sunset, this jungle changes shifts. And the animals of the night don't need light to find you.
+P004|P1 HOOK|One of them sees your body heat. One hears a ripple on the water. One of them glues its eggs onto a mosquito, so that something else can carry them to you.
+P005|P1 HOOK|We'll go hour by hour. We'll tell you which sounds you can ignore, and which one means, don't move. And just before dawn, a small bird is going to show us the mistake we've been making all night.
+P006|P1 SUNSET|Six o'clock. This close to the equator, there is no long summer evening. The sun drops like a stone. You get a few minutes of gold, and then somebody turns off the lights.
+P007|P1 SUNSET|The parrots scream, and go home. The monkeys pick a tree. And for one strange moment, the whole forest seems to hold its breath.
+P008|P1 SUNSET|Then it starts. Frogs. Thousands of them. Insects like power tools. Most people who sleep here for the first time say the same thing. They expected darkness. Nobody warned them about the noise.
+P009|P1 SUNSET|Your first instinct is to walk along the river, and look for help. Don't. Scientists in Brazil warn that some stingrays move close to the bank after dark, right where you'd put your foot. And that's not the worst thing at the edge.
+P010|P1 CAIMAN|Seven o'clock. You have a small flashlight. You hold it next to your face, and sweep it slowly over the water. And two red lights look back at you.
+P011|P1 CAIMAN|They don't blink. That's a caiman. At the back of its eyes there's a layer that works like a mirror, so it gets a second chance to use every bit of light. Your flashlight just bounced off it.
+P012|P1 CAIMAN|You move the light to the left. Two more. To the right. Six more. This is how scientists count them. They go out at night, and count the eyes.
+P013|P1 CAIMAN|And here's what should worry you. It doesn't need to see you at all. The skin around its jaws can feel the smallest movement in the water. On the blackest night of the year, it knows that somebody just put one toe in.
+P014|P1 CAIMAN|Attacks by black caimans are rare. One count found sixty nine, in six countries, over twenty years. But eighteen people died. And a team that catches caimans in Peru says that the deadly ones usually happen when people swim at night.
+P015|P1 CAIMAN|So, rule number one of this night. Stay away from the water. You turn around, and walk into the trees. And you've just stepped into somebody else's hunting ground.
+P016|P1 SPIDER|Eight o'clock. By day, the forest floor looks empty. At night, it gets up, and walks.
+P017|P1 SPIDER|The wandering spider has no web, and no home. It spends the night walking over the leaves, looking for something to bite. If you scare it, it stands up on its back legs, and shows you its fangs.
+P018|P1 SPIDER|And there is a centipede here that's longer than your foot. It eats frogs, mice, even snakes. In some caves, giant centipedes climb onto the ceiling, hang on with a few legs, and catch bats out of the air.
+P019|P1 SPIDER|Then you hear something like soft rain. But it isn't raining. It's the sound of a hundred thousand small animals, running for their lives.
+P020|P1 SPIDER|Army ants. One colony can have six hundred thousand of them. The raid can be sixty feet wide, and it eats almost everything that can't get out of the way. At night, they make their house out of their own bodies.
+P021|P1 SPIDER|Could they kill you? No. You can simply step aside. But don't lean on that tree to let them pass. Look at it first. Always look first.
+P022|P1 BUSHMASTER|Nine o'clock. This is the one you will not see.
+P023|P1 BUSHMASTER|She's lying beside the path, coiled up, exactly the color of dead leaves. She may have been there for days. She is the bushmaster, the longest viper in the Americas. The record is almost twelve feet.
+P024|P1 BUSHMASTER|Her Latin name is Lachesis muta. Lachesis was the Greek goddess who decided how long each human life would last. And muta means silent. In some places, people here call her silent fate.
+P025|P1 BUSHMASTER|Between her eyes and her nose, there are two small holes. They don't smell. They don't see. They feel heat. In total darkness, every warm animal glows for her. And tonight, the warmest thing in this forest is you.
+P026|P1 BUSHMASTER|But she's waiting for a rat, not for you. And if you listen, she'll warn you. She has no rattle, so she shakes the tip of her tail in the dry leaves. A quick, dry, rustling sound. If you hear it, do one thing. Stop. And go back the way you came.
+P027|P1 BUSHMASTER|And here's the part that nobody expects from a monster. She's the only pit viper in the New World that lays eggs. She wraps herself around them, in an old burrow, and stays there for more than two months. She doesn't eat. She just guards them, in the dark.
+P028|P1 FISHER|Ten o'clock. You're sitting with your back against a big tree, and you've stopped breathing so loudly. Good. Now look out at the river. Something just went by, low and fast.
+P029|P1 FISHER|It's not a bird. It's a bat, and it's fishing. The greater bulldog bat has a wingspan of about two feet. It can't see the fish. It shouts, and it listens. A flat river sends nothing back. But if a fish makes one tiny ripple, the bat hears it.
+P030|P1 FISHER|Then it drops its feet. They're huge, with claws like hooks. It drags them through the water like a rake. By one estimate, a single bat takes thirty to forty fish in a night. And the fish never hear it coming.
+P031|P1 FISHER|Behind you, there's another hunter that you won't hear. The owls here have soft edges on their feathers, and they break up the sound of the wing. A mouse on the ground doesn't get a warning. It just gets a shadow.
+P032|P1 FISHER|Silence is the most dangerous sound in this forest. Remember that. When the frogs around you suddenly stop, it means that something is walking there. And they've decided that it's not worth singing about.
+P033|P1 BUGS|Eleven o'clock. The big animals have ignored you so far. The small ones haven't. You've been bitten about a hundred times. And here's what might be in those bites.
+P034|P1 BUGS|Sand flies are so small that they go through many mosquito nets. Some carry a parasite that opens a wound in your skin, and it can take months to heal. In the Americas, doctors count more than fifty thousand cases a year.
+P035|P1 BUGS|But the botfly is the genius of the group. She doesn't want to come near you. So she catches a mosquito in midair, glues her eggs onto its belly, and lets it go.
+P036|P1 BUGS|The mosquito lands on you. Your skin is warm. And the eggs hatch. The baby slips in through the tiny hole, and lives there for about eight weeks, breathing through the opening. It almost never does serious harm. But you will feel it move.
+P037|P1 BUGS|So you wrap your shirt around your head, and pull your sleeves over your hands. You're hot, wet, and bitten. And you still have seven hours. This is the moment when most people make their biggest mistake. They get up, and start walking.
+P038|P1 MIDNIGHT|Midnight. Stay where you are. Because from the lake behind the trees, you hear somebody take a breath.
+P039|P1 MIDNIGHT|A deep, wet gulp. Then nothing, for ten minutes. And then again. It isn't a person. It's one of the biggest freshwater fish on Earth, the arapaima. It can weigh as much as two grown men. And it has to come up for air, or it will drown.
+P040|P1 MIDNIGHT|In Brazil, scientists left six microphones under the water for most of a year. They recorded more than fifty thousand of those breaths. And that's how they learned that the giants are most active now. While everybody else was asleep.
+P041|P1 MIDNIGHT|The whole lake is different at night. In August of twenty twenty three, a team put a net into a lake by the Amazon, in the daytime, and caught seven hundred and forty eight fish. Then they did it again, on a night with no moon.
+P042|P1 MIDNIGHT|More than fifteen hundred. And thirty five of the species had never shown up by day at all. Not one time. There's a second river out here, and it only opens after dark.
+P043|P1 FLOWER|One in the morning. Not everything that's awake wants to eat you. Out on the water, there's a flower as white as the moon. It's open tonight, for the very first time in its life.
+P044|P1 FLOWER|This is the giant Amazon water lily. It smells like pineapple. And it's warm. Scientists put thermometers inside, and in the evening, it was about eighteen degrees hotter than the air. A plant that heats itself, like an oven.
+P045|P1 FLOWER|Beetles love it. They fly in after sunset. There's heat, there's food, there's company. It's the best party on the river. And then, the flower closes, with all of them inside.
+P046|P1 FLOWER|They don't die. They're prisoners for one day. The next evening, it opens again, but now it's pink, and the smell is gone. The beetles climb out, covered with pollen, and go looking for another white one. And they fall for it again.
+P047|P1 JAGUAR|Two in the morning. And the frogs around you just stopped.
+P048|P1 JAGUAR|Your heart is so loud, you're sure that it can hear it. The jaguar weighs up to two hundred and fifty pounds, and it can walk over dry leaves without making a sound. It kills with one bite, through the back of the skull.
+P049|P1 JAGUAR|You'll never know how long it stood there. A jaguar spends its whole life not being seen. You can live in this forest for years, and hear the stories, and find the footprints in the mud every morning, and never once meet the cat.
+P050|P1 JAGUAR|But here's the good news. It almost never attacks. The wild cat experts at Panthera call it the least dangerous of all the big cats, for us. You smell wrong. You're too tall. You're not on the list. It looks at you, and it leaves.
+P051|P1 JAGUAR|And one by one, the frogs begin again.
+P052|P1 LIGHTS|Three o'clock. The coldest hour. You're half asleep, and you see something between the trees. Little green lights, dozens of them. Your first thought is, a village.
+P053|P1 LIGHTS|It's an old termite mound. And every light is a baby beetle, sitting in its own little hole, glowing, with its jaws open. Insects see the light, and fly to it. And they get eaten.
+P054|P1 LIGHTS|So that's the rule out here. In the dark, a light is never just a light. It's an invitation, or it's a trap. Keep that in mind, because it's about to be about us.
+P055|P1 LIGHTS|And while you sit there, on a sandbank a little way down the river, the rocks begin to move. They're not rocks. They're giant river turtles, climbing out to lay their eggs in the dark, about a hundred at a time.
+P056|P1 LIGHTS|On one river between Brazil and Bolivia, scientists counted them with drones. More than forty one thousand. It's the largest nesting site anybody knows of. By breakfast, there will be nothing to see but tracks.
+P057|P1 STORM|Four o'clock. And now, the one sound tonight that should really make you move. It isn't a growl. It's a crack, high above your head.
+P058|P1 STORM|People who live here will tell you. They respect the snakes. But what they're afraid of at night are the trees. After heavy rain, a tree as tall as a ten story building can simply let go. And it takes its neighbors with it.
+P059|P1 STORM|So before you ever sleep in this forest, don't look for snakes first. Look up. Dead branches, leaning trunks. Experienced guides choose the place for a hammock by looking at the sky.
+P060|P1 STORM|The rain comes down like somebody opened a door. Ten minutes, maybe twenty. And then it stops, and every leaf in the forest is dripping. And very slowly, the black is turning into gray.
+P061|P1 DAWN|Five thirty. And now, that small bird. It's called the boat billed heron. It fishes at night, with a beak like a big wooden spoon. It leaves home about half an hour after sunset.
+P062|P1 DAWN|But if there's light, it won't hunt. Not under a lamp. Not even under a bright moon. When it's light, it just sits there, and waits.
+P063|P1 DAWN|So think about what we did all night. We came with a flashlight, to see the forest in the dark. But wherever we pointed it, it wasn't dark any more.
+P064|P1 DAWN|We saw the ones that can live with our light. The rest went quiet, and waited for us to leave. Which means that the real night of the Amazon is still out there. And almost nobody has ever seen it.
+P065|P1 SUNRISE|Six o'clock. The sun comes up like nothing happened. The howler monkeys begin to roar. The sky turns gold. And you're alive.
+P066|P1 SUNRISE|And if you look back over your list, you'll notice something. The jaguar let you go. The snake warned you. The caiman stayed in the water. All night long, almost every animal in this forest was trying very hard not to meet you.
+P067|P1 SUNRISE|Only the mosquito came looking. So, how do people survive a night in the Amazon? The same way that everything else does. They stay still. They stay dry. They listen. And they never, ever touch the tree first.
+P068|P1 END|So, be honest. Would you have made it to sunrise? And which hour would've broken you? Tell us in the comments.
+P069|P1 END|Next time, we go looking for the strangest things in this forest. A river that ran backward. Fish that plant trees. A dolphin that turns pink. Nothing about this place is normal, and there's a reason for it.
+P070|P1 END|Good morning. You can go home now.

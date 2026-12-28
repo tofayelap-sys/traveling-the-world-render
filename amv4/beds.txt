@@ -1,0 +1,15 @@
+HOOK|night_insects:.35 river:.3
+SUNSET|forest_birds:.35 river:.3
+CAIMAN|night_insects:.35 river:.45
+SPIDER|night_insects:.45 frogs:.2
+BUSHMASTER|night_insects:.45
+FISHER|frogs:.35 river:.4
+BUGS|night_insects:.4 mosquito:.12
+MIDNIGHT|night_insects:.3 river:.45
+FLOWER|frogs:.35 night_insects:.25
+JAGUAR|night_insects:.18 wind_soft:.35
+LIGHTS|night_insects:.35 wind_soft:.2
+STORM|rain:.4 wind_strong:.25
+DAWN|frogs:.3 forest_birds:.25
+SUNRISE|forest_day:.45 forest_birds:.35
+END|forest_birds:.3 river:.3

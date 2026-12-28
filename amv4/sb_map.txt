@@ -1,0 +1,15 @@
+P1 HOOK|the-long-dark|0
+P1 SUNSET|golden-hour|30
+P1 CAIMAN|eyes-in-the-void|30
+P1 SPIDER|decoherence|30
+P1 BUSHMASTER|shadows-and-dust|30
+P1 FISHER|cicadas|30
+P1 BUGS|phase-shift|30
+P1 MIDNIGHT|the-great-sea|40
+P1 FLOWER|moonlight|30
+P1 JAGUAR|penumbra|30
+P1 LIGHTS|starfire|30
+P1 STORM|goliath|60
+P1 DAWN|simplicity|20
+P1 SUNRISE|white-dawn|40
+P1 END|reawakening|60
