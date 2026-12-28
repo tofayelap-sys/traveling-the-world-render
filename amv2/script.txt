@@ -1,0 +1,79 @@
+P001|P1 HOOK|A cat that can crush a skull. A reptile the length of a pickup truck. They live on the same river. They drink the same water.
+P002|P1 HOOK|And when they meet, one of them usually gets eaten.
+P003|P1 HOOK|Then there is a snake as heavy as three people. A family of hunters that once ate a caiman, bones and all, in forty five minutes. And an eagle with claws as long as your fingers.
+P004|P1 HOOK|Five hunters. One jungle. So who is the real king of the Amazon?
+P005|P1 HOOK|We are going to settle it the way the forest does. Weapon against weapon, fight against fight, using only what has been filmed, photographed, or counted by scientists. And the winner is not the biggest one.
+P006|P1 RULES|Here are the rules. Every hunter gets three tests. What is its weapon? How much of the jungle does it control? And the hardest one: who is it afraid of?
+P007|P1 RULES|Because that is what a king really is. Biologists call it an apex predator. As an adult, it has no regular enemy at all. Most animals here fail that test before breakfast.
+P008|P1 JAGUAR|The first challenger is the favorite. The jaguar. It is the largest cat in the Americas, and the third largest on Earth, after the tiger and the lion.
+P009|P1 JAGUAR|A big male can weigh two hundred and fifty pounds. He is not tall, and he is not especially fast. He is built like a wrestler, low, wide, with a head that looks a size too big.
+P010|P1 JAGUAR|That head is the weapon. For its size, the jaguar has the strongest bite of any big cat. Lions and tigers go for the throat, and hold on until the animal stops breathing.
+P011|P1 JAGUAR|The jaguar has no patience for that. It bites through the back of the skull, straight into the brain. It can crack the shell of a river turtle the way you crack a walnut.
+P012|P1 JAGUAR|Scientists have counted more than eighty five kinds of animals on its menu. Deer. Wild pigs. Capybaras. Monkeys. Fish. And here is the problem for everyone else on this list: the jaguar loves to swim.
+P013|P1 JAGUAR|Most cats hate water. This one goes in after its lunch. One researcher called the rivers here the jaguar's supermarket. The food is lined up along both sides, and nobody asks it to pay.
+P014|P1 JAGUAR|A single male may control more than thirty square miles of forest, river and swamp. So he passes test one, and he passes test two. But there is something waiting in that water, and it is three times his weight.
+P015|P1 CAIMAN|Challenger number two. The black caiman. It is the biggest member of the entire alligator family. The oldest males can pass sixteen feet, and eight hundred and eighty pounds.
+P016|P1 CAIMAN|When researchers tested the bite of a medium sized one, only ten feet long, they measured close to a thousand pounds of force. Nobody has ever tested a giant.
+P017|P1 CAIMAN|And it has a trick. Its skin is almost black, so at night, it simply disappears. It hunts by sound, by sight, and by tiny vibrations in the water. If you step in, it already knows.
+P018|P1 CAIMAN|Usually, it doesn't even swim to its food. It waits, right where the land meets the water, because it knows something simple. Sooner or later, everybody gets thirsty.
+P019|P1 CAIMAN|Its menu reads like the guest list of this video. Fish, deer, capybaras, tapirs. And it has been recorded eating anacondas, giant otters, and river dolphins.
+P020|P1 CAIMAN|A fully grown one has no natural predator. Some scientists place it above the jaguar in the food chain. Remember that, because it is going to matter in round one.
+P021|P1 CAIMAN|So why isn't this video already over? Because the caiman has a weakness. Take it out of the water, and the king of the river becomes a slow, heavy log with teeth.
+P022|P1 ANACONDA|Challenger number three doesn't bite to kill. It hugs. The green anaconda is the heaviest snake on Earth. The biggest one on record weighed around five hundred pounds.
+P023|P1 ANACONDA|And if you ever meet a giant, it is a lady. Females grow about twice as long as males. In this family, the mother is the monster.
+P024|P1 ANACONDA|Her weapon is patience. Her eyes and her nose sit on top of her head, so she can lie under the surface for hours, with almost nothing showing. Then a deer comes down for a drink.
+P025|P1 ANACONDA|Her jaws hold on. Then come the coils. Every time the animal breathes out, she squeezes a little tighter, until its heart can't push blood any more. She swallows it whole, and then she may not eat again for weeks.
+P026|P1 ANACONDA|And here is something almost nobody knows. In twenty twenty four, scientists compared the DNA of these snakes, and found out that the green anaconda may really be two different species. A twenty foot giant, and we had missed it, for more than two hundred years.
+P027|P1 ANACONDA|Deer. Capybaras. Wild pigs. Even caimans. So she can kill almost anything that comes to the edge. But she can't chase. And there is a family living in this river that isn't afraid of her at all.
+P028|P1 OTTER|Challenger number four looks like a mistake. It has whiskers, and webbed feet, and it squeaks at its family all day long.
+P029|P1 OTTER|Don't be fooled. The giant otter can grow to six feet long. People here call it the water jaguar. And it never comes alone.
+P030|P1 OTTER|They hunt in families of six or eight. In Peru, biologists watched one family attack a caiman five feet long. Forty five minutes later, there was nothing left. Not the skull. Not the bones.
+P031|P1 OTTER|The same scientist saw a family go after an anaconda. One otter is a snack. Eight otters are a problem that nobody in this river wants.
+P032|P1 OTTER|And they pay for that family with appetite. Every single otter needs up to nine pounds of fish, every day. So they patrol their river like a street gang, and they know every hole in it.
+P033|P1 HARPY|And the last challenger isn't in the water, or on the ground. Look up. A hundred and thirty feet up, in the crown of a giant tree, somebody is watching all of this.
+P034|P1 HARPY|The harpy eagle. She stands three feet tall. Her wings can stretch six and a half feet. And the claws at the back of her feet are up to four inches long, about the size of a grizzly bear's.
+P035|P1 HARPY|She doesn't circle in the open sky. She flies between the trees, almost without a sound, and pulls sloths and monkeys right off the branches.
+P036|P1 HARPY|A sloth has a perfect plan against almost every hunter. Don't move, and don't be seen. Against her, it doesn't work. A female harpy can weigh twice as much as her mate, and by some accounts, she can carry off an animal that weighs about as much as she does.
+P037|P1 HARPY|A monkey never thinks to look behind it. Up here, nothing hunts an adult harpy. So she has a throne already. It just happens to be a very small one, a hundred feet in the air.
+P038|P1 ROUND1|So there they are. Now let's put them in the ring. Round one is the fight everybody searches for. Jaguar against caiman.
+P039|P1 ROUND1|In two thousand and thirteen, a tourist on a river in Brazil was filming a jaguar walking along the bank. The cat slipped into the water. It came up behind a caiman. And it grabbed it by the head.
+P040|P1 ROUND1|A caiman has almost no neck to bite. So the jaguar did what jaguars do. It went for the brain, which in a caiman is about the size of a walnut. The fight was over in seconds.
+P041|P1 ROUND1|Was that just a lucky day? No. In the Pantanal, the great wetland south of the Amazon, scientists put radio collars on ten jaguars, and found four hundred and thirty one of their kills. About one in four was a caiman.
+P042|P1 ROUND1|But hold on. Those were mostly smaller caimans, not black giants. What about a sixteen foot male, in deep water, at night?
+P043|P1 ROUND1|Many experts think he would win. He could drag the cat under, and roll. But here is the honest answer. As far as we could find, no one has ever documented a caiman killing an adult jaguar. Not once.
+P044|P1 ROUND1|So on the bank, and in the shallows, the point goes to the cat. In deep water, a smart jaguar doesn't take that fight. And smart is exactly what he is.
+P045|P1 ROUND2|Round two. The cat against the giant snake. Could an anaconda kill a jaguar? Some people say a big one could.
+P046|P1 ROUND2|Again, there is no verified case. But the other way around? In two thousand seventeen, a photographer on the Cuiabá River watched a jaguar pull an anaconda out of the water.
+P047|P1 ROUND2|It was a yellow anaconda, a smaller cousin of the green one. The snake fought back. It bit the jaguar on the nose, more than once.
+P048|P1 ROUND2|Ninety seconds later, it was finished. The jaguar carried it away like a wet rope.
+P049|P1 ROUND2|To be fair, a five hundred pound female would be a very different evening. But jaguars and caimans do eat young anacondas. The snake becomes a queen only if she lives long enough. Most of them never do.
+P050|P1 ROUND3|Two fights, two wins. The jaguar is starting to look unbeatable. So let's send in the family.
+P051|P1 ROUND3|In the Pantanal, a guide filmed a jaguar that walked right up to an otter den. Inside there were cubs. And out of the water, one by one, came the parents, and the uncles, and the big sisters.
+P052|P1 ROUND3|They screamed at him. They showed their teeth. They would not move. It went on for almost three hours. And in the end, the strongest cat in the Americas turned around, and left.
+P053|P1 ROUND3|So, is the otter the king? No. Catch one alone, on land, and the jaguar wins. That has happened too. But you have just seen the one thing in this jungle that can beat a bite. Family.
+P054|P1 ROUND4|Round four is the one nobody expects. Leave the cat out of it. Put the two water monsters together, and who eats whom?
+P055|P1 ROUND4|The answer is, both. A big anaconda can squeeze and swallow a caiman. And a big black caiman has been recorded eating anacondas. In this fight, there is only one rule. Be the bigger one.
+P056|P1 ROUND4|And that is the strange thing about giants. They all start small. A black caiman hatches from an egg that weighs about five ounces. A baby anaconda is two feet long, and alone from its very first minute.
+P057|P1 ROUND4|Herons eat them. Fish eat them. Lizards rob the nests. So before they rule this river, every one of these monsters has to survive being lunch.
+P058|P1 ROUND5|Round five. The jaguar and the harpy eagle. It would be the poster fight of the century. And it has a very short answer.
+P059|P1 ROUND5|They almost never meet. He owns the ground. She owns the roof. Between them there are a hundred feet of leaves. Two rulers, two kingdoms, and no reason to go to war.
+P060|P1 SCORE|So let's look at the scoreboard. In the sky, the harpy eagle. In deep water, the black caiman. At the muddy edge, the anaconda. In the channels, the otter family.
+P061|P1 SCORE|Every one of them is a king, but only at home. Move them one step outside, and they lose. Except for one.
+P062|P1 SCORE|The jaguar climbs into the trees. He swims in the river. He hunts in the swamp, by day and by night. He is the only one here who walks into everybody else's kingdom, and usually walks out with dinner.
+P063|P1 SCORE|So if you came for one name, there it is. The king of the Amazon is the jaguar. But please don't leave yet. Because there is one question left, and it changes the answer.
+P064|P1 SIXTH|What is a jaguar afraid of?
+P065|P1 SIXTH|A healthy adult has no regular enemy. Except one. There is a sixth hunter in the Amazon. It has no claws. It has weak teeth. It's a terrible climber, and it can't see in the dark.
+P066|P1 SIXTH|It showed up very late, only about thirteen thousand years ago, or maybe a little more. And at first, it was careful. It learned from the forest. It told stories about the jaguar, and asked it for permission to hunt.
+P067|P1 SIXTH|And every animal in this video runs away from it. It's us.
+P068|P1 SIXTH|In the nineteen sixties, jaguar fur was in fashion. Up to eighteen thousand jaguars were killed every year, to be turned into coats.
+P069|P1 SIXTH|The caiman was turned into shoes and handbags. Between nineteen fifty and nineteen sixty five, from one Brazilian state alone, an estimated seven and a half million caiman skins were shipped out. Seven and a half million.
+P070|P1 SIXTH|Giant otters were shot by the tens of thousands. The great kings of the Amazon were beaten in about twenty years, by handbags and coats.
+P071|P1 SIXTH|And today, it's quieter than that. No guns. Just roads, chainsaws and fire. Jaguars have already disappeared from about half of the land they used to walk on.
+P072|P1 TWIST|But this story has one more round, and this is the one I love. The world stopped buying the skins. And then people simply waited.
+P073|P1 TWIST|The black caiman came back. In two thousand and three, Brazil took it off the endangered list. On some lakes at night, if you sweep a flashlight over the water, the red eyes look like a city.
+P074|P1 TWIST|The otters began to come home too. And in twenty twenty five, scientists published a huge count of jaguars, made with hidden cameras in four countries.
+P075|P1 TWIST|They could tell three hundred and eighty nine cats apart, just by their spots. And inside the protected forest, there were about three times more jaguars than anyone had thought.
+P076|P1 TWIST|So the king is still there. He's out there tonight. And he is doing better than we feared, in every place where the sixth hunter decided to leave him alone.
+P077|P1 END|So now it's your turn. Did the jaguar earn it, or were you robbed? Caiman people, anaconda people, tell us in the comments. We know you're angry.
+P078|P1 END|Next time, we go under the surface. A fish that can breathe air, a fish that carries eight hundred and sixty volts, and one tiny fish with the worst reputation on Earth.
+P079|P1 END|Because in the Amazon, the most frightening things are not always the ones you can see.

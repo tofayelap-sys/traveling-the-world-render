@@ -1,0 +1,16 @@
+P1 HOOK|goliath|30
+P1 RULES|discovery|45
+P1 JAGUAR|hyperion|60
+P1 CAIMAN|the-long-dark|60
+P1 ANACONDA|penumbra|30
+P1 OTTER|rites-of-passage|60
+P1 HARPY|the-great-sea|60
+P1 ROUND1|titan|60
+P1 ROUND2|decoherence|30
+P1 ROUND3|eyes-in-the-void|60
+P1 ROUND4|shadows-and-dust|60
+P1 ROUND5|age-of-wonder|45
+P1 SCORE|goliath|90
+P1 SIXTH|sentinel|45
+P1 TWIST|white-dawn|60
+P1 END|hyperion|120

@@ -1,0 +1,16 @@
+HOOK|night_insects:.45 river:.25
+RULES|forest_birds:.6
+JAGUAR|forest_birds:.45 river:.3
+CAIMAN|night_insects:.45 river:.4
+ANACONDA|river:.5 frogs:.3
+OTTER|river:.6 forest_day:.3
+HARPY|wind_soft:.5 forest_birds:.4
+ROUND1|river:.5 night_insects:.3
+ROUND2|river:.4 frogs:.3
+ROUND3|river:.5 forest_day:.3
+ROUND4|night_insects:.4 river:.4
+ROUND5|wind_soft:.5 forest_birds:.4
+SCORE|forest_birds:.5
+SIXTH|wind_soft:.5
+TWIST|forest_birds:.45 river:.3
+END|forest_birds:.5 river:.3

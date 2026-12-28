@@ -11,5 +11,15 @@ open(f'{E}/probe/probe.tsv','w').write(''.join('\t'.join(map(str,[u,G[u]['w'],G[
 B={}
 for l in open('tools/amz_notes.txt'):
     if l.strip(): t,k=l.strip().split('|'); B[t]=k
-M['notes']=[[k,t] for t,k in B.items()]; json.dump(M,open(f'{E}/plan_misc.json','w'),indent=1)
+M['notes']=[[k,t] for t,k in B.items()]; 
+# STARTS: begin a clip after the last window an earlier video (amvK, K<this) used
+import glob
+st={}
+for f in sorted(glob.glob('amv[0-9]/edl_ch1.json')):
+    if f[:4]>=E: continue
+    for s in json.load(open(f))['shots']:
+        e=round(s['start']+s['dur']*s['speed']+0.5,2)
+        st[s['key']]=max(st.get(s['key'],0),e)
+M['start']={k:v for k,v in st.items() if k in U and v+4.8<G[k]['dur']}; full=[k for k in U if k in st and k not in M['start']]; M['start'].update({k:999 for k in full}); print('USED UP in earlier videos:',full)
+json.dump(M,open(f'{E}/plan_misc.json','w'),indent=1)
 print(len(S),'lines',sum(len(s.split('|')[2].split()) for s in S),'words','HD:',[u for u in U if not G[u]['k4']])
