@@ -1,0 +1,4 @@
+ch1 plan 908.20 file 908.163000,1747724745
+INCUT P033 5210318 shot@402.0 cut+2.52 of 6.142 start 0.3
+INCUT P033 5210318 shot@402.0 cut+4.04 of 6.142 start 0.3
+INCUT P036 5743316 shot@437.0 cut+3.20 of 4.596 start 5.05
