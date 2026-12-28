@@ -1,0 +1,78 @@
+ch1 plan 903.92 file 903.320000,1714882946
+INCUT P041 34945016 shot@533.5 cut+4.88 of 5.268 start 0.3
+INCUT P042 px206783 shot@538.8 cut+6.12 of 6.524 start 6.5
+INCUT P045 39405492 shot@581.4 cut+5.80 of 6.195 start 0.3
+INCUT P045 15049265 shot@587.6 cut+5.76 of 6.196 start 6.38
+INCUT P046 35770225 shot@593.8 cut+4.84 of 5.309 start 0.3
+INCUT P046 856950 shot@599.2 cut+4.84 of 5.309 start 0.3
+INCUT P046 39405315 shot@604.5 cut+4.80 of 5.309 start 0.3
+INCUT P047 37156661 shot@609.8 cut+4.00 of 4.555 start 2.46
+INCUT P048 37343834 shot@614.4 cut+4.52 of 5.062 start 12.95
+INCUT P048 28812638 shot@619.4 cut+4.48 of 5.062 start 1.56
+INCUT P048 10577610 shot@624.5 cut+4.48 of 5.062 start 24.69
+INCUT P049 37156662 shot@629.6 cut+4.48 of 5.062 start 1.96
+INCUT P049 5240203 shot@634.7 cut+4.44 of 5.062 start 5.52
+INCUT P049 16764714 shot@639.8 cut+4.44 of 5.061 start 9.75
+INCUT P050 9106781 shot@644.8 cut+4.84 of 5.496 start 20.3
+INCUT P050 19210129 shot@650.3 cut+4.84 of 5.496 start 13.94
+INCUT P050 9106781 shot@655.8 cut+4.84 of 5.495 start 26.3
+INCUT P051 31031888 shot@661.3 cut+3.36 of 3.98 start 5.68
+INCUT P052 35461543 shot@665.3 cut+5.28 of 5.883 start 0.3
+INCUT P052 11376802 shot@671.2 cut+5.28 of 5.883 start 1.1
+INCUT P053 9083215 shot@677.0 cut+5.84 of 6.42 start 0.3
+INCUT P053 35461543 shot@683.4 cut+5.88 of 6.419 start 1.98
+INCUT P054 11839732 shot@695.6 cut+5.24 of 5.758 start 0.3
+INCUT P055 28043348 shot@701.4 cut+4.20 of 4.728 start 11.44
+INCUT P055 26632064 shot@706.1 cut+4.20 of 4.728 start 6.9
+INCUT P055 3853971 shot@710.8 cut+4.20 of 4.727 start 0.3
+INCUT P056 31940568 shot@715.5 cut+4.92 of 5.444 start 0.3
+INCUT P056 26632064 shot@721.0 cut+4.92 of 5.444 start 11.18
+INCUT P056 18990792 shot@726.4 cut+4.92 of 5.444 start 0.3
+INCUT P057 30487402 shot@731.8 cut+4.16 of 4.688 start 0.3
+INCUT P057 32943917 shot@736.5 cut+0.76 of 4.689 start 0.3
+INCUT P057 32943917 shot@736.5 cut+0.80 of 4.689 start 0.3
+INCUT P057 32943917 shot@736.5 cut+1.08 of 4.689 start 0.3
+INCUT P057 32943917 shot@736.5 cut+2.84 of 4.689 start 0.3
+INCUT P057 32943917 shot@736.5 cut+2.92 of 4.689 start 0.3
+INCUT P057 32943917 shot@736.5 cut+4.16 of 4.689 start 0.3
+INCUT P058 36344044 shot@741.2 cut+1.08 of 5.083 start 0.3
+INCUT P058 36344044 shot@741.2 cut+2.88 of 5.083 start 0.3
+INCUT P058 36344044 shot@741.2 cut+4.48 of 5.083 start 0.3
+INCUT P058 36344044 shot@741.2 cut+4.56 of 5.083 start 0.3
+INCUT P058 38546574 shot@746.3 cut+4.56 of 5.083 start 0.3
+INCUT P058 36344044 shot@751.4 cut+4.56 of 5.083 start 4.87
+INCUT P059 8110359 shot@756.4 cut+5.80 of 6.324 start 0.3
+INCUT P059 30487402 shot@762.8 cut+5.80 of 6.323 start 1.36
+INCUT P060 38901155 shot@769.1 cut+6.36 of 6.897 start 0.3
+INCUT P060 5669759 shot@776.0 cut+6.36 of 6.897 start 5.74
+INCUT P061 18777922 shot@782.8 cut+6.08 of 6.598 start 0.3
+INCUT P061 28647793 shot@789.4 cut+6.04 of 6.597 start 11.48
+INCUT P062 40455193 shot@796.0 cut+3.88 of 4.435 start 0.3
+INCUT P062 12931138 shot@800.5 cut+3.88 of 4.436 start 6.41
+INCUT P063 6831478 shot@810.0 cut+4.52 of 5.076 start 3.38
+INCUT P064 30770305 shot@815.1 cut+4.24 of 4.804 start 6.25
+INCUT P064 32640541 shot@819.9 cut+4.24 of 4.804 start 6.29
+INCUT P064 30770305 shot@824.7 cut+4.24 of 4.804 start 11.55
+INCUT P065 18197835 shot@829.5 cut+4.32 of 4.87 start 7.59
+INCUT P065 31986217 shot@834.4 cut+4.32 of 4.87 start 4.54
+INCUT P066 17452653 shot@839.2 cut+4.80 of 5.36 start 5.95
+INCUT P066 35771036 shot@844.6 cut+4.80 of 5.36 start 13.43
+INCUT P066 17452653 shot@850.0 cut+4.80 of 5.361 start 11.81
+INCUT P067 18353089 shot@855.3 cut+4.84 of 5.394 start 19.04
+INCUT P067 38306545 shot@860.7 cut+4.84 of 5.394 start 0.3
+INCUT P067 18353089 shot@866.1 cut+4.84 of 5.395 start 24.93
+INCUT P068 29581749 shot@871.5 cut+3.36 of 3.942 start 6.21
+INCUT P068 34226579 shot@875.5 cut+3.36 of 3.942 start 16.72
+INCUT P069 px215371 shot@879.4 cut+6.80 of 7.4 start 6.8
+INCUT P069 31986217 shot@886.8 cut+6.80 of 7.401 start 8.93
+INCUT P070 18167510 shot@894.2 cut+4.24 of 4.827 start 6.21
+BLACK black_start:7.04 black_end:7.28 black_duration:0.24
+BLACK black_start:289.32 black_end:290.76 black_duration:1.44
+BLACK black_start:292 black_end:292.44 black_duration:0.44
+BLACK black_start:297.84 black_end:298.04 black_duration:0.2
+BLACK black_start:736 black_end:736.2 black_duration:0.2
+BLACK black_start:740.68 black_end:742.28 black_duration:1.6
+BLACK black_start:742.56 black_end:744.08 black_duration:1.52
+BLACK black_start:744.28 black_end:745.68 black_duration:1.4
+BLACK black_start:750.84 black_end:755.92 black_duration:5.08
+BLACK black_start:877.96 black_end:878.32 black_duration:0.36
