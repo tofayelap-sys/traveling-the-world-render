@@ -1,0 +1,11 @@
+ch1 plan 955.00 file 954.800000,1745235412
+INCUT P011 4996609 shot@117.9 cut+0.80 of 5.758 start 0.3
+INCUT P015 4996609 shot@169.8 cut+3.48 of 6.608 start 6.56
+INCUT P056 5742215 shot@687.7 cut+5.12 of 7.625 start 0.3
+BLACK black_start:785.72 black_end:785.96 black_duration:0.24
+BLACK black_start:786.12 black_end:786.4 black_duration:0.28
+BLACK black_start:786.8 black_end:787.44 black_duration:0.64
+BLACK black_start:788.04 black_end:788.72 black_duration:0.68
+BLACK black_start:789.32 black_end:790.24 black_duration:0.92
+BLACK black_start:790.48 black_end:791.68 black_duration:1.2
+BLACK black_start:792.16 black_end:792.56 black_duration:0.4
