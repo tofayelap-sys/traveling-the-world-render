@@ -1,0 +1,76 @@
+P001|P1 HOOK|A snake as heavy as two grown men. A reptile that drags its victims under the river at night. A cat that bites straight through the skull.
+P002|P1 HOOK|And not one of them is the deadliest animal in the Amazon.
+P003|P1 HOOK|The real killer weighs less than a grain of rice. And if you spend one night in this jungle, it will find you.
+P004|P1 HOOK|These are the ten most dangerous animals in the Amazon rainforest. We ranked them by the harm they really do to people, not by how scary they look. So the order is going to surprise you.
+P005|P1 HOOK|One of them hunts in gangs, with electricity. One is a shark, thousands of miles from the sea. And number two is a killer most visitors walk right past, and never see.
+P006|P1 ARENA|The Amazon covers about two and a half million square miles, spread across nine countries. Around one in ten of all known species on Earth lives here.
+P007|P1 ARENA|In a place this crowded, every animal is in an arms race. Fangs. Venom. Poison. Electricity. Nothing here is dangerous by accident. We start in the water, with the most famous teeth in the world.
+P008|P1 PIRANHA|Number ten. The piranha. In nineteen fourteen, former president Theodore Roosevelt told the world that these fish could strip a large animal to the bone in minutes. Hollywood did the rest.
+P009|P1 PIRANHA|The teeth are real. They are triangular, razor sharp, and they lock together like a pair of scissors. For a fish this small, the bite is remarkably strong.
+P010|P1 PIRANHA|But here is what the movies left out. Most piranhas are nervous scavengers. They swim in groups because they are scared of being eaten, not because they are planning to eat you.
+P011|P1 PIRANHA|So when do they bite people? In Brazil, researchers found that it happens mostly in the dry season, when the water drops, the fish are crowded together, and the parents are guarding their nests.
+P012|P1 PIRANHA|The usual result is one painful nip on a foot. Almost never a death. So the monster of the movies is only number ten. Number nine deserves your fear a little more.
+P013|P1 SPIDER|Number nine. The wandering spider. Its scientific name is Phoneutria, and in Greek, that means murderess.
+P014|P1 SPIDER|Most spiders build a web, and wait. This one doesn't. At night it walks the forest floor, hunting. And when you get too close, it rears up, lifts its front legs high, and dares you to take one more step.
+P015|P1 SPIDER|Its venom is a powerful nerve toxin, strong enough that medical researchers have studied it for years. So a bite must be a death sentence, right?
+P016|P1 SPIDER|No. In large hospital studies from Brazil, the great majority of patients had pain and swelling, and little more. Severe cases are rare, and most of them are small children. And there is an antivenom.
+P017|P1 SPIDER|Just remember to shake out your boots. Because the next animal doesn't hide at all. It wants you to see it.
+P018|P1 FROG|Number eight glows on the forest floor like a jewel. The poison dart frog.
+P019|P1 FROG|Many are smaller than a paper clip. And those colors are not beauty. They are a warning sign, written on the skin. Eat me, and you die with me.
+P020|P1 FROG|Now the strange part. The frog does not make most of that poison. It collects it, from the tiny ants and mites it eats. Raise the same frog in a glass tank, on a different menu, and it loses most of its poison.
+P021|P1 FROG|And one more surprise. The most toxic frog of all, the golden poison frog, is shown in almost every Amazon video. But it doesn't live in the Amazon. It lives on the other side of the Andes, on the Pacific coast of Colombia.
+P022|P1 FROG|The Amazon's own frogs are less deadly. But the rule is simple. If it shines, don't touch it. And if it crawls, and it is an inch long, run.
+P023|P1 ANT|Number seven. The bullet ant. It got that name because people say the sting feels like being shot.
+P024|P1 ANT|A scientist named Justin Schmidt let insects sting him, so he could rank the pain. The bullet ant got his highest score. He compared it to walking over flaming charcoal, with a three inch nail in your heel.
+P025|P1 ANT|The pain comes in waves, and it can go on for up to twenty four hours. That is why some people call it the twenty four hour ant.
+P026|P1 ANT|And yet, in the Brazilian Amazon, there are young men who choose this. For the Sateré-Mawé people, it is how a boy becomes a warrior. Around eighty ants are woven into a pair of gloves, with the stingers pointing in.
+P027|P1 ANT|He puts his hands inside, for five to ten minutes. He is expected not to scream. And he will do it again, up to twenty times, over months or even years.
+P028|P1 ANT|A bullet ant will ruin your day, but it is very unlikely to kill you. Our next animal can knock you down without even touching you.
+P029|P1 EEL|Number six is waiting at the bottom of a muddy pool. The electric eel.
+P030|P1 EEL|First, a secret. It is not an eel at all. It is a kind of knifefish, closer to a catfish. And it has to come up to the surface every few minutes, to breathe air.
+P031|P1 EEL|In twenty nineteen, scientists announced that there is not one kind of electric eel, but three. And one of them produced a shock of eight hundred and sixty volts, the strongest ever recorded from any animal.
+P032|P1 EEL|Then it got worse. In a lake in the Brazilian Amazon, researchers watched more than a hundred electric eels work together. They herded small fish into a tight ball. Then groups of them attacked at the same moment, with one giant combined shock. They hunt like a pack of wolves.
+P033|P1 EEL|For a person, the shock is not usually what kills. It is what comes next. You fall. And you are in the water.
+P034|P1 SHARK|Before we go into the top five, there is one animal that nobody believes. It is not on most lists. But it is real.
+P035|P1 SHARK|The bull shark. It can live in salt water, and in fresh water. And bull sharks have been recorded near Iquitos, in Peru, more than two thousand miles up the Amazon from the Atlantic Ocean.
+P036|P1 SHARK|That far inland, it is very rare. But think about it. You could be standing in the middle of a rainforest, and the shadow in the river could be a shark.
+P037|P1 ANACONDA|Now the giants. Number five. The green anaconda. The heaviest snake on Earth.
+P038|P1 ANACONDA|The heaviest one on record weighed about five hundred pounds. And the real monsters are always the females. She lies in shallow water, with only her eyes and nostrils showing. She can hold her breath for ten minutes. And she waits.
+P039|P1 ANACONDA|When something comes to drink, she strikes, and then the coils go around. Every time the animal breathes out, she squeezes tighter. The squeeze stops the blood. The heart fails, long before the air runs out.
+P040|P1 ANACONDA|So here is the question people search more than any other. Does the anaconda eat humans?
+P041|P1 ANACONDA|According to National Geographic, there is no evidence that a green anaconda has ever eaten a person. The famous cases of giant snakes swallowing people come from Asia, and they are pythons, not anacondas.
+P042|P1 ANACONDA|But there is something out there that nobody has measured. In twenty twenty four, scientists working with the Waorani people of Ecuador announced that the green anaconda is really two species. One female was over twenty feet long. The Waorani say they have seen bigger.
+P043|P1 ANACONDA|For a deer or a capybara, she is the end of the story. For you, she is only number five. And when she is young, number four hunts her.
+P044|P1 JAGUAR|Number four. The jaguar. The biggest cat in the Americas. And it kills like no other big cat alive.
+P045|P1 JAGUAR|Lions and tigers go for the throat. The jaguar goes for the head. It drives its teeth straight through the skull. It can crack open the shell of a turtle.
+P046|P1 JAGUAR|And it is not afraid of water. Jaguars swim across rivers, and they hunt caimans, in the river, on the caiman's own ground. In Brazil's Pantanal, one male was photographed killing a caiman with a bite through the spine.
+P047|P1 JAGUAR|So why is this only number four? Because the jaguar almost always chooses not to hurt you. The big cat experts at Panthera call it the least dangerous of all the big wild cats. Most attacks on record were animals that were cornered, or baited by people.
+P048|P1 JAGUAR|In the Amazon, people say you will never see the jaguar. But the jaguar has already seen you.
+P049|P1 JAGUAR|The top three are different. These are the animals that really do kill people here. And the first one is watching the river bank, right now.
+P050|P1 CAIMAN|Number three. The black caiman. The largest predator in the Amazon. The oldest males can pass sixteen feet, and weigh more than eight hundred pounds.
+P051|P1 CAIMAN|At night, its black skin disappears into black water. Shine a flashlight across the lake, and you will see them. Pairs of red eyes, glowing just above the surface.
+P052|P1 CAIMAN|It eats fish, turtles, capybaras, deer. It has been recorded eating anacondas, giant otters, even river dolphins. And once it is fully grown, almost nothing dares to hunt it.
+P053|P1 CAIMAN|And people? Yes. A twenty twenty three study counted eighty six attacks by crocodilians in Brazil, between two thousand and twenty twenty two. The black caiman was involved in fifty eight of them, and in every single death.
+P054|P1 CAIMAN|Most victims were doing something normal. They were fishing. They were in a small boat. They were at the edge of the water, where the caiman always waits.
+P055|P1 CAIMAN|And this is a comeback story. Hunters once killed millions of caimans for their leather, and the black caiman almost vanished. Now it is back. Which means the river is getting its king back too.
+P056|P1 CAIMAN|But for every person hurt by a caiman, there are many, many more hurt by number two. And it may be lying in the leaves, one step in front of you.
+P057|P1 SNAKE|Number two. The common lancehead. Some people call it the fer-de-lance.
+P058|P1 SNAKE|Look at the forest floor. Brown leaves. Shadows. Now imagine a snake with exactly the same pattern. It comes out at night, and it lives close to people. On the trails. In the farms. Around the villages.
+P059|P1 SNAKE|This is the snake behind the large majority of venomous bites in the Brazilian Amazon. Its venom destroys flesh, and it stops the blood from clotting. Without antivenom, a bite can cost you a leg, or your life.
+P060|P1 SNAKE|And here is what makes it a killer. It is not only the venom. It is the distance. In the deep Amazon, the nearest hospital can be days away, by boat.
+P061|P1 SNAKE|Its giant cousin lives here too. The bushmaster, the longest venomous snake in the Americas, up to twelve feet long. Local people have a name for it that means, silent fate.
+P062|P1 SNAKE|In one study of more than nine thousand snakebites in Amazonas State, almost three quarters came from lanceheads. So how can anything in this jungle be worse than that?
+P063|P1 MOSQUITO|Number one. You already heard it tonight. That thin, high sound, right next to your ear.
+P064|P1 MOSQUITO|It's the mosquito. Not a monster. Not a giant. The animal you crush with one finger is the deadliest animal in the Amazon, and in the world.
+P065|P1 MOSQUITO|In this forest, the main killer is called Anopheles darlingi. She bites at night, and she can carry malaria. In Brazil, almost all of the country's malaria cases come from the Amazon.
+P066|P1 MOSQUITO|In twenty twenty four, the Americas reported more than half a million malaria cases. Many of the victims were Indigenous families, and gold miners, living deep in the forest. And mosquitoes here spread dengue too.
+P067|P1 MOSQUITO|The jaguar avoids you. The anaconda ignores you. The mosquito is looking for you, every single night of your life.
+P068|P1 NIGHT|And it has company. In some villages, vampire bats feed on people while they sleep, and they have been linked to outbreaks of rabies.
+P069|P1 NIGHT|The kissing bug hides in the walls, and bites near the face of a sleeping person. It can carry Chagas disease, which can attack the heart, many years later. In one town in Brazil, eleven people got sick after sharing the same food. The suspect was the açaí juice.
+P070|P1 NIGHT|A hairy caterpillar called Lonomia can stop your blood from clotting. And killer bees will chase you for a quarter of a mile. All of them small. All of them easy to miss.
+P071|P1 TWIST|So look at the list again. The animals with the biggest teeth do the least harm. The ones that fill the hospitals are a snake that looks like a leaf, and an insect you can hardly see.
+P072|P1 TWIST|And there is one last twist. Scientists have found that when the forest is cut down, malaria often goes up. Cleared land leaves sunny pools of standing water. And that is exactly where those mosquitoes breed.
+P073|P1 TWIST|In other words, the more of the Amazon we destroy, the more dangerous it becomes, for us.
+P074|P1 END|So, which one would you least like to meet? The caiman, the lancehead, or the mosquito? Tell us in the comments.
+P075|P1 END|Because next time, we put the giants against each other. Jaguar, black caiman, anaconda. Three killers, one river, and only one can be king.
+P076|P1 END|The Amazon is not cruel. Every creature in it has spent millions of years learning how to survive. The only question is, could you?

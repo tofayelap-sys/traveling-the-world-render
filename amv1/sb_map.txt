@@ -1,0 +1,16 @@
+P1 HOOK|titan|45
+P1 ARENA|discovery|15
+P1 PIRANHA|shadows-and-dust|30
+P1 SPIDER|the-long-dark|15
+P1 FROG|cicadas|30
+P1 ANT|rites-of-passage|30
+P1 EEL|eyes-in-the-void|45
+P1 SHARK|penumbra|60
+P1 ANACONDA|the-great-sea|30
+P1 JAGUAR|goliath|45
+P1 CAIMAN|hyperion|30
+P1 SNAKE|decoherence|60
+P1 MOSQUITO|sentinel|20
+P1 NIGHT|the-long-dark|150
+P1 TWIST|white-dawn|45
+P1 END|age-of-wonder|60

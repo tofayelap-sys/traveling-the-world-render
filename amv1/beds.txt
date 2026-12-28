@@ -1,0 +1,16 @@
+HOOK|night_insects:.45 river:.25
+ARENA|forest_birds:.6
+PIRANHA|underwater:.6 river:.25
+SPIDER|night_insects:.6
+FROG|frogs:.5 forest_day:.4
+ANT|forest_day:.6
+EEL|underwater:.6 river:.2
+SHARK|river:.6 forest_day:.2
+ANACONDA|river:.5 night_insects:.3
+JAGUAR|night_insects:.5 forest_birds:.2
+CAIMAN|night_insects:.45 river:.4
+SNAKE|forest_birds:.4 wind_soft:.3
+MOSQUITO|night_insects:.6
+NIGHT|night_insects:.5
+TWIST|wind_soft:.5
+END|forest_birds:.5 river:.3
