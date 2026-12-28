@@ -1,0 +1,16 @@
+P1 HOOK|discovery|60
+P1 BACKWARD|chronicle|30
+P1 BOILING|memories-of-stone|30
+P1 FLYING|cirrus|30
+P1 DUST|the-great-sea|60
+P1 FISHTREE|age-of-wonder|30
+P1 SPLASH|three-sheets-to-the-wind|20
+P1 DOLPHIN|moonlight|30
+P1 TURTLES|simplicity|20
+P1 FROG|within-our-nature|30
+P1 GARDEN|shadows-and-dust|30
+P1 WAVE|the-rise|40
+P1 REEF|aphelion|40
+P1 CITY|passage-of-time|30
+P1 TWIST|reawakening|40
+P1 END|white-dawn|60

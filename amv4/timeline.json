@@ -1,0 +1,502 @@
+{
+ "total": 903.496,
+ "beats": [
+  {
+   "id": "P001",
+   "sec": "P1 HOOK",
+   "start": 2.5,
+   "dur": 10.731
+  },
+  {
+   "id": "P002",
+   "sec": "P1 HOOK",
+   "start": 13.931,
+   "dur": 2.411
+  },
+  {
+   "id": "P003",
+   "sec": "P1 HOOK",
+   "start": 17.041,
+   "dur": 12.075
+  },
+  {
+   "id": "P004",
+   "sec": "P1 HOOK",
+   "start": 29.816,
+   "dur": 10.283
+  },
+  {
+   "id": "P005",
+   "sec": "P1 HOOK",
+   "start": 40.799,
+   "dur": 12.757
+  },
+  {
+   "id": "P006",
+   "sec": "P1 SUNSET",
+   "start": 55.056,
+   "dur": 11.136
+  },
+  {
+   "id": "P007",
+   "sec": "P1 SUNSET",
+   "start": 66.892,
+   "dur": 8.555
+  },
+  {
+   "id": "P008",
+   "sec": "P1 SUNSET",
+   "start": 76.147,
+   "dur": 13.931
+  },
+  {
+   "id": "P009",
+   "sec": "P1 SUNSET",
+   "start": 90.777,
+   "dur": 14.976
+  },
+  {
+   "id": "P010",
+   "sec": "P1 CAIMAN",
+   "start": 107.253,
+   "dur": 9.429
+  },
+  {
+   "id": "P011",
+   "sec": "P1 CAIMAN",
+   "start": 117.383,
+   "dur": 12.203
+  },
+  {
+   "id": "P012",
+   "sec": "P1 CAIMAN",
+   "start": 130.285,
+   "dur": 9.216
+  },
+  {
+   "id": "P013",
+   "sec": "P1 CAIMAN",
+   "start": 140.201,
+   "dur": 14.123
+  },
+  {
+   "id": "P014",
+   "sec": "P1 CAIMAN",
+   "start": 155.024,
+   "dur": 16.939
+  },
+  {
+   "id": "P015",
+   "sec": "P1 CAIMAN",
+   "start": 172.663,
+   "dur": 10.581
+  },
+  {
+   "id": "P016",
+   "sec": "P1 SPIDER",
+   "start": 184.744,
+   "dur": 5.803
+  },
+  {
+   "id": "P017",
+   "sec": "P1 SPIDER",
+   "start": 191.247,
+   "dur": 12.757
+  },
+  {
+   "id": "P018",
+   "sec": "P1 SPIDER",
+   "start": 204.704,
+   "dur": 14.187
+  },
+  {
+   "id": "P019",
+   "sec": "P1 SPIDER",
+   "start": 219.591,
+   "dur": 9.109
+  },
+  {
+   "id": "P020",
+   "sec": "P1 SPIDER",
+   "start": 229.4,
+   "dur": 14.571
+  },
+  {
+   "id": "P021",
+   "sec": "P1 SPIDER",
+   "start": 244.671,
+   "dur": 8.917
+  },
+  {
+   "id": "P022",
+   "sec": "P1 BUSHMASTER",
+   "start": 255.088,
+   "dur": 3.243
+  },
+  {
+   "id": "P023",
+   "sec": "P1 BUSHMASTER",
+   "start": 259.031,
+   "dur": 13.717
+  },
+  {
+   "id": "P024",
+   "sec": "P1 BUSHMASTER",
+   "start": 273.448,
+   "dur": 13.739
+  },
+  {
+   "id": "P025",
+   "sec": "P1 BUSHMASTER",
+   "start": 287.887,
+   "dur": 14.272
+  },
+  {
+   "id": "P026",
+   "sec": "P1 BUSHMASTER",
+   "start": 302.859,
+   "dur": 16.299
+  },
+  {
+   "id": "P027",
+   "sec": "P1 BUSHMASTER",
+   "start": 319.857,
+   "dur": 16.555
+  },
+  {
+   "id": "P028",
+   "sec": "P1 FISHER",
+   "start": 337.912,
+   "dur": 11.221
+  },
+  {
+   "id": "P029",
+   "sec": "P1 FISHER",
+   "start": 349.833,
+   "dur": 16.683
+  },
+  {
+   "id": "P030",
+   "sec": "P1 FISHER",
+   "start": 367.216,
+   "dur": 14.123
+  },
+  {
+   "id": "P031",
+   "sec": "P1 FISHER",
+   "start": 382.039,
+   "dur": 13.717
+  },
+  {
+   "id": "P032",
+   "sec": "P1 FISHER",
+   "start": 396.456,
+   "dur": 13.077
+  },
+  {
+   "id": "P033",
+   "sec": "P1 BUGS",
+   "start": 411.033,
+   "dur": 10.859
+  },
+  {
+   "id": "P034",
+   "sec": "P1 BUGS",
+   "start": 422.592,
+   "dur": 15.616
+  },
+  {
+   "id": "P035",
+   "sec": "P1 BUGS",
+   "start": 438.908,
+   "dur": 10.581
+  },
+  {
+   "id": "P036",
+   "sec": "P1 BUGS",
+   "start": 450.189,
+   "dur": 16.171
+  },
+  {
+   "id": "P037",
+   "sec": "P1 BUGS",
+   "start": 467.06,
+   "dur": 14.933
+  },
+  {
+   "id": "P038",
+   "sec": "P1 MIDNIGHT",
+   "start": 483.493,
+   "dur": 5.909
+  },
+  {
+   "id": "P039",
+   "sec": "P1 MIDNIGHT",
+   "start": 490.103,
+   "dur": 16.32
+  },
+  {
+   "id": "P040",
+   "sec": "P1 MIDNIGHT",
+   "start": 507.123,
+   "dur": 15.232
+  },
+  {
+   "id": "P041",
+   "sec": "P1 MIDNIGHT",
+   "start": 523.055,
+   "dur": 15.104
+  },
+  {
+   "id": "P042",
+   "sec": "P1 MIDNIGHT",
+   "start": 538.859,
+   "dur": 11.797
+  },
+  {
+   "id": "P043",
+   "sec": "P1 FLOWER",
+   "start": 552.156,
+   "dur": 11.861
+  },
+  {
+   "id": "P044",
+   "sec": "P1 FLOWER",
+   "start": 564.717,
+   "dur": 16.043
+  },
+  {
+   "id": "P045",
+   "sec": "P1 FLOWER",
+   "start": 581.46,
+   "dur": 11.691
+  },
+  {
+   "id": "P046",
+   "sec": "P1 FLOWER",
+   "start": 593.851,
+   "dur": 14.677
+  },
+  {
+   "id": "P047",
+   "sec": "P1 JAGUAR",
+   "start": 610.028,
+   "dur": 3.605
+  },
+  {
+   "id": "P048",
+   "sec": "P1 JAGUAR",
+   "start": 614.333,
+   "dur": 14.485
+  },
+  {
+   "id": "P049",
+   "sec": "P1 JAGUAR",
+   "start": 629.519,
+   "dur": 14.485
+  },
+  {
+   "id": "P050",
+   "sec": "P1 JAGUAR",
+   "start": 644.704,
+   "dur": 15.787
+  },
+  {
+   "id": "P051",
+   "sec": "P1 JAGUAR",
+   "start": 661.191,
+   "dur": 2.731
+  },
+  {
+   "id": "P052",
+   "sec": "P1 LIGHTS",
+   "start": 665.421,
+   "dur": 10.816
+  },
+  {
+   "id": "P053",
+   "sec": "P1 LIGHTS",
+   "start": 676.937,
+   "dur": 12.139
+  },
+  {
+   "id": "P054",
+   "sec": "P1 LIGHTS",
+   "start": 689.776,
+   "dur": 10.816
+  },
+  {
+   "id": "P055",
+   "sec": "P1 LIGHTS",
+   "start": 701.292,
+   "dur": 13.483
+  },
+  {
+   "id": "P056",
+   "sec": "P1 LIGHTS",
+   "start": 715.475,
+   "dur": 15.083
+  },
+  {
+   "id": "P057",
+   "sec": "P1 STORM",
+   "start": 732.057,
+   "dur": 8.427
+  },
+  {
+   "id": "P058",
+   "sec": "P1 STORM",
+   "start": 741.184,
+   "dur": 14.549
+  },
+  {
+   "id": "P059",
+   "sec": "P1 STORM",
+   "start": 756.433,
+   "dur": 11.947
+  },
+  {
+   "id": "P060",
+   "sec": "P1 STORM",
+   "start": 769.08,
+   "dur": 12.544
+  },
+  {
+   "id": "P061",
+   "sec": "P1 DAWN",
+   "start": 783.124,
+   "dur": 12.245
+  },
+  {
+   "id": "P062",
+   "sec": "P1 DAWN",
+   "start": 796.069,
+   "dur": 8.171
+  },
+  {
+   "id": "P063",
+   "sec": "P1 DAWN",
+   "start": 804.94,
+   "dur": 9.451
+  },
+  {
+   "id": "P064",
+   "sec": "P1 DAWN",
+   "start": 815.091,
+   "dur": 13.163
+  },
+  {
+   "id": "P065",
+   "sec": "P1 SUNRISE",
+   "start": 829.753,
+   "dur": 8.789
+  },
+  {
+   "id": "P066",
+   "sec": "P1 SUNRISE",
+   "start": 839.243,
+   "dur": 15.381
+  },
+  {
+   "id": "P067",
+   "sec": "P1 SUNRISE",
+   "start": 855.324,
+   "dur": 14.933
+  },
+  {
+   "id": "P068",
+   "sec": "P1 END",
+   "start": 871.757,
+   "dur": 6.933
+  },
+  {
+   "id": "P069",
+   "sec": "P1 END",
+   "start": 879.391,
+   "dur": 14.101
+  },
+  {
+   "id": "P070",
+   "sec": "P1 END",
+   "start": 894.192,
+   "dur": 2.304
+  }
+ ],
+ "sections": [
+  {
+   "sec": "P1 HOOK",
+   "t0": 0,
+   "t1": 54.456
+  },
+  {
+   "sec": "P1 SUNSET",
+   "t0": 54.456,
+   "t1": 106.653
+  },
+  {
+   "sec": "P1 CAIMAN",
+   "t0": 106.653,
+   "t1": 184.144
+  },
+  {
+   "sec": "P1 SPIDER",
+   "t0": 184.144,
+   "t1": 254.488
+  },
+  {
+   "sec": "P1 BUSHMASTER",
+   "t0": 254.488,
+   "t1": 337.312
+  },
+  {
+   "sec": "P1 FISHER",
+   "t0": 337.312,
+   "t1": 410.433
+  },
+  {
+   "sec": "P1 BUGS",
+   "t0": 410.433,
+   "t1": 482.893
+  },
+  {
+   "sec": "P1 MIDNIGHT",
+   "t0": 482.893,
+   "t1": 551.556
+  },
+  {
+   "sec": "P1 FLOWER",
+   "t0": 551.556,
+   "t1": 609.428
+  },
+  {
+   "sec": "P1 JAGUAR",
+   "t0": 609.428,
+   "t1": 664.821
+  },
+  {
+   "sec": "P1 LIGHTS",
+   "t0": 664.821,
+   "t1": 731.457
+  },
+  {
+   "sec": "P1 STORM",
+   "t0": 731.457,
+   "t1": 782.524
+  },
+  {
+   "sec": "P1 DAWN",
+   "t0": 782.524,
+   "t1": 829.153
+  },
+  {
+   "sec": "P1 SUNRISE",
+   "t0": 829.153,
+   "t1": 871.157
+  },
+  {
+   "sec": "P1 END",
+   "t0": 871.157,
+   "t1": 903.496
+  }
+ ]
+}

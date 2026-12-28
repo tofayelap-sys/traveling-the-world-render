@@ -1,0 +1,16 @@
+HOOK|river:.35 forest_birds:.25
+BACKWARD|river:.5 wind_soft:.25
+BOILING|river:.5 night_insects:.2
+FLYING|wind_soft:.35 forest_birds:.25
+DUST|wind_strong:.3 wind_soft:.3
+FISHTREE|underwater:.45 river:.4
+SPLASH|river:.5 forest_day:.25
+DOLPHIN|underwater:.45 river:.3
+TURTLES|river:.45 forest_birds:.25
+FROG|forest_day:.4 frogs:.2
+GARDEN|forest_day:.35 night_insects:.2
+WAVE|waves:.5
+REEF|underwater:.6
+CITY|forest_day:.35 wind_soft:.2
+TWIST|river:.35 forest_birds:.25
+END|forest_birds:.35 river:.3
